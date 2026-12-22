@@ -13,9 +13,11 @@ import {
 } from '@/lib/email/blocks'
 import { emailFriend, emailDigi } from '@/lib/email/friends'
 import { APP_ORIGIN } from '@/lib/config/site'
+import type { Note } from '@/lib/email/note-content'
 import type { MonthProgress } from '@/lib/email/month-progress'
 import { bandWordOf, type MomentumBlock } from '@/lib/email/momentum'
 import { bandOf } from '@/lib/concerns/bands'
+import { BAND_WORDS } from '@/lib/concerns/outcome'
 
 const INK = '#1A1A2E'
 const INK_SOFT = '#52526A'
@@ -98,6 +100,50 @@ export function triedTheWordsEmail(params: { worry: EmailWorry; unsubscribe: str
   }
 }
 
+// ── DAY 1: HOW DID IT GO? (22 December 2026) ───────────────────────────────
+//
+// One question, five answers, no sign in (lib/asks/how-did-it-go.ts). Worded so
+// it is true whether or not they opened anything we sent.
+export function howDidItGoEmail(params: { worry: string; url: (band: number) => string; unsubscribe: string }): EmailContent {
+  const worry = escapeHtml(params.worry.trim())
+  const answer = (label: string, band: number) =>
+    `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 10px"><tr><td style="background:#fff;border:2px solid ${INK};border-radius:14px;box-shadow:0 3px 0 ${INK}">
+    <a href="${params.url(band).replace(/&/g, '&amp;')}" style="display:block;padding:13px 20px;font-size:16px;font-weight:700;color:${INK};text-decoration:none">${label}</a>
+  </td></tr></table>`
+  return {
+    subject: `How was last night? (${params.worry.trim()})`,
+    html: wrapper(
+      heading('How was last night?') +
+      p(`You told us about <strong>${worry}</strong>. Whether or not you tried anything, how did it go? Tap one. You don&rsquo;t need to sign in.`) +
+      BAND_WORDS.map((w, i) => answer(w, i + 1)).reverse().join('') +
+      p(`We keep each answer, so you can see if it moves. If it was a bad night, the page you land on has more words to try.`),
+      params.unsubscribe,
+    ),
+  }
+}
+
+// ── THE WORDS, SENT THE MOMENT THEY ASK (22 December 2026) ─────────────────
+//
+// The stage check offers to email the plan, and until now nothing was sent for
+// at least a day. This is what they asked for, so it goes at once, once.
+export function starterWordsEmail(params: { worry: string | null; sayThis: string; notThis: string; cta: string; unsubscribe: string }): EmailContent {
+  const worry = params.worry?.toLowerCase()
+  return {
+    subject: worry ? `The words for ${worry}` : 'The words to try first',
+    html: wrapper(
+      heading('Here are your words') +
+      p(worry ? `You said <strong>${escapeHtml(worry)}</strong> is the one to start with. Try this the next time it comes up:` : `This is the one we&rsquo;d start with at their age. Anything in square brackets is yours to fill in:`) +
+      `<p style="margin:0 0 16px;padding:16px 18px;background:${CREAM};border-left:4px solid ${BUTTER};border-radius:12px;font-size:18px;line-height:1.55;color:${INK};white-space:pre-line">&ldquo;${escapeHtml(params.sayThis)}&rdquo;</p>` +
+      p(`<strong>Not this:</strong> ${escapeHtml(params.notThis)}`) +
+      p(`Pick a calm moment, say it once, then let them answer.`) +
+      p(`If you haven&rsquo;t finished making your account, the rest of the plan is waiting. It&rsquo;s free for 4 days and we don&rsquo;t ask for a card.`) +
+      button('Open my plan', params.cta) +
+      p(`If it doesn&rsquo;t work, reply and tell me what they said back. It comes to me.`),
+      params.unsubscribe,
+    ),
+  }
+}
+
 // ── THE STARTER PACK BUTTON KNOWS WHO IS READING ────────────────────────────
 //
 // Justin, 15 October 2026, holding the printable email on his phone: "The link
@@ -136,7 +182,7 @@ function twoButtons(yesLabel: string, yesUrl: string, noLabel: string, noUrl: st
   </tr></table>`
 }
 
-function wrapper(body: string, unsubscribe: string): string {
+function wrapper(body: string, unsubscribe: string, why = 'You get these because you joined Guided Childhood.'): string {
   return `<!doctype html><html><body style="margin:0;padding:0;background:${CREAM}">
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:${CREAM};padding:32px 16px"><tr><td align="center">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:540px;background:#ffffff;border:1px solid ${BORDER};border-radius:20px">
@@ -152,7 +198,7 @@ function wrapper(body: string, unsubscribe: string): string {
     </table>
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:540px"><tr><td style="padding:18px 8px;text-align:center">
       <span style="font-family:'IBM Plex Mono',Menlo,monospace;font-size:11px;color:${INK_MUTED}">
-        You get these because you joined Guided Childhood.
+        ${why}
         <a href="${unsubscribe}" style="color:${INK_MUTED}">Stop the emails</a>
       </span>
     </td></tr></table>
@@ -356,8 +402,7 @@ export function day4DigiEmail(params: {
       heading(`The question you cannot ask anyone else.`) +
       p(`Every parent has one. The thing with ${childName} and screens that feels too small for a professional and too specific for a book.`) +
       p(`That is exactly what DiGi is for. Ask it the real question, the messy one, at 11pm if that is when it surfaces. It knows ${childName}'s stage and it answers with the actual words to say, not theory.`) +
-      button('Ask DiGi now', `${APP}/dashboard/digi`) +
-      p(`Parents tell us the first real question is the moment this stops feeling like an app.`),
+      button('Ask DiGi now', `${APP}/dashboard/digi`),
       unsubscribe
     ),
   }
@@ -396,7 +441,7 @@ export function childPhoneEmail(params: { childName: string; unsubscribe: string
     subject: `Give ${childName} their own version`,
     html: wrapper(
       heading(`${childName} can have their own app.`) +
-      p(`It is the piece parents tell us changes the mood at home the most. ${childName} ${verb(childName, 'opens', 'open')} their own screen and ${verb(childName, 'sees', 'see')} their jobs, ${verb(childName, 'ticks', 'tick')} them off, and ${verb(childName, 'watches', 'watch')} their stars grow into screen time they earned.`) +
+      p(`${childName} ${verb(childName, 'opens', 'open')} their own screen and ${verb(childName, 'sees', 'see')} their jobs, ${verb(childName, 'ticks', 'tick')} them off, and ${verb(childName, 'watches', 'watch')} their stars grow into screen time they earned.`) +
       p(`No app store, no logins, nothing to install. You hold up a code, they point their tablet or phone at it, and they are in. You approve everything from your side, and there is nothing they can break.`) +
       button('Set up their app', `${APP}/dashboard/quests`) +
       p(`For a little one with no device, the same app opens on your phone and you do it together.`),
@@ -577,19 +622,26 @@ export function weeklyDigestEmail(params: {
   }
 }
 
-// 10 · Lead nurture, sent once to an email captured before an account exists
-// (a magnet download or a quiz drop off). Warm, no hard sell, one door to the
-// free trial. No account yet, so unsubscribe is a plain reply address.
-export function leadNurtureEmail(unsubscribe: string = LEAD_UNSUB, cta: string = `${APP}/starter-pack`): EmailContent {
+// 10 · The weekly note to a parent who said yes to emails and has not joined
+// (lib/email/note-plan.ts has when, lib/email/note-content.ts has the words).
+// It replaced the generic "start the free trial" nudge on 22 December 2026.
+export function interestNoteEmail(params: { note: Note; cta: string; unsubscribe: string }): EmailContent {
+  const { note, cta, unsubscribe } = params
+  const source = note.sources
+    .map(s => `<a href="${escapeHtml(s.url)}" style="color:${INK_SOFT}">${escapeHtml(s.name)}</a>`).join('<br>')
   return {
-    subject: 'Your pathway is a couple of minutes away',
+    subject: note.subject,
     html: wrapper(
-      heading('Whenever you are ready.') +
-      p(`You grabbed something from us recently, thank you. If it was useful, there is a whole calm plan behind it, matched to your child's age.`) +
-      p(`It takes about two minutes to set up, no card needed, and the free trial opens everything: the scripts for the hard conversations, the daily moments, and DiGi whenever you want the exact words.`) +
-      button('Start the free trial', cta) +
-      p(`No rush, and no pressure. The door stays open whenever the timing feels right.`),
-      unsubscribe
+      `<div style="display:none;max-height:0;overflow:hidden;opacity:0">${escapeHtml(note.preview)}</div>` +
+      heading(escapeHtml(note.subject)) +
+      note.paragraphs.map(t => p(escapeHtml(t))).join('') +
+      (note.tryThis ? p(`<strong>Try this:</strong> ${escapeHtml(note.tryThis)}`) : '') +
+      (note.say ? `<p style="margin:0 0 16px;padding:16px 18px;background:${CREAM};border-radius:12px;font-size:18px;line-height:1.55;color:${INK}">&ldquo;${escapeHtml(note.say)}&rdquo;</p>` : '') +
+      p(`${escapeHtml(note.inApp)} It&rsquo;s free for 4 days and we don&rsquo;t ask for a card.`) +
+      button('See the plan for their age', cta) +
+      (source ? `<p style="margin:0 0 16px;font-size:13px;line-height:1.6;color:${INK_SOFT}">Where the figures come from:<br>${source}</p>` : ''),
+      unsubscribe,
+      'You asked for these notes.',
     ),
   }
 }
@@ -598,11 +650,11 @@ export function leadNurtureEmail(unsubscribe: string = LEAD_UNSUB, cta: string =
 // out. No pressure, a reminder of what they would keep, one clear door.
 export function trialEndingEmail(params: {
   childName: string
-  daysLeft: number
+  /** From trialEndsWord in lib/email/lifecycle.ts: today, tomorrow or in N days. */
+  when: string
   unsubscribe: string
 }): EmailContent {
-  const { childName, daysLeft, unsubscribe } = params
-  const when = daysLeft <= 1 ? 'tomorrow' : `in ${daysLeft} days`
+  const { childName, when, unsubscribe } = params
   return {
     subject: `Your free trial ends ${when}`,
     html: wrapper(
@@ -694,7 +746,7 @@ export function winBackEmail(params: {
       heading('No rush, just a hello.') +
       p(`Your free days wrapped up, and everything you set up for ${childName} is saved. No guilt here.`) +
       (comebackUrl
-        ? p(`If the four days went by before you had a proper go, here is a free week back, on me. One tap opens everything again for seven days, no card, and nothing is charged when it ends.`) +
+        ? p(`If the four days went by before you had a proper go, here is a free week back, on me. One tap opens the app again for seven days, no card, and nothing is charged when it ends.`) +
           p(`And can I ask one thing? What stopped you carrying on is the most useful thing I can learn right now. It is one tap, and I read every answer myself.`) +
           twoButtons('Give me a free week', comebackUrl, 'Tell me what stopped you', askUrl)
         : p(`Can I ask one thing? What stopped you carrying on is the most useful thing I can learn right now. It is one tap, and I read every answer myself.`) +
@@ -1147,7 +1199,6 @@ export function digiTeaserEmail(unsubscribe: string = LEAD_UNSUB, cta: string = 
       friendMark({ src: emailDigi().src, alt: emailDigi().alt, line: `This is DiGi, the golden star that answers your questions.` }) +
       p(`Most advice on screens comes down to take it away. That teaches a child nothing for the day they get it back.`) +
       p(`DiGi is different. Ask it anything, the 11pm worry, the game you have never heard of, the friend who just got a phone, and it hands you a calm pathway for your child's exact age. Never allow or deny, always one small step you can actually take tonight.`) +
-      p(`It is the part parents tell us they did not know they were missing.`) +
       starterButton(cta, reader),
       unsubscribe
     ),
@@ -1160,8 +1211,7 @@ export function scriptsTeaserEmail(unsubscribe: string = LEAD_UNSUB, cta: string
     html: wrapper(
       heading('When you do not know what to say.') +
       p(`The tablet goes off, the morning falls apart, and every calm plan you had goes with it. In that moment you do not need a theory, you need the next sentence.`) +
-      p(`Guided Childhood gives you the actual words. Short scripts for the meltdowns, the handovers and the hard nos, written with child psychologists, ready to read off your phone while it is happening.`) +
-      p(`Warm, firm, and tested on real mornings.`) +
+      p(`Guided Childhood gives you the actual words. Short scripts for the meltdowns, the handovers and the hard nos, ready to read off your phone while it is happening.`) +
       starterButton(cta, reader),
       unsubscribe
     ),
@@ -1344,8 +1394,8 @@ export function balanceTeaserEmail(unsubscribe: string = LEAD_UNSUB, cta: string
   return {
     subject: 'An hour a day, is that ok?',
     html: wrapper(
-      heading('The number, settled by the science.') +
-      p(`Every parent asks it and no one gives a straight answer. Guided Childhood does. It shows our guide for recreational screen at your child's exact age, per day and per week, set under what the WHO, the American Academy of Pediatrics, the Canadian movement guidelines and the RCPCH say.`) +
+      heading('A number for their age, and where it comes from.') +
+      p(`Every parent asks it and nobody agrees on the answer. Guided Childhood gives you somewhere to start. It shows our guide for recreational screen at your child's exact age, per day and per week. The guide is ours, and it sits beside the few figures that are published: no more than an hour for under fives from the World Health Organization, and no more than two hours a day from 5 to 17 in the Canadian movement guidelines.`) +
       p(`Then it sets your child's real usage against it, so you can see at a glance where an hour a day actually sits. A calm steer for their age, never a hard cap.`) +
       starterButton(cta, reader),
       unsubscribe
@@ -1360,31 +1410,6 @@ export function mentalHealthTeaserEmail(unsubscribe: string = LEAD_UNSUB, cta: s
       heading('The worry you have not said out loud.') +
       p(`The late night doubt, the comparison, the feeling that everyone else has this figured out. They do not, and the evidence is clear that these moments are normal.`) +
       p(`Guided Childhood has a library of those exact moments, each one met with a calm, research backed reason it is ok, from the people parents actually trust. Some of it is for your child, and some of it is for you.`) +
-      starterButton(cta, reader),
-      unsubscribe
-    ),
-  }
-}
-
-// THE APP GUIDE TEASER (Justin, 23 November 2026: put the free app safety
-// guide and the school parent pack into the emails). Second in the lead
-// sequence, so it lands in the second week (leadTeaserDay in
-// lib/email/floor.ts): it gives something free and useful before the later
-// teasers ask for anything, and the teacher line is how a parent becomes the route
-// into a school while there are no pilots yet. Every fact is on the guide:
-// twenty apps, each app's own minimum age with its source, the settings to
-// switch on first, ages 6 to 15, no sign up.
-export function appsTeaserEmail(unsubscribe: string = LEAD_UNSUB, cta: string = `${APP}/starter-pack`, reader: Reader = 'lead'): EmailContent {
-  const tag = 'utm_source=email&utm_medium=nurture&utm_campaign=teaser-apps'
-  const link = (href: string, text: string) => `<a href="${href}" style="color:${BUTTER_DARK};font-weight:700">${text}</a>`
-  return {
-    subject: 'Is that app safe for your child?',
-    html: wrapper(
-      heading('Is that app safe, at their age?') +
-      p(`Every new app arrives with the same question, and the answers online are either a scare story or a shrug.`) +
-      p(`So we wrote a free guide to the 20 apps children ask for most, from Roblox and Minecraft to TikTok and WhatsApp. For each one: the app's own minimum age, with where it comes from, the settings to switch on first, and what it means for your child's exact age, from 6 to 15. There is nothing to sign up to.`) +
-      button('Open the app guide', `${APP}/app-safety-guide?${tag}`) +
-      p(`Know a teacher or a head? Their school can make its own free parent pack in a minute, with a short piece for the newsletter and a QR code for a poster: ${link(`${APP}/schools/parent-pack?${tag}`, 'the school parent pack')}.`) +
       starterButton(cta, reader),
       unsubscribe
     ),
@@ -1412,21 +1437,6 @@ export function passportTeaserEmail(unsubscribe: string = LEAD_UNSUB, cta: strin
       p(`Digital parenting feels like a hundred separate decisions. Guided Childhood turns it into one clear map, a passport your child grows along from their first safe steps at 4 to full readiness at 16.`) +
       p(`Every job done, every lesson learned and every calm screen off earns a stamp. You always know where you are, and where you are heading next.`) +
       starterButton(cta, reader),
-      unsubscribe
-    ),
-  }
-}
-
-export function founderLeadEmail(params: { remaining: number; unsubscribe?: string; cta?: string }): EmailContent {
-  const { remaining, unsubscribe = LEAD_UNSUB } = params
-  return {
-    subject: `${remaining} founding places left`,
-    html: wrapper(
-      heading('Before the founder rate closes.') +
-      p(`You had a look at Guided Childhood but have not started yet, so here is the one nudge worth sending.`) +
-      p(`The founder rate opens the whole platform for £7.99 a month, held for life, and it is capped at 50 families. Right now there are <strong>${remaining}</strong> places left. When they are gone the price goes up and stays up.`) +
-      p(`The starter pack still picks your child's first move in about two minutes, free.`) +
-      button('Claim a founding place', params.cta ?? `${APP}/starter-pack`),
       unsubscribe
     ),
   }
@@ -1469,8 +1479,8 @@ export function balanceRevealEmail(params: { childName: string; unsubscribe: str
   return {
     subject: `Where ${childName}'s screen time actually sits`,
     html: wrapper(
-      heading('The balance, by the science.') +
-      p(`Your balance and stats now show our guide for recreational screen at ${childName}'s age, per day and per week, set under what the WHO, the American Academy of Pediatrics, the Canadian movement guidelines and the RCPCH say.`) +
+      heading('The balance, against our guide.') +
+      p(`Your balance and stats now show our guide for recreational screen at ${childName}'s age, per day and per week. The guide is ours. It sits beside the published figures from the World Health Organization, the government's guidance for under fives in England and the Canadian movement guidelines, and the balance report lists each one.`) +
       p(`It sets ${childName}'s real usage against that guide, so you can see in one glance whether a day sits inside it. A steer for their age, never a hard cap.`) +
       button('See the balance', `${APP}/dashboard/quests`),
       unsubscribe
@@ -1939,18 +1949,18 @@ export function winBackUnusedEmail(params: {
 }): EmailContent {
   const { childName, stageName, comebackUrl, unsubscribe } = params
   const door = comebackUrl
-    ? p(`And if you would like to try it properly, here is a free week back, on me. One tap opens everything again for seven days, no card, and nothing is charged when it ends.`) +
+    ? p(`And if you would like to try it properly, here is a free week back, on me. One tap opens the app again for seven days, no card, and nothing is charged when it ends.`) +
       twoButtons('Give me a free week', comebackUrl, 'Open my dashboard', `${APP}/dashboard`)
     : button('Open your dashboard', `${APP}/dashboard`)
   return {
     subject: `What is still sitting there for ${childName}`,
     html: wrapper(
-      heading('Still yours, still free.') +
-      p(`Nothing was deleted when the free days ended. Every check in, job and stamp is saved for the day you come back, and most of it is the part parents tell me they miss without realising they had it.`) +
+      heading('Still yours.') +
+      p(`Nothing was deleted when the free days ended. Whatever you set up is saved for the day you come back, and here is what is waiting behind the door.`) +
       bullets([
         `The <strong>${stageName}</strong> stage scripts, the exact words for the moment you are actually in`,
-        `The printables, star charts and the offline pack, still free to print tonight`,
-        `${childName}'s passport, which keeps every stamp they earned`,
+        `The star chart and the printables, for the fridge rather than another screen`,
+        `${childName}'s Passport, one page for each stage, from now to 16`,
       ]) +
       p(`It is all where you left it. No setting up again, no starting over.`) +
       door +
@@ -1967,12 +1977,31 @@ export function winBackUnusedEmail(params: {
 // last one, and the copy does not pretend to be. The weekly teases follow.
 export function winBackLastEmail(params: {
   childName: string
-  remaining: number
+  /** Places left, or null when this family is not offered the rate (lib/access.ts founderStillOffered). */
+  remaining: number | null
   /** The free week back, or null once it is used (lib/comeback.ts). */
   comebackUrl: string | null
   unsubscribe: string
 }): EmailContent {
   const { childName, remaining, comebackUrl, unsubscribe } = params
+  // Not on offer to this family, so it is not mentioned at all: the door it
+  // would open refuses them (22 December 2026).
+  if (remaining === null) {
+    return {
+      subject: 'Still here, whenever you are',
+      html: wrapper(
+        heading('No countdown on any of this.') +
+        p(`Everything you set up for ${childName} is saved, and it opens again the day you want it.`) +
+        (comebackUrl
+          ? p(`If you never had a proper go, the free week is still there: seven days, no card, and nothing is charged when it ends.`) +
+            twoButtons('Give me the free week', comebackUrl, 'See the plans', `${APP}/dashboard/upgrade`)
+          : p(`It is £12.99 a month or £99 a year if you decide it is worth it, and you can cancel in one tap.`) +
+            button('See the plans', `${APP}/dashboard/upgrade`)) +
+        p(`And if it was not for you, reply and tell me why. One line is plenty, and I read every one.`),
+        unsubscribe
+      ),
+    }
+  }
   const week = comebackUrl
     ? p(remaining > 0
         ? `If you would rather try it again before deciding, the free week is still there for you: seven days, no card, and the founding rate stays open while places last.`
@@ -1986,7 +2015,7 @@ export function winBackLastEmail(params: {
     subject: 'The bit that actually runs out',
     html: wrapper(
       heading('One thing here has a limit.') +
-      p(`Almost nothing about this is urgent. Everything you set up is saved, ${childName}'s passport keeps every stamp, and there is no countdown on any of it.`) +
+      p(`Almost nothing about this is urgent. Everything you set up is saved, and there is no countdown on any of it.`) +
       founder +
       p(`That is the whole pitch and I am not going to dress it up. If the timing is wrong, the timing is wrong.`) +
       week +
@@ -2194,6 +2223,10 @@ export function paidReadAheadEmail(params: {
 
 // Paid 7 · The evidence under the balance number, and why it is a steer and
 // never a cap. This is the "why we run it the way we do" email.
+// Every body and figure here matches SCREEN_GUIDE_SOURCES and the block above
+// BAND in lib/quests/screen-balance.ts, re-read at the sources on 21 December
+// 2026. The guide is ours and "sits beside" the figures: never "set under",
+// because the holiday uplift goes past every published one.
 export function paidTheNumbersEmail(params: {
   childName: string
   unsubscribe: string
@@ -2202,9 +2235,9 @@ export function paidTheNumbersEmail(params: {
   return {
     subject: 'Where the screen time number comes from',
     html: wrapper(
-      heading('Nobody made that number up.') +
-      p(`The guide you see against ${childName}'s usage is ours, set under the guidance of the World Health Organization, the American Academy of Pediatrics, the Canadian movement guidelines and the Royal College of Paediatrics and Child Health. Four bodies, not one opinion.`) +
-      p(`Here is the part most apps leave out. Those bodies do not agree with each other on a single magic number, and the RCPCH in particular is careful to say the evidence does not support one. What the research actually supports is a different question: not how many hours, but what the hours are displacing. Sleep, moving about, being with people, the stuff a childhood is made of.`) +
+      heading('Where our number comes from.') +
+      p(`The guide you see against ${childName}'s usage is ours. Here is what it sits beside. For under fives, the World Health Organization says no more than an hour, and the government's guidance for England says try to keep it to an hour a day from 2 to 5. From 5 to 17, the Canadian movement guidelines say no more than two hours a day of recreational screen time. The steps in between are our own judgement.`) +
+      p(`Here is the part most apps leave out. Past age five those bodies do not agree on a number. The World Health Organization says to limit recreational screen time for school age children and sets no figure. The American Academy of Pediatrics replaced its earlier guidance in 2026 and gives no daily figure at all. So the more useful question is what the hours are displacing. Sleep, moving about, being with people, the stuff a childhood is made of.`) +
       p(`Which is why it is drawn as a range and called a steer, and why nothing here ever hard stops a child at a number. A cap tells you when to have a fight. A range tells you whether the shape of the week is right, and that is the thing you can actually act on.`) +
       button('See the balance', `${APP}/dashboard/quests`) +
       p(`If a day sits outside the range, that is information, not a verdict. Some weeks are like that and the sky stays up.`),

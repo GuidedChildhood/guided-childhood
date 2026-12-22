@@ -1,3 +1,4 @@
+import { FAMILY_EVIDENCE_LIVE } from '@/lib/digi/family-evidence'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { firstText } from '@/lib/digi/text'
 import { DIGI_MODEL, DIGI_MODEL_FALLBACKS } from '@/lib/config/digi'
@@ -289,6 +290,7 @@ export async function getProvenSolutions(
   message = '',
   limit = 3,
 ): Promise<string> {
+  if (!FAMILY_EVIDENCE_LIVE) return '' // see lib/digi/family-evidence
   const { data } = await supabase
     .from('digi_wisdom')
     .select('topic, age_band, what_works, evidence_count')
@@ -331,6 +333,7 @@ export async function getAggregateWisdom(
   message = '',
   limit = 4,
 ): Promise<string> {
+  if (!FAMILY_EVIDENCE_LIVE) return '' // see lib/digi/family-evidence
   const { data } = await supabase
     .from('digi_wisdom')
     .select('topic, age_band, what_works')

@@ -202,7 +202,7 @@ export function DigiLearns() {
         ))}
       </ol>
       <p className="wow-fu" style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.5, margin: '16px 0 0', textAlign: 'center' }}>
-        Every answer starts from the research, then fits your family. What works for other families comes back as a starting point for yours.
+        Every answer starts from the research, then fits your family. Tell DiGi how it went, and the next answer starts from there.
       </p>
     </section>
   )

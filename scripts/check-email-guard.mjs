@@ -21,7 +21,7 @@
 
 import { readdirSync, readFileSync, statSync } from 'node:fs'
 import { join } from 'node:path'
-import { MIN_DAYS_BETWEEN_PROGRAMME_EMAILS, normaliseAddress, dueAgain, leadTeaserDay, leadTeaserWindowDays } from '../lib/email/floor.ts'
+import { MIN_DAYS_BETWEEN_PROGRAMME_EMAILS, normaliseAddress, dueAgain } from '../lib/email/floor.ts'
 
 let failures = 0
 const check = (name, ok, detail = '') => {
@@ -42,13 +42,6 @@ const wouldSend = sinceMs => dueAgain(new Date(NOW - sinceMs).toISOString(), NOW
 
 check('one a week is what he asked for', MIN_DAYS_BETWEEN_PROGRAMME_EMAILS === 6, String(MIN_DAYS_BETWEEN_PROGRAMME_EMAILS))
 
-// The lead teasers sit on the floor, not against it (23 November 2026): the
-// first a floor after the day 1 nurture, each a floor apart, and the window
-// long enough for all eight and the founder close. Before, the window closed
-// after about four and the rest never went.
-check('the first lead teaser is a floor after the day 1 nurture', leadTeaserDay(0) === 1 + MIN_DAYS_BETWEEN_PROGRAMME_EMAILS, String(leadTeaserDay(0)))
-check('lead teasers are exactly a floor apart', leadTeaserDay(5) - leadTeaserDay(4) === MIN_DAYS_BETWEEN_PROGRAMME_EMAILS)
-check('the window holds all eight teasers and the founder close', leadTeaserWindowDays(8) > leadTeaserDay(8), `${leadTeaserWindowDays(8)} days, founder close on day ${leadTeaserDay(8)}`)
 check('a second email 1.1 seconds later is turned away', !wouldSend(1100))
 check('and so is one the next morning', !wouldSend(days(1)))
 check('and one five days later', !wouldSend(days(5)))
@@ -94,6 +87,8 @@ const ALLOWED_OPT_OUTS = {
   'lib/ops/signup-alert.ts': 'operational',
   'app/api/cron/digi-insights/route.ts': 'operational',
   'app/api/cron/digi-quality/route.ts': 'operational',
+  // The learned rules, tested before Justin can approve them (DiGi plan Day 10).
+  'app/api/cron/digi-rule-test/route.ts': 'operational',
   // The weekly live safety counts, to Justin (split from digi-quality, 1 December 2026).
   'app/api/cron/digi-live-flags/route.ts': 'operational',
   // What teachers would change, to Justin (migration 403).
@@ -113,6 +108,7 @@ const ALLOWED_OPT_OUTS = {
   // these four files: each had shipped without coming here first.
   'app/api/cron/invoice-requests/route.ts': 'both',
   // A parent is waiting for this one right now.
+  'app/api/starter/lead/route.ts': 'transactional',      // the words, when they tap Email me my plan, once per address
   'app/api/magnet/route.ts': 'transactional',            // the file they just asked for
   'app/api/school/remind/route.ts': 'transactional',     // a reminder they set up, about tomorrow
   'app/api/school/connect/email-me/route.ts': 'transactional', // the connect steps they just asked us to email
@@ -147,6 +143,9 @@ const ALLOWED_OPT_OUTS = {
   // emails". The press is the consent and names what follows. Skips the floor,
   // never the stop link. Listed 23 November 2026.
   'app/api/course/route.ts': 'series',
+  // The first of the five weekly notes, sent the moment a parent asks for them
+  // (22 December 2026). The other four go through the floor.
+  'lib/email/notes.ts': 'series',
   // The "what stopped you" asks (Justin, 16 November 2026, "skip the rule"):
   // three to an account and two to a lead, ever, held below. Kind 'ask' was
   // added that day without this guard learning the word, so the file opted out
@@ -250,7 +249,10 @@ for (const file of Object.keys(ALLOWED_OPT_OUTS)) {
   const cron = readFileSync('app/api/email/cron/route.ts', 'utf8')
   // Six since 27 November 2026: Justin said yes to the day one "open their app
   // tonight" email, the only trial email about the child's side.
-  const TRIAL_KEYS = ['welcome', 'open-their-app', 'day2-stage', 'day3-tour', 'day4-digi', 'trial-ending']
+  // Seven since 22 December 2026: day 1 asks how last night went, one tap, no
+  // sign in. The same day lib/email/lean.ts switched the tour and the DiGi note
+  // off, so a new family now gets fewer trial emails than before, not more.
+  const TRIAL_KEYS = ['welcome', 'day1-how', 'open-their-app', 'day2-stage', 'day3-tour', 'day4-digi', 'trial-ending']
   // Every deliver( call that passes trialKind or 'trial', by its email key.
   // The body may not run on into the next deliver( call: a send with no kind
   // sitting just above a trial send was read as a trial send itself (28
@@ -264,12 +266,12 @@ for (const file of Object.keys(ALLOWED_OPT_OUTS)) {
   const sameSlot = (k) => (DAY3_SLOT.includes(k) ? 'day3-slot' : k)
   const clockSlots = [...new Set(onClock.map(sameSlot))]
   const agreedSlots = [...new Set(TRIAL_KEYS.map(sameSlot))]
-  check('the trial clock carries exactly the six agreed emails',
+  check('the trial clock carries exactly the seven agreed emails',
     clockSlots.length === agreedSlots.length && agreedSlots.every(k => clockSlots.includes(k)) && onClock.every(k => TRIAL_KEYS.includes(k) || DAY3_SLOT.includes(k)), onClock.join(', '))
   check('the day 3 tour leaves the trial clock when the question has its slot',
     // `tryable` is the worry script this parent can open in the app. The same
     // name must gate the question and move the tour, or both could land.
-    /if \(tryable && days >= 3 && !alreadySent\(profile\.id, 'day3-tried'\)\)/.test(cron)
+    /if \(tryable && days >= 3 && !alreadySent\(profile\.id, 'day3-tried'\) && !alreadySent\(profile\.id, HOW_KEY\)/.test(cron)
     && /days >= \(tryable \? 5 : 3\)[\s\S]{0,80}'day3-tour'/.test(cron)
     && /'day3-tour'[\s\S]{0,200}tryable \? 'programme' : trialKind\)/.test(cron))
   check('trialKind falls back to programme outside the free days',

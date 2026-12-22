@@ -1,6 +1,7 @@
 import { createClient } from '@/lib/supabase/server'
 import { stripe, STRIPE_PRICES, FOUNDER_CAP, getFounderCount } from '@/lib/stripe'
 import { trialDaysToGrant, type AccessProfile } from '@/lib/access'
+import { promisedFreeDays } from '@/lib/free-days'
 import { getTrialConfig } from '@/lib/config/trial'
 import { NextResponse } from 'next/server'
 import { APP_ORIGIN } from '@/lib/config/site'
@@ -107,7 +108,7 @@ export async function POST(request: Request) {
 
   const { data: profile } = await supabase
     .from('profiles')
-    .select('email, stripe_customer_id, trial_ends_at, subscription_status')
+    .select('email, stripe_customer_id, trial_ends_at, open_access_until, subscription_status')
     .eq('id', user.id)
     .single()
 
@@ -176,7 +177,10 @@ export async function POST(request: Request) {
   if (referral) await recordReferralStart(user.id, customerId, referral).catch(() => {})
 
   const isTrialDoor = body.from === 'onboarding' || body.from === 'choose'
-  const { days: configuredTrialDays } = await getTrialConfig()
+  const { days: usualDays } = await getTrialConfig()
+  // Seven on the free week back, fourteen on the founding parents test, so a
+  // card taken early is never charged inside days the parent was told were free.
+  const configuredTrialDays = await promisedFreeDays(user.id, profile, usualDays)
   const trialDays = trialDaysToGrant(profile as AccessProfile | null, configuredTrialDays)
 
   let session

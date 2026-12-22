@@ -15,39 +15,66 @@ export type BalanceTone = 'good' | 'pace' | 'evening'
 
 type BandGuide = { label: string; dailyMins: number; line: string }
 
-// Soft daily steers for recreational screen time, framed as guides not rules.
-// The numbers lean on where mainstream public health guidance has settled, and
-// stay calibrated rather than prescriptive because the bodies themselves
-// resist a single cap for school age and up. What the science agrees on is
-// that the number matters less than what screens displace: sleep, movement,
-// real play and family time.
+// Soft daily steers for recreational screen time. They are OUR steers, set at
+// or under the published figures, and the copy says "our guide" for that reason.
 //
-// Sources the guides draw on:
+// What the published guidance gives, each line read at the body's own pages on
+// 21 December 2026:
 //   - WHO, physical activity, sedentary behaviour and sleep for children under
-//     5 (2019): under 2, no sedentary screen; ages 2 to 4, no more than 1 hour,
-//     less is better.
-//   - American Academy of Pediatrics: about 1 hour a day of high quality
-//     content ages 2 to 5, then consistent family limits from 6 so screens do
-//     not displace sleep, activity and offline time (a plan, not a number).
-//   - Canadian 24-Hour Movement Guidelines, ages 5 to 17: no more than 2 hours
-//     a day of recreational screen time.
-//   - RCPCH, the health impacts of screen time (UK, 2019): evidence does not
-//     support one universal threshold; guard sleep, activity and family time.
+//     5 (2019, current): screen time not recommended before 2; ages 2 to 4,
+//     sedentary screen time "no more than 1 hour; less is better". A cap.
+//   - Department for Education and DHSC, Best Start in Life (England, 26 March
+//     2026): under 2s avoid screens except shared activities; 2 to 5, "Try to
+//     keep it to 1 hour a day. Less if possible." The parent page is worded as
+//     a try, the press release and the expert report as "no more than".
+//   - Canadian 24-Hour Movement Guidelines, ages 5 to 17 (2016, current): "No
+//     more than 2 hours per day of recreational screen time". A cap, and one
+//     flat figure for the whole band.
+//   - WHO, ages 5 to 17 (2020): limit recreational screen time, with
+//     "insufficient evidence to set a precise threshold". No figure.
+//   - American Academy of Pediatrics, "Digital Ecosystems, Children, and
+//     Adolescents" (Pediatrics, 20 January 2026): replaces the 2016 statements
+//     (1 hour for ages 2 to 5, consistent limits from 6) and gives no daily
+//     figure. Read on AAP's own news page and parent explainer; the statement
+//     text itself sits behind a wall we could not open.
+//
+// No longer cited: the RCPCH 2019 guide (no single limit). RCPCH archived it
+// in 2026 and "does not currently formally endorse resources on screen time".
+// Australia's 5 to 17 guideline also says 2 hours, but we could not confirm at
+// the source that it is current, so it stays off the panel.
+//
+// WHAT THAT MEANS FOR THE NUMBERS BELOW. Be plain about it:
+//   - 60 for ages 4 and 5 is the WHO and UK hour.
+//   - 120 for 13 and up is Canada's figure.
+//   - 60 at 6 and 7, 75 and 90 are ours. No body steps the figure up by age
+//     between 5 and 17, so those steps are a product judgement that sits under
+//     the one published figure. They are defensible as "at or under", never as
+//     "what the guidance says for an eight year old".
+//   - The holiday uplift takes 120 to 150, past every published figure. That
+//     was decided knowingly on 31 July 2026 and is why no copy may claim the
+//     guide always sits under the guidance.
+// The UK has promised screen use advice for ages 5 to 18 "in the New Year"
+// (DfE, 17 December 2026). Re-read this block when it lands.
 const BAND: Record<string, BandGuide> = {
   '4-7': { label: '4 to 7', dailyMins: 60, line: 'Around an hour of screen a day sits comfortably at this age, with plenty of real play around it.' },
   '8-10': { label: '8 to 10', dailyMins: 75, line: 'Up to an hour or so a day works well here, best balanced with movement, making and time outside.' },
-  '11-13': { label: '11 to 13', dailyMins: 90, line: 'A couple of hours can be fine at this age when sleep, activity and real friendships still come first.' },
+  '11-13': { label: '11 to 13', dailyMins: 90, line: 'Around an hour and a half a day is our guide here, with sleep, activity and real friendships still coming first.' },
   '13-15': { label: '13 to 15', dailyMins: 120, line: 'The focus now shifts from the clock to the balance: what the screen adds, and what it might be crowding out.' },
   '16+': { label: '16 plus', dailyMins: 120, line: 'This is the age to hand more of the balance to them, with you as the steady guide rather than the timer.' },
 }
 
-// The guidance bodies behind the age guides, surfaced so the app can show the
-// science on the balance graphs rather than assert a bare number.
+// The published guidance the age guides sit beside, surfaced so the app can
+// show its working rather than assert a bare number. Every note uses the
+// body's own term and its own strength of wording (a cap reads as a cap).
+// Only guidance that is current goes here: see the block above BAND for what
+// was dropped on 21 December 2026 and why. Two rows share a body, so anything
+// that renders the list keys on body and year together.
 export const SCREEN_GUIDE_SOURCES = [
-  { body: 'World Health Organization', year: 2019, note: 'None under 2, up to 1 hour ages 2 to 4' },
-  { body: 'American Academy of Pediatrics', year: 2016, note: '1 hour ages 2 to 5, consistent limits from 6' },
-  { body: 'Canadian 24-Hour Movement Guidelines', year: 2016, note: 'Up to 2 hours recreational, ages 5 to 17' },
-  { body: 'RCPCH', year: 2019, note: 'No single limit; guard sleep, activity and family time' },
+  { body: 'World Health Organization', year: 2019, note: 'Under 5s. Not recommended before 2, then no more than 1 hour of sedentary screen time, less is better' },
+  { body: 'Department for Education and DHSC', year: 2026, note: 'England, ages 2 to 5. Try to keep it to 1 hour a day, less if possible' },
+  { body: 'Canadian 24-Hour Movement Guidelines', year: 2016, note: 'Ages 5 to 17. No more than 2 hours a day of recreational screen time' },
+  { body: 'World Health Organization', year: 2020, note: 'Ages 5 to 17. Limit recreational screen time, with no figure set' },
+  { body: 'American Academy of Pediatrics', year: 2026, note: 'No daily figure. Its 2026 statement replaced the 2016 hour limits' },
 ] as const
 
 // Where a day's recreational screen sits against the age guide. The balance

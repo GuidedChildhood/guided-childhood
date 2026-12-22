@@ -14,9 +14,12 @@
 // Every claim below traces to the product as built or to a cited document.
 // Founder facts come from content/brand-story/founding-story.md and nowhere
 // else. Research names stay inside the set the code already carries
-// (screen-balance.ts: WHO, the American Academy of Pediatrics, the RCPCH,
-// Sue Atkins), described only at the breadth of their published positions,
-// never a specific study or number. Where the honest claim is narrower than
+// (screen-balance.ts, as re-read on 21 December 2026: WHO, the DfE and DHSC
+// guidance for under 5s, the Canadian movement guidelines, the American
+// Academy of Pediatrics 2026 statement, which gives no daily figure, and Sue
+// Atkins), described only at the breadth of their published positions, never
+// a specific study or number. RCPCH is not in the set: it archived its 2019
+// guide and endorses nothing on screen time. Where the honest claim is narrower than
 // the impressive one, these take the narrow one.
 
 import {
@@ -107,7 +110,7 @@ export function researchAnchorsEmail(params: { unsubscribe: string }): EmailCont
       html: tone =>
         eyebrow('The evidence', tone) +
         h1('Where the advice comes from', tone) +
-        bp('The screen guides in this product lean on the bodies that publish this ground: the World Health Organization, the American Academy of Pediatrics and the RCPCH here in the UK. Their broad position is ours too. There is no single magic number of minutes. What matters is what screens displace: sleep, movement, real play and family time.', tone),
+        bp('The screen guides in this product are our own. They sit beside what the bodies that publish this ground say: the World Health Organization, the government guidance for under fives in England and the Canadian movement guidelines. Past the early years those bodies do not agree on one number of minutes, and the American Academy of Pediatrics gives no daily figure now. So we hold the number lightly and watch what screens displace: sleep, movement, real play and family time.', tone),
     },
     {
       tone: 'white',

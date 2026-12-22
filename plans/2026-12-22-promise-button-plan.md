@@ -1,8 +1,8 @@
 # The promise button
 
 22 December 2026. Justin: "Yes to all", to the idea in
-`content/packs/2026-12-22-search-films/solutions.md`. Nothing is built until he
-has read the words below and said yes to the migration.
+`content/packs/2026-12-22-search-films/solutions.md`, then "Yes" the same day to
+the words below and to the migration (442). Being built.
 
 ## The problem
 
@@ -53,7 +53,7 @@ has. Everything below already includes the changes.
 
 No AI, no typing, no photo upload. It never opens the screenshot check.
 
-## The words, for Justin to approve
+## The words, approved by Justin on 22 December 2026
 
 **The promise, made by the parent:** "I will not take your phone away for
 telling me. If the police need it, or we have to pause an app to keep you safe,
@@ -82,13 +82,25 @@ grown up or call Childline."
 **The parent, in this order:**
 
 1. "Go to them now. Stay calm."
-2. "Say: thank you for telling me. You are not in trouble."
+2. "Say: thank you for telling me. You did the right thing."
 3. "Ask: are you safe? Are you hurt? Life at risk, call 999. Urgent mental
    health help, call 111."
 4. "You promised not to take the phone for telling you. Keep it."
 5. "Ask what it is before you look. If it is a naked picture of a child, do not
-   look at it, copy it or send it."
-6. "Do not delete anything. Do not pay anyone."
+   look at it, copy it, save it or send it."
+6. "Do not delete anything yet. Do not pay anyone."
+
+Lines 2, 5 and 6 were changed on 22 December with Justin's yes ("Make all three
+changes"), after reading what official pages say:
+
+- **Line 2** was "You are not in trouble". A parent says it before they know
+  what happened, so it may not be one they can keep. [UKCIS](https://www.gov.uk/government/publications/sharing-nudes-and-semi-nudes-advice-for-education-settings-working-with-children-and-young-people/sharing-nudes-and-semi-nudes-advice-for-education-settings-working-with-children-and-young-people)
+  says reassure them "they have done the right thing by speaking to an adult".
+- **Line 5** gains "save it": the [UKCIS overview](https://www.gov.uk/government/publications/sharing-nudes-and-semi-nudes-advice-for-education-settings-working-with-children-and-young-people/sharing-nudes-and-semi-nudes-how-to-respond-to-an-incident-overview)
+  says never "copy, print, share, store or save".
+- **Line 6** gains "yet": the [IWF](https://www.iwf.org.uk/resources/sextortion/parents-and-carers/)
+  says do not delete, and UKCIS has parents help a child delete later what the
+  child posted.
 
 ## By age
 
@@ -103,13 +115,26 @@ grown up or call Childline."
 
 The alerts table only accepts six keys, so `show` is refused today. The
 migration adds that key, and one small table: who promised, for which child,
-when, and when it was taken back. **It waits for Justin's yes.**
+when, and when it was taken back. **Justin said yes on 22 December.**
 
 Rows are cleared only when the same family sends another alert, so "gone after
 30 days" is not reliably true now. The build adds a daily clear out.
 
 NHS 111 (mental health option) goes into `lib/digi/uk-routes.ts`:
 [NHS](https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/).
+
+## Built, 22 December 2026
+
+- Words: `lib/kid/show-grown-up.ts`. Child: `components/kid/KidShowGrownUp.tsx`.
+  Parent: `/dashboard/show/[id]`. Promise: Settings, and the share tab where
+  the app is handed over. Job: `app/api/cron/show-alerts`, every five minutes.
+- Decided in the build: phone told again at 10 minutes, 1 hour and 12 hours.
+  "Nobody has opened it yet" shows after 5 minutes. Line 4 shows only if that
+  promise stands. A promise made to a five year old never becomes the phone one:
+  the parent is asked again. Tapping an alert does not count as opening it, the
+  page being on screen does.
+- NHS 111: the page says to choose the mental health option. It gives no hours,
+  so we give none.
 
 ## Not checked
 

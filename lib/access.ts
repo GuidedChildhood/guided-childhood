@@ -38,6 +38,8 @@ export type AccessProfile = {
   trial_ends_at?: string | null
   /** Which path they took: 'founder', 'free', or null while still owed. */
   plan_choice?: string | null
+  /** Founding parents test: no trial limits until then (lib/founding-test.ts). */
+  open_access_until?: string | null
   /** Setup finished. With a first check in, that makes the choice owed. */
   onboarding_complete?: boolean | null
   /** Their first ever check in. */
@@ -306,8 +308,17 @@ export function needsPlanChoice(profile: AccessProfile | null | undefined): bool
  * product and that exemption belongs at the caller, said out loud.
  */
 export function inStarterTrial(profile: AccessProfile | null | undefined): boolean {
-  if (!profile?.trial_ends_at) return false
+  if (!profile?.trial_ends_at || hasOpenAccess(profile)) return false
   return new Date(profile.trial_ends_at).getTime() > Date.now()
+}
+
+/**
+ * Is this a family on the founding parents test, with every limit lifted? The
+ * scripts policy asks the same date (migration 441). Whether the app is open at
+ * all stays with hasFullAccess and trial_ends_at.
+ */
+export function hasOpenAccess(profile: { open_access_until?: string | null } | null | undefined): boolean {
+  return Boolean(profile?.open_access_until) && new Date(profile!.open_access_until!).getTime() > Date.now()
 }
 
 /**
@@ -368,6 +379,10 @@ export function trialDaysToGrant(
 //                how the paywall gets fixed when it goes wrong.
 //   email-check  unsubscribing and verifying an address. Making somebody pay
 //                to stop being emailed is the one that draws regulators.
+//   show         a child has said "I need to show you something" and their
+//                parent has tapped the alert (22 December 2026). Six fixed
+//                lines and the help numbers. A payment page there would leave
+//                the child reading "nobody has opened it yet".
 //
 // A prefix list rather than a list of exact paths, so /dashboard/settings/x
 // stays reachable without anybody remembering to add it.
@@ -377,6 +392,7 @@ const PAYWALL_OPEN_PREFIXES = [
   '/dashboard/orders',
   '/dashboard/admin',
   '/dashboard/email-check',
+  '/dashboard/show',
 ] as const
 
 /**
@@ -391,4 +407,21 @@ export function needsMembership(pathname: string): boolean {
   return !PAYWALL_OPEN_PREFIXES.some(
     p => pathname === p || pathname.startsWith(p + '/'),
   )
+}
+
+/**
+ * May the app and its messages still offer the founder rate to this family?
+ *
+ * Everybody but a paying member, while places last. On 14 August 2026 a parent
+ * who took the no card path was refused it. Justin reopened it on 22 December
+ * 2026: nearly all 50 places were open and the families refused were the ones
+ * most likely to need a reason to come back. It holds during the free days as
+ * well as after them, because a price that drops once a family has left would
+ * reward leaving. The cap itself is enforced at checkout, never here.
+ *
+ * One rule, read by the upgrade page and by every message, so no email can
+ * promise a price the page then refuses.
+ */
+export function founderStillOffered(profile: { subscription_status?: string | null } | null | undefined): boolean {
+  return !(PAYING_STATUSES as readonly string[]).includes(profile?.subscription_status ?? '')
 }

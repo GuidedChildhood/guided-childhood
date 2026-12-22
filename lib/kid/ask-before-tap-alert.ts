@@ -6,11 +6,12 @@
 // What it does: tells the parent by push (urgent, so it is not held back by the
 // nudge cap) and leaves the row their bell and Home read for ALERT_SHOW_HOURS.
 // What it never does: store anything the child wrote, or fail the child. The
-// child's screen says their grown up has been told only when the row landed;
+// child's screen says the message is in their app only when the row landed;
 // a push that does not arrive is still a row on the parent's Home.
 import {
-  isSituationKey, parentPush, ALERT_DEDUPE_MINUTES, ALERT_KEEP_DAYS, type SituationKey,
+  isAlertKey, parentPush, ALERT_DEDUPE_MINUTES, ALERT_KEEP_DAYS, ALERT_SHOW_HOURS, type AlertKey,
 } from '@/lib/kid/ask-before-tap'
+import { SHOW_KEY, showHref, showPush } from '@/lib/kid/show-grown-up'
 import { isAlertVia, type AlertVia } from '@/lib/kid/ask-box'
 
 type Row = Record<string, unknown>
@@ -20,12 +21,12 @@ type Result<T> = { data: T | null; error: { message: string } | null }
 export interface AlertDb {
   linkFor(token: string): Promise<{ user_id: string; child_id: string } | null>
   childName(childId: string): Promise<string | null>
-  recentAlert(childId: string, key: SituationKey, sinceIso: string): Promise<boolean>
-  insertAlert(row: { user_id: string; child_id: string; situation_key: SituationKey; via?: AlertVia }): Promise<Result<Row>>
+  recentAlert(childId: string, key: AlertKey, sinceIso: string): Promise<boolean>
+  insertAlert(row: { user_id: string; child_id: string; situation_key: AlertKey; via?: AlertVia }): Promise<Result<Row>>
   purgeOlderThan(userId: string, beforeIso: string): Promise<void>
 }
 
-export type PushFn = (input: { userId: string; title: string; body: string; url: string; urgent: boolean }) => Promise<unknown>
+export type PushFn = (input: { userId: string; title: string; body: string; url: string; urgent: boolean; keepForSeconds: number }) => Promise<unknown>
 
 export type AlertOutcome =
   | { ok: true; status: 200; told: true; repeat: boolean }
@@ -42,9 +43,9 @@ export async function recordAskAlert(
   const b = (body ?? {}) as { token?: unknown; situation?: unknown; via?: unknown }
   const token = typeof b.token === 'string' ? b.token : ''
   if (!TOKEN_RE.test(token)) return { ok: false, status: 404, error: 'unknown link' }
-  // Only the six fixed keys. Anything else, including any free text, is
-  // refused rather than stored.
-  if (!isSituationKey(b.situation)) return { ok: false, status: 400, error: 'unknown situation' }
+  // Only the six fixed keys and 'show'. Anything else, including any free text,
+  // is refused rather than stored.
+  if (!isAlertKey(b.situation)) return { ok: false, status: 400, error: 'unknown situation' }
   const key = b.situation
   // G's Show my grown up (DiGi feature G) sends via 'box'; F's tile sends
   // nothing. Any other value is refused, and nothing else in the body is read,
@@ -56,7 +57,7 @@ export async function recordAskAlert(
   if (!link) return { ok: false, status: 404, error: 'unknown link' }
 
   // A worried child taps twice. One alert per situation per child in the
-  // window, and the second tap still hears that their grown up knows.
+  // window, and the second tap still hears that the message is in their grown up's app.
   const since = new Date(now.getTime() - ALERT_DEDUPE_MINUTES * 60_000).toISOString()
   if (await db.recentAlert(link.child_id, key, since)) {
     return { ok: true, status: 200, told: true, repeat: true }
@@ -64,13 +65,15 @@ export async function recordAskAlert(
 
   // via is only written for the box, so F's tap keeps working on a database
   // that has not had migration 414.
-  const { error } = await db.insertAlert({ user_id: link.user_id, child_id: link.child_id, situation_key: key, ...(via === 'box' ? { via } : {}) })
+  const { data: saved, error } = await db.insertAlert({ user_id: link.user_id, child_id: link.child_id, situation_key: key, ...(via === 'box' ? { via } : {}) })
   if (error) return { ok: false, status: 500, error: 'could not save' }
 
   const name = await db.childName(link.child_id).catch(() => null)
-  const msg = parentPush(key, name, via)
+  const msg = key === SHOW_KEY ? showPush(name) : parentPush(key, name, via)
+  // "I need to show you something" opens straight on what to do and say.
+  const url = key === SHOW_KEY && typeof saved?.id === 'string' ? showHref(saved.id) : '/dashboard/notifications'
   try {
-    await push({ userId: link.user_id, title: msg.title, body: msg.body, url: '/dashboard/notifications', urgent: true })
+    await push({ userId: link.user_id, title: msg.title, body: msg.body, url, urgent: true, keepForSeconds: ALERT_SHOW_HOURS * 3600 })
   } catch { /* the row on Home is the record; a push is best effort */ }
 
   // Housekeeping, never in the child's way.

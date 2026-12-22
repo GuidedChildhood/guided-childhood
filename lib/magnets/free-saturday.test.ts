@@ -86,11 +86,12 @@ test('the tips box is optional, unticked, and never gates the download', () => {
   assert.match(api, /\.update\(\{ marketing_consent: false \}\)[\s\S]{0,80}\.is\('marketing_consent', null\)/)
 })
 
-test('every lead programme skips a no, and keeps the stop filter before 396', () => {
+// A blank was a yes until 22 December 2026, which was every stage check lead.
+test('every lead programme goes only to a yes, and never to a stop', () => {
   const cron = readFileSync('app/api/email/cron/route.ts', 'utf8')
-  for (const q of ['tasterQuery', 'nurtureQuery', 'teaserQuery']) {
-    assert.match(cron, new RegExp(`${q}\\(\\)\\.is\\('unsubscribed_at', null\\)\\.not\\('marketing_consent', 'is', false\\)`), `${q} skips a no`)
-    assert.match(cron, new RegExp(`= await ${q}\\(\\)\\.is\\('unsubscribed_at', null\\)\\)`), `${q} keeps the stop filter on its fallback`)
+  for (const q of ['tasterQuery', 'noteQuery']) {
+    assert.match(cron, new RegExp(`${q}\\(\\)\\.is\\('unsubscribed_at', null\\)\\.eq\\('marketing_consent', true\\)`), `${q} needs a yes`)
+    assert.equal(cron.split(`await ${q}()`).length, 2, `${q} has no fallback that drops the filter`)
   }
 })
 

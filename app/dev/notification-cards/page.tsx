@@ -1,4 +1,5 @@
 import NotificationCard from '@/components/notifications/NotificationCard'
+import { PARENT_LINE, PHOTO_ASK_FIRST } from '@/lib/kid/ask-before-tap'
 import type { Notification } from '@/lib/notifications/collect'
 
 // Layout harness for the notification cards. No auth and no feed: the shapes
@@ -7,6 +8,13 @@ import type { Notification } from '@/lib/notifications/collect'
 // this page is for looking rather than clicking.
 
 const CASES: Notification[] = [
+  {
+    // A child asking for help. Always shown whole: no two line teaser.
+    id: 'tell-88888888-8888-8888-8888-888888888888', kind: 'tell', icon: '🙋', urgent: true,
+    title: 'Teo wants to show you something',
+    body: `${PARENT_LINE.photo} ${PHOTO_ASK_FIRST}`,
+    href: '/dashboard/digi', at: '2026-12-22',
+  },
   {
     id: 'tick-11111111-1111-1111-1111-111111111111', kind: 'approve', icon: '✅', urgent: true,
     title: 'Teo finished a quest',

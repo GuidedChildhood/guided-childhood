@@ -48,7 +48,11 @@ async function load(params: Params) {
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const hit = await load(params)
   const title = hit ? `Try a lesson: ${hit.row.title}` : 'Try a lesson'
-  const description = 'The first part of a real Guided Childhood lesson to go through with your child at home, free, no account.'
+  // Each sample names its own lesson (search review, 21 December 2026): all
+  // five carried one description, so a search engine read them as one page.
+  const description = hit
+    ? `${hit.row.title}: the first part of a real lesson to go through with your child at home, free, no account.`
+    : 'The first part of a real Guided Childhood lesson to go through with your child at home, free, no account.'
   // Indexed since 30 November 2026 (Justin): Google flagged these five as
   // "Excluded by noindex", and a real lesson is what a parent or teacher
   // searching the topic should find. Only the five ids in try-lessons.ts

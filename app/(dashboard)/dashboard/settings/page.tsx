@@ -15,7 +15,8 @@ import { createClient } from '@/lib/supabase/client'
 import { AGE_BAND_OPTIONS, getStageFromAgeBand, type AgeBand } from '@/lib/content/stages'
 import { bandForAge } from '@/lib/children/age'
 import AskBoxSwitch from '@/components/settings/AskBoxSwitch'
-import { inStarterTrial, trialDaysLeft } from '@/lib/access'
+import ShowPromise from '@/components/settings/ShowPromise'
+import { inStarterTrial, hasOpenAccess, trialDaysLeft } from '@/lib/access'
 import Link from 'next/link'
 import SchoolCodeBox from '@/components/school/SchoolCodeBox'
 
@@ -42,6 +43,7 @@ interface Profile {
   // smaller harm than a settings page that will not load.
   trial_ends_at?: string | null
   plan_choice?: string | null
+  open_access_until?: string | null
 }
 
 interface Child {
@@ -122,7 +124,7 @@ export default function SettingsPage() {
       // column, and if migration 120 has not run here, drop back to the set
       // that has always existed rather than blanking the whole page.
       let [profileResult, childrenResult] = await Promise.all([
-        supabase.from('profiles').select('full_name, email, subscription_status, subscription_tier, is_founder, created_at, wellbeing_consent_at, school_region, trial_ends_at, plan_choice').eq('id', user.id).single(),
+        supabase.from('profiles').select('full_name, email, subscription_status, subscription_tier, is_founder, created_at, wellbeing_consent_at, school_region, trial_ends_at, open_access_until, plan_choice').eq('id', user.id).single(),
         supabase.from('children').select('id, name, age_band, date_of_birth, interests, is_primary, school_start_minutes, home_minutes').eq('parent_id', user.id).order('is_primary', { ascending: false }),
       ])
       if (profileResult.error) {
@@ -170,6 +172,7 @@ export default function SettingsPage() {
           // trial that has already ended.
           trial_ends_at: p.trial_ends_at,
           plan_choice: p.plan_choice,
+          open_access_until: p.open_access_until,
         })
         setName(p.full_name ?? '')
         const r = (p as { school_region?: unknown }).school_region
@@ -313,7 +316,7 @@ export default function SettingsPage() {
   // so this block appears for exactly the window those limits apply in. A
   // parent told they are on free days by one screen and charged by another is
   // the failure this whole flow exists to avoid.
-  const inTrialNow = inStarterTrial(profile)
+  const inTrialNow = inStarterTrial(profile) || hasOpenAccess(profile)
   const trialDaysLeftNow = trialDaysLeft(profile)
   const trialEndLabel = profile?.trial_ends_at
     ? new Intl.DateTimeFormat('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }).format(new Date(profile.trial_ends_at))
@@ -588,6 +591,8 @@ export default function SettingsPage() {
               {form.saved ? 'Saved' : form.saving ? 'Saving...' : 'Save child details'}
             </button>
           </form>
+          {/* The promise behind "I need to show you something" (migration 442). */}
+          <ShowPromise childId={kid.id} childName={kid.name} />
           {/* Tell me what is happening (DiGi feature G): per child, off by
               default, drawn only while the KID_ASK_BOX flag is on. */}
           <AskBoxSwitch childId={kid.id} childName={kid.name} />

@@ -80,6 +80,49 @@ for (const { band, guide } of bands) {
   check(`${band}: the guide ${guide} stays under the recorded ${OFCOM_2026_AVERAGE_MINS}`, guide < OFCOM_2026_AVERAGE_MINS)
 }
 
+// ── THE GUIDE STAYS AT OR UNDER THE ONE PUBLISHED FIGURE ────────────────────
+//
+// Past age 5 the only daily figure we could read at the source is Canada's 2
+// hours (ages 5 to 17). The term time guides are ours, and the claim we can
+// stand behind is that they sit at or under it. The holiday uplift is a
+// separate, knowing decision (31 July 2026) and is not tested here.
+const CANADA_5_TO_17_MINS = 120
+for (const { band, guide } of bands) {
+  check(`${band}: the term time guide ${guide} is at or under Canada's ${CANADA_5_TO_17_MINS}`, guide <= CANADA_5_TO_17_MINS)
+}
+
+// ── THE PANEL ONLY NAMES GUIDANCE THAT IS CURRENT ───────────────────────────
+//
+// 21 December 2026: the AAP replaced its 2016 hour limits in January 2026 and
+// RCPCH archived its 2019 guide. Both were still on the parent's panel as if
+// current. A row for either coming back is a citation that is no longer true.
+const sourcesBlock = SRC.match(/export const SCREEN_GUIDE_SOURCES = \[([\s\S]*?)\] as const/)?.[1] ?? ''
+check('the sources list was found', sourcesBlock.includes('body:'))
+check('the panel does not cite the archived RCPCH guide', !/RCPCH|Royal College of Paediatrics/.test(sourcesBlock))
+check('the panel does not cite AAP 2016 as current', !/Pediatrics', year: 2016/.test(sourcesBlock))
+
+// ── NO OTHER SURFACE LEANS ON THE RETIRED RCPCH GUIDE ───────────────────────
+//
+// 21 December 2026, the follow up: four live emails, the starter pack result
+// and the schools philosophy page still named RCPCH as backing for our guide,
+// and two emails said the guide was "set under" the bodies. RCPCH archived its
+// guide and endorses nothing on screen time, and the holiday uplift goes past
+// every published figure, so neither line can come back. Comment lines are
+// skipped: they may say why RCPCH is gone.
+const OUTWARD = [
+  'lib/email/templates.ts',
+  'lib/email/weekly-programme.ts',
+  'lib/email/method-week.ts',
+  'app/(marketing)/starter-pack/ResultScreen.tsx',
+  'schools/app/philosophy/page.tsx',
+]
+for (const rel of OUTWARD) {
+  const copy = readFileSync(new URL('../' + rel, import.meta.url), 'utf8')
+    .split('\n').filter(l => !/^\s*(\/\/|\*|\{?\/\*)/.test(l)).join('\n')
+  check(`${rel} does not cite RCPCH as backing`, !/RCPCH|Royal College of Paediatrics/.test(copy))
+  check(`${rel} does not say the guide is set under the guidance`, !/set under (what|the guidance)/.test(copy))
+}
+
 // ── THE CEILING IS STILL A CEILING ──────────────────────────────────────────
 //
 // dayAllowance caps earned minutes at the gap. Without the cap a child rich in

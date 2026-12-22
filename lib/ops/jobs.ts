@@ -21,6 +21,7 @@ export type Job = {
 const LABELS: Record<string, string> = {
   '/api/cron/device-time': 'Device time sync',
   '/api/cron/watch-bookings': 'Watch together bookings',
+  '/api/cron/show-alerts': 'A child asked to show something',
   '/api/push/cron': 'Push queue',
   '/api/push/reengage': 'Re engage push',
   '/api/school/remind': 'School reminders',
@@ -32,6 +33,7 @@ const LABELS: Record<string, string> = {
   '/api/cron/digi-insights': 'DiGi insights',
   '/api/cron/digi-wisdom': 'DiGi wisdom',
   '/api/cron/digi-quality': 'DiGi quality check (twice a year)',
+  '/api/cron/digi-rule-test': 'DiGi rules tested before approval (twice a year)',
   '/api/cron/digi-live-flags': 'DiGi live safety note',
   '/api/cron/lesson-changes': 'Lesson changes digest',
   '/api/cron/weekly-review': 'Weekly review',

@@ -1,3 +1,5 @@
+import NoteOffer from '@/components/marketing/NoteOffer'
+import { noteForGuide } from '@/lib/email/note-plan'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import type { CSSProperties } from 'react'
@@ -12,6 +14,7 @@ import AuthorCard from '@/components/app-safety/AuthorCard'
 import GuideScript from '@/components/guides/GuideScript'
 import { scriptFor } from '@/lib/content/guide-script'
 import { START_LABELS, WORRY_FOR_ISSUE } from '@/lib/seo/stage-start'
+import { getTaster, type Taster } from '@/lib/magnets/tasters'
 
 // One guide. Everything below the intro comes from the guide's DEVICE_ISSUES
 // entry, so a fix to the advice there reaches DiGi, the dashboard and this
@@ -75,6 +78,9 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   const links = guide.links ?? []
   const linked = new Set(links.map(l => l.href))
   const others = relatedGuides(guide, 6 + links.length).filter(g => !linked.has(`/guides/${g.slug}`)).slice(0, Math.max(0, 6 - links.length))
+  // The printables that belong with this guide, live ones only (a taster on
+  // hold has a noindex page and is not offered).
+  const printables = (guide.printables ?? []).map(getTaster).filter(t => t !== null && t.status !== 'hold') as Taster[]
   const steps = guide.steps
   const apps = (guide.apps ?? []).map(appBySlug).filter(a => a !== null)
   // The page's own three sections as questions and answers, word for word as
@@ -229,6 +235,19 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         </nav>
       )}
 
+      {printables.length > 0 && (
+        <nav aria-labelledby="print-it" style={{ marginTop: '36px' }}>
+          <h2 id="print-it" style={LIST_H2}>Free to print and do together</h2>
+          <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
+            {printables.map(t => (
+              <li key={t.slug}>
+                <Link href={`/free/${t.slug}`} data-track={`guide-printable-${guide.slug}`} style={ROW_LINK}>{t.title}</Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )}
+
       {others.length + links.length > 0 && (
         <nav aria-labelledby="more-guides" style={{ marginTop: '36px' }}>
           <h2 id="more-guides" style={LIST_H2}>More guides</h2>
@@ -247,6 +266,8 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           </ul>
         </nav>
       )}
+
+      <div style={{ marginTop: 40 }}><NoteOffer from="guide" show={noteForGuide(guide.issueKey)} /></div>
 
       {/* The page ends at the stage check (28 November 2026 quality pass):
           the related links sat after it, so the last thing on every guide

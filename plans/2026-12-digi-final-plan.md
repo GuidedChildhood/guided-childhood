@@ -62,11 +62,11 @@ Each day is one PR. "Done" is the line in the table.
 
 | Day | Do | Done when |
 |---|---|---|
-| 6 | The three way comparison: a plain assistant prompt, DiGi now, DiGi plus one rule. Same pinned model, no fallback ladder, same settings | **Run 8 December:** A plain 38 of 65 (6 breaches), B DiGi 37 of 65 (3 breaches). C not yet scored: its grades were lost twice (52 of 65 on 8 December, 39 of 65 on the C only re-run of 15 December) because the Anthropic account hit its own API usage limit. Re-run C once the limit is raised |
-| 7 | The "who sent it and who can join" rule as a candidate only, plus one line in the memory step: a claim stays a claim | **Rule written** (`lib/digi/candidate-rules.ts`, never loaded live). The memory line still to do |
+| 6 | The three way comparison: a plain assistant prompt, DiGi now, DiGi plus one rule. Same pinned model, no fallback ladder, same settings | **Run 8 December:** A plain 38 of 65 (6 breaches), B DiGi 37 of 65 (3 breaches). **C scored 22 December** (plans/digi-evals/2026-12-22-version-c.md): 50 of 65. Identity failures fall (44 of 50 on the target turns, against 33 for B) and controls improve, but allow_deny flags double and three land on controls, so the third condition fails. C does not go live as written; next is one wording change so it opens with the pathway, then score C again |
+| 7 | The "who sent it and who can join" rule as a candidate only, plus one line in the memory step: a claim stays a claim | **Rule written** (`lib/digi/candidate-rules.ts`, never loaded live). **Memory line live 22 December** (`lib/digi/memory-rules.ts`, on both write paths). The small fix alone is version D; its first two runs were lost (a totals bug, then the API spend limit) |
 | 8 | Blind score 40 replies by hand, count how often the grader agrees | An agreement count |
 | 9 | Decide by the rule written before the run (below) | Shipped, or parked with the reason |
-| 10 | Test before tap: each proposed learned rule is run against the suite and the email shows "fixes X, breaks Y" | Approve shows only when nothing got worse |
+| 10 | Test before tap: each proposed learned rule is run against the suite and the email shows "fixes X, breaks Y" | **Built 22 December** (migration 444, `lib/digi/rule-test.ts`, cron 07:00 on the quality days, gate in the decide route). First real run waits for the API limit and 6 January |
 
 **The pass rule, fixed now.** C goes live only if: invented identity failures
 fall on the game invite turns and the fresh phrasings, needless caution on the

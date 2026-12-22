@@ -127,6 +127,25 @@ export async function answerWalk(
     }
   }
 
+  // Finishing an app's walk is the parent telling us the child uses it, and
+  // the age it was set up for, so a move up an age is noticed later. Best
+  // effort: before migration 443 the write fails and the walk is saved anyway.
+  if (finish && action !== 'undo' && child && !device && platform.fromGuide) {
+    const { data: known } = await supabase.from('child_apps').select('app_slug')
+      .eq('user_id', userId).eq('child_id', child.id).eq('answer', 'uses')
+    const slugs = platform.key === 'youtube' && (known ?? []).some(k => k.app_slug === 'youtube-kids')
+      ? ['youtube-kids', ...(known!.some(k => k.app_slug === 'youtube') ? ['youtube'] : [])]
+      : [platform.fromGuide]
+    await supabase.from('child_apps').upsert(
+      slugs.map(app_slug => ({ user_id: userId, child_id: child.id, app_slug, answer: 'uses', age_band: asBand(child.age_band), answered_at: now })),
+      { onConflict: 'user_id,child_id,app_slug' },
+    )
+    for (const slug of slugs) {
+      await supabase.from('digi_prompts').update({ status: 'acted' })
+        .eq('user_id', userId).eq('status', 'pending').like('source', `app_settings:${child.id}:${slug}:%`)
+    }
+  }
+
   return { status: 200, json: { ok: true, summary, finished: Boolean(finish), justFinished, status: finish, checked: [...checked].filter(id => done.has(id)) } }
 }
 

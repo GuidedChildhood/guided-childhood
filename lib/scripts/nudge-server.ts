@@ -28,7 +28,7 @@ export async function prepareNudge(
   if (!nudgeAllowed(past.map(p => p.sent_at))) return null
 
   const [{ data: profile }, { data: kids }, { data: pinRows }] = await Promise.all([
-    admin.from('profiles').select('subscription_status, trial_ends_at').eq('id', userId).maybeSingle(),
+    admin.from('profiles').select('subscription_status, trial_ends_at, open_access_until').eq('id', userId).maybeSingle(),
     admin.from('children').select('id, stage_id, is_primary').eq('parent_id', userId),
     admin.from('script_pins').select('script_sort_order').eq('user_id', userId),
   ])

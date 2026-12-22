@@ -1,3 +1,4 @@
+import NoteOffer from '@/components/marketing/NoteOffer'
 import HeroFilm from '@/components/marketing/HeroFilm'
 import type { Metadata, Viewport } from 'next'
 import Link from 'next/link'
@@ -43,6 +44,10 @@ export const viewport: Viewport = {
   themeColor: '#FFFFFF', // hex-ok: a meta tag value, it cannot read a CSS token (this is --white)
   width: 'device-width',
   initialScale: 1,
+  // Said out loud, because leaving it out did not work: Next merges this with
+  // the root viewport, so the live page still carried maximum-scale=1 and a
+  // parent could not pinch to zoom (search review, 21 December 2026).
+  maximumScale: 5,
   viewportFit: 'cover',
 }
 
@@ -126,23 +131,6 @@ const HOME_STAGES = [
 
 const STAGES = HOME_STAGES.map((s, i) => ({ ...s, name: PRODUCT_STAGES[i].name, ages: PRODUCT_STAGES[i].ages }))
 
-// ── The only real testimonials. Never invent a fourth. ───────────────────────
-
-const TESTIMONIALS = [
-  {
-    quote: 'I was so nervous about giving my 11 year old a smartphone. With DiGi I can ask for help at every step, it shows me exactly how to set things up safely, and it settles me whenever a problem comes up.',
-    name: 'Rachel',
-  },
-  {
-    quote: 'It was gone midnight and I still could not get my 12 year old to sleep. I have so many moments like that in a week, and DiGi remembers them. It catches up with me on Sunday with a plan to make it better, and I do not feel like a bad parent anymore.',
-    name: 'Joanne Reed',
-  },
-  {
-    quote: 'I was worried Lilly was on her device too much. Now I can track how she is doing, and the quests help her balance her screen time with getting outside to play.',
-    name: 'Maria Daniels',
-  },
-]
-
 // ── Photography (Higgsfield Soul, candid editorial). To swap a photo, replace
 //    the URL. The bright 12 Aug batch lives in the Higgsfield gallery. ───────
 
@@ -191,6 +179,8 @@ const FAQS = [
   // their own proof paths. It names no model.
   { q: 'Why pay when I can ask a chatbot for free?',
     a: 'A free chatbot will answer a general question well. It starts from zero every night, so you explain your child again each time. DiGi remembers what you told it last week, the worry you are tracking and the words that worked. Your child has their own app with their jobs, stars and lessons. You tap a face for each worry from the first day and see where it started and where it is now. The scripts are written in advance from the research and you can print them. Every answer follows our rules: safety first, never a flat yes or no, and a worrying message gets the helpline before anything else.' },
+  { q: 'What if my partner is not on board?',
+    a: 'Plenty of parents start on their own. Pick one worry, try the words for a week, then show your partner what changed. That is an easier conversation than asking them to agree to a whole plan first.' },
   { q: 'How do I teach my child about AI and chatbots?',
     a: 'Guided Childhood includes age by age AI literacy lessons: what an AI chatbot is, why it sounds confident when it is wrong, how algorithms and recommendation feeds work, and how to spot AI generated content. By 16 your child is AI literate.' },
   { q: 'Is banning devices better than teaching digital literacy?',
@@ -365,18 +355,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* The proof line and the one real quote, moved out of the hero so the
-          first screen is one message and one button. A strip, so it gets the
-          strip padding, not a feature section's. Quote only since 17 December
-          2026: the RSHE line was its third copy on the page. */}
-      <section aria-label="Proof" className="home-strip" style={{ background: 'var(--white)', borderTop: '1px solid var(--border)', borderBottom: '1px solid var(--border)' }}>
-        <div className="proof-bar">
-          <p className="proof-quote">
-            &ldquo;I do not feel like a bad parent anymore.&rdquo; <span style={{ fontStyle: 'normal', fontWeight: 700 }}>Joanne Reed, parent</span>
-          </p>
-        </div>
-      </section>
-
       {/* ================================================================
           WHAT THE STAGE CHECK GIVES YOU. Every button on this page asks for
           the stage check, and until 15 December 2026 the page never showed
@@ -439,8 +417,7 @@ export default function HomePage() {
           pricing review named it the part a parent is most likely to pay
           for, and the 25 November rebuild had cut it. The conversation is
           an illustration of how DiGi answers, labelled as one; the memory
-          claim rests on digi_conversations per child and Joanne's own words
-          below in the testimonials.
+          claim rests on digi_conversations per child.
           ================================================================ */}
       <section aria-label="DiGi remembers your family" style={{ background: 'var(--cream)' }}>
         <div className="sec-split wrap">
@@ -753,33 +730,17 @@ export default function HomePage() {
       </section>
 
       {/* ================================================================
-          9 · REAL WORDS, REAL PRICE
+          9 · THE PRICE
           ================================================================ */}
-      <section aria-label="Testimonials and pricing" style={{ background: 'var(--cream)' }}>
+      <section aria-label="Pricing" style={{ background: 'var(--cream)' }}>
         <div className="wrap">
 
-          <h2 className="sec-head-el fu" style={{ margin: '0 0 12px' }}>
-            What parents tell us
-          </h2>
-          <p className="sec-head-el fu sec-lead" style={{ maxWidth: '440px', margin: '0 0 32px' }}>
-            You are not doing this wrong, and you are not doing it alone.
-          </p>
-          <div className="quotes-row swipe-row">
-            {TESTIMONIALS.map((p) => (
-              <figure key={p.name} className="quote-card" style={{ boxShadow: CARD_SHADOW }}>
-                <div aria-hidden style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-3xl)', color: 'var(--terracotta-dark)', lineHeight: 0.7, marginBottom: '10px' }}>&ldquo;</div>
-                <blockquote style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.6, margin: '0 0 18px', flex: 1 }}>
-                  {p.quote}
-                </blockquote>
-                <figcaption>
-                  <div style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-md)', fontWeight: 800, color: 'var(--ink)' }}>{p.name}</div>
-                  <div style={{ fontSize: 'var(--text-sm)', fontWeight: 600, color: 'var(--ink-muted)', marginTop: '2px' }}>Guided Childhood parent</div>
-                </figcaption>
-              </figure>
-            ))}
-          </div>
-          <SwipeDots count={TESTIMONIALS.length} />
-
+          {/* The three quotes that stood here, and the one under the hero, came
+              down on 22 December 2026. They were friends of Justin's who tried
+              the app briefly, and the page called them "Guided Childhood
+              parent" and had them describing weeks of use. A quote goes back
+              when a family who has used it says it, with their yes, and any
+              friend is named as one. */}
           {/* Pricing has its own heading now (the homepage review, 15 December
               2026: the nav's Pricing link landed on an empty anchor). The
               founder badge moved here from the hero, where a struck through
@@ -819,7 +780,7 @@ export default function HomePage() {
                   ['✓', 'The road to 16, every stage'],
                   ['✓', 'The Passport, and printables with their name on'],
                   ['✓', 'Every lesson for their age, at home'],
-                  ['✓', 'All 160 scripts, with what to say when they push back'],
+                  ['✓', 'Every script, with what to say when they push back'],
                   ['✓', 'Phone and device setup by age'],
                   ['✓', 'The timer, daily allowance and jobs, in their own app'],
                   ['✓', 'Ask DiGi, unlimited'],
@@ -881,11 +842,15 @@ export default function HomePage() {
               </div>
             ))}
           </div>
+          {/* From /join, which folded into this section on 22 December 2026. */}
+          <p className="body-copy fu" style={{ color: 'var(--ink-soft)', margin: '24px 0 0', maxWidth: '62ch' }}>
+            If you pay and it isn&rsquo;t for you, tell us within 30 days and you get your money back. You can cancel any time.
+          </p>
         </div>
       </section>
 
       {/* ================================================================
-          FAQS — the same ten answers the structured data carries,
+          FAQS — the same answers the structured data carries,
           visible, because a page must show what it tells Google it has
           ================================================================ */}
       <section id="faqs" aria-label="Questions parents ask" style={{ background: 'var(--white)' }}>
@@ -931,6 +896,12 @@ export default function HomePage() {
         </div>
         </div>
       </section>
+
+      {/* For a parent who read to the end and isn't ready (22 December 2026):
+          under the last stage check button, never above it. */}
+      <div style={{ background: 'var(--cream)', padding: '8px clamp(16px, 5vw, 24px) 48px' }}>
+        <div className="wrap"><NoteOffer from="home" /></div>
+      </div>
 
       {/* ================================================================
           GUIDES · a quiet strip under the last stage check button, never
@@ -1030,7 +1001,7 @@ export default function HomePage() {
 
             <div className="ft-tools">
               <div className="ft-label">Tools</div>
-              {[['Free Trial', '/starter-pack'], ['Digital Health Check', 'https://www.guidedchildhood.com/digitalwellbeing'], ['Ask DiGi', '/starter-pack'], ['For Schools', 'https://schools.guidedchildhood.com'], ['Parent pack for schools', '/schools/parent-pack'], ['Five questions before a screen', '/five-questions'], ['Free family week pack', '/free/family-week'], ['The evidence', '/evidence'], ['Pricing', '#pricing']].map(([label, href]) => (
+              {[['Free Trial', '/starter-pack'], ['Digital Health Check', 'https://www.guidedchildhood.com/digitalwellbeing'], ['Ask DiGi', '/starter-pack'], ['For Schools', 'https://schools.guidedchildhood.com'], ['Parent pack for schools', '/schools/parent-pack'], ['Five questions before a screen', '/five-questions'], ['Free family week pack', '/free/family-week'], ['DiGi and the Planet Friends', '/digi-squad'], ['The evidence', '/evidence'], ['Pricing', '#pricing']].map(([label, href]) => (
                 <div key={label}>
                   <Link
                     href={href}

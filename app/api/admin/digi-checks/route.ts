@@ -36,6 +36,8 @@ const DIGI_JOBS: { job: string; label: string; everyHours: number }[] = [
   { job: '/api/cron/digi-live-flags', label: 'Weekly live safety note', everyHours: 24 * 7 },
   // Twice a year since 1 December 2026 (6 January and 6 July), to save model spend.
   { job: '/api/cron/digi-quality', label: 'Twice yearly evals', everyHours: 24 * 184 },
+  // Half an hour after the evals, on the same two days (DiGi plan Day 10).
+  { job: '/api/cron/digi-rule-test', label: 'Rules tested before approval', everyHours: 24 * 184 },
   { job: '/api/cron/management-review', label: 'Monday management review', everyHours: 24 * 7 },
   { job: '/api/cron/answer-review', label: 'Monthly answer review', everyHours: 24 * 31 },
 ]

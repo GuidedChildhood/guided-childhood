@@ -144,7 +144,7 @@ Agree one word at home. Not a pet, not a birthday. Say it out loud and never tex
 
 What stage is your child? Three questions, no sign up: https://www.guidedchildhood.com/starter-pack?utm_source=youtube&utm_medium=social&utm_campaign=search-films&utm_content=yt-ai-voice
 
-## In Metricool, all drafts, 19:00
+## In Metricool, all booked, 19:00
 
 | Date | Film | Post uuid |
 |---|---|---|
@@ -159,6 +159,9 @@ What stage is your child? Three questions, no sign up: https://www.guidedchildho
 The first AI homework film (30 December, draft) covers the same question. If v2
 goes out, that one stays a draft. Justin said yes to all seven on 22 December
 2026, so `config/content-engine.json` now allows approved search films.
+
+All seven were booked in Metricool on 22 December 2026, to publish by themselves.
+Nobody has listened to the sound yet, so Justin does that before 5 January.
 
 ## Facts, read at source on 22 December 2026
 

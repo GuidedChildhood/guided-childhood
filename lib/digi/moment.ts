@@ -9,6 +9,7 @@ import { readFamilyState, renderFamilyState } from '@/lib/digi/family-state'
 import { getWeekParentReport } from '@/lib/balance/week-report'
 import { FIXED_LINKS } from '@/lib/digi/word'
 import { sendPush } from '@/lib/push/send'
+import { findAppAlert } from '@/lib/apps-in-use/load'
 
 // The moment reader: DiGi deciding whether to step in today.
 //
@@ -58,7 +59,8 @@ export const STEP_IN_KINDS = ['watch_for', 'tip', 'parent_care', 'celebration', 
 type StepInKind = (typeof STEP_IN_KINDS)[number]
 
 export type MomentResult =
-  | { ok: true; prompt: { id: string; kind: string; title: string; body: string; href: string | null } }
+  // app: raised from the apps the parent told us about, so no model was asked.
+  | { ok: true; app?: boolean; prompt: { id: string; kind: string; title: string; body: string; href: string | null } }
   | { ok: false; reason: string }
 
 type Kid = { id: string; name: string | null; age_band: string | null; stage_id: string | null; date_of_birth: string | null; streak_weeks: number | null; is_primary: boolean | null }
@@ -196,7 +198,7 @@ async function changesSince(client: SupabaseClient, userId: string, kid: Kid, si
 export async function readMoment(
   client: SupabaseClient,
   userId: string,
-  opts: { now?: Date; force?: boolean } = {},
+  opts: { now?: Date; force?: boolean; appsOnly?: boolean } = {},
 ): Promise<MomentResult> {
   const now = opts.now ?? new Date()
 
@@ -231,6 +233,10 @@ export async function readMoment(
   const kids = (kidsRaw ?? []) as Kid[]
   if (kids.length === 0) return { ok: false, reason: 'no child' }
 
+  // Nothing changed for this family, so the model is not asked: only the apps
+  // they told us about are looked at, and that costs nothing.
+  if (opts.appsOnly) return (await sayAppAlert(client, userId, kids, now)) ?? { ok: false, reason: 'no app due' }
+
   // Since DiGi last spoke, or two days, whichever is shorter.
   const lastLook = spoken[0]?.created_at ?? null
   const twoDays = new Date(now.getTime() - 2 * 86_400_000).toISOString()
@@ -261,6 +267,16 @@ export async function readMoment(
     kid.streak_weeks ?? 0, null,
     { phoneFlag: report?.topState.key === 'phone', includeRoutine: false },
   ).map(t => t.reason)
+
+  // The settings on an app the parent told us about. It waits behind anything
+  // that matters more today: a hard signal, a stage arriving, or a worry the
+  // parent rated one or two stars. Otherwise it goes first, because it is a
+  // known gap with a known fix and needs no judgement from the model.
+  const matters = signals.length > 0 || perKid.some(p => p.changes.some(c => c.startsWith(ARRIVAL_MARK) || /" rated [12] stars?\b/.test(c)))
+  if (!matters) {
+    const said = await sayAppAlert(client, userId, kids, now)
+    if (said) return said
+  }
 
   // The horizons, minus the ones already said, with the next band flagged.
   const months = monthsToNextBand(kid.date_of_birth, band, now)
@@ -361,4 +377,26 @@ export async function readMoment(
   } catch { /* the card on Home still carries it */ }
 
   return { ok: true, prompt: row as MomentResult extends { ok: true; prompt: infer P } ? P : never }
+}
+
+/**
+ * Say the one app setting that is due, if any. The words are ours, not the
+ * model's (lib/apps-in-use/apps-in-use.ts), and it is a step in like any other,
+ * so it counts towards the weekly cap.
+ */
+async function sayAppAlert(client: SupabaseClient, userId: string, kids: Kid[], now: Date): Promise<MomentResult | null> {
+  for (const kid of kids) {
+    const alert = await findAppAlert(client, userId, kid, now).catch(() => null)
+    if (!alert) continue
+    const { data: row, error } = await client.from('digi_prompts').insert({
+      user_id: userId, child_id: kid.id, kind: 'tip', title: alert.title, body: alert.body,
+      href: alert.href, cta: alert.cta, source: alert.source, reason: `${STEP_IN_PREFIX} ${alert.reason}`,
+    }).select('id, kind, title, body, href').single()
+    if (error || !row) return { ok: false, reason: `insert: ${error?.message ?? 'no row'}` }
+    try {
+      await sendPush({ userId, title: 'DiGi stepped in', body: alert.title, url: alert.href })
+    } catch { /* the card on Home still carries it */ }
+    return { ok: true, app: true, prompt: row as { id: string; kind: string; title: string; body: string; href: string | null } }
+  }
+  return null
 }

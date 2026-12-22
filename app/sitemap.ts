@@ -21,7 +21,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/starter-pack', priority: 0.9, changeFrequency: 'weekly' },
     { path: '/scripts', priority: 0.7, changeFrequency: 'weekly' },
     { path: '/pathway', priority: 0.7, changeFrequency: 'monthly' },
-    { path: '/join', priority: 0.6, changeFrequency: 'monthly' },
     { path: '/digi-squad', priority: 0.5, changeFrequency: 'monthly' },
     { path: '/ban-workarounds', priority: 0.5, changeFrequency: 'monthly' },
     { path: '/digitalwellbeing', priority: 0.5, changeFrequency: 'monthly' },

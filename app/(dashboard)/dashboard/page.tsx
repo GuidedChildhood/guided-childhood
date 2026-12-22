@@ -2,7 +2,8 @@ import { createClient } from '@/lib/supabase/server'
 import { sessionUser } from '@/lib/supabase/session'
 import { isFirstRun } from '@/lib/home/first-run'
 import HomeShortcuts from '@/components/home/HomeShortcuts'
-import { hasFullAccess, inTrial, TRIAL_DAYS } from '@/lib/access'
+import { hasFullAccess, inTrial, TRIAL_DAYS, hasOpenAccess, hasPaidPlan } from '@/lib/access'
+import { FoundingParentsLine } from '@/components/comeback/FoundingParents'
 import { redirect } from 'next/navigation'
 import Link from 'next/link'
 import HappyIcon from '@/components/kid/HappyIcon'
@@ -130,7 +131,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
   // server, which is the whole of "opening the app seems a little slow".
   // Same reads, same order of meaning, one round trip of latency.
   const [profileResult, childResult, dailySessionResult, todayMomentsResult, lastFeedbackResult, schoolActionsResult, schoolConnectionResult, agreementResult, liveConcernsResult, questsCountResult, pushSubResult, anySessionResult, anySchoolActionResult, kidLinksResult, birthdays, handoverResult, lastQuestResult, lastCompletionResult, lastCheckinResult, flashScriptRows, pendingQuestionResult] = await Promise.all([
-    supabase.from('profiles').select('full_name, onboarding_complete, subscription_status, trial_ends_at, created_at, onboarding_answers, daily_minutes, first_checkin_at, plan_choice, home_screen_at, subscription_tier, setup_completed_at, only_one_child_at').eq('id', user.id).maybeSingle(),
+    supabase.from('profiles').select('full_name, onboarding_complete, subscription_status, trial_ends_at, open_access_until, created_at, onboarding_answers, daily_minutes, first_checkin_at, plan_choice, home_screen_at, subscription_tier, setup_completed_at, only_one_child_at').eq('id', user.id).maybeSingle(),
     supabase.from('children').select('id, name, age_band, stage_id, streak_weeks, actions_this_week, is_primary, date_of_birth').eq('parent_id', user.id).order('is_primary', { ascending: false }),
     // moment_feedback rides along so the day timeline on Home knows what has
     // already been flagged today, from here or from the deck. One extra column
@@ -967,7 +968,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
   const dayComplete = dailyDone
     // The one main tick (September 2026): the lead rung done makes the day,
     // the same reading TodayPathBig folds on, so the two never disagree.
-    || dailySteps.some(t => t.lead && t.done)
+    || dailySteps.some(t => (t.lead || t.key === 'checkin') && t.done)
     || investedMinutes(todayLoop) >= ((profile?.daily_minutes as number | null) ?? 10)
     || (dailySteps.length > 0 && dailySteps.every(t => t.done))
   const questsChildName = child?.name && child.name !== 'Your child' ? child.name : null
@@ -1252,7 +1253,10 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
           are unchanged.
           For a paying member showTrial and trialEnded are both false and this
           renders nothing, so the page is exactly as it was for them. */}
-      {(showTrial || trialEnded) && (
+      {/* On the founding parents test there is no countdown and no limit to
+          explain, only the day it ends. */}
+      {hasOpenAccess(profile) && !hasPaidPlan(profile) && <FoundingParentsLine until={profile!.open_access_until as string} />}
+      {(showTrial || trialEnded) && !hasOpenAccess(profile) && (
         <TrialCountdown
           trialEndsAt={(profile?.trial_ends_at as string | null) ?? null}
           ended={trialEnded}

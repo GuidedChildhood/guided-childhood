@@ -59,6 +59,10 @@
       "schedule": "*/5 * * * *"
     },
     {
+      "path": "/api/cron/show-alerts",
+      "schedule": "*/5 * * * *"
+    },
+    {
       "path": "/api/push/cron",
       "schedule": "*/30 * * * *"
     },
@@ -95,6 +99,10 @@
       "schedule": "20 8 * * *"
     },
     {
+      "path": "/api/cron/mailchimp-sync",
+      "schedule": "20 3 * * *"
+    },
+    {
       "path": "/api/email/monthly",
       "schedule": "40 8 * * *"
     },
@@ -121,6 +129,10 @@
     {
       "path": "/api/cron/digi-quality",
       "schedule": "30 6 6 1,7 *"
+    },
+    {
+      "path": "/api/cron/digi-rule-test",
+      "schedule": "0 7 6 1,7 *"
     },
     {
       "path": "/api/cron/digi-live-flags",
