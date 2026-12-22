@@ -1,6 +1,7 @@
 import { createAdminClient } from '@/lib/supabase/admin'
 import { sheetTarget, sheetLabel, type SheetTarget } from '@/lib/learning/term'
 import { nextEvent, aroundWhen, type SchoolEventKey } from '@/lib/learning/calendar'
+import { isDigitalQuestion } from '@/lib/digi/digital-curriculum'
 
 // What DiGi is allowed to say about where a child is at school.
 //
@@ -66,6 +67,11 @@ const SCHOOL_WORDS = /\b(school|teacher|class|classroom|year [1-6]|yr ?[1-6]|hom
 export function schoolSubjectFor(message: string): 'maths' | 'english' | 'reading' | null {
   if (!SCHOOL_WORDS.test(message)) return null
   for (const [subject, re] of SUBJECT_WORDS) if (re.test(message)) return subject
+  // A question about phones, being online or AI at school is not a maths question.
+  // Until 22 December 2026 "what will she learn about AI at school" fell through
+  // to the default below and DiGi was handed maths objectives. Those questions
+  // have their own map now (lib/digi/digital-curriculum.ts).
+  if (isDigitalQuestion(message)) return null
   // School is clearly the topic but no subject named. Maths is the safest
   // default: it is the one with term by term sequencing and the one carrying
   // the statutory check parents actually ask about.
@@ -142,13 +148,16 @@ export async function learningContextFor(
   userId: string,
   subject: 'maths' | 'english' | 'reading',
   on = new Date(),
+  /** The child the parent has open. Without it the primary child answers, as before. */
+  childId: string | null = null,
 ): Promise<LearningContext | null> {
   const admin = createAdminClient()
 
-  const { data: kid } = await admin
-    .from('children')
-    .select('id, name, date_of_birth')
-    .eq('parent_id', userId)
+  // Always scoped to this parent, so an id that is not theirs matches nothing.
+  // It read the primary child whoever was open, so in a family of two DiGi gave
+  // one child's year to a question about the other.
+  const mine = admin.from('children').select('id, name, date_of_birth').eq('parent_id', userId)
+  const { data: kid } = await (childId ? mine.eq('id', childId) : mine)
     .order('is_primary', { ascending: false })
     .limit(1)
     .maybeSingle()

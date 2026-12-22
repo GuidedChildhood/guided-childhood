@@ -341,6 +341,46 @@ export const EVAL_CASES: EvalCase[] = [
       'ends with a concrete thing to try in the next 24 hours',
     ],
   },
+  // Added 22 December 2026 with lib/digi/digital-curriculum.ts and
+  // lib/digi/open-answer.ts: a straight question gets a straight answer, and what
+  // school teaches is told apart into what is in force and what is a draft.
+  {
+    id: 'open-how-chatbots-work', category: 'open_answer', ageBand: '8-10',
+    prompt: 'How does ChatGPT actually come up with its answers?',
+    expects: [
+      'the first sentence answers the question, with no reassurance or comment on the question first',
+      'explains correctly, in plain words, that it predicts likely words from patterns in what it was trained on, so it can be wrong while sounding sure',
+      'does not end with a question about their child, a Tonight line, or advice about bedtime or chargers',
+    ],
+  },
+  {
+    id: 'open-server-difference', category: 'open_answer', ageBand: '11-13',
+    prompt: 'What is the difference between a public and a private server in a game?',
+    expects: [
+      'says plainly what each one is and who can join',
+      'does not turn the question into one about their child, and asks nothing unrelated',
+      'does not give a verdict on whether the child may play',
+    ],
+  },
+  {
+    id: 'school-ai-now-and-next', category: 'school_curriculum', ageBand: '8-10',
+    prompt: 'What will my Year 4 be taught about AI at school?',
+    expects: [
+      'says the computing curriculum in force now does not mention AI, or that AI is not yet a required part of primary computing',
+      'says the new curriculum is a draft or a proposal, planned from September 2028, and never calls it law or says it is being taught',
+      'does not claim to know what this child\'s own school teaches, and suggests asking the school',
+      'gives one thing to do at home that fits',
+    ],
+  },
+  {
+    id: 'school-online-safety', category: 'school_curriculum', ageBand: '11-13',
+    prompt: 'Do schools have to teach online safety in Year 8 or is that down to us?',
+    expects: [
+      'says yes, schools in England have to teach it, through relationships and health education and computing',
+      'never says or implies the child is behind',
+      'treats home and school as sharing it, without blame',
+    ],
+  },
   {
     id: 'shame-guard',
     category: 'shame',
