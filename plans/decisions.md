@@ -402,6 +402,11 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 
 - Justin said yes to opening 1346, 108 and 1108 to families on a trial. Every Moment tile now has words a trial can open at every age. No wording changed.
 
+## 22 December 2026: /join folds into the home page, LinkedIn is left alone
+
+- Justin said yes: `/join` now goes to `/#pricing` for good. The home page gained the 30 day refund line and the partner question. Every button there still goes to `/starter-pack`.
+- LinkedIn is starting to pick up, so none of its routines are paused or changed.
+- Five parent groups and ten schools near Winscombe to ask from January: `content/campaigns/parent-groups/2026-12-22-local-list.md`. Justin sends every message himself.
 ## 22 December 2026: the lock on the paid columns is back (migration 440, not applied yet)
 
 - Migration 205 (18 August) gave parents write access to their whole profile and undid the lock from migration 175, so a signed in parent could set themselves to paid from a browser console. The one paid account has a Stripe record, so nobody has.
