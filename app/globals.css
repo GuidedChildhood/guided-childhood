@@ -1329,6 +1329,7 @@ body.gc-bare .gc-chrome {
 html[data-play] a[href^="/dashboard/upgrade"],
 html[data-play] a[href^="/pricing"],
 html[data-play] a[href^="/join"],
+html[data-play] a[href$="#pricing"],
 html[data-play] [data-pay] { display: none !important; }
 [data-play-only] { display: none; }
 html[data-play] [data-play-only] { display: revert; }

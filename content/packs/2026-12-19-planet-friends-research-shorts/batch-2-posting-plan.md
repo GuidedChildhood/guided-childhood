@@ -112,5 +112,13 @@ She's 14. DiGi starts curious, not cross, gives you two plain steps and the exac
 
 ## Before posting
 
-- Justin has not yet watched these five. The friends' voices need his ear, Orbit and Nova most, as their voice references were cut from the approved takes.
+- Justin watched and approved these five on 21 December 2026. Original note: The friends' voices need his ear, Orbit and Nova most, as their voice references were cut from the approved takes.
 - The five links are live in `video_links` on the youtube channel.
+
+## Booked, 22 December 2026
+
+Justin approved all five and asked for them to be posted. Booked in Metricool as
+public YouTube Shorts at 19:00 London time, AI label on, not made for kids:
+22 December first phone, 23 December chatbot friend, 28 December YouTube alone,
+29 December second account, 30 December AI homework. All finish before the 30 day
+test starts on 5 January.

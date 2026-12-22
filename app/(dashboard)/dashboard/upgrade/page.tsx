@@ -9,7 +9,7 @@ import ChatbotCompare from '@/components/upgrade/ChatbotCompare'
 import WhatYouKeep from '@/components/upgrade/WhatYouKeep'
 import { getWhatYouKeep, KEEP_FALLBACK } from '@/lib/paywall/what-you-keep'
 import CheckoutError from '@/components/upgrade/CheckoutError'
-import { hasPaidPlan, inTrial, trialDaysLeft } from '@/lib/access'
+import { hasPaidPlan, inTrial, trialDaysLeft, founderStillOffered } from '@/lib/access'
 import { getPrintable } from '@/lib/printables/registry'
 import { getFounderCount, FOUNDER_CAP } from '@/lib/stripe'
 import SchoolCodeBox from '@/components/school/SchoolCodeBox'
@@ -117,27 +117,16 @@ export default async function UpgradePage(
     )
   }
 
-  // ── PATH TWO NEVER SEES THE FOUNDER RATE ────────────────────────────────
+  // ── EVERY FAMILY SEES THE FOUNDER RATE WHILE PLACES LAST ────────────────
   //
-  // Justin, 14 August 2026, on the no card path: "When the 4 days end, the
-  // account locks to a subscribe screen offering the standard prices (£12.99
-  // monthly or £99 annual), NOT the founder rate. No founder place is held or
-  // counted for this path."
-  //
-  // Which is what makes the founder rate mean anything. It is claimed by
-  // putting a card down at sign up, that is the whole deal, and offering it
-  // again four days later to somebody who declined it would make the words
-  // "claimed at sign up" on the front page untrue and the counter meaningless.
-  //
-  // Only plan_choice 'free' is excluded, not everyone without a subscription.
-  // A parent who has not been asked yet, or who abandoned the card form, has
-  // taken nothing and is still owed the offer.
-  const declinedFounder = profile?.plan_choice === 'free'
+  // The no card path was refused it from 14 August 2026. Justin reopened it on
+  // 22 December 2026 (lib/access.ts founderStillOffered has the reason).
+  const offered = founderStillOffered(profile)
   const [founderCount, keep] = await Promise.all([
-    declinedFounder ? FOUNDER_CAP : getFounderCount().catch(() => 0),
+    offered ? getFounderCount().catch(() => 0) : FOUNDER_CAP,
     getWhatYouKeep(supabase, user.id),
   ])
-  const founderAvailable = !declinedFounder && founderCount < FOUNDER_CAP
+  const founderAvailable = offered && founderCount < FOUNDER_CAP
   const founderRemaining = Math.max(0, FOUNDER_CAP - founderCount)
 
   return (

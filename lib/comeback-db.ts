@@ -1,3 +1,4 @@
+import { owedFirstFive } from '@/lib/setup/first-five'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { COMEBACK_KEY, type ComebackDb, type ComebackProfile } from '@/lib/comeback'
 
@@ -6,12 +7,16 @@ import { COMEBACK_KEY, type ComebackDb, type ComebackProfile } from '@/lib/comeb
 // not signed in when they open an email link, and trial_ends_at is not a
 // column they may write.
 
-export function comebackDb(): ComebackDb {
+export function comebackDb(): ComebackDb & { neverStarted(userId: string): Promise<boolean> } {
   const supabase = createAdminClient()
   return {
     async profile(userId) {
       const { data } = await supabase.from('profiles').select('subscription_status, trial_ends_at, created_at').eq('id', userId).maybeSingle()
       return (data as ComebackProfile | null) ?? null
+    },
+    async neverStarted(userId) {
+      const { data } = await supabase.from('profiles').select('onboarding_complete, first_checkin_at, plan_choice').eq('id', userId).maybeSingle()
+      return owedFirstFive(data)
     },
     async used(userId) {
       const { count } = await supabase.from('email_log').select('user_id', { count: 'exact', head: true }).eq('user_id', userId).eq('email_key', COMEBACK_KEY)
