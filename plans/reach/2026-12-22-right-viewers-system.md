@@ -253,6 +253,10 @@ The right hand column is a target set here for Justin to change, not a forecast.
 
 ## 10. Decisions for Justin
 
+Answered 22 December 2026: 1 done (proof still to come from DiGi's next run),
+2 yes, 3 yes, 4 yes. How to switch the test on is in
+`content/ads/2027-01-04-page-test.md`.
+
 1. Raise the DiGi limit in the Claude Console.
 2. The £30 page test from 4 January. Nothing runs without his yes.
 3. How algorithms work free to teach until 12 February, for Safer Internet Day.

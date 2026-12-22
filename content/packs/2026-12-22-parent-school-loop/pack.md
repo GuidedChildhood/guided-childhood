@@ -37,9 +37,10 @@ After 9 February, use this line instead: "There's one on why a feed keeps you
 watching. It would take ten minutes to look through."
 
 **Proof path:** How algorithms work (`ks2-06-how-algorithms-work`), outcome "I
-can explain why my feed keeps me watching". The first part is open to anyone at
-/try. The whole lesson is locked for schools without a pilot code, so this note
-waits for Justin's decision 3 in the plan, or it points at the pilot.
+can explain why my feed keeps me watching". Justin said yes on
+22 December to the whole lesson being free for schools until 12 February. Use
+the note only once that is live, and link straight to
+schools.guidedchildhood.com/lesson/ks2-06-how-algorithms-work.
 
 ## 2. A parent to the class chat
 
