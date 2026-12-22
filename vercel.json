@@ -95,6 +95,10 @@
       "schedule": "20 8 * * *"
     },
     {
+      "path": "/api/cron/mailchimp-sync",
+      "schedule": "20 3 * * *"
+    },
+    {
       "path": "/api/email/monthly",
       "schedule": "40 8 * * *"
     },

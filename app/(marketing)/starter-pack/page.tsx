@@ -82,7 +82,6 @@ const STAGE_ACCENT: Record<number, { bold: string; text: string }> = {
 // The stage an age belongs to, for the colour of its button on question one.
 // The same bands the pathway uses: 4 to 7, 8 to 10, 11 to 12, 13 to 15, 16.
 const stageOfAge = (years: number) => (years <= 7 ? 1 : years <= 10 ? 2 : years <= 12 ? 3 : years <= 15 ? 4 : 5)
-const STAGE_KEY: [string, number][] = [['Foundation', 1], ['Builder', 2], ['Explorer', 3], ['Shaper', 4], ['Independent', 5]]
 
 // The felt cost screens share one eyebrow and one button (19 December 2026).
 const feltEyebrow: React.CSSProperties = {
@@ -228,6 +227,8 @@ export default function StarterPackPage() {
   // comes on the next beat. True once the email has been kept.
   // plans/2026-12-14-share-and-signup-plan.md.
   const [emailKept, setEmailKept] = useState(false)
+  // The one optional box on the email beat: a weekly tip. Never ticked for them.
+  const [tips, setTips] = useState(false)
   // True once the account exists and needs email confirmation before they can
   // step into the platform (only when Confirm email is switched on in
   // Supabase). With it off, a session is created and this stays false.
@@ -268,10 +269,14 @@ export default function StarterPackPage() {
   // when 4 of those 5 did. The handed off question two is now sent on its
   // first tap (tappedOnQ2), the same rule the start count already keeps.
   const stepHeld = useRef(false)
+  const stepNow = useRef<Step>('q1')
+  useEffect(() => { stepNow.current = step }, [step])
+  // True when a page handed over the worry as well as the age.
+  const [carried, setCarried] = useState(false)
   useEffect(() => {
     if (new URLSearchParams(window.location.search).get('finish') === '1') return
     if (!restored) return
-    stepHeld.current = step === 'q2' && startNeedsTap.current
+    stepHeld.current = startNeedsTap.current && (step === 'q2' || step === 'q4' || step === 'nights')
     if (stepHeld.current) return
     track('stage_check_step', { step })
   }, [step, restored])
@@ -507,6 +512,7 @@ export default function StarterPackPage() {
       if (!saved && !(savedEmail && savedAnswers)) {
         const hand = appHandoff(arrivedWith())
         if (hand.worries.length) setPicks(hand.worries)
+        if (hand.tapped) setCarried(true)
         if (hand.age != null) {
           setAgeYears(hand.age)
           setDobYear(null)
@@ -514,7 +520,13 @@ export default function StarterPackPage() {
           // Opened on question two with no tap, so the start waits for one
           // (see EVERY START, COUNTED below).
           startNeedsTap.current = true
-          setStep('q2')
+          // They tapped their worry on the page that sent them, so question
+          // two would ask it again (22 December 2026). In December about 28 of
+          // 32 visits from app pages reached question two and some 18 stopped
+          // there. Straight to question three, which says what they picked and
+          // lets them change it. pickFlow, not `flow`, which is not set yet.
+          if (hand.tapped) setStep(pickFlow(window.location.search) === 'felt' ? 'nights' : 'q4')
+          else setStep('q2')
         }
       }
     } catch {}
@@ -591,15 +603,18 @@ export default function StarterPackPage() {
     }).catch(() => {})
   }
   useEffect(() => {
-    if (step !== 'q2' || startNeedsTap.current) return
+    if ((step !== 'q2' && step !== 'q4' && step !== 'nights') || startNeedsTap.current) return
     countStart()
   }, [step])
   const tappedOnQ2 = () => {
     if (startNeedsTap.current) countStart()
     if (stepHeld.current) {
       stepHeld.current = false
+      // Question two was answered on the page that sent them, so it counts too.
       track('stage_check_step', { step: 'q2' })
+      if (stepNow.current !== 'q2') track('stage_check_step', { step: stepNow.current })
     }
+    startNeedsTap.current = false
   }
 
   // And the two steps after it (migration 398): their pathway reached, and the
@@ -641,12 +656,29 @@ export default function StarterPackPage() {
   // Which flow this visit gets is decided after mount, so the server render
   // and the first paint agree. nights is the one new answer: how many nights a
   // week a screen ends in an argument, null until asked or when not sure.
+  // The words for the worry they put first (lib/starter/worry-words.ts), asked
+  // for as soon as there is an age and a worry, so they are here before the
+  // result is. Keyed, so a changed answer never shows the last one's words.
+  const [words, setWords] = useState<{ key: string; title: string; sayThis: string; notThis: string } | null>(null)
+  const firstPick = picks[0]
+  const stageNo = stage?.id
+  const wantWords = step === 'q4' || step === 'nights' || step === 'reassure' || step === 'result'
+  useEffect(() => {
+    if (!wantWords || !firstPick || !stageNo || firstPick === CATCH_ALL_ID) return
+    let on = true
+    fetch(`/api/starter/words?worry=${encodeURIComponent(firstPick)}&stage=${stageNo}`)
+      .then(r => (r.ok ? r.json() : null))
+      .then(j => { if (on && j?.words) setWords({ key: `${firstPick}:${stageNo}`, ...j.words }) })
+      .catch(() => { /* the stage's own script shows instead */ })
+    return () => { on = false }
+  }, [wantWords, firstPick, stageNo])
   const [flow, setFlow] = useState<'felt' | 'classic'>('classic')
   const [nights, setNights] = useState<number | null>(null)
   useEffect(() => { setFlow(pickFlow(window.location.search)) }, [])
   // The question after the worries: nights in the felt flow, time in the old.
   const afterWorries: Step = flow === 'felt' ? 'nights' : 'q4'
   function chooseNights(n: number | null) {
+    tappedOnQ2()
     setNights(n)
     // Ten minutes is the pace every page promises; setup still lets them change it.
     const pace = timeCommitment ?? '10min'
@@ -665,7 +697,7 @@ export default function StarterPackPage() {
 
   function selectAge(band: AgeBand) {
     setAgeBand(band)
-    setTimeout(() => setStep('q2'), 280)
+    setTimeout(() => setStep(carried && picks.length ? afterWorries : 'q2'), 280)
   }
 
   /** The first of the month they were born, which is all we ask for and all the
@@ -684,12 +716,14 @@ export default function StarterPackPage() {
 
   /** Question one: their age, one tap, then on to the worries. */
   function chooseAge(years: number) {
+    // The page that sent them answered question two, so it is counted here.
+    if (carried && picks.length) track('stage_check_step', { step: 'q2' })
     // A tapped age is a real answer, so question two counts the start on arrival.
     startNeedsTap.current = false
     setAgeYears(years)
     setDobYear(null)
     setAgeBand(bandForYears(years))
-    setTimeout(() => setStep('q2'), 280)
+    setTimeout(() => setStep(carried && picks.length ? afterWorries : 'q2'), 280)
   }
 
   // Tap adds or removes a worry. The first one ticked is the one tomorrow
@@ -706,6 +740,7 @@ export default function StarterPackPage() {
     setPicks(prev => prev.includes(c) ? prev.filter(x => x !== c) : [...prev, c])
   }
   function selectTimeCommitment(t: TimeCommitmentId) {
+    tappedOnQ2()
     setTimeCommitment(t)
     // The lead is saved with whatever we have, which at this point is the
     // answers and no email. finishSetup does NOT run here any more: there is no
@@ -736,7 +771,7 @@ export default function StarterPackPage() {
     setEmailError('')
     setEmailKept(true)
     track('account_email_saved')
-    captureLead(leadAnswers())
+    captureLead(leadAnswers(), { send: true, tips })
     window.scrollTo({ top: 0 })
   }
 
@@ -746,7 +781,7 @@ export default function StarterPackPage() {
   // have an email is the moment they save the pathway, and the founder ping
   // fires then. A returning parent still has theirs in localStorage, so their
   // answers keep updating the same lead row as they go.
-  async function captureLead(extra: Record<string, unknown>) {
+  async function captureLead(extra: Record<string, unknown>, ask: { send?: boolean; tips?: boolean } = {}) {
     const clean = email.trim().toLowerCase()
     if (!clean) return
     try { localStorage.setItem('gc_starter_email', clean) } catch {}
@@ -758,6 +793,7 @@ export default function StarterPackPage() {
           email: clean,
           answers: { name: name.trim() || null, ...extra },
           stageId: stage ? String(stage.id) : null,
+          ...ask,
         }),
       })
     } catch { /* lead capture is best effort */ }
@@ -922,6 +958,7 @@ export default function StarterPackPage() {
         childName={childName.trim()}
         ageYears={ageYears}
         nights={flow === 'felt' ? nights : null}
+        words={words && words.key === `${picks[0]}:${stage.id}` ? words : null}
       />
     )
   }
@@ -1134,7 +1171,7 @@ export default function StarterPackPage() {
               fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.1,
               color: 'var(--ink)', marginBottom: '10px', textAlign: 'center',
             }}>
-              {emailKept ? 'Saved. One last thing.' : childName.trim() ? `Save ${childName.trim()}’s plan` : 'Save your plan'}
+              {emailKept ? 'Saved. One last thing.' : 'Where shall we send it?'}
             </h1>
             <p style={{ color: 'var(--ink-soft)', fontSize: 'var(--text-base)', marginBottom: '24px', lineHeight: 1.6, textAlign: 'center' }}>
               {/* The line has to tell the truth in whichever state ships. With a
@@ -1156,8 +1193,7 @@ export default function StarterPackPage() {
                   email alone, then the password. Each line says only what its
                   own beat asks for. */}
               {emailKept ? 'Choose a password and step straight in. Your plan is kept either way.'
-                : oneTap ? 'One tap and it is yours, with four days free. No card.'
-                : 'Just your email, and the plan is kept. Four days free, no card.'}
+                : 'We’ll email you the words now and keep the rest of the plan. Free for four days, no card.'}
             </p>
 
             {/* Above the email, not below it. The Mobbin sweep of account
@@ -1175,11 +1211,10 @@ export default function StarterPackPage() {
                 carries it too. A select, not a box: nothing here can refuse to
                 go on (scripts/check-starter-order.mjs). Shown only while the
                 birthday is still missing. */}
-            {/* With a provider on, the month stays above it so the one tap way
-                in carries it. Without one it waits for the second beat, under
-                the password, so the first thing asked is the email alone. */}
-            {oneTap && !emailKept && birthMonthBox}
-
+            {/* On the second beat for everyone (22 December 2026). Above the
+                providers it was the first thing on the screen: a question about
+                the child before anything had been saved for the parent. A
+                Google sign up is asked in setup instead. */}
             {!emailKept && (
               <ProviderButtons
                 redirectTo="/starter-pack?finish=1"
@@ -1204,6 +1239,10 @@ export default function StarterPackPage() {
                   onKeyDown={e => { if (e.key === 'Enter') keepEmail() }}
                   style={{ fontSize: 'var(--text-md)', marginBottom: emailError ? '10px' : '16px' }}
                 />
+                <label style={{ display: 'flex', alignItems: 'center', gap: '12px', minHeight: 44, marginBottom: '14px', fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.4, cursor: 'pointer' }}>
+                  <input type="checkbox" checked={tips} onChange={e => setTips(e.target.checked)} style={{ width: 22, height: 22, flexShrink: 0, accentColor: 'var(--ink)' }} />
+                  <span>Send me one thing to try each week too</span>
+                </label>
               </>
             ) : (
               <>
@@ -1242,7 +1281,7 @@ export default function StarterPackPage() {
                   onChange={e => { setName(e.target.value); try { localStorage.setItem('gc_starter_name', e.target.value.trim()) } catch {} }}
                   style={{ fontSize: 'var(--text-md)', marginBottom: '16px' }}
                 />
-                {!oneTap && birthMonthBox}
+                {birthMonthBox}
               </>
             )}
             {emailError && (
@@ -1258,10 +1297,10 @@ export default function StarterPackPage() {
               data-track={emailKept ? 'account-step-in' : 'account-keep-email'}
               style={{ width: '100%', justifyContent: 'center', fontSize: 'var(--text-base)', padding: '17px', opacity: savingEmail ? 0.7 : 1 }}
             >
-              {savingEmail ? 'One moment...' : emailKept ? 'Save it and step in' : 'Save my plan'}
+              {savingEmail ? 'One moment...' : emailKept ? 'Save it and step in' : 'Email me my plan'}
             </button>
             <p style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', color: 'var(--ink-muted)', textAlign: 'center', marginTop: '14px', letterSpacing: '0.05em', lineHeight: 1.6 }}>
-              No card. We save your pathway and email the occasional genuinely useful thing. Unsubscribe any time.
+              No card. You can stop the emails any time.
             </p>
             <button onClick={() => setStep('result')} style={{ marginTop: '10px', width: '100%', background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', color: 'var(--ink-muted)', letterSpacing: '0.06em', padding: '8px 0' }}>
               ← Back
@@ -1430,14 +1469,6 @@ export default function StarterPackPage() {
                 </button>
               ))}
             </div>
-            <div aria-hidden="true" style={{ display: 'flex', flexWrap: 'wrap', gap: '6px 14px', margin: '0 0 10px' }}>
-              {STAGE_KEY.map(([name, n]) => (
-                <span key={name} style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.04em', color: 'var(--ink-soft)' }}>
-                  <span style={{ width: 10, height: 10, borderRadius: '50%', background: `var(--stage-${n}-bold)`, boxShadow: 'inset 0 0 0 1px rgba(26,26,46,0.12)' }} />
-                  {name}
-                </span>
-              ))}
-            </div>
             <p style={{ color: 'var(--ink-soft)', fontSize: 'var(--text-sm)', lineHeight: 1.5, margin: '0 0 6px' }}>
               We start at {YOUNGEST_AGE}, the age the first stage is written for.
             </p>
@@ -1470,7 +1501,6 @@ export default function StarterPackPage() {
               background: 'var(--cream)', border: '1.5px solid var(--border)',
               borderRadius: 'var(--radius-tile)', padding: '13px 15px', marginTop: '16px',
             }}>
-              <span aria-hidden="true" style={{ fontSize: 'var(--text-lg)', lineHeight: 1.2, flexShrink: 0 }}>👧🧒</span>
               <p style={{ margin: 0, fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.5 }}>
                 <strong style={{ color: 'var(--ink)' }}>More than one child?</strong> Start with whoever is on your mind today. You can add their brothers and sisters as soon as you are in, each with their own stage.
               </p>
@@ -1533,20 +1563,6 @@ export default function StarterPackPage() {
               This is just the start. As your child grows we bring up the next ones for their age, like the first phone or group chats, and anything you mention to DiGi is added and tracked too.
             </p>
 
-            {/* Parent wellbeing: the quiet reminder that this is about them too,
-                shown right where they name the hard stuff. Warm, brief, never a
-                lecture. */}
-            <div style={{
-              display: 'flex', gap: '12px', alignItems: 'flex-start',
-              background: 'var(--terracotta-lt)', border: '1.5px solid var(--terracotta)',
-              borderRadius: 'var(--radius-btn)', padding: '14px 16px', marginTop: '20px',
-            }}>
-              <img src="/digi-squad/DiGi-star-3d.png" alt="" width={34} height={34} style={{ flexShrink: 0, marginTop: '1px' }} />
-              <p style={{ fontSize: 'var(--text-sm)', color: 'var(--ink)', lineHeight: 1.55, margin: 0 }}>
-                This is the hardest part of parenting right now, and how you are doing matters as much as how they are. We have got you, not just your child.
-              </p>
-            </div>
-
             {/* The sage "you are choosing where to start" note stood here
                 until 9 September 2026. Its two jobs, that ticking one is not
                 choosing against the rest and that the list stays open, are
@@ -1586,7 +1602,7 @@ export default function StarterPackPage() {
                 'Tick what is going on'
               ) : (
                 <>
-                  <span>Start with {picks.length === 1 ? 'this focus' : 'these'}</span>
+                  <span>Next</span>
                   {picks.length > 1 && (
                     <span style={{
                       minWidth: '22px', height: '22px', padding: '0 7px', borderRadius: 'var(--radius-pill)',
@@ -1637,6 +1653,12 @@ export default function StarterPackPage() {
             the screen. */}
         {step === 'nights' && !showCard && (
           <>
+            {carried && picks[0] && (
+              <p data-carried style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '0 10px', margin: '0 0 14px', fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.5 }}>
+                <span>You picked: <strong>{worryLabel(picks[0])}</strong>. One more question, then your plan.</span>
+                <button type="button" onClick={() => setStep('q2')} style={{ background: 'none', border: 'none', cursor: 'pointer', padding: '10px 0', minHeight: 44, font: 'inherit', fontWeight: 700, color: 'var(--ink)', textDecoration: 'underline', textUnderlineOffset: 3 }}>Change this</button>
+              </p>
+            )}
             <h1 style={{
               fontFamily: 'var(--font-display)', fontSize: 'clamp(1.7rem, 4.5vw, 2.4rem)',
               fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.1,
@@ -1752,6 +1774,12 @@ export default function StarterPackPage() {
 
         {step === 'q4' && !showCard && (
           <>
+            {carried && picks[0] && (
+              <p data-carried style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '0 10px', margin: '0 0 14px', fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.5 }}>
+                <span>You picked: <strong>{worryLabel(picks[0])}</strong>. One more question, then your plan.</span>
+                <button type="button" onClick={() => setStep('q2')} style={{ background: 'none', border: 'none', cursor: 'pointer', padding: '10px 0', minHeight: 44, font: 'inherit', fontWeight: 700, color: 'var(--ink)', textDecoration: 'underline', textUnderlineOffset: 3 }}>Change this</button>
+              </p>
+            )}
             <h1 style={{
               fontFamily: 'var(--font-display)', fontSize: 'clamp(1.7rem, 4.5vw, 2.4rem)',
               fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.1,

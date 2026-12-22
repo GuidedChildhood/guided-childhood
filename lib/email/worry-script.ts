@@ -23,10 +23,10 @@ import { matchScripts, type MatchableScript } from '@/lib/digi/script-match'
 import { canOpenScript, type ScriptsOpen } from '@/lib/scripts/openable'
 
 export type EmailScript = MatchableScript & { stage_id: string | null; say_this: string | null; id?: string; starter_set?: boolean | null }
-export type EmailConcern = { slug: string; label: string; status?: string | null; times_flagged?: number | null }
-export type WorryScript = { worry: string; title: string; sayThis: string; sortOrder: number; id?: string; starterSet?: boolean }
+export type EmailConcern = { id?: string; slug: string; label: string; status?: string | null; times_flagged?: number | null }
+export type WorryScript = { concernId?: string; worry: string; title: string; sayThis: string; sortOrder: number; id?: string; starterSet?: boolean }
 
-const STAGE_ORDER = ['foundation', 'builder', 'explorer', 'shaper', 'independent']
+export const STAGE_ORDER = ['foundation', 'builder', 'explorer', 'shaper', 'independent']
 
 /**
  * The order worries are offered in. The ones with an evening attached come
@@ -97,7 +97,7 @@ export function worryScripts(concerns: EmailConcern[], stageId: string | null, s
     const s = scriptForWorry(c, stageId, scripts)
     if (!s || used.has(s.sort_order)) continue
     used.add(s.sort_order)
-    out.push({ worry: c.label.trim(), title: s.title, sayThis: String(s.say_this).trim(), sortOrder: s.sort_order, id: s.id, starterSet: s.starter_set === true })
+    out.push({ concernId: c.id, worry: c.label.trim(), title: s.title, sayThis: String(s.say_this).trim(), sortOrder: s.sort_order, id: s.id, starterSet: s.starter_set === true })
     if (out.length >= limit) break
   }
   return out

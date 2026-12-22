@@ -134,7 +134,7 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
         <h2 id="worry-q" style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-xl)', lineHeight: 1.25, color: 'var(--ink)', margin: '0 0 6px' }}>
           What worries you most about {app.name}{age ? ` at ${age}` : ''}?
         </h2>
-        <p style={{ ...SMALL, margin: '0 0 14px' }}>Tap one and see the plan for your child. Free, no sign up.</p>
+        <p style={{ ...SMALL, margin: '0 0 14px' }}>Tap one, answer {age ? 'one more question' : 'two quick questions'}, and see your plan. Free, no sign up.</p>
         <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '8px' }}>
           {WORRIES_FOR_CATEGORY[app.category].map(w => (
             <li key={w.id}>
@@ -375,7 +375,7 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
       {pageScripts.length > 0 && (
         <section aria-labelledby="words" style={{ marginTop: '56px' }}>
           <h2 id="words" style={{ ...H2, margin: '0 0 10px' }}>The words for tonight</h2>
-          <p style={P}>Scripts other parents use for this, written for {age ? `${age} year olds` : 'this age'}. Open one, read it once, and you have the first line ready.</p>
+          <p style={P}>Scripts for this, written for {age ? `${age} year olds` : 'this age'}. Open one, read it once, and you have the first line ready.</p>
           <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: '8px' }}>
             {pageScripts.map(s => (
               <li key={s.id}>

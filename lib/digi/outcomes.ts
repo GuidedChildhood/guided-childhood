@@ -1,3 +1,4 @@
+import { FAMILY_EVIDENCE_LIVE } from '@/lib/digi/family-evidence'
 import type { createClient } from '@/lib/supabase/server'
 
 type SupabaseClient = Awaited<ReturnType<typeof createClient>>
@@ -132,6 +133,7 @@ export async function getRatedForSituation(
   timeBand: string | null,
   limit = 3,
 ): Promise<string> {
+  if (!FAMILY_EVIDENCE_LIVE) return '' // see lib/digi/family-evidence
   if (!topic) return ''
 
   let query = supabase

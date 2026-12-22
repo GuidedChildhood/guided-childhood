@@ -1411,8 +1411,6 @@ html[data-play] [data-play-only] { display: revert; }
 .home-v2 .inline-link { color: var(--ink); font-weight: 700; text-decoration-color: var(--terracotta-dark); text-underline-offset: 3px; display: inline-flex; align-items: center; min-height: 44px; }
 
 /* The proof strip: the one real quote beside the RSHE line, no edge stripe. */
-.home-v2 .proof-bar { display: flex; flex-wrap: wrap; gap: 14px 40px; align-items: center; justify-content: space-between; max-width: 1100px; margin: 0 auto; }
-.home-v2 .proof-quote { flex: 0 1 auto; font-size: var(--text-lg); color: var(--ink-soft); font-style: italic; line-height: 1.5; margin: 0; }
 
 /* The two real screens (the stage check result and the settings walk): words
    left, the phone right; on a phone the words first and the screen cropped to

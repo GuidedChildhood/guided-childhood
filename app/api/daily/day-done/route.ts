@@ -95,7 +95,10 @@ export async function POST(req: Request) {
   if (row) {
     const patch: Record<string, string> = {}
     if (!row.completed_at) patch.completed_at = new Date().toISOString()
-    if (!row.focus && focus) patch.focus = focus
+    // A passport look still counts after a check in has finished the day: the
+    // check in writes 'connect' first (lib/daily/record-day.ts), and the
+    // passport rung ticks from this word alone.
+    if (focus && (!row.focus || (focus === 'passport' && row.focus === 'connect'))) patch.focus = focus
     // Stamped once. The first finish is the one that stands, same rule as
     // completed_at, so a second render or a second device changes nothing.
     if (allDone && !sessionsMissingAllDone && !row.all_done_at) patch.all_done_at = new Date().toISOString()
