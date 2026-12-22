@@ -337,6 +337,8 @@ cover slide is the thumbnail, so it must carry the hook and tease a number.
 
 ## PART 6. THE PRE PUBLISH CHECKLIST (run on every post)
 
+0. It passes `.claude/skills/content-engine/right-viewer-gate.md`. The year's
+   275,018 impressions brought 178 clicks, so reach alone is not the goal.
 1. First line, 12 words or fewer, a precise number or a sharp claim, forces the "see more" click.
 2. Credibility stacked, named researchers, institutions, sample sizes, registration markers.
 3. The honest pivot line is present ("that number is not zero"). If not, it is not finished.
