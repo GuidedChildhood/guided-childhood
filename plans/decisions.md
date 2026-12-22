@@ -274,6 +274,12 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 - Script 417 changed in migration 436 the same day, so the bedroom phone film was made again with the live words. A film is checked against the scripts table on the day it is made.
 - `solutions.md` lists twelve problems and five new ideas, the promise button first. None is built or tested.
 - Detail: `content/packs/2026-12-22-search-films/`. PR 2104.
+## 22 December 2026: sensitive script words without a clinician
+
+- Justin: "we are not getting clinician on board yet so need a better solution". The 97 held edits are sorted by risk. Everyday ones need no specialist. Sensitive ones may only follow a published UK professional page (NHS, NSPCC, CEOP, YoungMinds and similar). Active danger carries no advice of ours, only official help.
+- We may say "based on NHS guidance" where it is true, never "approved by" or "clinician reviewed".
+- 110 fields on 69 scripts are ready in `plans/script-review-2026-12-22/for-approval.md` (migration 438), applied live on Justin's yes.
+- The script cards take the flat green, red and ink look from PR 2104. No second design.
 ## 22 December 2026: the closed Papyrus line, out of the KS4 lesson
 
 - HOPELINE247 closed in September. DiGi was corrected in November (PR 1746) but ks4-29 still told teachers to read the number to a class. Shout by text takes its place (migration 437, applied live on Justin's yes).
