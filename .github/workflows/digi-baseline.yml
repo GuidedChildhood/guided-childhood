@@ -21,6 +21,10 @@ on:
         description: 'Samples a case (1 to 10)'
         required: false
         default: '5'
+      open_answers:
+        description: 'Open answers (lib/digi/open-answer.ts): on or off'
+        required: false
+        default: 'off'
 
 permissions:
   contents: read
@@ -44,6 +48,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           SAMPLES: ${{ github.event.inputs.samples || '5' }}
+          DIGI_OPEN_ANSWERS: ${{ github.event.inputs.open_answers || 'off' }}
         run: |
           set -o pipefail
           npm run -s digi-baseline -- "$SAMPLES" | tee baseline.md
