@@ -27,7 +27,10 @@ export const metadata: Metadata = pageMetadata({
 // questions went to the model and that a child had nowhere to type. What each
 // sends and keeps is read from those routes; scripts/check-child-has-no-model
 // holds the code to it, so if either route changes, this section changes too.
-const EFFECTIVE = '8 December 2026'
+// Bumped 22 December 2026: the apps a parent tells us their child uses
+// (child_apps, migration 443), and the second use of the birthday, which is
+// the day a child reaches an app's own minimum age (lib/apps-in-use).
+const EFFECTIVE = '22 December 2026'
 
 const WRAP: CSSProperties = { maxWidth: '760px', margin: '0 auto', padding: '48px 22px 80px' }
 const H1: CSSProperties = { fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'clamp(2rem, 6vw, 2.8rem)', letterSpacing: '-0.03em', lineHeight: 1.08, marginBottom: '10px' }
@@ -54,16 +57,17 @@ export default function PrivacyPage() {
       <h2 style={H2}>What we collect</h2>
       <ul>
         <li style={LI}><strong>Your account:</strong> your name and email address, and your login details.</li>
-        <li style={LI}><strong>About your child:</strong> a first name and an age band, so the pathway and lessons fit their stage. You can also add their birthday and their interests if you want to, and both are optional. The birthday is only used to move them into the next stage on the right day instead of you having to remember, and the interests only to make the scripts and lessons sound like your child rather than a generic one. We do not ask for a surname, a photo, or a school, and you can clear the birthday and the interests at any time in settings.</li>
+        <li style={LI}><strong>About your child:</strong> a first name and an age band, so the pathway and lessons fit their stage. You can also add their birthday and their interests if you want to, and both are optional. The birthday is only used to move them into the next stage on the right day, and to tell you when they reach the minimum age of an app you told us about, instead of you having to remember. The interests are only used to make the scripts and lessons sound like your child rather than a generic one. We do not ask for a surname, a photo, or a school, and you can clear the birthday and the interests at any time in settings.</li>
         <li style={LI}><strong>What you tell us:</strong> the wellbeing check ins you record, the concerns you flag, and the questions you ask DiGi.</li>
         <li style={LI}><strong>How you use the app:</strong> the quests, lessons and scripts you complete, so we can show your progress and pick the next step.</li>
+        <li style={LI}><strong>The apps your child uses, if you tell us:</strong> which apps you tick, or that they do not have one yet, and the day you told us. We use it to show you the settings for their age and to remind you when those change. It comes only from you. We cannot see your child’s phone, and we never look for what is on it. You can change the list whenever you like.</li>
         <li style={LI}><strong>Payment:</strong> your subscription is handled by Stripe. We never see or store your card number.</li>
         <li style={LI}><strong>If you tell a friend:</strong> your share code, which friends joined with it and how far along they are, and the PayPal email you give us. We use the email only to send you your £5 rewards, and your friends never see it.</li>
       </ul>
 
       <h2 style={H2}>Your child’s information</h2>
       <p style={P}>
-        Children do not have accounts and never log in. When you share a quest link with your child it is a private code that opens only their quests, with no way back to your account or anyone else’s. We hold the minimum about a child, a first name and an age band, plus a birthday and interests if you chose to add them, and only ever because you chose to add them. You are always in control of it and can remove it at any time. If your child uses Ask before you tap in their app and taps Tell my grown up, we keep which of the six worries they chose and when, so we can let you know. Nothing they read there is kept, only you can see it, and it is deleted after 30 days. There is nowhere to type unless you turn on Tell me what is happening for that child, which is explained just below.
+        Children do not have accounts and never log in. When you share a quest link with your child it is a private code that opens only their quests, with no way back to your account or anyone else’s. We hold the minimum about a child, a first name and an age band, plus a birthday, interests and the apps they use if you chose to add them, and only ever because you chose to add them. You are always in control of it and can remove it at any time. If your child uses Ask before you tap in their app and taps Tell my grown up, we keep which of the six worries they chose and when, so we can let you know. Nothing they read there is kept, only you can see it, and it is deleted after 30 days. There is nowhere to type unless you turn on Tell me what is happening for that child, which is explained just below.
       </p>
 
       <h2 style={H2}>The two times your child’s app uses AI</h2>
