@@ -1,12 +1,14 @@
 import { withHeartbeat } from '@/lib/ops/heartbeat'
 import { APP_ORIGIN } from '@/lib/config/site'
-import { identityKey, leadTeaserDay, leadTeaserWindowDays } from '@/lib/email/floor'
+import { identityKey } from '@/lib/email/floor'
+import { askedForSomethingElse, noteDue, noteFacts } from '@/lib/email/note-plan'
+import { sendNote } from '@/lib/email/notes'
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@supabase/supabase-js'
 import { interestUrl } from '@/lib/email'
 import { parentFirstName } from '@/lib/email/parent-name'
 import { sendEmail, emailConfigured, unsubscribeUrl, leadUnsubscribeUrl, starterCtaUrl, type EmailKind } from '@/lib/email'
-import { welcomeEmail, howDidItGoEmail, openTheirAppEmail, day2StageEmail, triedTheWordsEmail, day3TourEmail, day4DigiEmail, day7FounderEmail, weeklyDigestEmail, trialEndingEmail, winBackEmail, founderPrechargeEmail, leadNurtureEmail, childPhoneEmail, screenTimeEmail, lessonsEmail, schoolRemindersEmail, familyAgreementEmail, printablesRevealEmail, balanceRevealEmail, mentalHealthRevealEmail, passportRevealEmail, digiTeaserEmail, appsTeaserEmail, scriptsTeaserEmail, printablesTeaserEmail, balanceTeaserEmail, mentalHealthTeaserEmail, safetyTeaserEmail, passportTeaserEmail, founderLeadEmail, curriculumStrandsEmail, curriculumSchoolEmail, digiBrainEmail, digiLearnsEmail, digiFeedbackLoopEmail, digiChecksEmail, winBackUnusedEmail, winBackLastEmail, paidUnlockedEmail, paidAskMeEmail, paidCommonQuestionsEmail, pastDueEmail, paidChildSideEmail, paidTellYouEmail, paidReadAheadEmail, paidTheNumbersEmail, paidWholeFamilyEmail } from '@/lib/email/templates'
+import { welcomeEmail, howDidItGoEmail, openTheirAppEmail, day2StageEmail, triedTheWordsEmail, day3TourEmail, day4DigiEmail, day7FounderEmail, weeklyDigestEmail, trialEndingEmail, winBackEmail, founderPrechargeEmail, childPhoneEmail, screenTimeEmail, lessonsEmail, schoolRemindersEmail, familyAgreementEmail, printablesRevealEmail, balanceRevealEmail, mentalHealthRevealEmail, passportRevealEmail, digiTeaserEmail, scriptsTeaserEmail, printablesTeaserEmail, balanceTeaserEmail, mentalHealthTeaserEmail, safetyTeaserEmail, passportTeaserEmail, curriculumStrandsEmail, curriculumSchoolEmail, digiBrainEmail, digiLearnsEmail, digiFeedbackLoopEmail, digiChecksEmail, winBackUnusedEmail, winBackLastEmail, paidUnlockedEmail, paidAskMeEmail, paidCommonQuestionsEmail, pastDueEmail, paidChildSideEmail, paidTellYouEmail, paidReadAheadEmail, paidTheNumbersEmail, paidWholeFamilyEmail } from '@/lib/email/templates'
 import type { EmailContent } from '@/lib/email/templates'
 import { founderStoryEmail, philosophyEmail, researchAnchorsEmail, wisdomInsightsEmail, jobsStarsEmail, checkinEvidenceEmail, scriptsDeepEmail, schoolWeekEmail, deviceTimeEmail, yearAheadEmail } from '@/lib/email/weekly-programme'
 import { METHOD_WEEK } from '@/lib/email/method-week'
@@ -220,7 +222,7 @@ async function handler(req: NextRequest) {
     return founderRemaining
   }
 
-  const results: Record<string, number> = { welcome: 0, day1How: 0, openApp: 0, day2: 0, day3: 0, day4: 0, day7: 0, svcChildPhone: 0, svcScreenTime: 0, svcLessons: 0, svcSchool: 0, svcAgreement: 0, revealPrintables: 0, revealBalance: 0, revealMind: 0, revealPassport: 0, curriculumStrands: 0, curriculumSchool: 0, digiBrain: 0, digiLearns: 0, digiFeedbackLoop: 0, digiChecks: 0, weekFounder: 0, weekPhilosophy: 0, weekResearch: 0, weekWisdom: 0, weekJobsStars: 0, weekEvidence: 0, weekScripts: 0, weekSchoolWeek: 0, weekDeviceTime: 0, weekYearAhead: 0, methodTimer: 0, methodEarned: 0, methodOffline: 0, methodWeek: 0, trialEnding: 0, founderPrecharge: 0, winback: 0, winback2: 0, winback3: 0, winbackTease: 0, pastDue: 0, throttled: 0, paid1: 0, paid2: 0, paid3: 0, paid4: 0, paid5: 0, paid6: 0, paid7: 0, paid8: 0, leadNurture: 0, leadTeaser: 0, tasterStage: 0, tasterFullPack: 0, course: 0, turnsFour: 0, errors: 0 }
+  const results: Record<string, number> = { welcome: 0, day1How: 0, openApp: 0, day2: 0, day3: 0, day4: 0, day7: 0, svcChildPhone: 0, svcScreenTime: 0, svcLessons: 0, svcSchool: 0, svcAgreement: 0, revealPrintables: 0, revealBalance: 0, revealMind: 0, revealPassport: 0, curriculumStrands: 0, curriculumSchool: 0, digiBrain: 0, digiLearns: 0, digiFeedbackLoop: 0, digiChecks: 0, weekFounder: 0, weekPhilosophy: 0, weekResearch: 0, weekWisdom: 0, weekJobsStars: 0, weekEvidence: 0, weekScripts: 0, weekSchoolWeek: 0, weekDeviceTime: 0, weekYearAhead: 0, methodTimer: 0, methodEarned: 0, methodOffline: 0, methodWeek: 0, trialEnding: 0, founderPrecharge: 0, winback: 0, winback2: 0, winback3: 0, winbackTease: 0, pastDue: 0, throttled: 0, paid1: 0, paid2: 0, paid3: 0, paid4: 0, paid5: 0, paid6: 0, paid7: 0, paid8: 0, leadNote: 0, tasterStage: 0, tasterFullPack: 0, course: 0, turnsFour: 0, errors: 0 }
 
   // ONE EMAIL PER PERSON PER RUN.
   //
@@ -1009,158 +1011,52 @@ async function handler(req: NextRequest) {
     }
   }
 
-  // Lead nurture: emails captured before an account exists (magnet downloads
-  // and quiz drop offs). One warm nudge to come start the free trial, at least
-  // a day after capture, guarded once by nurtured_at. Anyone who already has
-  // an account is excluded, so a real member never gets a start your trial
-  // email (the converted flag is not reliably set, so profiles is the source
-  // of truth here).
+  // THE WEEKLY NOTE (22 December 2026): five emails to a parent who said yes
+  // and has not joined, one a week, then silence (lib/email/note-plan.ts). It
+  // took over from the generic day 1 nudge and the eight lead teasers.
   //
-  // Skips anyone who has clicked stop and anyone who did not ask (CONSENT, above).
-  const dayAgo = new Date(Date.now() - 86400000).toISOString()
-  const nurtureQuery = () => supabase
-    .from('starter_leads')
-    .select('email')
-    .is('nurtured_at', null)
-    .lte('created_at', dayAgo)
-    .limit(200)
-  const { data: leads, error: leadsErr } = await nurtureQuery().is('unsubscribed_at', null).eq('marketing_consent', true)
-
-  const leadEmails = (leads ?? []).map(l => l.email as string).filter(Boolean)
-  if (leadEmails.length > 0) {
-    const { data: existing } = await supabase
-      .from('profiles').select('email').in('email', leadEmails)
-    // Matched on identityKey, not on a lowercased string, and that is the fix
-    // for the fault Justin hit: he joined the waitlist on one address and made
-    // the account on another form of the same gmail inbox, so an exact compare
-    // could not tell they were one person and kept telling a member to go and
-    // fetch the starter pack he already had. See lib/email/floor.ts for why
-    // this is a different question from the one normaliseAddress answers.
-    const hasAccount = new Set((existing ?? []).map(p => identityKey(p.email as string)).filter(Boolean))
-
-    // Deduped by address, not by row. Two rows can carry the same address, and
-    // then this loop would run twice for one person: same email, same minute.
-    // It has never happened because the table has a unique index on email, but
-    // the guard below was trusted to catch it and it cannot, so the honest fix
-    // is to not generate the duplicate in the first place.
-    const seen = new Set<string>()
-    for (const email of leadEmails) {
-      const key = email.toLowerCase()
-      if (hasAccount.has(identityKey(email))) continue
-      if (seen.has(key)) continue
-      seen.add(key)
-      // Stamp first so a send failure never re-sends on the next run.
-      //
-      // AND READ THE ROW BACK, which is the whole point of the select. This
-      // used to test `error` alone, and an update that matches no rows is not
-      // an error in Postgres: it is a success that changed nothing. So the
-      // check that was supposed to mean "I claimed this lead" actually meant
-      // "the database was reachable", and every racing run sailed through it.
-      const { data: claimed, error: stampErr } = await supabase
-        .from('starter_leads').update({ nurtured_at: new Date().toISOString() })
-        .eq('email', email).is('nurtured_at', null)
-        .select('email')
-      if (stampErr || !claimed || claimed.length === 0) continue
-      const sent = await sendEmail({
-        to: email, key: 'lead-nurture',
-        ...leadNurtureEmail(leadUnsubscribeUrl(email), starterCtaUrl(email)),
-      })
-      if (sent.ok) results.leadNurture += 1
-      else {
-        if (sent.skipped) results.throttled += 1
-        else results.errors += 1
-        await supabase.from('starter_leads').update({ nurtured_at: null }).eq('email', email)
-      }
-    }
-  }
-
-  // Lead teaser drip: the pre sign up sequence. One clever thing per email,
-  // one a week, each earning the sign up by showing not telling.
-  //
-  // THE WINDOW AND THE DAYS MATCH THE ONE A WEEK RULE (23 November 2026). The
-  // schedule used to say day 3 to 15 inside a thirty day window, but every one
-  // of these meets the six day floor (lib/email/floor.ts, Justin's one a week),
-  // so a lead got the day 1 nurture and about four teasers before falling out
-  // of the window: safety, passport and the founder close almost never went.
-  // Now each teaser's day is when the floor actually lets it go, one step of
-  // the floor apart from day 7, and the window covers the whole run.
-  //
-  // Leads have no account id, so the sequence is deduped in lead_email_log,
-  // mirroring the account email_log. Anyone who has
-  // since made an account drops out, so a real member never gets a teaser.
-  if (LONG_PROGRAMME) {
-    const teasers: { key: string; make: (unsub: string, cta: string) => EmailContent }[] = [
-      { key: 'teaser-digi', make: (u, c) => digiTeaserEmail(u, c) },
-      // Second on purpose: the free app guide gives before it asks.
-      { key: 'teaser-apps', make: (u, c) => appsTeaserEmail(u, c) },
-      { key: 'teaser-scripts', make: (u, c) => scriptsTeaserEmail(u, c) },
-      { key: 'teaser-printables', make: (u, c) => printablesTeaserEmail(u, c) },
-      { key: 'teaser-balance', make: (u, c) => balanceTeaserEmail(u, c) },
-      { key: 'teaser-mind', make: (u, c) => mentalHealthTeaserEmail(u, c) },
-      { key: 'teaser-safety', make: (u, c) => safetyTeaserEmail(u, c) },
-      { key: 'teaser-passport', make: (u, c) => passportTeaserEmail(u, c) },
-    ]
-    const schedule = teasers.map((t, i) => ({ ...t, day: leadTeaserDay(i) }))
-    const windowStart = new Date(Date.now() - leadTeaserWindowDays(teasers.length) * 86400000).toISOString()
-    const teaserQuery = () => supabase
+  // Skips anyone who has clicked stop, anyone who did not ask (CONSENT, above),
+  // anyone with an account under any form of the address, and anyone who said
+  // yes to something else. The week between notes is the shared floor.
+  {
+    const noteQuery = () => supabase
       .from('starter_leads')
-      .select('email, created_at')
-      .gte('created_at', windowStart)
-      .lte('created_at', dayAgo)
+      .select('*')
+      .order('marketing_consent_at', { ascending: false, nullsFirst: false })
       .limit(500)
-    const { data: teaserLeads, error: teaserErr } = await teaserQuery().is('unsubscribed_at', null).eq('marketing_consent', true)
-    const rows = (teaserLeads ?? []).filter(l => !!l.email)
+    const { data: noteLeads, error: noteErr } = await noteQuery().is('unsubscribed_at', null).eq('marketing_consent', true)
+    if (noteErr) results.errors += 1
+    const rows = (noteLeads ?? []).filter(l => !!l.email && !askedForSomethingElse(l))
     if (rows.length > 0) {
       const originals = rows.map(l => l.email as string)
-      const [{ data: accounts }, { data: sentLog }] = await Promise.all([
-        supabase.from('profiles').select('email').in('email', originals),
-        supabase.from('lead_email_log').select('email, email_key').in('email', originals),
+      const [{ data: accounts, error: accErr }, { data: sentLog, error: logReadErr }] = await Promise.all([
+        // Every account, not only the exact addresses: sam+gc@gmail.com and
+        // sam@gmail.com are one parent, and a member must never be told to join.
+        supabase.from('profiles').select('email').limit(5000),
+        supabase.from('lead_email_log').select('email, email_key').in('email', originals).like('email_key', 'note-%'),
       ])
-      // Same identity match as the nurture read above, for the same reason.
-      const hasAccount = new Set((accounts ?? []).map(p => identityKey(p.email as string)).filter(Boolean))
-      const leadSent = new Set((sentLog ?? []).map(l => `${(l.email as string).toLowerCase()}:${l.email_key}`))
-
-      // Day 1 is the existing nurture above, so the teasers start a floor
-      // later, on day 7, and come one a week (leadTeaserDay in floor.ts).
-      // Each teaser carries a real one click stop keyed to the address it is
-      // going to, so a parent who has since joined under a different address
-      // can end the sequence themselves. The account check below only ever
-      // catches the same address, and it always will.
-
-      const deliverLead = async (email: string, key: string, content: EmailContent) => {
-        const { error: logErr } = await supabase.from('lead_email_log').insert({ email, email_key: key })
-        if (logErr) return // unique violation means another run got here first
-        const sent = await sendEmail({ to: email, subject: content.subject, html: content.html, key })
-        if (sent.ok) results.leadTeaser += 1
-        else {
-          // The shared floor lives here in practice. On 12 August five leads got
-          // a nurture and a teaser 1.1 seconds apart, because this block and the
-          // one above run in the same pass over overlapping windows and each
-          // deduped perfectly against a ledger the other could not see. Now the
-          // second one is turned away by the address itself and comes back in
-          // six days, which is what a drip is supposed to feel like.
-          if (sent.skipped) results.throttled += 1
-          else results.errors += 1
-          await supabase.from('lead_email_log').delete().eq('email', email).eq('email_key', key)
+      // Either read failing would make a member look new, or a sent note unsent.
+      if (accErr || logReadErr) results.errors += 1
+      else {
+        const hasAccount = new Set((accounts ?? []).map(p => identityKey((p.email as string | null) ?? '')).filter(Boolean))
+        const sentTo = new Map<string, string[]>()
+        for (const l of sentLog ?? []) {
+          const k = (l.email as string).toLowerCase()
+          sentTo.set(k, [...(sentTo.get(k) ?? []), l.email_key as string])
         }
-      }
-
-      for (const lead of rows) {
-        const email = lead.email as string
-        if (hasAccount.has(email.toLowerCase())) continue
-        const age = daysSince(lead.created_at as string)
-        // At most one teaser per lead per run, the earliest milestone they have
-        // reached and not yet had, so a lead found late catches up one email a
-        // day rather than a burst all at once.
-        const due = schedule.find(s => age >= s.day && !leadSent.has(`${email.toLowerCase()}:${s.key}`))
-        const unsub = leadUnsubscribeUrl(email)
-        const cta = starterCtaUrl(email)
-        if (due) {
-          await deliverLead(email, due.key, due.make(unsub, cta))
-        } else if (age >= leadTeaserDay(teasers.length) && !leadSent.has(`${email.toLowerCase()}:teaser-founder`)) {
-          // The founder close, only while places remain.
-          const remaining = await getFounderRemaining()
-          if (remaining > 0) await deliverLead(email, 'teaser-founder', founderLeadEmail({ remaining, unsubscribe: unsub, cta }))
+        for (const lead of rows) {
+          const email = lead.email as string
+          if (hasAccount.has(identityKey(email))) continue
+          const due = noteDue({
+            ...noteFacts(lead),
+            sent: sentTo.get(email.toLowerCase()) ?? [],
+            saidYesAt: String(lead.marketing_consent_at ?? lead.created_at),
+          })
+          if (!due) continue
+          const r = await sendNote(supabase, email, due)
+          if (r === 'sent') results.leadNote += 1
+          else if (r === 'held') results.throttled += 1
+          else if (r === 'error') results.errors += 1
         }
       }
     }

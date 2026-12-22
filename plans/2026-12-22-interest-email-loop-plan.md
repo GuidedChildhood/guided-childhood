@@ -26,3 +26,25 @@ leads with consent. Look again on 31 January: under ten yeses, the box is in
 the wrong places; yeses but no accounts, the notes need rewriting.
 
 Not in this: member emails (they have their own), ResultScreen (PR 2130).
+
+## Checked before it went out
+
+- **Figures**: each opened at its source by a separate check on 22 December.
+  Ofcom's site refuses automated reads, so its figures were matched against the
+  indexed text of its own PDFs and not read at source. Four were corrected
+  before use, and the same four fixed in `lib/digi/horizons.ts`.
+- **A 45 day run** against a pretend database and mail server: two interested
+  parents got five different notes each, six days apart, then nothing. A member
+  under another form of their address, a stop, a blank consent and a yes from
+  May got none.
+
+```
+VOICE REVIEW, 22 December 2026, Claude
+Voice: Justin
+Guard: PASS (npm run ai-tells)
+Meter: mean 13.1 words, spread 53 percent (his 12.8, 79). Even, because eight
+short emails were measured as one piece.
+Scenes: none
+Read aloud: PASS
+Verdict: PASS, for Justin to read before it goes live
+```

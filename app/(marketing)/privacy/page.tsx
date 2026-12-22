@@ -100,6 +100,7 @@ export default function PrivacyPage() {
         <li style={LI}>To personalise DiGi and your pathway from what you have told us (your consent, which you can withdraw).</li>
         <li style={LI}>To keep what you record about how your child is doing, which is health information, we rely on your explicit consent, given separately and withdrawable at any time.</li>
         <li style={LI}>To send you service and lifecycle emails, which every email lets you unsubscribe from (legitimate interests).</li>
+        <li style={LI}>To send you the weekly notes or an email series you asked for (your consent, and every one has a stop link).</li>
         <li style={LI}>To keep the service safe and improve it using aggregated, non identifying patterns (legitimate interests).</li>
       </ul>
 

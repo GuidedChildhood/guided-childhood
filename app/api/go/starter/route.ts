@@ -5,6 +5,7 @@ import { sessionUser } from '@/lib/supabase/session'
 import { starterCtaToken } from '@/lib/email'
 import { openEmail } from '@/lib/email/link-token'
 import { APP_ORIGIN } from '@/lib/config/site'
+import { isNoteKey } from '@/lib/email/note-plan'
 
 export const dynamic = 'force-dynamic'
 
@@ -36,7 +37,9 @@ export async function GET(req: NextRequest) {
   const legacy = raw.trim().toLowerCase()
   const addr = sealed ?? (legacy && token && token === starterCtaToken(legacy) ? legacy : '')
 
-  const pack = NextResponse.redirect(`${APP}/starter-pack`, 302)
+  const n = req.nextUrl.searchParams.get('n')
+  const utm = isNoteKey(n) ? `?utm_source=email&utm_medium=note&utm_campaign=${n}` : ''
+  const pack = NextResponse.redirect(`${APP}/starter-pack${utm}`, 302)
   const home = NextResponse.redirect(`${APP}/dashboard`, 302)
 
   // FIRST: is the person tapping already signed in on this phone? That beats
