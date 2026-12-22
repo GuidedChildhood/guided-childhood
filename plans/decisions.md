@@ -285,6 +285,15 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 - HOPELINE247 closed in September. DiGi was corrected in November (PR 1746) but ks4-29 still told teachers to read the number to a class. Shout by text takes its place (migration 437, applied live on Justin's yes).
 - `check-closed-helplines` now fails the build if a closed line is given to a child or a parent again. When a line closes, add it there.
 
+## 22 December 2026: one engine, a morning question, and the quotes come down
+
+- Whole platform review. About six real families, nobody paying, so the job is families and what happened to them, not more content: `plans/2026-12-22-growth-engine-plan.md`.
+- A check in now counts as the day. This replaces the 18 September rule that only the lead rung could. That rule deadlocked: no day was recorded from 28 September.
+- The morning after joining, one email asks how last night went. One tap, no sign in, and it saves only from the opened page, never from the link.
+- The stage check result gives the words for the worry ticked, and emails them at once.
+- The long email programme is off behind `lib/email/lean.ts`. Marketing goes only to a ticked yes; a blank is a no.
+- Justin on the named quotes: friends who briefly tried the app. They are down, with the four on /join and the stage quotes. A quote returns when a family who used it says it, and a friend is named as one.
+- "Other families" is off (`lib/digi/family-evidence.ts`) until five real families stand behind a number.
 ## 22 December 2026: yes to the seven search films and the promise button idea
 
 - Justin: "Yes to all". The seven films in `content/packs/2026-12-22-search-films/` go out 5 to 11 January at 19:00, so `config/content-engine.json` allows YouTube films he approves by name.

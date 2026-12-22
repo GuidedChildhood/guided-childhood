@@ -967,7 +967,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
   const dayComplete = dailyDone
     // The one main tick (September 2026): the lead rung done makes the day,
     // the same reading TodayPathBig folds on, so the two never disagree.
-    || dailySteps.some(t => t.lead && t.done)
+    || dailySteps.some(t => (t.lead || t.key === 'checkin') && t.done)
     || investedMinutes(todayLoop) >= ((profile?.daily_minutes as number | null) ?? 10)
     || (dailySteps.length > 0 && dailySteps.every(t => t.done))
   const questsChildName = child?.name && child.name !== 'Your child' ? child.name : null

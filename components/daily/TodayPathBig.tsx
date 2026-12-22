@@ -172,8 +172,11 @@ export default function TodayPathBig({ tasks, dailyMinutes = 10, childName, stre
   // Roads built before the rotation carry no lead flag, so they fall back to
   // the old reading for the streak half and are unaffected by the rest.
   const lead = steps.find(t => t.lead)
+  // The check in counts as the day whatever the rotation leads on (22
+  // December 2026, lib/daily/record-day). The lead stays as the next thing.
+  const checkInDone = steps.some(t => t.key === 'checkin' && t.done)
   const streakDone = lead
-    ? lead.done
+    ? lead.done || checkInDone
     : investedMinutes >= minutes || (steps.length > 0 && doneCount === steps.length)
   const pathDone = steps.length > 0 && doneCount === steps.length
   // The strong nudge (the bubble over the stone up next, the Go callout
@@ -213,8 +216,8 @@ export default function TodayPathBig({ tasks, dailyMinutes = 10, childName, stre
   // It no longer opens the close flow. That moved to the second post below,
   // and the split is Justin's rule: the streak is kept by one tick, the
   // celebration is earned by the whole road.
-  const leadDone = !!lead?.done
-  const leadKey = lead?.key
+  const leadDone = !!lead && (lead.done || checkInDone)
+  const leadKey = lead?.done ? lead.key : checkInDone ? 'checkin' : lead?.key
   const focusOf = (k?: string) => k === 'lesson' ? 'lesson' : k === 'digi' ? 'digi' : k === 'passport' ? 'passport' : 'connect'
   // The day's close: recorded, then walked through. The response carries what
   // the close screen says (tomorrow's focus, the balance guide for the age),
