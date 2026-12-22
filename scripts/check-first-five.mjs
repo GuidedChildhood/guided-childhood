@@ -77,7 +77,7 @@ check('the check in leads the path and set up is second', /else tasks\.unshift\(
 check('except the first evening, when it is asked last', /if \(firstEvening\) \{\s*tasks\.push\(checkIn\)/.test(road))
 check('until then Home opens on the path, with the price under it', home.indexOf('{!pathFirst && trialClock}') > 0 && home.indexOf('{pathFirst && trialClock}') > home.indexOf('<TodayPathBig'))
 const daily = code('components/daily/ConcernCheckIn.tsx')
-check('a tap is saved when the parent leaves straight after it', /'pagehide'/.test(daily) && /visibilityState === 'hidden'/.test(daily) && /keepalive: true/.test(daily))
+check('a tap is saved when the parent leaves straight after it', /'pagehide'/.test(daily) && /visibilityState === 'hidden'/.test(daily) && /noteTap\(/.test(daily) && /crossOff\(/.test(daily) && /<WaitingTap \/>/.test(code('app/(dashboard)/dashboard/layout.tsx')) && /repeat: true/.test(code('app/api/daily/concern-check/route.ts')))
 const plan = code('app/(marketing)/starter-pack/ResultScreen.tsx')
 const quiz = code('app/(marketing)/starter-pack/page.tsx')
 check('question three goes straight to the plan', /setStep\('result'\)/.test(quiz.slice(quiz.indexOf('function chooseNights'), quiz.indexOf('function selectAge'))) && !/'reassure'|'news'|'cost'/.test(quiz))

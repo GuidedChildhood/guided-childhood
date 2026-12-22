@@ -1,5 +1,6 @@
 'use client'
 
+import { crossOff, noteTap } from '@/lib/checkin/waiting-tap'
 import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
@@ -342,7 +343,8 @@ export default function ConcernCheckIn({
 
   // A tap waits a second so it can be changed, and a parent who tapped and shut
   // the app inside that second lost the answer (22 December 2026, found by
-  // walking four days of check ins). Leaving saves whatever is still waiting.
+  // walking four days of check ins). Leaving sends whatever is still waiting, and
+  // lib/checkin/waiting-tap finishes any that did not get through.
   const flush = useRef<() => void>(() => {})
   useEffect(() => {
     const leave = () => { if (document.visibilityState === 'hidden') flush.current() }
@@ -491,6 +493,7 @@ export default function ConcernCheckIn({
     })
       .then(res => {
         if (!res.ok) throw new Error(String(res.status))
+        if (concernId) crossOff(concernId)
         // The Home path strip reads this same data server side. Refresh the
         // router cache the moment an answer lands, so tapping Home right
         // after does not show the check in step as still glowing and undone.
@@ -519,6 +522,7 @@ export default function ConcernCheckIn({
     if (timers.current[id]) clearTimeout(timers.current[id])
     setPending(prev => ({ ...prev, [id]: true }))
     timers.current[id] = setTimeout(() => post(id, { score }), saveBeatMs)
+    noteTap({ concernId: id, slug: concerns.find(c => c.id === id)?.slug, score })
     flush.current = () => {
       for (const [waiting, n] of Object.entries(liveValue.current)) {
         if (!posted.current[waiting]) post(waiting, { score: n })
@@ -534,6 +538,7 @@ export default function ConcernCheckIn({
     if (posted.current[id]) return
     if (timers.current[id]) clearTimeout(timers.current[id])
     delete liveValue.current[id]
+    crossOff(id)
     setPending(prev => ({ ...prev, [id]: false }))
     setTouched(prev => ({ ...prev, [id]: false }))
     setValue(prev => { const next = { ...prev }; delete next[id]; return next })
