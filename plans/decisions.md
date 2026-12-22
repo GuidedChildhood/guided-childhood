@@ -486,3 +486,12 @@ asked about until the answer is yes, with Mark as solved beside it. Jobs opens
 once as four short steps ending in the code for the child's phone (eight and
 over) or the fridge chart. No new family had ever seen that code, because it
 needs a name and sign up does not ask for one. PR 2137.
+
+## 22 December 2026: LinkedIn sign ups come from the profile, so the posts stay as they are
+
+The Christmas phone post passed 10,000 impressions. LinkedIn sent 18 UK visits in
+nine days, 15 of them not from a link under a post.
+So no booked post changes and the January test keeps its rules. What is added is
+on Justin's profile: a tagged button, and the stage check first in Featured.
+Question one and the result page changed today, so neither is touched again before
+the reading on 15 January. `plans/linkedin-recovery/18-sign-ups-from-reach.md`.

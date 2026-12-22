@@ -17,11 +17,26 @@ Why it is shaped this way: what he does, then the promise in the one line
 story's own words (THE-STORY.md section 1), then "Follow for", which is the
 line that turns a stranger reading one post into a follower.
 
+## The profile button and the website link (22 December 2026)
+
+Most people who reach us from LinkedIn arrive by an untagged link (12 of 18 UK
+visits, 14 to 22 December), so we cannot tell the button from anything else. Paste these in place of whatever is
+there now. They open the same page.
+
+- Button: `https://www.guidedchildhood.com/starter-pack?utm_source=linkedin&utm_medium=profile&utm_campaign=profile-button`
+  Button words, if LinkedIn offers a choice: `Visit my website`
+- Website, in Contact info: `https://www.guidedchildhood.com/starter-pack?utm_source=linkedin&utm_medium=profile&utm_campaign=profile-contact`
+
 ## Featured, in this order
 
-1. **Link: guidedchildhood.com/starter-pack**
+The school checklist and the classroom pilot were added on 11 December. They stay,
+below the first two. The parent link leads because parents are who the posts are
+reaching now (`plans/linkedin-recovery/18-sign-ups-from-reach.md`).
+
+1. **Link, the stage check, first (22 December 2026):**
+   `https://www.guidedchildhood.com/starter-pack?utm_source=linkedin&utm_medium=profile&utm_campaign=featured-readiness-check`
    Title: `What stage is your child?`
-   Description: `Three questions, no sign up. See what your child is ready for next, and the one thing to work on this week.`
+   Description: `Three questions, no sign up. You get the words to use tonight and a plan for your child's age.`
 2. **The Substack newsletter: https://open.substack.com/pub/justiniphillips**
    The second thing a stranger can own, the follower who is his rather than
    LinkedIn's.
