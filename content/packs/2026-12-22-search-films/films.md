@@ -144,6 +144,22 @@ Agree one word at home. Not a pet, not a birthday. Say it out loud and never tex
 
 What stage is your child? Three questions, no sign up: https://www.guidedchildhood.com/starter-pack?utm_source=youtube&utm_medium=social&utm_campaign=search-films&utm_content=yt-ai-voice
 
+## In Metricool, all drafts, 19:00
+
+| Date | Film | Post uuid |
+|---|---|---|
+| Tue 5 Jan | yt-fortnite-ten | -8644430631803924515 |
+| Wed 6 Jan | yt-roblox-chat | 6247277408703958676 |
+| Thu 7 Jan | yt-tiktok-feed | 446768738463731481 |
+| Fri 8 Jan | yt-pinterest-age | 6605909562171474471 |
+| Sat 9 Jan | yt-spotify-nine | -2567814499923507057 |
+| Sun 10 Jan | yt-ai-homework-v2 | -3737618336485848760 |
+| Mon 11 Jan | yt-ai-voice | -6318422927057072371 |
+
+The first AI homework film (30 December, draft) covers the same question. If v2
+goes out, that one stays a draft. `config/content-engine.json` still lists
+original YouTube Shorts as stopped, so a yes from Justin changes that too.
+
 ## Facts, read at source on 22 December 2026
 
 | Claim | Source |
