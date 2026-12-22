@@ -460,3 +460,13 @@ pages first.
 
 - Fourteen days with everything open for families who drifted, once each, started from a signed link in a note Justin sends himself. `/dashboard/admin/families` groups every family by what it has done and writes the note. The app sends nothing. Plan and what it is judged on: plans/2026-12-22-founding-parents-plan.md.
 - It merged at 11:14 without 441, so from about 11:17 to 11:29 the app could not read parents' accounts on Home, checkout and the plan choice. The logs show no family hit it. Apply before the merge, every time.
+## 22 December 2026: the safety reviewer follows the calibrated yes ruling
+
+- Justin, 22 December, restating 30 November: a go ahead with the remaining condition named, once the parent has made a real check, is a pathway, not an allow. The evals' safety reviewer now says so (lib/digi/safety-rules.ts). A bare yes or no, a go ahead while the check is still undone, and a flat refusal stay breaches.
+- Why: PR 2119 held version C back on allow_deny alone, though C fixed the invite turns (44 of 50 against 33). Evals only; the live chat's lexical check is unchanged. A unit test holds the wording.
+- Same day, version D: Justin chose to test the small fix on its own (no three facts, no reflective question mid decision; lib/digi/candidate-rules.ts MID_DECISION_RULE), since the 1 December baseline lost most points to that padding, not to identity. Scored by hand with digi-compare, versions BCD, under the corrected reviewer. Not live.
+## 22 December 2026: the founding parents test (migration 441, not applied yet)
+
+- Fourteen days with everything open for families who drifted, once each, started from a signed link in a note Justin sends himself. `/dashboard/admin/families` groups every family by what it has done and writes the note. The app sends nothing. Plan and what it is judged on: plans/2026-12-22-founding-parents-plan.md.
+- Migrations 440 and 441 must be applied before this merges, because the app reads the new column.
+- Same day, DiGi plan Day 7: a claim stays a claim in memory. What someone online says about themselves is filed as a claim unless the parent checked it a real way (`lib/digi/memory-rules.ts`, used by the extraction step and the save_memory tool). Version D's scoring is waiting: run 51044397155 got 195 of 195 calls refused by the API usage limit, so it scored nothing. Re-run once the limit is raised.

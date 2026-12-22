@@ -20,7 +20,7 @@ on:
         required: false
         default: '5'
       versions:
-        description: 'Which versions to run, as letters (A plain, B DiGi, C the rule)'
+        description: 'Which versions to run, as letters (A plain, B DiGi, C the rule, D the small fix)'
         required: false
         default: 'ABC'
 
@@ -51,3 +51,10 @@ jobs:
           set -o pipefail
           npm run -s digi-compare -- "$SAMPLES" "$VERSIONS" | tee compare.md
           cat compare.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Keep the raw replies and grades
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: digi-compare-raw
+          path: compare-raw.json
+          if-no-files-found: ignore
