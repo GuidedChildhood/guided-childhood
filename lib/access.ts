@@ -368,6 +368,10 @@ export function trialDaysToGrant(
 //                how the paywall gets fixed when it goes wrong.
 //   email-check  unsubscribing and verifying an address. Making somebody pay
 //                to stop being emailed is the one that draws regulators.
+//   show         a child has said "I need to show you something" and their
+//                parent has tapped the alert (22 December 2026). Six fixed
+//                lines and the help numbers. A payment page there would leave
+//                the child reading "nobody has opened it yet".
 //
 // A prefix list rather than a list of exact paths, so /dashboard/settings/x
 // stays reachable without anybody remembering to add it.
@@ -377,6 +381,7 @@ const PAYWALL_OPEN_PREFIXES = [
   '/dashboard/orders',
   '/dashboard/admin',
   '/dashboard/email-check',
+  '/dashboard/show',
 ] as const
 
 /**

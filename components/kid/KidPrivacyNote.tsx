@@ -45,7 +45,8 @@ export default function KidPrivacyNote() {
             <li style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.6, marginBottom: 5 }}>how long your screen time timer has been running</li>
             {/* Ask before you tap (30 November 2026). Only when the child taps
                 Tell my grown up, and only which of the six they picked. */}
-            <li style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.6 }}>which worry you picked, but only if you tap Tell my grown up or Show my grown up in Ask before you tap</li>
+            <li style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.6, marginBottom: 5 }}>which worry you picked, but only if you tap Tell my grown up or Show my grown up in Ask before you tap</li>
+            <li style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.6 }}>that you want to show them something, but only if you tap I need to show you something. You can see if it has been opened</li>
           </ul>
           {/* Tell me what is happening (DiGi feature G, 30 November 2026). The
               typed words go to the helper that picks the answer and nowhere

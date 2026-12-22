@@ -5,7 +5,9 @@ import { HAPPY } from '@/components/kid/HappyNewsBits'
 import { CRAYON } from '@/components/printables/drawn/HappyPaper'
 import KidBackLink from '@/components/kid/KidBackLink'
 import { playKidSound } from '@/lib/sound/kidSounds'
+import KidShowGrownUp, { type ShowProps } from '@/components/kid/KidShowGrownUp'
 import type { SituationKey, HelpLine } from '@/lib/kid/ask-before-tap'
+import { SHOW_KEY, SHOW_LABEL } from '@/lib/kid/show-grown-up'
 import { MAX_WORRY_CHARS } from '@/lib/kid/ask-box'
 
 // Ask before you tap, the child's screen (DiGi feature F). Two views on one
@@ -50,7 +52,7 @@ type Sent = 'idle' | 'sending' | 'told' | 'failed'
 
 type Asked = 'idle' | 'asking' | 'none'
 
-export default function KidAskBeforeTap({ token, childName, friend, answers, theme, initialOpen = null, initialTold = false, askBox = false, initialFromBox = false, initialNone = false }: {
+export default function KidAskBeforeTap({ token, childName, friend, answers, theme, initialOpen = null, initialTold = false, askBox = false, initialFromBox = false, initialNone = false, show = null, initialShow = false }: {
   token: string
   childName: string
   friend: { name: string; img: string }
@@ -64,10 +66,15 @@ export default function KidAskBeforeTap({ token, childName, friend, answers, the
   /** Dev fixture only: land on an answer as if the box matched it, or on the none state. */
   initialFromBox?: boolean
   initialNone?: boolean
+  /** "I need to show you something", the seventh tile (22 December 2026). */
+  show?: ShowProps | null
+  /** Land on it: the fixture, and a child coming back to one they have sent. */
+  initialShow?: boolean
 }) {
   const [openKey, setOpenKey] = useState<SituationKey | null>(initialOpen)
   const [sent, setSent] = useState<Record<string, Sent>>(initialOpen && initialTold ? { [initialOpen]: 'told' } : {})
-  const open = answers.find(a => a.key === openKey) ?? null
+  const [showing, setShowing] = useState(!!show && initialShow)
+  const open = showing ? null : answers.find(a => a.key === openKey) ?? null
   // Which answer the box found, so its button says Show my grown up.
   const [fromBox, setFromBox] = useState<SituationKey | null>(initialOpen && initialFromBox ? initialOpen : null)
   const [worry, setWorry] = useState('')
@@ -106,7 +113,15 @@ export default function KidAskBeforeTap({ token, childName, friend, answers, the
     playKidSound('tap')
     setFromBox(null)
     setAsked('idle')
+    setShowing(false)
     setOpenKey(key)
+    try { window.scrollTo({ top: 0 }) } catch { /* old browsers */ }
+  }
+
+  function openShow() {
+    playKidSound('tap')
+    setAsked('idle')
+    setShowing(true)
     try { window.scrollTo({ top: 0 }) } catch { /* old browsers */ }
   }
 
@@ -134,7 +149,7 @@ export default function KidAskBeforeTap({ token, childName, friend, answers, the
     <div style={{ minHeight: '100dvh', background: theme.bg, padding: '22px 16px calc(96px + env(safe-area-inset-bottom, 0px))', fontFamily: 'var(--font-body)' }}>
       <div style={{ maxWidth: '560px', margin: '0 auto' }}>
         <div style={{ marginBottom: '16px' }}>
-          {open ? (
+          {open || showing ? (
             <button type="button" onClick={() => choose(null)} style={{ background: 'none', border: 'none', padding: '8px 0', minHeight: 44, cursor: 'pointer', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: theme.inkSoft }}>
               ‹ Pick a different one
             </button>
@@ -150,12 +165,14 @@ export default function KidAskBeforeTap({ token, childName, friend, answers, the
           <div style={{ minWidth: 0 }}>
             <p style={{ ...LABEL, color: theme.inkMuted, margin: '0 0 4px' }}>Ask {friend.name}</p>
             <h1 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'clamp(1.6rem, 7vw, 2rem)', color: theme.ink, letterSpacing: '-0.02em', lineHeight: 1.08, margin: 0 }}>
-              {open ? open.label : 'Ask before you tap'}
+              {showing ? SHOW_LABEL : open ? open.label : 'Ask before you tap'}
             </h1>
           </div>
         </div>
 
-        {!open && (
+        {showing && show && <KidShowGrownUp token={token} show={show} />}
+
+        {!open && !showing && (
           <>
             <p style={{ fontSize: 'var(--text-md)', color: theme.inkSoft, lineHeight: 1.55, margin: '0 0 18px' }}>
               Not sure about something{childName ? `, ${childName}` : ''}? Pick the one that fits. I will tell you what to do, and you can tell your grown up with one tap.
@@ -183,6 +200,16 @@ export default function KidAskBeforeTap({ token, childName, friend, answers, the
                     <span aria-hidden style={{ flexShrink: 0, fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', color: 'var(--ink-muted)' }}>›</span>
                   </button>
                 ))}
+                {/* No reason asked: for the child who cannot name it. Butter,
+                    so it does not read as a seventh kind of worry. */}
+                {show && (
+                  <button type="button" className="kid-tile" data-situation={SHOW_KEY} onClick={openShow}
+                    style={{ ...EDGE, background: CRAYON.butter, display: 'flex', alignItems: 'center', gap: '14px', width: '100%', minHeight: 72, padding: '12px 14px', cursor: 'pointer', textAlign: 'left', color: INK, boxSizing: 'border-box' }}>
+                    <span aria-hidden style={{ flexShrink: 0, width: 50, height: 50, borderRadius: '50%', background: 'var(--white)', border: `2px solid ${INK}`, boxSizing: 'border-box', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 'var(--text-xl)' }}>🙋</span>
+                    <span style={{ flex: 1, minWidth: 0, fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', lineHeight: 1.2 }}>{SHOW_LABEL}</span>
+                    <span aria-hidden style={{ flexShrink: 0, fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', color: INK }}>›</span>
+                  </button>
+                )}
               </div>
             ) : (
               <a href={`/k/${token}/tell`} style={{ ...EDGE, display: 'block', padding: '16px', textDecoration: 'none', color: INK, fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)' }}>
