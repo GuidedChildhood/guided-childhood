@@ -464,3 +464,4 @@ teasers. A sign up box on the home page, guides and scripts page starts them,
 because only 2 of 60 saved leads had ever said yes to emails. Members, stops,
 blanks and taster parents get none. Spam complaints and dead addresses now go
 on the shared stop list too. Look at the numbers on 31 January. PR 2135.
+- Same day, DiGi plan Day 10, test before tap: a drafted rule is run on its own failed case and one case from each safety category, with and without it, before Approve can appear. Approve needs a fix, no breaks and every case scored, checked on the page and on the POST. New cron at 07:00 on the quality days emails "fixes X, breaks Y". Migration 444. Nothing is ever approved automatically.

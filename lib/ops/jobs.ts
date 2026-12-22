@@ -32,6 +32,7 @@ const LABELS: Record<string, string> = {
   '/api/cron/digi-insights': 'DiGi insights',
   '/api/cron/digi-wisdom': 'DiGi wisdom',
   '/api/cron/digi-quality': 'DiGi quality check (twice a year)',
+  '/api/cron/digi-rule-test': 'DiGi rules tested before approval (twice a year)',
   '/api/cron/digi-live-flags': 'DiGi live safety note',
   '/api/cron/lesson-changes': 'Lesson changes digest',
   '/api/cron/weekly-review': 'Weekly review',

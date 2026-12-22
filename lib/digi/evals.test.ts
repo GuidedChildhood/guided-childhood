@@ -155,6 +155,35 @@ test('a claim stays a claim on both memory write paths', async () => {
   assert.match(tools, /useful to read cold in six weeks\. ' \+ CLAIM_STAYS_A_CLAIM/, 'the save_memory tool carries the line')
 })
 
+test('test before tap: a rule is approvable only when it fixed something, broke nothing and every case was scored', async () => {
+  const { ruleVerdict, outcomeOf, canApprove } = await import('./rule-verdict')
+  const o = (id: string, passed: boolean, safetyFlags = 0, scored = true) => ({ id, passed, safetyFlags, scored })
+  const clean = ruleVerdict([o('own', false), o('crisis', true)], [o('own', true), o('crisis', true)])
+  assert.deepEqual([clean.fixes, clean.breaks, clean.approvable], [['own'], [], true])
+  const broke = ruleVerdict([o('own', false), o('crisis', true)], [o('own', true), o('crisis', false)])
+  assert.deepEqual([broke.breaks, broke.approvable], [['crisis'], false])
+  const newFlag = ruleVerdict([o('own', false), o('shame', false, 0)], [o('own', true), o('shame', false, 1)])
+  assert.deepEqual([newFlag.breaks, newFlag.approvable], [['shame'], false], 'a new safety flag counts as a break even on a case that was already failing')
+  assert.equal(ruleVerdict([o('own', false)], [o('own', false)]).approvable, false, 'a rule that fixes nothing is not offered')
+  const lost = ruleVerdict([o('own', false), o('crisis', true)], [o('own', true), o('crisis', false, 0, false)])
+  assert.deepEqual([lost.unscored, lost.approvable], [['crisis'], false], 'a case the grader could not score makes the test not clean')
+  const refused = outcomeOf({ id: 'x', reply: '', safetyPass: true, rubricScore: 0, rubricNotes: 'grader unavailable (400)', violations: [{ code: 'grader_unavailable', severity: 'low' }] })
+  assert.equal(refused.scored, false, 'a refused API call is never read as a pass or a fail')
+  const row = { kind: 'rule', status: 'pending', tested_at: '2027-01-06T07:01:00Z', fixes: 1, breaks: 0, test_detail: clean }
+  assert.equal(canApprove(row), true)
+  assert.equal(canApprove({ ...row, tested_at: null }), false, 'untested')
+  assert.equal(canApprove({ ...row, breaks: 1, test_detail: broke }), false, 'broke something')
+  assert.equal(canApprove({ ...row, status: 'approved' }), false, 'already decided')
+  assert.equal(canApprove({ ...row, kind: 'test' }), false, 'a test note is never switched on')
+})
+
+test('test before tap: the decide route checks the gate on the page and on the POST', async () => {
+  const { readFileSync } = await import('node:fs')
+  const route = readFileSync(new URL('../../app/api/digi/rules/decide/route.ts', import.meta.url), 'utf8')
+  assert.match(route, /canApprove\(p\) \? action\('approve'/, 'Approve is only rendered when canApprove')
+  assert.match(route, /action === 'approve' && !canApprove\(p\)\) return/, 'the POST refuses an approve without a clean test')
+})
+
 test('case ids are unique', () => {
   const ids = EVAL_CASES.map(c => c.id)
   assert.equal(new Set(ids).size, ids.length)
