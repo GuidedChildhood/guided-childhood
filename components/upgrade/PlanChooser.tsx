@@ -20,7 +20,7 @@ export default function PlanChooser({ heading }: { heading: string }) {
 
   return (
     <div style={{ background: '#fff', border: 'var(--edge)', borderRadius: 'var(--radius-card)', padding: '22px', boxShadow: 'var(--lift)' }}>
-      <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginBottom: '14px' }}>
+      <div style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', color: 'var(--ink)', lineHeight: 1.2, marginBottom: '14px' }}>
         {heading}
       </div>
 
@@ -33,7 +33,7 @@ export default function PlanChooser({ heading }: { heading: string }) {
               key={key}
               onClick={() => setPlan(key)}
               style={{
-                flex: 1, padding: '10px', borderRadius: 'var(--radius-pill)', border: 'none', cursor: 'pointer',
+                flex: 1, minWidth: 0, minHeight: 44, padding: '10px 6px', borderRadius: 'var(--radius-pill)', border: 'none', cursor: 'pointer',
                 background: on ? 'var(--deep-teal)' : 'transparent',
                 color: on ? '#fff' : 'var(--ink-soft)',
                 fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)',
@@ -42,15 +42,6 @@ export default function PlanChooser({ heading }: { heading: string }) {
               }}
             >
               {label}
-              {key === 'annual' && (
-                <span style={{
-                  fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700,
-                  background: on ? 'var(--terracotta)' : 'var(--terracotta-lt)',
-                  color: 'var(--ink)', padding: '2px 7px', borderRadius: 'var(--radius-pill)',
-                }}>
-                  Save £56.88
-                </span>
-              )}
             </button>
           )
         })}
@@ -60,7 +51,7 @@ export default function PlanChooser({ heading }: { heading: string }) {
       <div style={{ marginBottom: '18px' }}>
         <span style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-3xl)', color: 'var(--ink)', letterSpacing: '-0.03em' }}>{p.price}</span>
         <span style={{ color: 'var(--ink-muted)', fontSize: 'var(--text-md)' }}> {p.unit}</span>
-        <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', color: 'var(--terracotta-dark)', marginTop: '4px' }}>{p.sub}</div>
+        <div style={{ fontSize: 'var(--text-base)', fontWeight: 700, color: 'var(--ink)', marginTop: '4px' }}>{p.sub}{plan === 'annual' ? '. You save £56.88.' : ''}</div>
       </div>
 
       <form action="/api/stripe/checkout" method="POST">

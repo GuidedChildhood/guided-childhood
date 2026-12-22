@@ -28,9 +28,6 @@ export default function WhatYouAreBuying() {
       background: 'var(--terracotta-lt)', border: 'var(--edge)', boxShadow: 'var(--lift)',
       borderRadius: 'var(--radius-card)', padding: '18px 20px', marginBottom: '24px',
     }}>
-      <p className="eyebrow" style={{ color: 'var(--terracotta-dark)', marginBottom: '8px' }}>
-        What you are really buying
-      </p>
       <h2 style={{
         fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)',
         color: 'var(--ink)', lineHeight: 1.15, letterSpacing: '-0.01em', margin: '0 0 10px',
@@ -58,10 +55,9 @@ export default function WhatYouAreBuying() {
       <details style={{ marginTop: '4px' }}>
         <summary style={{
           cursor: 'pointer', listStyle: 'none',
-          fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700,
-          letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--terracotta-dark)',
+          fontSize: 'var(--text-base)', fontWeight: 700, color: 'var(--ink)', textDecoration: 'underline', textUnderlineOffset: 3,
         }}>
-          And what that builds &rsaquo;
+          And what that builds
         </summary>
         <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.6, margin: '10px 0 0' }}>
           That habit builds quietly for years while the lessons do the teaching,
@@ -85,9 +81,9 @@ export default function WhatYouAreBuying() {
           Plain rows rather than cards, because this is a list being checked
           against a price and eleven cards would bury the button underneath. */}
       <div style={{ marginTop: '16px', paddingTop: '14px', borderTop: 'var(--edge)' }}>
-        <p className="eyebrow" style={{ color: 'var(--terracotta-dark)', marginBottom: '10px' }}>
+        <h3 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', color: 'var(--ink)', margin: '0 0 10px' }}>
           Everything inside
-        </p>
+        </h3>
         <div style={{ display: 'grid', gap: '7px' }}>
           {([
             ['wins', 'Quests', 'Jobs and chores earn stars, stars become device minutes, at the rate you set'],

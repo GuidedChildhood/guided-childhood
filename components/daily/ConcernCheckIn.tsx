@@ -80,6 +80,8 @@ export type ConcernCheckItem = {
   /** A DiGi suggestion for THIS worry that is still waiting on an answer. It
    *  is asked above the stars, never on a card days later. See lib/checkin. */
   followUp?: { outcomeId: string; suggestion: string } | null
+  /** The words in play on this worry (lib/checkin/script-in-play.ts). */
+  script?: { sortOrder: number; title: string; worked: 'yes' | 'somewhat' | 'no' | null } | null
   /** How many top band scores sit on the end of its run, before today. Read by
    *  lib/concerns/scores so the card counts the way the resting rule counts.
    *  Absent on the fixture, where last time's score stands in for it. */
@@ -288,6 +290,23 @@ export default function ConcernCheckIn({
   /** Saved, read, and folded to its slim line. Lags saved by the read beat. */
   const [folded, setFolded] = useState<Record<string, boolean>>({})
   const router = useRouter()
+  // The words in play on each worry, and the tap about them. Saved on the same
+  // row the scripts already keep (script_completions.worked).
+  const [used, setUsed] = useState<Record<string, 'busy' | 'yes' | 'somewhat' | 'no'>>({})
+  async function rateScript(concernId: string, sortOrder: number, worked: 'yes' | 'somewhat' | 'no') {
+    if (used[concernId] === 'busy') return
+    setUsed(u => ({ ...u, [concernId]: 'busy' }))
+    try {
+      const res = await fetch('/api/completions', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ sort_order: sortOrder, worked, child_id: childId }),
+      })
+      if (!res.ok) throw new Error('save failed')
+      setUsed(u => ({ ...u, [concernId]: worked }))
+    } catch {
+      setUsed(u => { const next = { ...u }; delete next[concernId]; return next })
+    }
+  }
   // Did you use last night's words: idle, saving, or the answer given.
   const [words, setWords] = useState<'idle' | 'busy' | 'yes' | 'somewhat' | 'no'>('idle')
   async function rateWords(worked: 'yes' | 'somewhat' | 'no') {
@@ -909,6 +928,80 @@ export default function ConcernCheckIn({
                     : 'Noted. It stays on the list. Now, how is it going?'}
                 </p>
               )}
+
+              {/* THE WORDS IN PLAY (22 December 2026). Whatever script this
+                  family opened for this worry stays here at every check in
+                  until the worry is sorted: what it is, a way back to it, and
+                  one tap on whether it has helped. A yes is remembered rather
+                  than asked again. A DiGi suggestion waiting on this row asks
+                  its own question, so then this is only the reminder. */}
+              {c.script && !isSaved && !baseline && (() => {
+                const said = used[c.id]
+                const answer = said && said !== 'busy' ? said : null
+                const asking = !answer && c.script.worked !== 'yes' && !c.followUp
+                return (
+                  <div data-script-in-play style={{
+                    background: 'var(--cream)', borderRadius: 'var(--radius-btn)',
+                    padding: '12px 14px', margin: '10px 0 4px',
+                  }}>
+                    <p style={{ margin: 0, fontSize: 'var(--text-sm)', fontWeight: 600, color: 'var(--ink-soft)', lineHeight: 1.4 }}>
+                      {answer === 'yes' || c.script.worked === 'yes' ? 'These words are helping' : 'You are using'}
+                    </p>
+                    <Link href={`/dashboard/scripts/${c.script.sortOrder}${childId ? `?child=${childId}` : ''}`} style={{
+                      display: 'inline-block', padding: '3px 0', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-md)',
+                      color: 'var(--ink)', lineHeight: 1.3, textDecoration: 'underline', textDecorationThickness: 2,
+                      textUnderlineOffset: 4, textDecorationColor: 'var(--terracotta)',
+                    }}>
+                      {c.script.title}
+                    </Link>
+                    {asking && (
+                      <>
+                        <p style={{ margin: '8px 0', fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.4 }}>
+                          Have they helped?
+                        </p>
+                        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+                          {([['yes', 'Yes'], ['somewhat', 'Sort of'], ['no', 'Not yet']] as const).map(([v, label]) => (
+                            <button
+                              key={v}
+                              onClick={() => rateScript(c.id, c.script!.sortOrder, v)}
+                              disabled={said === 'busy'}
+                              style={{
+                                flex: '1 1 4.2em', minWidth: 0, minHeight: 44, padding: '10px 6px', whiteSpace: 'nowrap',
+                                borderRadius: 'var(--radius-pill)', cursor: 'pointer',
+                                background: 'var(--white)', border: 'var(--edge)',
+                                fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)',
+                                opacity: said === 'busy' ? 0.6 : 1,
+                              }}
+                            >
+                              {label}
+                            </button>
+                          ))}
+                        </div>
+                      </>
+                    )}
+                    {answer && (
+                      <p role="status" style={{ margin: '4px 0 0', fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.45 }}>
+                        {answer === 'yes' ? 'Good. Keep going with them.'
+                          : answer === 'somewhat' ? 'Noted. Keep going, and we ask again next time.'
+                          : 'Noted. They stay here until this is sorted.'}
+                      </p>
+                    )}
+                    {/* The same save as Going great, said as the thing it does. */}
+                    {!isTouched && (
+                      <button
+                        onClick={() => pick(c.id, BANDS[BANDS.length - 1].score)}
+                        style={{
+                          background: 'none', border: 'none', cursor: 'pointer', minHeight: 44, padding: '10px 0 0', textAlign: 'left',
+                          fontFamily: 'var(--font-body)', fontSize: 'var(--text-base)', fontWeight: 700, color: 'var(--ink-soft)',
+                          textDecoration: 'underline', textUnderlineOffset: 3,
+                        }}
+                      >
+                        Mark as solved
+                      </button>
+                    )}
+                  </div>
+                )
+              })()}
 
               {/* FIVE FACES, ONE TAP. Each one is a 48px target with its word
                   under it and its own label, so it is a proper radio group for

@@ -28,11 +28,13 @@ const BUTTON: React.CSSProperties = {
   boxShadow: '0 5px 0 var(--terracotta-dark)', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-md)',
 }
 
-export default function FirstFive({ concern, childName, words, digiHref = null, start = 'words' }: {
+export default function FirstFive({ concern, childName, words, script = null, digiHref = null, start = 'words' }: {
   concern: { id: string; label: string }
   childName: string | null
   /** Null when no script answers this worry: the words beat is skipped rather than filled with a near miss. */
   words: { sayThis: string; pushBack: string | null } | null
+  /** The script those words come from, so the check in can ask about it. */
+  script?: { sortOrder: number; childId: string | null } | null
   /** For a worry in their own words that no script answers: DiGi, with the question already written. */
   digiHref?: string | null
   /** Fixture only, so each beat can be looked at. */
@@ -49,7 +51,15 @@ export default function FirstFive({ concern, childName, words, digiHref = null, 
   async function tryIt(to = '/dashboard/evening') {
     if (busy) return
     setBusy(true)
-    await fetch('/api/checkin/confirm', { method: 'POST' }).catch(() => null)
+    await Promise.all([
+      fetch('/api/checkin/confirm', { method: 'POST' }).catch(() => null),
+      // These words count as opened, so they stay with the worry at every check
+      // in until it is sorted (lib/checkin/script-in-play.ts).
+      script ? fetch('/api/completions', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ sort_order: script.sortOrder, child_id: script.childId }),
+      }).catch(() => null) : null,
+    ])
     window.location.assign(to)
   }
 

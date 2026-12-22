@@ -39,7 +39,10 @@ function looksMachineMade(name: string, email: string | null | undefined): boole
   // addressed alias, or a run of digits.
   if (n.includes('@')) return true
   if (n.includes('+')) return true
-  if (/\d{2,}/.test(n)) return true
+  // Any digit or symbol a first name does not carry. On 22 December 2026 a
+  // password typed into the name box greeted its owner on the daily cards, so
+  // anything that could be one is never shown, mailed or put in a code.
+  if (/[^\p{L}\p{M}\s'’.-]/u.test(n)) return true
   return false
 }
 

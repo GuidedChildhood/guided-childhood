@@ -716,13 +716,12 @@ export default function DailyDeckViewer({
             flex: 1, padding: '15px 20px',
             background: 'var(--terracotta)',
             border: 'none', borderRadius: 'var(--radius-btn)',
-            fontFamily: 'var(--font-mono)', fontSize: 'var(--text-sm)', fontWeight: 700,
-            letterSpacing: '.08em', textTransform: 'uppercase',
+            fontFamily: 'var(--font-display)', fontSize: 'var(--text-md)', fontWeight: 900,
             color: 'var(--ink)', cursor: 'pointer',
             boxShadow: '0 5px 0 var(--terracotta-dark)',
           }}
         >
-          {isLast && done ? 'Back to home' : isLast ? 'Done for today ✓' : 'Next →'}
+          {isLast && done ? 'Back to home' : isLast ? 'Done for today' : 'Next'}
         </button>
       </div>
 
@@ -758,11 +757,10 @@ export default function DailyDeckViewer({
         onClick={e => e.stopPropagation()}
         style={{
           display: 'block', textAlign: 'center', marginTop: card.action ? '10px' : '16px',
-          fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700,
-          letterSpacing: '.06em', color: 'var(--ink-muted)', textDecoration: 'none',
+          fontSize: 'var(--text-base)', fontWeight: 700, color: 'var(--ink-soft)', textDecoration: 'none',
         }}
       >
-        All the scripts ›
+        All the scripts
       </a>
 
       </div>

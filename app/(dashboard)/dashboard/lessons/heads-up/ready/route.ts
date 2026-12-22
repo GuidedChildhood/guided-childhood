@@ -1,3 +1,4 @@
+import { parentFirstName } from '@/lib/email/parent-name'
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
 import { createAdminClient } from '@/lib/supabase/admin'
@@ -26,7 +27,7 @@ export async function POST(req: NextRequest) {
   ])
   if (!child) return NextResponse.redirect(back, 303)
 
-  const parentName = String((profile as { full_name?: string | null } | null)?.full_name ?? '').trim().split(/\s+/)[0] || 'Your grown up'
+  const parentName = parentFirstName((profile as { full_name?: string | null } | null)?.full_name, user.email) ?? 'Your grown up'
   const { opened, push } = await openHeadsUpNow(supabase, createAdminClient(), { userId: user.id, childId, lessonId, parentName })
   const to = new URL('/dashboard/lessons/heads-up', req.url)
   to.searchParams.set('child', childId)

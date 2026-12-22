@@ -871,7 +871,7 @@ export async function getTodayLoop(
       // words say what the green is for, which is nothing owed rather than
       // something done today.
       label: !anyQuests ? 'First job' : questsWaiting > 0 ? 'Approve' : questsActedToday ? 'Quests' : 'Jobs all approved',
-      href: !anyQuests ? withChild('/dashboard/quests') : `${withChild('/dashboard/quests')}#quest-board`,
+      href: !anyQuests ? withChild('/dashboard/quests?from=today') : `${withChild('/dashboard/quests?from=today')}#quest-board`,
       // ── THREE STATES, BECAUSE THERE ARE THREE THINGS TO SAY ──────────────
       //
       // This used to be `anyQuests && questsWaiting === 0`, which put a green

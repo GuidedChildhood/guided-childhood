@@ -622,6 +622,12 @@ jobs:
       # typed worries are one of our own in their words, so they are matched
       # back to it; the rest keep their words, tidied and never corrected.
       - run: node --experimental-strip-types scripts/check-worry-normalise.mjs
+      # A password typed into a name box greeted its owner. Never shown again.
+      - run: node --experimental-strip-types --test scripts/parent-name.test.mjs
+      # The words a family is using stay with their worry at every check in until
+      # it is solved, the next stone always flashes, and the first visit to Jobs
+      # ends in the child's own code. All three were missing on 22 December 2026.
+      - run: node --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test scripts/flows-on.test.mjs
       # The three questions come first and the account comes last. Every advert
       # we run says "Three questions. No sign up." and for two months the second
       # screen of the funnel asked for a name, an email and a password. Nothing

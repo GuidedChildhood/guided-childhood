@@ -30,7 +30,7 @@ export default function TonightConfirm({
       if (!res.ok) { setState('failed'); return }
       setState('done')
       router.refresh()
-      setTimeout(() => router.push(`/dashboard?child=${childId}`), 700)
+      setTimeout(() => router.push(`/dashboard?child=${childId}`), 1600)
     } catch { setState('failed') }
   }
 
@@ -53,8 +53,14 @@ export default function TonightConfirm({
           opacity: state === 'busy' ? 0.7 : 1,
         }}
       >
-        {state === 'done' ? 'On for tonight ✓' : state === 'busy' ? 'Saving…' : state === 'failed' ? 'Try again' : 'It is on tonight'}
+        {state === 'done' ? 'You said yes for tonight' : state === 'busy' ? 'Saving' : state === 'failed' ? 'Try again' : 'I will do this tonight'}
       </button>
+      {/* What the tap is for. It never promises a reminder: none is sent. */}
+      <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.45, margin: '0 0 4px' }}>
+        {state === 'done'
+          ? 'Tell us how it went at your next check in.'
+          : 'Tap to say yes. Then your check ins can show whether it helped.'}
+      </p>
       <Link href={href} style={{ ...BTN, background: '#fff', color: 'var(--ink)', textDecoration: 'none', fontSize: 'var(--text-md)' }}>
         {hrefLabel}
       </Link>
