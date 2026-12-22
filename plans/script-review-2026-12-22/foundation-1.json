@@ -1,0 +1,278 @@
+{
+  "fixes": [
+    {
+      "id": "8c69f7bd-4149-4581-a950-45df4c7b5cdf",
+      "title": "Meltdown when screen time ends",
+      "sort_order": 2,
+      "score": 5,
+      "field": "why_it_works",
+      "problem": "States a sharp dopamine drop and 'rewires the transition' as fact. No support was found for either at this age. There is direct research on screen endings with young children, and it backs building the ending into a routine.",
+      "before": "The meltdown is a nervous system response, not a behaviour problem. Dopamine drops sharply when stimulation stops. Shaming the reaction teaches the child to hide their feelings, not regulate them. Naming the feeling and offering a bridge activity rewires the transition over time.",
+      "after": "Stopping something you love is hard at this age, and the skill of stopping is still growing. The tears are not naughtiness. In one small study of children aged one to five, parents found screens went off more easily when it was part of the routine, and a two minute warning tended to make things worse. So agree the ending before the screen goes on, name the feeling when it comes, and go straight into the next thing together.",
+      "source": "Hiniker et al 2016, interviews with 27 families and a two week diary with 28 others, ages 1 to 5: https://www.washington.edu/news/2016/05/05/two-minute-warnings-make-kids-screen-time-tantrums-worse/",
+      "sensitive": false
+    },
+    {
+      "id": "9fa1c85a-3d8c-402c-9531-4459c272ccff",
+      "title": "Screens before bed",
+      "sort_order": 102,
+      "score": 6,
+      "field": "why_it_works",
+      "problem": "The direction is right but it overclaims: 'removes the battle of wills' and 'one of the highest-impact things you can do' for next day mood. The UK trial was preliminary, with toddlers, and found better sleep. It does not show better behaviour the next day.",
+      "before": "Blue light and fast-moving content raise alertness at exactly the time children need to be winding down, making it harder to fall asleep and reducing sleep quality. Framing it as brain science rather than a rule removes the battle of wills. A consistent pre-sleep routine without screens is one of the highest-impact things you can do for a young child's mood and behaviour the next day.",
+      "after": "Bright evenings make it harder for a small body to get ready for sleep. In one small study of three and four year olds, even dim light in the hour before bed held back the body's own sleep signal. In a UK trial, toddlers whose families took screens out of that hour slept a bit better. They were younger than your child, so try it and see what you notice. Giving the reason, and having something cosy ready instead, can make the change easier to take.",
+      "source": "Pickard et al 2024, JAMA Pediatrics, 105 families, ages 16 to 30 months, preliminary: https://www.sciencedaily.com/releases/2024/10/241022104659.htm ; Hartstein et al 2022, 36 children aged 3 to 4, room light rather than screens: https://pmc.ncbi.nlm.nih.gov/articles/PMC8933063",
+      "sensitive": false
+    },
+    {
+      "id": "38166969-307d-4dd8-b550-13d3e2565284",
+      "title": "Getting their first console",
+      "sort_order": 201,
+      "score": 5,
+      "field": "why_it_works",
+      "problem": "'Dramatically increases their likelihood of following it' is an effect size claim with nothing behind it. It also does not say what to do when a five year old answers 'all day', which is a likely reply to the question.",
+      "before": "Setting expectations before a habit forms is far easier than trying to pull back after one has formed. Inviting a child to name what they think is fair gives them ownership of the limit, which dramatically increases their likelihood of following it. Getting the rules in place before the console is switched on means the boundaries are established rather than invented in conflict.",
+      "after": "It is easier to agree how something works before it starts than to change it once everyone is used to it. Children often take a rule more seriously when they had a real say in it. If they answer \"all day\", smile and offer two choices you are happy with, such as one game or two. They still get to choose, and you have decided what is on offer.",
+      "source": "",
+      "sensitive": false
+    },
+    {
+      "id": "9ffe6ecf-eeb0-4fbf-9b10-2a3c2546520d",
+      "title": "Strangers online",
+      "sort_order": 401,
+      "score": 5,
+      "field": "say_this",
+      "problem": "It only works if the child already has a stranger rule, the thing to do comes last, and secrets are never mentioned. 'Stranger' is a hard word at this age, because a friendly player does not feel like one. The promise of not being in trouble is left to other fields. A safeguarding lead should check the final words, including that someone the child already knows can also be a risk.",
+      "before": "You know how we have a rule about strangers in real life? We have the same rule online. Someone online you have never met in real life is a stranger, even if they seem friendly. You always come and tell me if someone you don't know tries to talk to you.",
+      "after": "If someone we have never met talks to you in a game, come and show me. Even if they seem kind. Even if they ask you to keep it a secret. You will never be in trouble for telling me.",
+      "source": "NSPCC on grooming, which can be by a stranger or someone known: https://www.nspcc.org.uk/what-is-child-abuse/types-of-abuse/grooming/",
+      "sensitive": true
+    },
+    {
+      "id": "fa227e32-353b-4b95-9bba-8ff0c1184bfd",
+      "title": "When to seek professional help",
+      "sort_order": 610,
+      "score": 5,
+      "field": "tonight",
+      "problem": "A worried parent is asked to write a list and is given no next call and no urgent route. The script says it is worth talking to a GP, but the step stops short of it. A clinician should also check the 'more than two weeks' threshold in say_this, as no source is given for it.",
+      "before": "Write down three things you have noticed in your child over the past month that concern you, then read them back as if a friend had described them to you about their own child.",
+      "after": "Tonight, write down three things you have noticed and roughly when each one began. Set a reminder to ring your GP in the morning, and have the list in your hand when you call. If it cannot wait until morning, call 111 and choose the mental health option. If your child is badly hurt or in danger right now, call 999.",
+      "source": "YoungMinds, my child needs urgent help: https://www.youngminds.org.uk/parent/my-child-needs-urgent-help/",
+      "sensitive": true
+    },
+    {
+      "id": "dc6bc0ce-cfc7-46a9-a4d3-82728da521d0",
+      "title": "When They Say Everything Is Boring Without a Screen",
+      "sort_order": 1323,
+      "score": 6,
+      "field": "why_it_works",
+      "problem": "'The ten minutes almost always produces something' is a promised outcome, which breaks the house rule. It leaves a parent feeling they failed on the day nothing happens.",
+      "before": "The brain takes time to shift from the high stimulation of a screen to the lower stimulation of real-world play. The uncomfortable gap is real, not performed. Naming it, giving it a time limit, and stepping back is usually enough. The ten minutes almost always produces something.",
+      "after": "A screen hands a child the next thing to do. In play they have to come up with it themselves, and getting going can feel slow. The moaning is real, not put on. Naming it, giving it an end point and stepping back leaves room for an idea of their own. Some days nothing much comes of it, and that is fine too.",
+      "source": "",
+      "sensitive": false
+    },
+    {
+      "id": "344083e8-8c80-41b6-b695-f71929b786f1",
+      "title": "The Teeth Brushing Standoff",
+      "sort_order": 1331,
+      "score": 6,
+      "field": "tonight",
+      "problem": "It needs a shopping trip, so it cannot help tomorrow at 8am. 'More than any strategy' has no evidence behind it. The script also never mentions that children under seven still need an adult with them for brushing.",
+      "before": "This week, let them pick their own toothbrush or toothpaste at the shops. Ownership changes the dynamic more than any strategy.",
+      "after": "Tonight, let them choose a song that lasts about two minutes, and use the same one tomorrow morning. They have a go first, then you finish off. Children still need a grown up helping or watching until they are about seven.",
+      "source": "NHS, taking care of children's teeth: https://www.nhs.uk/live-well/healthy-teeth-and-gums/taking-care-of-childrens-teeth/",
+      "sensitive": false
+    },
+    {
+      "id": "3e8c5043-3899-4942-8701-d0d1d393d5b4",
+      "title": "How Did the Morning Go",
+      "sort_order": 1335,
+      "score": 5,
+      "field": "say_this",
+      "problem": "'Most children leave the house upset and walk into school fine' has no source, and as written it says most children leave home upset. The thing the parent can do, making it up at pickup, is missing from the line.",
+      "before": "This is for you: take a breath. One hard morning does not define your parenting or their day. Most children leave the house upset and walk into school fine.",
+      "after": "This is for you: take a breath. One hard morning does not define your parenting or their day. You can make it up later with a hug, and a sorry if you need one.",
+      "source": "",
+      "sensitive": false
+    },
+    {
+      "id": "3e8c5043-3899-4942-8701-d0d1d393d5b4",
+      "title": "How Did the Morning Go",
+      "sort_order": 1335,
+      "score": 5,
+      "field": "why_it_works",
+      "problem": "'Research on attachment consistently shows that the rupture is not what matters' goes too far. The fair point is that everyday cross moments are ordinary and making up counts.",
+      "before": "The morning rupture that loops in your head all day is a normal feature of parenting young children. Research on attachment consistently shows that the rupture is not what matters. The repair is what matters. A warm pickup, a hug, one question about their day is the repair.",
+      "after": "Cross mornings happen in loving families. What helps a child is finding out that the two of you can fall out and come back together again. A warm hello, a hug and one question about their day is a good way to do it. If you shouted, a short sorry shows them how making up is done.",
+      "source": "",
+      "sensitive": false
+    },
+    {
+      "id": "9a204bbb-6f14-4620-bc09-a03dfcd67afb",
+      "title": "The School Drop Off Struggle",
+      "sort_order": 1336,
+      "score": 6,
+      "field": "why_it_works",
+      "problem": "The words are good. The reason overclaims with 'genuinely the most protective thing you can do' and presents a long goodbye increasing anxiety over time as settled. It also gives no point at which to ask for help. The help threshold comes from a US hospital, so a clinician should check it.",
+      "before": "Everyone else is going in fine is among the least useful things a parent can say at a gate. It invalidates the child's experience and adds shame to the anxiety. A brief, warm, confident goodbye is genuinely the most protective thing you can do. Prolonged negotiation at the gate increases separation anxiety over time.",
+      "after": "Being told everyone else is fine can leave an upset child feeling there is something wrong with them. A short, warm goodbye tells them you believe they can do this. Staying to talk it through is a kind instinct, but it can make the gate feel like something to be worried about. If hard goodbyes are still going after two or three weeks, have a quiet word with the teacher or your GP.",
+      "source": "NewYork Presbyterian, on short goodbyes and seeking help after two to three weeks: https://www.nyp.org/healthmatters/tips-to-support-a-child-struggling-with-separation-anxiety",
+      "sensitive": true
+    },
+    {
+      "id": "3d6f3a22-b6e3-4645-91dc-4b95a345978f",
+      "title": "Choosing Dinner is a Crisis",
+      "sort_order": 1341,
+      "score": 5,
+      "field": "say_this",
+      "problem": "It says 'Those are the two options' but never names two options, so the line does not make sense aloud and reopens the debate it is meant to close.",
+      "before": "I am making pasta tonight. You can choose the sauce. Those are the two options.",
+      "after": "I am making pasta tonight. Red sauce or cheese sauce, you pick.",
+      "source": "",
+      "sensitive": false
+    },
+    {
+      "id": "598209f3-032b-438b-a205-a210f6d0fcdd",
+      "title": "Healthy Dinner Refusal",
+      "sort_order": 1343,
+      "score": 3,
+      "field": "why_it_works",
+      "problem": "'Consistently negative outcomes' is not what the research says. In a trial with children aged 4 to 6, daily small tastes of a vegetable raised liking for it, with or without a sticker. The evidence is against pressure, and even there the link is small and runs both ways.",
+      "before": "The try one bite rule has consistently negative outcomes in research on picky eating. It teaches children to manage your anxiety about their eating rather than to develop a genuine relationship with food. Staying neutral, continuing to offer, and refusing to cook alternatives is the evidence-based approach.",
+      "after": "Pressure is the part to drop. In a large study, children who were pushed to eat at four were a little fussier at six. Fussy eating also makes parents push harder, so it is easy to get stuck in a loop. What can help is meeting the same food again and again in small amounts, with no fuss either way. Asking if they want a taste is fine if a no is fine too. You choose what goes on the table and they choose how much of it they eat.",
+      "source": "Jansen et al 2017, 4,845 mother and child pairs, observational: https://pmc.ncbi.nlm.nih.gov/articles/PMC5436628 ; small vegetable tasting trial, ages 4 to 6: https://pmc.ncbi.nlm.nih.gov/articles/PMC10271312",
+      "sensitive": true
+    },
+    {
+      "id": "598209f3-032b-438b-a205-a210f6d0fcdd",
+      "title": "Healthy Dinner Refusal",
+      "sort_order": 1343,
+      "score": 3,
+      "field": "tonight",
+      "problem": "The only step is a GP referral, so a parent with an ordinary fussy eater has nothing to do at the table. It also jumps to sensory issues.",
+      "before": "If this is every night with the same foods refused, talk to your GP. Restricted eating in young children can flag sensory issues that respond well to early support.",
+      "after": "Tonight, put one food they usually eat on the table beside the new one, then talk about anything except the food. If the list of foods they will eat is very short or getting shorter, or you are worried about their growth or energy, speak to your GP.",
+      "source": "",
+      "sensitive": true
+    },
+    {
+      "id": "c311eaae-b508-4e33-b0c6-532ba8bfaa2a",
+      "title": "They Will Not Stop Fighting",
+      "sort_order": 1348,
+      "score": 4,
+      "field": "why_it_works",
+      "problem": "No source was found for 'Most sibling arguments dissolve within twenty minutes'. It also treats separation as the whole answer, when a small randomised study with children aged 5 to 10 supports helping them talk it through.",
+      "before": "What is wrong with you two invites children to define themselves as a problem rather than two people who are stuck in a conflict. Sibling conflict is developmental and normal. Separation without judgment gives both children the regulation break they need. Most sibling arguments dissolve within twenty minutes if you remove the audience.",
+      "after": "Asking what is wrong with them tells two stuck children that they are the problem. Brothers and sisters fall out a lot, and nobody listens well while they are furious, so a break comes first, with no blame. The learning comes after. In a small study, parents who learned to help their children hear each other's side said they compromised more often. Once they are calm, ask each one what happened and what they could try next.",
+      "source": "Smith and Ross 2007, 48 families, ages 5 to 10, randomised, parent reports: https://pubmed.ncbi.nlm.nih.gov/17517005/",
+      "sensitive": false
+    },
+    {
+      "id": "e2d57cdc-e7bf-4d9c-aa79-d86190c6fec5",
+      "title": "The Midnight Requests",
+      "sort_order": 1354,
+      "score": 5,
+      "field": "tonight",
+      "problem": "It only says when to call the GP. A parent on the landing at 11pm needs to know what to do in the next five minutes and how to do it the same way next time.",
+      "before": "If night waking is happening more than three nights a week for more than two weeks, mention it to the GP. It can signal anxiety or sleep disruption that responds to simple support.",
+      "after": "Tonight, keep the lights low, have a quick cuddle, walk them back and say the same short goodnight each time. If they come out again, do the same thing again. If they are waking most nights for a few weeks, or they seem frightened or worn out in the day, mention it to your GP.",
+      "source": "",
+      "sensitive": true
+    },
+    {
+      "id": "6efaded0-bc23-43a5-b1e5-8004f022aaaa",
+      "title": "A Good Day Worth Noticing",
+      "sort_order": 1359,
+      "score": 5,
+      "field": "why_it_works",
+      "problem": "Says research 'consistently shows' that noticing good moments 'protects parents against burnout'. The review found covers gratitude exercises, not parent burnout, and the effects were small. The honest answer is to drop the research claim, because the line works without it.",
+      "before": "The negativity bias in parenting is real. Hard days lodge. Easy days slip. Deliberately naming a day that went well is not naivety. It is calibration. Research on wellbeing consistently shows that actively noticing positive moments protects parents against burnout and improves their capacity for hard days.",
+      "after": "Hard days stick and easy days slip by, so it is easy to believe it is all hard. Naming a good one gives you a fairer picture. It takes ten seconds, and it gives you something true to remember on the next hard day.",
+      "source": "Checked against Cregg and Cheavens 2021, 27 studies, small effects on low mood and anxiety: https://link.springer.com/article/10.1007/s10902-020-00236-6",
+      "sensitive": false
+    },
+    {
+      "id": "e58edf4d-5ba4-4ede-8f25-f90caaf5470c",
+      "title": "The full body tantrum",
+      "sort_order": 3000,
+      "score": 5,
+      "field": "why_it_works",
+      "problem": "'Your calm presence is the only thing that helps' is not true, as most tantrums are short and end by themselves. It loads guilt on a parent who loses their cool. The reassuring fact, how short most of them are, is missing.",
+      "before": "A tantrum at this age is a nervous system that has run out of capacity, not a decision to be difficult. The thinking part of the brain is offline while it is happening, which is why reasoning, bargaining and threats all bounce off. Your calm presence is the only thing that helps, because a regulated adult beside them is what lets their system come back down. The talking comes after, never during.",
+      "after": "A tantrum is a feeling that has got bigger than your child can manage, not a plan to be difficult. Reasoning and threats bounce off because they cannot take much in right now. It can feel endless, but in a study of children up to five, about three in four tantrums were over within five minutes. Some do go on longer. Staying close means they are not alone in it. If you need a few slow breaths, take them where they can see you. The talking comes after.",
+      "source": "Potegal, Kosorok and Davidson 2003, 335 children aged 18 to 60 months, parent reports: https://experts.umn.edu/en/publications/temper-tantrums-in-young-children-2-tantrum-duration-and-temporal/",
+      "sensitive": false
+    },
+    {
+      "id": "de311feb-df66-4e2a-be22-e212186e1a45",
+      "title": "Biting",
+      "sort_order": 3002,
+      "score": 4,
+      "field": "why_it_works",
+      "problem": "Wrong for the age. This is the toddler explanation. Head Start says biting that continues at ages 3 to 5 is unusual and needs looking into. A parent of a five year old reading this would be told, in effect, to wait for words to arrive.",
+      "before": "Biting is almost always a communication problem rather than a cruelty problem. It clusters where language is not yet fast enough to carry a big feeling, and biting a child back to teach them how it feels only proves that hurting people is what big people do when they are cross. Shame does not build the missing skill. Words do.",
+      "after": "A bite usually means a feeling got too big too fast, not that your child is cruel. Shame does not teach them what to do next time. A calm stop, and something else to do with the feeling, gives them a better chance. Biting is common in toddlers and much less common by four. One bite on an awful day is not a reason to panic. If it keeps happening, talk to your GP or your child's school, because there may be something underneath that they need help with.",
+      "source": "Head Start biting fact sheet for families, continued biting at ages 3 to 5: https://headstart.gov/mental-health/article/biting-fact-sheet-families",
+      "sensitive": true
+    },
+    {
+      "id": "de311feb-df66-4e2a-be22-e212186e1a45",
+      "title": "Biting",
+      "sort_order": 3002,
+      "score": 4,
+      "field": "tonight",
+      "problem": "'Watch for the twenty seconds before the next bite' has no source for its number and gives the parent nothing to do. The child who was bitten is never mentioned.",
+      "before": "Watch for the twenty seconds before the next bite. That is where the intervention lives, not in the moment after.",
+      "after": "First, look after whoever was bitten. Then tonight, when everyone is calm, practise one thing to do instead: stamp a foot, put a hand up and say, \"Stop, I am cross.\" Have a go at it together three times and make it a bit silly.",
+      "source": "",
+      "sensitive": true
+    },
+    {
+      "id": "f4e54aae-351b-4631-b4c4-8f53f4c04e90",
+      "title": "Throwing things",
+      "sort_order": 3003,
+      "score": 4,
+      "field": "say_this",
+      "problem": "The line contradicts its own advice. It says 'I am going to move you', while tonight says 'Move objects, not the child' and why_it_works says to remove the ammunition rather than the child. A parent would do the wrong one.",
+      "before": "I am going to move you away from the things you can throw. When your body is calm we will sort this out together.",
+      "after": "I am putting these out of reach for now. You are allowed to be cross. When your body is calm, we will sort this out together.",
+      "source": "",
+      "sensitive": false
+    }
+  ],
+  "stars": [
+    {
+      "id": "61085a50-9984-4a81-8502-2eeef283f3e7",
+      "title": "Getting Dressed is a War",
+      "sort_order": 1332,
+      "score": 9,
+      "killer_line": "Right. These two. Which one today?",
+      "why_wow": "Six words for a daily row, sayable half asleep. The step is just as small: lay two outfits out tonight. A before and after can be shown in a few seconds with no talking to camera."
+    },
+    {
+      "id": "a37056c4-6284-42c1-93a8-a2d9a23c6b89",
+      "title": "When Screen Time Ends in Tears",
+      "sort_order": 1302,
+      "score": 8,
+      "killer_line": "And the tablet is done for now. I am staying here with you.",
+      "why_wow": "Kind and immovable in the same breath, without giving in and without a threat. The parent sitting down on the floor beside the child is the shot that shows it."
+    },
+    {
+      "id": "c406be23-9441-47e8-aa3b-4b6402f53294",
+      "title": "Hitting when they are angry",
+      "sort_order": 3001,
+      "score": 8,
+      "killer_line": "You are allowed to be this angry and you are not allowed to hurt.",
+      "why_wow": "It stops the hand and lets the child keep the feeling, in one sentence. It is the kind of line one parent repeats to another."
+    },
+    {
+      "id": "77240adf-5ea4-48b6-a7b3-4884941eef41",
+      "title": "Getting Up for Bed is a Battle",
+      "sort_order": 1351,
+      "score": 7,
+      "killer_line": "One drink, one wee, one story, one hug. That is the list.",
+      "why_wow": "It has rhythm, a child can count it on four fingers, and it answers the next ask before it comes. It would film well: four fingers going down, then the light goes off."
+    }
+  ]
+}

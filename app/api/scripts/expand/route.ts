@@ -90,7 +90,7 @@ export async function POST(request: Request) {
   const FIELD_BRIEFS: Record<keyof typeof stored, string> = {
     ifTheyPushBack: `"ifTheyPushBack": "What the parent says when the child argues, sulks or negotiates. Include the child's likely comeback and the parent's exact reply in quotes. Two or three sentences, max 60 words. Stay calm and hold the line warmly, never punish, never lecture."`,
     checkBack: `"checkBack": "How the parent follows up two or three days later. One concrete thing to notice and one exact sentence to say, in quotes. Max 50 words."`,
-    forYourChild: `"forYourChild": "A short note from the parent straight to the child about this topic. Written at a level a child ${ages} reads easily. Warm, a little playful, zero lecture, ends with love or a nickname placeholder like 'Love, Mum or Dad'. First person from the parent. Max 55 words."`,
+    forYourChild: `"forYourChild": "A short note from the parent straight to the child about this topic. Written at a level a child ${ages} reads easily. Warm, a little playful, zero lecture, ends with love, signed 'Love, Mum or Dad'. Never use a child's name or invent one, because every family reads this same note. First person from the parent. Max 55 words."`,
   }
 
   // The fields already written are shown to the model as context, so a
