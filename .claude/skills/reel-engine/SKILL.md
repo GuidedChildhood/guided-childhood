@@ -52,6 +52,10 @@ ours is different, and a Never make list.
   so a topic already drafted elsewhere (the Roblox responses, for example) is not
   written twice.
 
+- **Every Reel passes `.claude/skills/content-engine/right-viewer-gate.md`, 4 of
+  5, before it is written.** From 10 February the three picks come from the
+  fifteen moments in `plans/reach/2026-12-22-right-viewers-system.md`, section 5.
+
 ## 3. Write (the house template)
 
 One folder per Reel: `~/Carousels/Reel tests/NN topic/script.md`. Copy the shape
