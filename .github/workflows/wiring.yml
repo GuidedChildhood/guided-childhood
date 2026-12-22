@@ -858,6 +858,9 @@ jobs:
       # paying member, a double tap grants one week, a failed write gives the
       # chance back, and its token is not the stop or ask token.
       - run: npm run comeback-test
+      # The founding parents test: once per family, every limit lifted while it
+      # runs, and nothing left open when it ends.
+      - run: npm run founding-test
       # The words a parent reads on the site, in the app and in the emails do
       # not read as machine written either (Justin, 25 November 2026: "remove
       # AI phrases from everything we do"). It rides here because it reads the
