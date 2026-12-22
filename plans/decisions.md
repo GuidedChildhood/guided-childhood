@@ -268,3 +268,8 @@ Justin asked to record every comment and reply to learn from and build posts fro
 
 - Justin said yes to both. `ks2-06` opens to any school until 12 February for Safer Internet Day (Tuesday 9 February) and shuts by itself: the date sits in `shared/timed-lessons.ts`, the pages and the pack letter both say it, and the taster guard checks it opens and closes. One timed lesson at a time.
 - All five pilot places are now for schools in the five areas, not two of them, with one short call each half term. Schools consult schools far more than suppliers, so five that know each other are worth more than five scattered. A school elsewhere can still ask, for the next round. The terms say the same.
+
+## 22 December 2026: tonight's words, one check in, then the offer (trial stays four days)
+
+- No family who joined after 15 November could reach the offer on day one: it waited for a first score, and since 17 September the day one check in page takes none by design. A new parent now gets the words for their first worry, one tap on that worry alone, then the two doors. The tracker page still asks for nothing on day one, so the 17 September rule stands.
+- Justin turned down a 14 day trial: "we need to know quickly if this is a paid service". The before and after says day 4, and the trial card on Home shows day one against now, slips included. How we judge it: of the first 20 real parents who see the offer, 3 or more with a card in past day 4 means people pay; none means the offer or the product is wrong, not the traffic.
