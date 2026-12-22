@@ -58,7 +58,7 @@ type BandGuide = { label: string; dailyMins: number; line: string }
 const BAND: Record<string, BandGuide> = {
   '4-7': { label: '4 to 7', dailyMins: 60, line: 'Around an hour of screen a day sits comfortably at this age, with plenty of real play around it.' },
   '8-10': { label: '8 to 10', dailyMins: 75, line: 'Up to an hour or so a day works well here, best balanced with movement, making and time outside.' },
-  '11-13': { label: '11 to 13', dailyMins: 90, line: 'A couple of hours can be fine at this age when sleep, activity and real friendships still come first.' },
+  '11-13': { label: '11 to 13', dailyMins: 90, line: 'Around an hour and a half a day is our guide here, with sleep, activity and real friendships still coming first.' },
   '13-15': { label: '13 to 15', dailyMins: 120, line: 'The focus now shifts from the clock to the balance: what the screen adds, and what it might be crowding out.' },
   '16+': { label: '16 plus', dailyMins: 120, line: 'This is the age to hand more of the balance to them, with you as the steady guide rather than the timer.' },
 }

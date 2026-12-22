@@ -768,7 +768,7 @@ function CoreTimeStep({ childList }: { childList: SetupChild[] }) {
 
             {/* What we suggest, where the stars take it, and who says so. Never
                 a threshold, because there is not one: the bodies below disagree
-                with each other and the RCPCH declined to set a number at all. */}
+                with each other and past age 5 only one of them names a figure. */}
             <p style={{ fontSize: 'var(--text-xs)', color: 'var(--ink-soft)', lineHeight: 1.5, margin: '8px 0 0' }}>
               <strong style={{ color: 'var(--ink)' }}>
                 We suggest {base}m to start, with stars earning the rest up to {guide}m.
