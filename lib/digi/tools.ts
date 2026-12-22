@@ -2,6 +2,7 @@ import type Anthropic from '@anthropic-ai/sdk'
 import type { createClient } from '@/lib/supabase/server'
 import { searchKnowledge } from '@/lib/digi/brain'
 import { cleanTrigger, isTimeBand } from '@/lib/digi/outcomes'
+import { CLAIM_STAYS_A_CLAIM } from '@/lib/digi/memory-rules'
 import { lookUpCurriculum } from '@/lib/digi/digital-curriculum'
 
 type SupabaseClient = Awaited<ReturnType<typeof createClient>>
@@ -93,7 +94,7 @@ export const GET_CHILD_HISTORY_TOOL: Anthropic.Tool = {
 export const SAVE_MEMORY_TOOL: Anthropic.Tool = {
   name: 'save_memory',
   description:
-    'Remember one durable fact about this family so future conversations start from it. Use it when something is said that will still be true and still matter in a month: how a child responds to things, what has worked, a preference, a piece of context about the household. Do NOT save the passing detail of today, anything you were only told so you could answer this one question, or anything a parent would be uncomfortable seeing written down about their child. One short sentence, in your own words, written so it is useful to read cold in six weeks.',
+    'Remember one durable fact about this family so future conversations start from it. Use it when something is said that will still be true and still matter in a month: how a child responds to things, what has worked, a preference, a piece of context about the household. Do NOT save the passing detail of today, anything you were only told so you could answer this one question, or anything a parent would be uncomfortable seeing written down about their child. One short sentence, in your own words, written so it is useful to read cold in six weeks. ' + CLAIM_STAYS_A_CLAIM,
   input_schema: {
     type: 'object',
     properties: {
