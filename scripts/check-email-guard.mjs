@@ -267,7 +267,11 @@ for (const file of Object.keys(ALLOWED_OPT_OUTS)) {
   check('the trial clock carries exactly the six agreed emails',
     clockSlots.length === agreedSlots.length && agreedSlots.every(k => clockSlots.includes(k)) && onClock.every(k => TRIAL_KEYS.includes(k) || DAY3_SLOT.includes(k)), onClock.join(', '))
   check('the day 3 tour leaves the trial clock when the question has its slot',
-    /'day3-tour'[\s\S]{0,200}worries\[0\] \? 'programme' : trialKind\)/.test(cron))
+    // `tryable` is the worry script this parent can open in the app. The same
+    // name must gate the question and move the tour, or both could land.
+    /if \(tryable && days >= 3 && !alreadySent\(profile\.id, 'day3-tried'\)\)/.test(cron)
+    && /days >= \(tryable \? 5 : 3\)[\s\S]{0,80}'day3-tour'/.test(cron)
+    && /'day3-tour'[\s\S]{0,200}tryable \? 'programme' : trialKind\)/.test(cron))
   check('trialKind falls back to programme outside the free days',
     /const trialKind: EmailKind = trialClock \? 'trial' : 'programme'/.test(cron))
   check('on the last day trial ending runs before Pass A so a drip cannot take its slot',
