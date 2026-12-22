@@ -451,12 +451,12 @@ pages first.
 - Justin said yes: `/join` now goes to `/#pricing` for good. The home page gained the 30 day refund line and the partner question. Every button there still goes to `/starter-pack`.
 - LinkedIn is starting to pick up, so none of its routines are paused or changed.
 - Five parent groups and ten schools near Winscombe to ask from January: `content/campaigns/parent-groups/2026-12-22-local-list.md`. Justin sends every message himself.
-## 22 December 2026: the lock on the paid columns is back (migration 440, not applied yet)
+## 22 December 2026: the lock on the paid columns is back (migration 440, applied)
 
 - Migration 205 (18 August) gave parents write access to their whole profile and undid the lock from migration 175, so a signed in parent could set themselves to paid from a browser console. The one paid account has a Stripe record, so nobody has.
 - Now a trigger names the columns a parent may not change, so new ordinary columns still save. A guard fails if it is ever dropped.
 
-## 22 December 2026: the founding parents test (migration 441, not applied yet)
+## 22 December 2026: the founding parents test (migration 441, applied)
 
 - Fourteen days with everything open for families who drifted, once each, started from a signed link in a note Justin sends himself. `/dashboard/admin/families` groups every family by what it has done and writes the note. The app sends nothing. Plan and what it is judged on: plans/2026-12-22-founding-parents-plan.md.
-- Migrations 440 and 441 must be applied before this merges, because the app reads the new column.
+- It merged at 11:14 without 441, so from about 11:17 to 11:29 the app could not read parents' accounts on Home, checkout and the plan choice. The logs show no family hit it. Apply before the merge, every time.
