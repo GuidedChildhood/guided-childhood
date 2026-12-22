@@ -210,7 +210,7 @@ export default async function UpgradePage(
             days with reason why"). The data line is the privacy page's own. */}
         {!inTrial(profile) && (
           <p data-why-pay style={{ color: 'var(--ink)', fontSize: 'var(--text-md)', lineHeight: 1.5, margin: '12px 0 0' }}>
-            <strong>Why it costs.</strong> Memberships pay for DiGi, the scripts and your child&apos;s own app. We do not sell your data, ever. One membership covers all your children.
+            <strong>Why it costs.</strong>{' '}Memberships pay for DiGi, the scripts and your child’s own app. We do not sell your data, ever. One membership covers all your children.
           </p>
         )}
       </div>
