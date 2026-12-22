@@ -107,11 +107,11 @@ if (!account) {
 }
 
 // ── 4. Nothing is written through before there is an account ───────────────
-const timeAnswer = page.match(/function selectTimeCommitment[\s\S]*?\n  \}/)
+const timeAnswer = page.match(/function chooseNights[\s\S]*?\n  \}/)
 if (!timeAnswer) {
-  fails.push('The time question handler is gone.')
+  fails.push('The handler for question three is gone.')
 } else if (/finishSetup\(\)/.test(timeAnswer[0])) {
-  fails.push('finishSetup runs when the time question is answered, before any account exists. It writes the profile, starts the trial and creates the child, and there is nobody to write it against.')
+  fails.push('finishSetup runs when the third question is answered, before any account exists. It writes the profile, starts the trial and creates the child, and there is nobody to write it against.')
 } else {
   ok.push('nothing is written through before the account exists')
 }

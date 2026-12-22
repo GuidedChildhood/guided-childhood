@@ -1,4 +1,5 @@
 import type { createClient } from '@/lib/supabase/server'
+import { STARTER_JOBS } from '@/lib/quests/chart-extras'
 import { getRecommendedScript, type RecommendedScript } from './recommend'
 import { isScriptLocked } from '@/lib/content/free-script-limit'
 import type { StageId } from './progress'
@@ -235,7 +236,11 @@ export async function getTodayLoop(
     // is created when the CHILD acts, and this rung is about the parent.
     supabase.from('quest_ticks').select('id', { count: 'exact', head: true }).eq('user_id', userId).gte('approved_at', dayStart),
     supabase.from('quest_requests').select('id', { count: 'exact', head: true }).eq('user_id', userId).gte('decided_at', dayStart),
-    supabase.from('family_quests').select('id', { count: 'exact', head: true }).eq('user_id', userId).gte('created_at', dayStart),
+    // Jobs the PARENT wrote. The starter set is put there by us the first time
+    // Quests is read (lib/quests/starter-seed.ts), and counting it ticked "First
+    // job" green on day one for a parent who had never opened the page.
+    supabase.from('family_quests').select('id', { count: 'exact', head: true }).eq('user_id', userId).gte('created_at', dayStart)
+      .not('title', 'in', `(${STARTER_JOBS.map(j => `"${j.title}"`).join(',')})`),
     // ── DID THEY ACTUALLY MOVE THE SCALE TODAY ─────────────────────────────
     //
     // Justin, 13 August 2026: "just looking at the check in is not enough to
@@ -624,6 +629,18 @@ export async function getTodayLoop(
   // whether anybody is ever asked to pay. See lib/access.ts.
   const neverCheckedIn = !firstCheckInAt
 
+  // The day a new parent was given their first words (components/setup/
+  // FirstFive.tsx stamps it). Their road opens on that, ticked, and asks how it
+  // went at the end. From the next day the check in leads like any other.
+  let firstEvening = false
+  if (neverCheckedIn) {
+    try {
+      const { data } = await supabase.from('profiles').select('concerns_confirmed_at').eq('id', userId).maybeSingle()
+      const at = (data as { concerns_confirmed_at?: string | null } | null)?.concerns_confirmed_at
+      firstEvening = Boolean(at) && new Date(at!).getTime() >= new Date(dayStart).getTime()
+    } catch { /* the check in leads, which is every other day's order */ }
+  }
+
   // ── THE SECOND LOOK IS ASKED FOR BY NAME (first-week-proves-value) ────────
   //
   // Movement needs two numbers, so in a family's first fortnight the second
@@ -671,7 +688,16 @@ export async function getTodayLoop(
   }
 
   const tasks: TodayLoopTask[] = [
-    // ── SETUP LEADS, AND THE CHECK IN WAITS FOR IT ─────────────────────────
+    // ── THE CHECK IN LEADS, AND SET UP IS SECOND (22 December 2026) ────────
+    //
+    // Justin: "it should be check in then into rest of pathway, Duolingo part."
+    // That replaces the August rule told below, where set up led and the check
+    // in stayed off the road until it was finished. Its reason still holds and
+    // is met another way: on the first day there is nothing to have moved from,
+    // so day one opens on tonight's words, already ticked, and the check in
+    // waits at the end of the road for the evening (see firstEvening).
+    //
+    // ── WHAT IT REPLACED: SETUP LED, AND THE CHECK IN WAITED FOR IT ────────
     //
     // Justin, 17 August 2026: "it returns to check in, not to set up, then set
     // up is there on the list second. Let's make it return to set up and make
@@ -697,10 +723,11 @@ export async function getTodayLoop(
       // staying: a half green road is an honest one.
       done: false,
     }] : []),
-    ...(!setupNextStep && (hasLiveConcerns || neverCheckedIn) ? [{
+    ...(hasLiveConcerns || neverCheckedIn ? [{
       key: 'checkin' as const,
-      label: neverCheckedIn ? 'Where things are now' : secondLook ? 'Your second look' : 'Check in',
+      label: neverCheckedIn ? 'How did it go?' : secondLook ? 'Your second look' : 'Check in',
       href: withChild('/dashboard/checkin'),
+      note: firstEvening ? 'This evening, once you have tried the words' : undefined,
       // ── DONE MEANS A NUMBER WAS RECORDED TODAY ─────────────────────────
       //
       // Justin: "just looking at the check in is not enough to tick it off,
@@ -815,14 +842,14 @@ export async function getTodayLoop(
     }] : []),
     {
       key: 'script',
-      label: 'Script',
+      label: firstEvening ? 'Tonight’s words' : 'Script',
       href: withChild(scriptHref),
       // The household's script: one read ticks every child's road, and the
       // note says who read it (5 September 2026). Migration 219 still keys
       // the row per child, so the passport keeps knowing whose conversation
       // it was; only the road reads it as the family's.
-      done: scriptDone,
-      note: scriptNote,
+      done: scriptDone || firstEvening,
+      note: firstEvening ? undefined : scriptNote,
     },
     // ── QUESTS: WHICHEVER IS LIVE, IN THIS ORDER ───────────────────────────
     //
@@ -844,7 +871,7 @@ export async function getTodayLoop(
       // words say what the green is for, which is nothing owed rather than
       // something done today.
       label: !anyQuests ? 'First job' : questsWaiting > 0 ? 'Approve' : questsActedToday ? 'Quests' : 'Jobs all approved',
-      href: !anyQuests ? withChild('/dashboard/quests') : `${withChild('/dashboard/quests')}#quest-board`,
+      href: !anyQuests ? withChild('/dashboard/quests?from=today') : `${withChild('/dashboard/quests?from=today')}#quest-board`,
       // ── THREE STATES, BECAUSE THERE ARE THREE THINGS TO SAY ──────────────
       //
       // This used to be `anyQuests && questsWaiting === 0`, which put a green
@@ -955,22 +982,22 @@ export async function getTodayLoop(
   // thing is the first thing, and the done flag below reads the lead alone:
   // everything after it is a recommendation, never a requirement.
   const leadKey: TodayLoopTask['key'] =
-    setupNextStep ? 'setup'
+    // Day one's one tick is this evening's "How did it go?". The words were
+    // read, not used yet, so counting them opened a "Today counts" card over a
+    // new parent's first look at Home (22 December 2026).
+    neverCheckedIn && tasks.some(t => t.key === 'checkin') ? 'checkin'
     : focus === 'lesson' && tasks.some(t => t.key === 'lesson') ? 'lesson'
     : focus === 'digi' ? 'digi'
     : focus === 'passport' && tasks.some(t => t.key === 'passport') ? 'passport'
     : tasks.some(t => t.key === 'checkin') ? 'checkin'
+    : setupNextStep ? 'setup'
     : 'moment'
   const leadIdx = tasks.findIndex(t => t.key === leadKey)
   if (leadIdx >= 0) {
     tasks[leadIdx].lead = true
     if (leadIdx > 0) {
       const [lead] = tasks.splice(leadIdx, 1)
-      // Setup, when present and not itself the lead, stays in front of
-      // everything: a half set up family's road starts at setup whatever the
-      // rotation says.
-      const insertAt = tasks[0]?.key === 'setup' ? 1 : 0
-      tasks.splice(insertAt, 0, lead)
+      tasks.unshift(lead)
     }
   }
 
@@ -1002,14 +1029,20 @@ export async function getTodayLoop(
   // seam, so none of them move with this.
   const checkInIdx = tasks.findIndex(t => t.key === 'checkin')
   if (checkInIdx >= 0) {
-    // Setup keeps the very front while it is unfinished, the same rule the
-    // lead placement above follows. In practice the check in rung does not
-    // exist while setup does, so this is a guard rather than a live case.
-    const front = tasks[0]?.key === 'setup' ? 1 : 0
-    if (checkInIdx > front) {
-      const [checkIn] = tasks.splice(checkInIdx, 1)
-      tasks.splice(front, 0, checkIn)
-    }
+    const [checkIn] = tasks.splice(checkInIdx, 1)
+    // Day one is the one exception: the words are given first and the check in
+    // is the last thing on the road, for this evening.
+    if (firstEvening) {
+      tasks.push(checkIn)
+      const words = tasks.findIndex(t => t.key === 'script')
+      if (words > 0) tasks.unshift(...tasks.splice(words, 1))
+    } else tasks.unshift(checkIn)
+  }
+  // Set up is never more than second while any of it is left.
+  const setupIdx = tasks.findIndex(t => t.key === 'setup')
+  if (setupIdx > 1) {
+    const [setupRung] = tasks.splice(setupIdx, 1)
+    tasks.splice(1, 0, setupRung)
   }
 
   const lead = tasks.find(t => t.lead)

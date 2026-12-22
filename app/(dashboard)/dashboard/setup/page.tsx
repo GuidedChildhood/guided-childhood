@@ -1,3 +1,4 @@
+import { digiPromptHref } from '@/lib/digi/prompt-token'
 import { createClient } from '@/lib/supabase/server'
 import { sessionUser } from '@/lib/supabase/session'
 import { redirect } from 'next/navigation'
@@ -48,16 +49,17 @@ export default async function SetupPage() {
   // THE FIRST FIVE MINUTES come before the setup list (22 December 2026, the
   // whole reason is in lib/setup/first-five.ts). Read in the same wave as the
   // card below, after getTodayCheckIn has turned the sign up answers into rows.
-  let firstFive: { concern: FirstConcern; words: { sayThis: string } | null } | null = null
+  let firstFive: { concern: FirstConcern; words: { sayThis: string; pushBack: string | null } | null; sortOrder: number | null } | null = null
   let firstWin: { worry: string; title: string; sayThis: string; sortOrder: number } | null = null
   try {
     const [{ data: opened }, { data: concerns }, { data: scripts }, { data: profile }] = await Promise.all([
       supabase.from('script_completions').select('id').eq('user_id', user.id).limit(1),
       supabase.from('concerns').select('id, slug, label, status, times_flagged').eq('user_id', user.id),
-      supabase.from('scripts').select('sort_order, title, situation, category, stage_id, say_this'),
-      supabase.from('profiles').select('onboarding_complete, first_checkin_at, plan_choice, onboarding_answers').eq('id', user.id).maybeSingle(),
+      supabase.from('scripts').select('sort_order, title, situation, category, stage_id, say_this, if_they_push_back'),
+      supabase.from('profiles').select('onboarding_complete, first_checkin_at, plan_choice, onboarding_answers, concerns_confirmed_at').eq('id', user.id).maybeSingle(),
     ])
-    const owed = owedFirstFive(profile)
+    // Once, and then this page is the setup list. The stamp is the button's.
+    const owed = owedFirstFive(profile) && !profile?.concerns_confirmed_at
     if (!opened?.length || owed) {
       const band = (child as { age_band?: string | null } | null)?.age_band ?? null
       const stageIds = ['foundation', 'builder', 'explorer', 'shaper', 'independent']
@@ -66,7 +68,10 @@ export default async function SetupPage() {
       const concern = owed ? firstConcern((concerns ?? []) as FirstConcern[], (profile as { onboarding_answers?: unknown } | null)?.onboarding_answers) : null
       if (concern) {
         const script = concern.slug ? worryScripts([concern as EmailConcern], stageId, (scripts ?? []) as EmailScript[], 1)[0] : undefined
-        firstFive = { concern, words: script ? { sayThis: wordsForTonight(script.sayThis) } : null }
+        firstFive = { concern, words: script ? {
+          sayThis: wordsForTonight(script.sayThis),
+          pushBack: wordsForTonight(((scripts ?? []).find(s => s.sort_order === script.sortOrder)?.if_they_push_back as string | null) ?? '', 420) || null,
+        } : null, sortOrder: script?.sortOrder ?? null }
       }
     }
   } catch { /* the steps still show; the card is a bonus */ }
@@ -78,6 +83,8 @@ export default async function SetupPage() {
         concern={{ id: firstFive.concern.id, label: firstFive.concern.label.trim() }}
         childName={name && name.toLowerCase() !== 'your child' ? name : null}
         words={firstFive.words}
+        script={firstFive.sortOrder ? { sortOrder: firstFive.sortOrder, childId: (child as { id?: string } | null)?.id ?? null } : null}
+        digiHref={firstFive.words ? null : digiPromptHref(user.id, `${firstFive.concern.label.trim()}. What do I say tonight?`, { child: (child as { id?: string } | null)?.id ?? null, mode: 'draft' })}
       />
     )
   }

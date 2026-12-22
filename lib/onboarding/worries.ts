@@ -61,7 +61,7 @@ export type Worry = {
 // is remembered the night before as well as the homework that lives on a
 // screen, so the grid stays at the twelve set on 16 November.
 export const WORRIES: Worry[] = [
-  { id: 'wont_put_down', label: 'Coming off screens', icon: 'wont_put_down', tint: 'var(--stage-3-bold)', promise: 'A calm ending, not a nightly row' },
+  { id: 'wont_put_down', label: 'Coming off screens', icon: 'wont_put_down', tint: 'var(--stage-3-bold)', promise: 'Games, tablet or TV, without the row' },
   { id: 'asking_for_phone', label: 'Asking for a phone', icon: 'asking_for_phone', tint: 'var(--stage-2-bold)', promise: 'Know when they are truly ready' },
   { id: 'game_chat', label: 'Who they talk to in games', icon: 'game_chat', tint: 'var(--stage-2-bold)', promise: 'Friends lists you set up together' },
   { id: 'seen_something', label: 'What they come across online', icon: 'seen_something', tint: 'var(--stage-3-bold)', promise: 'The words if they see something' },
@@ -70,11 +70,34 @@ export const WORRIES: Worry[] = [
   { id: 'group_chats', label: 'Group chats', icon: 'group_chats', tint: 'var(--stage-1-bold)', promise: 'Calm rules for WhatsApp and groups' },
   { id: 'getting_round', label: 'They get round the rules', icon: 'getting_round', tint: 'var(--stage-4-bold)', promise: 'A plan they help write, so it holds' },
   { id: 'homework_screens', label: 'Homework and school', icon: 'homework_screens', tint: 'var(--stage-1-bold)', promise: 'School work remembered and kept apart' },
-  { id: 'endless_youtube', label: 'Endless YouTube', icon: 'endless_youtube', tint: 'var(--stage-3-bold)', promise: 'Autoplay off, and a clear finish' },
+  { id: 'endless_youtube', label: 'Endless YouTube', icon: 'endless_youtube', tint: 'var(--stage-3-bold)', promise: 'Shorts and autoplay, with a clear finish' },
   { id: 'game_spending', label: 'Spending in games', icon: 'game_spending', tint: 'var(--stage-2-bold)', promise: 'Pocket money rules that stick' },
   { id: 'ai_chatbots', label: 'AI chatbots', icon: 'ai_chatbots', tint: 'var(--stage-5-bold)', promise: 'Clear rules for AI, by age' },
   { id: 'something_else', label: 'Something else', icon: 'something_else', tint: 'var(--tint-sage)', promise: 'Tell us, and we cover it too' },
 ]
+
+// ── THE FIRST SIX, BY AGE (22 December 2026) ────────────────────────────────
+//
+// Justin: "that we have the right ones there ... so it all resonates." Six show
+// before See more, and one order for every age put Social media in front of the
+// parent of a five year old and hid YouTube. Each line follows the ages UK
+// parents gave in content/parent-problem-log.md: YouTube 4 to 12, Roblox and
+// money in games 6 to 10, first phone Year 6, group chats and social 10 to 13,
+// getting round controls 11 to 14, the phone in the bedroom 12 to 16. Coming off
+// screens leads until 13, because it was the most posted at every younger age.
+const FIRST_SIX: { upTo: number; ids: string[] }[] = [
+  { upTo: 7, ids: ['wont_put_down', 'endless_youtube', 'bedtime_screens', 'game_chat', 'seen_something', 'homework_screens'] },
+  { upTo: 10, ids: ['wont_put_down', 'asking_for_phone', 'game_chat', 'endless_youtube', 'game_spending', 'seen_something'] },
+  { upTo: 13, ids: ['wont_put_down', 'asking_for_phone', 'social_media', 'group_chats', 'bedtime_screens', 'getting_round'] },
+  { upTo: 99, ids: ['bedtime_screens', 'social_media', 'wont_put_down', 'homework_screens', 'ai_chatbots', 'getting_round'] },
+]
+
+/** Every tile, the likeliest for this age first. No age, the usual order. */
+export function worriesForAge(age: number | null | undefined): Worry[] {
+  if (age == null) return WORRIES
+  const first = FIRST_SIX.find(f => age <= f.upTo)!.ids
+  return [...first.map(id => WORRIES.find(w => w.id === id)!), ...WORRIES.filter(w => !first.includes(w.id))]
+}
 
 // ── FOLDED, NOT DELETED (16 November 2026) ──────────────────────────────────
 //

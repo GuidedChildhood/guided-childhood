@@ -53,8 +53,8 @@ check('and so does the weekly count of what they did', /lifecycleState\(p\) !== 
 check('a family who never started lands on the first five minutes', /neverStarted\(u\)/.test(code('app/api/comeback/route.ts')) && /'\/dashboard\/setup'/.test(code('app/api/comeback/route.ts')))
 check('seven days is seven days at the offer and at Stripe', ['app/(gate)/dashboard/choose/page.tsx', 'app/api/stripe/checkout/route.ts'].every(p => /promisedFreeDays\(/.test(code(p))))
 
-// ── The one question after the plan choice ──────────────────────────────────
-check('the evening question follows the plan choice', /choose\?from=\/dashboard\/evening/.test(code('components/setup/FirstFive.tsx')))
+// ── The one question after the first words ──────────────────────────────────
+check('the evening question follows the words, before any price', /to = '\/dashboard\/evening'/.test(code('components/setup/FirstFive.tsx')) && !/dashboard\/evening/.test(code('components/setup/FirstFive.tsx').split("beat === 'ask' && (")[1] ?? ''))
 
 if (failures) { console.error(`\n${failures} failed`); process.exit(1) }
 console.log('\ncheck-true-messages ok')

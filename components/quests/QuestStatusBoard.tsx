@@ -492,7 +492,7 @@ export default function QuestStatusBoard({ quietWhenClear = false }: {
       {/* The count tiles, which are also the filter. monday.com's My work
           pattern: one control, so the number you are reading and the list you
           are looking at can never disagree. */}
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, minmax(0, 1fr))', gap: 7, marginBottom: 15 }}>
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: 8, marginBottom: 15 }}>
         {(['waiting', 'sent', 'withyou', 'done'] as BucketKey[]).map(k => {
           const n = visible[k].length
           const on = shown === k

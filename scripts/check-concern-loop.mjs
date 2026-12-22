@@ -63,10 +63,11 @@ for (const issue of DEVICE_ISSUES) {
 
 // ── C. The first phone gets its own step ────────────────────────────────────
 const base = { childName: 'Maya', bedtimeStartMin: 1200, deviceTrust: 'ask', blocksScreensJob: null, scriptHref: '/dashboard/scripts?child=c', timerHref: '/dashboard/quests/timer?child=c' }
+const say = p => [p?.title, p?.why, ...(p?.how ?? [])].join(' ')
 const noPhone = tonightFor({ ...base, slug: 'phones-and-messaging', hasOwnPhone: false, wordsHref: '/dashboard/scripts/9653?child=c' })
 check('no phone yet: the step is the first phone, not phones to bed', noPhone?.key === 'phone' && noPhone.label === 'The first phone', `${noPhone?.key} ${noPhone?.label}`)
-check('and it never mentions a bedroom or charging tonight', !/bedroom|charges outside/i.test(noPhone?.line ?? ''), noPhone?.line)
-check('and it is never a flat no', /never a flat no/.test(noPhone?.line ?? ''))
+check('and it never mentions a bedroom or charging tonight', !/bedroom|charges outside/i.test(say(noPhone)), say(noPhone))
+check('and it is never a flat no', /A flat no ends the talk/.test(say(noPhone)))
 check('Read the words opens the phone plan script', noPhone?.href === '/dashboard/scripts/9653?child=c' && noPhone.hrefLabel === 'Read the words', noPhone?.href)
 check('the ladder and the agreement sit under it',
   noPhone?.more?.some(m => m.href === PHONE_LADDER_HREF) && noPhone?.more?.some(m => m.href === PHONE_AGREEMENT_HREF))
@@ -79,7 +80,16 @@ check('bedtime screens is untouched', tonightFor({ ...base, slug: 'bedtime-scree
 const route = readFileSync(new URL('../app/api/daily/tonight/route.ts', import.meta.url), 'utf8')
 check('the one tap accepts the phone step', /MECHANISMS = new Set\([^)]*'phone'/.test(route))
 const page = readFileSync(new URL('../app/(dashboard)/dashboard/tonight/page.tsx', import.meta.url), 'utf8')
-check('the Tonight page has an icon for it and shows the extra links', /phone: 'phone'/.test(page) && /plan\.more/.test(page))
+check('the Tonight page shows the extra links', /plan\.more/.test(page))
+
+// Every step says why and how, and the button is a promise in plain words
+// (Justin, 22 December 2026: "What does on tonight mean here?").
+for (const slug of [...Object.keys(LABEL), 'a-worry-of-their-own']) {
+  const p = tonightFor({ ...base, slug, wordsHref: null })
+  check(`${slug} says why and how`, (p?.why ?? '').length > 30 && (p?.how ?? []).length >= 3 && p.how.length <= 4, JSON.stringify(p))
+}
+const tap = readFileSync(new URL('../app/(dashboard)/dashboard/tonight/TonightConfirm.tsx', import.meta.url), 'utf8')
+check('the button says what is being promised', /I will do this tonight/.test(tap) && !/It is on tonight|On for tonight/.test(tap))
 
 // ── D. The things it points at are real ─────────────────────────────────────
 const titles = scriptTitles()
@@ -116,8 +126,10 @@ check('the top worry is open before improving, then the most flagged',
     { id: 'b', status: 'open', times_flagged: 1 },
     { id: 'c', status: 'open', times_flagged: 4 },
   ])?.id === 'c')
-const seeded = new Set(titles.map(t => t.title))
-for (const slug of [...new Set(issueSlugs)]) {
+// The first library went in by seed file, before migrations held the scripts.
+const seedSql = readFileSync(new URL('../supabase/seed.sql', import.meta.url), 'utf8')
+const seeded = { has: t => titles.some(x => x.title === t) || seedSql.includes(`'${String(t).replace(/'/g, "''")}'`) }
+for (const slug of [...new Set([...issueSlugs, ...Object.keys(LABEL)])]) {
   const list = worryScriptTitles(slug, '8-10')
   check(`${slug} has words to open, and the first is a real row`, list.length > 0 && seeded.has(list[0]), list[0])
 }

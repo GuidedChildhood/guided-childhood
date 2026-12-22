@@ -116,6 +116,21 @@ export const LABEL: Record<string, string> = {
   'game-spending': 'Spending in games',
 }
 
+/**
+ * The words on the tile they tapped, where those are not the ledger's own (22
+ * December 2026). "Asking for a phone" came back at the first check in as
+ * "Phones and messaging", which no parent had said. Written on the row at sign
+ * up; rows already saved keep their label.
+ */
+export const TAPPED_LABEL: Record<string, string> = {
+  'phones-and-messaging': 'Asking for a phone',
+}
+
+/** The label for a worry a parent chose from the tiles. */
+export function tappedLabel(slug: string): string {
+  return TAPPED_LABEL[slug] ?? LABEL[slug] ?? slug
+}
+
 // ── THE FOUR COMMON ONES, FOR A CHILD WITH NO HISTORY ───────────────────────
 //
 // plans/setup-quest-three-steps.md: "The baseline asks four common ones to

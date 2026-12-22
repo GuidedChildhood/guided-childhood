@@ -35,25 +35,81 @@
 // to be instant, and a matcher whose answers can change between two runs is not
 // something to key a database row on.
 
-/** The tiles we can match back to, with the words parents actually use. */
+/**
+ * The tiles we can match back to, with the words parents actually use.
+ *
+ * ── FIRST MATCH WINS, SO THE NARROW ONES COME FIRST (22 December 2026) ──────
+ *
+ * This list was written for nine tiles and there are twelve. "Spending on
+ * Roblox", "strangers on Roblox" and "getting off the Switch" all landed on
+ * Controller fights, a tile retired in November; WhatsApp groups landed on
+ * phones, YouTube on social media, and homework and getting round the rules
+ * landed nowhere. Now the thing they are worried about is read before the name
+ * of the game it happens in, and a game on its own means coming off it, which
+ * is what parents post about most (content/parent-problem-log.md).
+ */
 const MATCHES: { slug: string; label: string; terms: string[] }[] = [
   {
-    slug: 'controller-fights',
-    label: 'Controller fights',
-    terms: ['xbox', 'playstation', 'ps4', 'ps5', 'switch', 'nintendo', 'fortnite',
-      'roblox', 'minecraft', 'gaming', 'games', 'game', 'console', 'controller', 'cod'],
+    slug: 'ai-chatbots',
+    label: 'AI chatbots',
+    terms: ['ai', 'chatbot', 'chatgpt', 'character ai', 'characterai', 'bot', 'gemini'],
+  },
+  {
+    slug: 'game-spending',
+    label: 'Spending in games',
+    terms: ['robux', 'vbucks', 'v bucks', 'spending', 'spends', 'spent', 'loot box', 'loot boxes', 'skins',
+      'in app purchases', 'in game purchases', 'my card'],
+  },
+  {
+    slug: 'game-chat',
+    label: 'Who they talk to in games',
+    terms: ['stranger', 'grooming', 'voice chat', 'game chat', 'who he talks', 'who she talks', 'who they talk',
+      'who he is talking', 'who she is talking', 'who they are talking', 'online friends', 'friends online', 'people online'],
+  },
+  {
+    slug: 'seen-something',
+    label: 'What they come across online',
+    terms: ['porn', 'pornography', 'violent', 'violence', 'gore', 'scary', 'inappropriate',
+      'adult content', 'nudes', 'self harm', 'suicide'],
+  },
+  {
+    slug: 'getting-round-rules',
+    label: 'They get round the rules',
+    terms: ['vpn', 'bypass', 'gets round', 'get round', 'getting round', 'gets around', 'get around', 'getting around',
+      'sneaks', 'sneaking', 'sneaky', 'passcode', 'password'],
+  },
+  {
+    slug: 'group-chats',
+    label: 'Group chats',
+    terms: ['whatsapp', 'group chat', 'groupchat', 'class chat', 'class group'],
+  },
+  {
+    slug: 'endless-youtube',
+    label: 'Endless YouTube',
+    terms: ['youtube', 'you tube', 'shorts'],
+  },
+  {
+    slug: 'homework-screens',
+    label: 'Homework and school',
+    terms: ['homework', 'schoolwork', 'school work', 'revision', 'google classroom'],
   },
   {
     slug: 'social-media',
     label: 'Social media',
-    terms: ['tiktok', 'instagram', 'insta', 'snapchat', 'snap', 'youtube', 'facebook',
-      'social', 'reels', 'shorts', 'influencer', 'followers', 'likes'],
+    terms: ['tiktok', 'instagram', 'insta', 'snapchat', 'snap', 'facebook',
+      'social media', 'reels', 'influencer', 'followers'],
+  },
+  {
+    slug: 'wont-put-down',
+    label: 'Coming off screens',
+    terms: ['xbox', 'playstation', 'ps4', 'ps5', 'switch', 'nintendo', 'fortnite',
+      'roblox', 'minecraft', 'gaming', 'games', 'game', 'console', 'controller', 'cod',
+      'meltdown', 'tantrum'],
   },
   {
     slug: 'phones-and-messaging',
     label: 'Phones and messaging',
-    terms: ['phone', 'mobile', 'iphone', 'whatsapp', 'messages', 'messaging', 'texting',
-      'group chat', 'groupchat'],
+    terms: ['phone', 'mobile', 'iphone', 'messages', 'messaging', 'texting'],
   },
   {
     slug: 'bedtime-screens',
@@ -63,30 +119,18 @@ const MATCHES: { slug: string; label: string; terms: string[] }[] = [
   {
     slug: 'mood-after-screens',
     label: 'Mood after screens',
-    terms: ['mood', 'moody', 'angry', 'anger', 'meltdown', 'tantrum', 'grumpy',
-      'irritable', 'shouting', 'temper'],
+    terms: ['mood', 'moody', 'angry', 'anger', 'grumpy', 'irritable', 'shouting', 'temper'],
   },
   {
     slug: 'wont-put-down',
     label: 'Coming off screens',
     terms: ['put it down', 'off the screen', 'screen time', 'screentime', 'hours',
-      'addicted', 'obsessed', 'glued', 'come off', 'get off', 'turn it off'],
+      'addicted', 'obsessed', 'glued', 'come off', 'get off', 'getting off', 'turn it off'],
   },
   {
     slug: 'morning-tv',
     label: 'Morning TV',
     terms: ['morning', 'breakfast', 'before school', 'tv', 'telly'],
-  },
-  {
-    slug: 'ai-chatbots',
-    label: 'AI chatbots',
-    terms: ['ai', 'chatbot', 'chatgpt', 'character ai', 'characterai', 'bot', 'gemini'],
-  },
-  {
-    slug: 'seen-something',
-    label: 'What they come across online',
-    terms: ['porn', 'pornography', 'violent', 'violence', 'gore', 'scary', 'inappropriate',
-      'adult content', 'nudes', 'stranger', 'grooming', 'self harm', 'suicide'],
   },
 ]
 
@@ -171,4 +215,39 @@ export function resolveWorry(raw: string): { slug: string; label: string; matche
   const hit = matchWorry(tidy)
   if (hit) return { ...hit, matched: true }
   return { slug: worrySlug(tidy), label: tidy, matched: false }
+}
+
+/** How many worries of their own a parent can add on the stage check. */
+export const OWN_WORRIES_MAX = 6
+
+/**
+ * Everything a parent typed, as separate lines (22 December 2026). They can add
+ * as many as they like, and the answer is saved as one string with a line each,
+ * so every row written before this still reads as the single worry it was.
+ */
+export function ownLines(raw: string | null | undefined): string[] {
+  const out: string[] = []
+  for (const line of (raw ?? '').split('\n')) {
+    const t = line.replace(/\s+/g, ' ').trim()
+    if (t && !out.some(o => o.toLowerCase() === t.toLowerCase())) out.push(t)
+  }
+  return out.slice(0, OWN_WORRIES_MAX)
+}
+
+/**
+ * Those lines as worries. "Robux, strangers and homework" in one box is three
+ * of ours, so a line is split at commas and "and" only when every part is a
+ * different worry we know. "Tears, shouting and slammed doors" stays whole.
+ */
+export function resolveOwn(raw: string | null | undefined): { slug: string; label: string; matched: boolean }[] {
+  const out: { slug: string; label: string; matched: boolean }[] = []
+  for (const line of ownLines(raw)) {
+    const parts = line.split(/,|;|&|\band\b/i).map(p => p.trim()).filter(Boolean)
+    const hits = parts.map(p => matchWorry(p)?.slug)
+    const split = parts.length > 1 && hits.every(Boolean) && new Set(hits).size === parts.length
+    for (const w of (split ? parts : [line]).map(resolveWorry)) {
+      if (w.slug && !out.some(o => o.slug === w.slug)) out.push(w)
+    }
+  }
+  return out
 }

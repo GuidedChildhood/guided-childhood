@@ -22,19 +22,18 @@
 //
 // Usage: node --experimental-strip-types scripts/check-baseline-seed.mjs
 
-import { ONBOARDING_TO_SLUG, LABEL, STARTER_SLUGS } from '../lib/concerns/worry-map.ts'
-import { WORRIES, CATCH_ALL_ID } from '../lib/onboarding/worries.ts'
+import { ONBOARDING_TO_SLUG, STARTER_SLUGS, tappedLabel } from '../lib/concerns/worry-map.ts'
+import { WORRIES, CATCH_ALL_ID, challengeFor } from '../lib/onboarding/worries.ts'
 
 const otherSlug = raw => raw.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60)
 
 function slugsFor(answers) {
-  const named = [...(answers.challenges ?? []), ...(answers.challenge ? [answers.challenge] : [])]
+  const named = answers.challenges?.length ? answers.challenges : answers.challenge ? [answers.challenge] : []
   const mapped = Array.from(new Set(named.map(c => ONBOARDING_TO_SLUG[String(c)]).filter(Boolean)))
   const ownWords = (answers.challenge_other ?? '').trim().slice(0, 80)
   const own = ownWords ? otherSlug(ownWords) : ''
-  const topUp = ch => { const out = [...ch]; for (const s of STARTER_SLUGS) { if (out.length >= STARTER_SLUGS.length) break; if (!out.includes(s)) out.push(s) } return out }
-  const slugs = own ? [own, ...mapped.filter(m => m !== own)] : topUp(mapped)
-  return slugs.map(s => ({ slug: s, label: s === own ? ownWords : LABEL[s] ?? s }))
+  const slugs = own ? [own, ...mapped.filter(m => m !== own)] : mapped.length ? mapped : [...STARTER_SLUGS]
+  return slugs.map(s => ({ slug: s, label: s === own ? ownWords : tappedLabel(s) }))
 }
 
 const all = WORRIES.map(w => w.id)
@@ -56,8 +55,13 @@ for (const [name, answers] of cases) {
 }
 // Every live tile must produce a row.
 for (const id of all.filter(i => i !== CATCH_ALL_ID)) {
-  const rows = slugsFor({ challenges: [id] })
+  // With the pathway key beside it, as sign up saves it: that key is not a worry.
+  const rows = slugsFor({ challenges: [id], challenge: challengeFor(id) })
   if (!rows.length) { console.log(`FAIL ${id} produced no row`); bad++ }
+  // One tick is one worry, in the words on the tile they tapped.
+  if (rows.length !== 1 || rows[0].label !== WORRIES.find(w => w.id === id).label) { console.log(`FAIL ${id} came back as ${rows.map(r => r.label).join(', ')}`); bad++ }
 }
+const { readFileSync } = await import('node:fs')
+if (!/answers\.challenges\.length\s*\?\s*answers\.challenges\s*:/.test(readFileSync(new URL('../lib/concerns/baseline.ts', import.meta.url), 'utf8').replace(/\n/g, ' '))) { console.log('FAIL baseline.ts reads the pathway key as a worry again'); bad++ }
 console.log(`\n${bad === 0 ? 'all passed' : bad + ' failed'}`)
 process.exit(bad === 0 ? 0 : 1)

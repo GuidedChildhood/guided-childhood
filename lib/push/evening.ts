@@ -91,6 +91,13 @@ export const WIND_DOWN: EveningLine = {
  * Done: the wind down. Not done: the one tap that keeps the streak going,
  * with the number when there is one worth naming. No loss language, ever.
  */
+/** The first check in, asked the evening a new parent was given their words. */
+export const HOW_DID_IT_GO: EveningLine = {
+  title: 'How did tonight go?',
+  body: 'One tap to tell us. That is your starting point.',
+  url: '/dashboard/checkin',
+}
+
 export function eveningLine(input: { done: boolean; streakCount: number; childName?: string | null }): EveningLine {
   if (input.done) return WIND_DOWN
   const kid = input.childName && input.childName !== 'Your child' ? input.childName : 'your child'

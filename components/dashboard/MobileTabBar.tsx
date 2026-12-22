@@ -2,8 +2,9 @@
 
 import Link from 'next/link'
 import { usePathname, useSearchParams, useRouter } from 'next/navigation'
-import { Suspense, useEffect, useState } from 'react'
+import { Suspense, useEffect, useRef, useState } from 'react'
 import { NOTIFS_CHANGED_EVENT } from '@/components/dashboard/NotificationsBell'
+import { TAB_BAR_READY } from '@/lib/ui/tab-bar'
 
 // The mobile bottom bar: Home, DiGi, Lessons, Quests, Scripts, Passport. The
 // two most asked for destinations, Scripts and Quests, are real tabs rather
@@ -140,10 +141,17 @@ function MobileTabBarInner({ pendingAsks = 0, digiWord = 0, childId = null }: { 
     .filter(t => (t.href === '/dashboard' ? pathname === '/dashboard' : pathname.startsWith(t.href)))
     .sort((a, b) => b.href.length - a.href.length)[0]?.href
   useEffect(() => { setPending(null) }, [pathname])
+  // Says the bar is React's now. The Moment button moves in here, and moving in
+  // before this made React throw the whole bar away and draw it again.
+  const barRef = useRef<HTMLElement>(null)
+  useEffect(() => {
+    barRef.current?.setAttribute('data-ready', '')
+    window.dispatchEvent(new Event(TAB_BAR_READY))
+  }, [])
   const active = pending ?? routeActive
 
   return (
-    <nav className="bottom-tab-bar">
+    <nav ref={barRef} className="bottom-tab-bar">
       {NAV_TABS.map(tab => {
         const isActive = tab.href === active
         const showBadge = tab.href === '/dashboard/quests' && pendingAsks > 0

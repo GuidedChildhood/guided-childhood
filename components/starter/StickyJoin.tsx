@@ -79,13 +79,21 @@ export default function StickyJoin({
       const y = window.scrollY
       const doc = document.documentElement
       const atEnd = y + window.innerHeight > doc.scrollHeight - 620
-      const quiet = quietOver ? document.getElementById(quietOver)?.getBoundingClientRect() : null
-      const over = !!quiet && quiet.top < window.innerHeight && quiet.bottom > 0
-      setShow((fromTop || y > 520) && !atEnd && !over)
+      // The block's own button, not the block: on a shorter phone the block came
+      // into view with its button still under the fold, the bar stepped aside,
+      // and there was no whole button on the screen (22 December 2026). So the
+      // bar stays until that button is fully up, whatever the page length.
+      const door = quietOver ? document.getElementById(quietOver)?.querySelector('a, button')?.getBoundingClientRect() : null
+      const wanted = door ? door.bottom > window.innerHeight || (door.bottom < 0 && !atEnd) : !atEnd
+      setShow((fromTop || y > 520) && wanted)
     }
     onScroll()
     window.addEventListener('scroll', onScroll, { passive: true })
-    return () => window.removeEventListener('scroll', onScroll)
+    window.addEventListener('resize', onScroll)
+    return () => {
+      window.removeEventListener('scroll', onScroll)
+      window.removeEventListener('resize', onScroll)
+    }
   }, [quietOver, fromTop])
 
   return (
@@ -94,7 +102,7 @@ export default function StickyJoin({
       style={{
         position: 'fixed', left: 0, right: 0, bottom: 0, zIndex: 40,
         padding: '10px 16px calc(10px + env(safe-area-inset-bottom))',
-        background: 'rgba(250,249,246,0.94)', backdropFilter: 'blur(8px)',
+        background: 'var(--cream)',
         borderTop: 'var(--edge)',
         transform: show ? 'translateY(0)' : 'translateY(115%)',
         transition: 'transform 0.28s cubic-bezier(0.22,1,0.36,1)',
@@ -114,12 +122,12 @@ export default function StickyJoin({
             fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-md)',
           }}
         >
-          {label} <span aria-hidden>→</span>
+          {label}
         </CTA>
         <p style={{
           margin: '6px 0 0', textAlign: 'center',
-          fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700,
-          letterSpacing: '0.04em', color: 'var(--ink-soft)',
+          fontSize: 'var(--text-sm)', fontWeight: 700, lineHeight: 1.35,
+          color: 'var(--ink-soft)',
         }}>
           {note}
         </p>
