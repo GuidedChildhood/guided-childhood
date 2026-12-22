@@ -39,7 +39,7 @@ const SCRIPT_9651 = {
 
 
 // Scripts 204, 9611 and 417, word for word from the live scripts table
-// (checked 22 November 2026), for the three DiGi films of that week:
+// (checked 22 November 2026; 417 again on 22 December after migration 436), for the three DiGi films of that week:
 // Roblox strangers, the Year 6 group chat and the teen bedroom.
 const SCRIPT_204 = {
   "sort_order": 204,
@@ -71,7 +71,7 @@ const SCRIPT_417 = {
   "category": "family-rules",
   "title": "Renegotiating the phone-free bedroom",
   "situation": "When a teenager pushes back on the phone staying out of the bedroom at night, arguing they are old enough to manage it.",
-  "say_this": "You are older now, so let us talk about this properly rather than me just laying down the law. The reason is not trust, it is sleep. Your phone in arm's reach at night makes good sleep almost impossible for anyone, me included. Let us find a version of this that works for you.",
+  "say_this": "You are older now, so let us talk about this properly. This is about sleep, not trust, and a phone in arm's reach makes sleep harder for me too. What would work for you and still keep it out of reach at night?",
   "not_this": "\"The rule is the rule, you are not special.\" Refusing to revisit a rule they have outgrown invites them to break it the moment you are not looking.",
   "why_it_works": "As teenagers mature, rules imposed without negotiation lose their force, because autonomy is the developmental priority. The science on sleep, however, does not change: a phone in the bedroom disrupts sleep through notifications, late-night use, and the pull to check. Reopening the conversation respectfully, while holding the principle, models how to keep a sound boundary while honouring their growing independence. A charging spot just outside the room is a common compromise that keeps the principle intact.",
   "tonight": "Sit down and renegotiate the bedroom phone rule together, holding the sleep principle while updating the detail."

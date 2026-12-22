@@ -306,3 +306,12 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 - 97 edits (69 scripts) on abuse, self harm, health, consent or the law need a named clinician or safeguarding lead first: `plans/script-review-2026-12-22/for-specialists.md`.
 - A shared child note carried a test child's name. It is gone, and the generator is now told never to use one.
 - Found on the way: no script has an embedding, so nothing can match scripts by meaning yet.
+
+## 22 December 2026: seven films for the pages Google shows most, and a solutions list
+
+- Justin: more videos to match the best Google pages, and the best solutions to common online problems, AI included.
+- Seven vertical films: Roblox chat, Fortnite ratings, TikTok feed, Pinterest, Spotify, AI homework, cloned voice. Real screens, no AI character or voice. All drafts, none booked to publish.
+- The five YouTube films booked for 22 to 30 December are drafts too, at his word: each one shows the old look.
+- Script 417 changed in migration 436 the same day, so the bedroom phone film was made again with the live words. A film is checked against the scripts table on the day it is made.
+- `solutions.md` lists twelve problems and five new ideas, the promise button first. None is built or tested.
+- Detail: `content/packs/2026-12-22-search-films/`. PR 2104.

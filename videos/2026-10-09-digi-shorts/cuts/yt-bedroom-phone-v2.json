@@ -105,27 +105,18 @@
      "t": 0,
      "S": 2.75,
      "fx": 195,
-     "fy": 420,
+     "fy": 500,
      "py": 760
     }
    ],
    "inScreen": [
     {
      "cls": "underline",
-     "x": 59,
-     "y": 593,
-     "w": 235,
+     "x": 60,
+     "y": 542,
+     "w": 244,
      "h": 3,
      "t0": 1.0,
-     "t1": 6.0
-    },
-    {
-     "cls": "underline",
-     "x": 59,
-     "y": 618,
-     "w": 48,
-     "h": 3,
-     "t0": 1.4,
      "t1": 6.0
     }
    ],
@@ -137,7 +128,7 @@
     },
     {
      "kind": "caption",
-     "text": "So say it. The reason is *sleep*.",
+     "text": "So say it. It's about *sleep*.",
      "y": 1385,
      "t0": 0.9
     }

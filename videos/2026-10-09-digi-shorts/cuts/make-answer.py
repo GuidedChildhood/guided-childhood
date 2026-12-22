@@ -40,7 +40,7 @@ FILMS = {
     dict(id='hook', dur=4.4, bg=ESPRESSO, dark=True, fadeIn=0, overlays=[big('"You don\'t trust me."', 330, size=168),
          dict(kind='band', text="She's 14. She wants her phone in her room at night.", y=930, t0=0.5, align='left', size=72), slate], sfx=[dict(name='sfx-tap', at=0.5, vol=0.15)]),
     card('cost', 7.0, GOLD, 'What it costs', 'A phone at bedtime is linked to about double the odds of too little sleep.', cite='Carter and others, 2016. 20 studies, 125,198 children.'),
-    say('stills/deck-417-say.png', 6.0, 420, [line(59, 593, 235, 1.0), line(59, 618, 48, 1.4)], 'So say it. The reason is *sleep*.'),
+    say('stills/deck-417-say.png', 6.0, 500, [line(60, 542, 244, 1.0)], "So say it. It's about *sleep*."),
     dict(id='tonight', dur=4.4, src='stills/bedroom-tonight.png', ground='white', fadeIn=0.12, cam=[dict(t=0, S=2.8, fx=195, fy=300, py=800)], overlays=[veil, cap('Your phone goes there *too*.')]),
     gain('No phone by the bed at 1am. Hers or yours.', CREAM)]),
   'yt-robux-v2': dict(start=150, shots=[

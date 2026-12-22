@@ -1,0 +1,183 @@
+{
+ "name": "yt-ai-voice",
+ "look": "flat",
+ "shots": [
+  {
+   "id": "hook",
+   "dur": 5.0,
+   "bg": "#2E2818",
+   "dark": true,
+   "fadeIn": 0,
+   "overlays": [
+    {
+     "kind": "band",
+     "text": "\"Mum? I need money. Now.\"",
+     "y": 330,
+     "t0": 0,
+     "align": "left",
+     "instant": true,
+     "size": 168
+    },
+    {
+     "kind": "band",
+     "text": "It's her voice. It isn't her.",
+     "y": 1080,
+     "t0": 0.7,
+     "align": "left",
+     "size": 80
+    },
+    {
+     "kind": "eyebrow",
+     "text": "An example. Real app screen.",
+     "y": 1440,
+     "t0": 0,
+     "instant": true,
+     "align": "left",
+     "size": 26
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-notify",
+     "at": 0.05,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "how",
+   "dur": 6.6,
+   "bg": "#EDC35F",
+   "dark": false,
+   "fadeIn": 0.12,
+   "overlays": [
+    {
+     "kind": "science",
+     "y": 400,
+     "t0": 0.05,
+     "eyebrow": "How it works",
+     "claim": "Three seconds of sound can be enough to copy a voice.",
+     "cite": "Starling Bank, 2024."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.05,
+     "vol": 0.22
+    }
+   ]
+  },
+  {
+   "id": "say",
+   "dur": 6.0,
+   "src": "stills/deck-908-say.png",
+   "srcH": 1000,
+   "fadeIn": 0.12,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.75,
+     "fx": 195,
+     "fy": 530,
+     "py": 760
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "underline",
+     "x": 177,
+     "y": 589,
+     "w": 141,
+     "h": 3,
+     "t0": 1.0,
+     "t1": 6.0
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "veil",
+     "h": 300,
+     "t0": 0
+    },
+    {
+     "kind": "caption",
+     "text": "Agree a family *password*.",
+     "y": 1385,
+     "t0": 0.9
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.16
+    }
+   ]
+  },
+  {
+   "id": "do",
+   "dur": 7.8,
+   "bg": "#F9F8F6",
+   "dark": false,
+   "fadeIn": 0.12,
+   "overlays": [
+    {
+     "kind": "rows",
+     "title": "Pick it tonight.",
+     "y": 330,
+     "t0": 0,
+     "rows": [
+      {
+       "n": "1",
+       "t": "Not a pet. Not a birthday.",
+       "at": 0.5
+      },
+      {
+       "n": "2",
+       "t": "Say it. Never text it.",
+       "at": 2.2
+      },
+      {
+       "n": "3",
+       "t": "Practise it once, for real.",
+       "at": 4.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gain",
+   "dur": 6.4,
+   "bg": "#2E2818",
+   "dark": true,
+   "fadeIn": 0.12,
+   "overlays": [
+    {
+     "kind": "science",
+     "y": 400,
+     "t0": 0.05,
+     "eyebrow": "What you get",
+     "claim": "A frightening call. And one question to ask.",
+     "cite": ""
+    },
+    {
+     "kind": "caption",
+     "text": "What stage is your child? *guidedchildhood.com*",
+     "y": 1240,
+     "t0": 3.4,
+     "pace": 0.05,
+     "bare": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.05,
+     "vol": 0.22
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "name": "yt-tiktok-feed",
+ "look": "flat",
+ "shots": [
+  {
+   "id": "hook",
+   "dur": 4.6,
+   "bg": "#F9F8F6",
+   "dark": false,
+   "fadeIn": 0,
+   "overlays": [
+    {
+     "kind": "band",
+     "text": "One sad video. Watched twice.",
+     "y": 330,
+     "t0": 0,
+     "align": "left",
+     "instant": true,
+     "size": 176
+    },
+    {
+     "kind": "band",
+     "text": "Now TikTok thinks she wants more.",
+     "y": 1110,
+     "t0": 0.7,
+     "align": "left",
+     "size": 80
+    },
+    {
+     "kind": "eyebrow",
+     "text": "An example family. Real app screens.",
+     "y": 1440,
+     "t0": 0,
+     "instant": true,
+     "align": "left",
+     "size": 26
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-tap",
+     "at": 0.7,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "cost",
+   "dur": 4.8,
+   "bg": "#2E2818",
+   "dark": true,
+   "fadeIn": 0.12,
+   "overlays": [
+    {
+     "kind": "science",
+     "y": 400,
+     "t0": 0.05,
+     "eyebrow": "What she may think",
+     "claim": "That the feed knows something about her.",
+     "cite": ""
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.05,
+     "vol": 0.22
+    }
+   ]
+  },
+  {
+   "id": "say",
+   "dur": 5.6,
+   "src": "stills/deck-9604-say.png",
+   "srcH": 1000,
+   "fadeIn": 0.12,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.75,
+     "fx": 195,
+     "fy": 720,
+     "py": 800
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "underline",
+     "x": 123,
+     "y": 819,
+     "w": 148,
+     "h": 3,
+     "t0": 1.0,
+     "t1": 5.6
+    },
+    {
+     "cls": "underline",
+     "x": 60,
+     "y": 844,
+     "w": 145,
+     "h": 3,
+     "t0": 1.4,
+     "t1": 5.6
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "veil",
+     "h": 300,
+     "t0": 0
+    },
+    {
+     "kind": "caption",
+     "text": "TikTok got you *wrong*.",
+     "y": 1385,
+     "t0": 0.9
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.16
+    }
+   ]
+  },
+  {
+   "id": "do",
+   "dur": 9.0,
+   "bg": "#EDC35F",
+   "dark": false,
+   "fadeIn": 0.12,
+   "overlays": [
+    {
+     "kind": "rows",
+     "title": "Two minutes, together.",
+     "y": 330,
+     "t0": 0,
+     "rows": [
+      {
+       "n": "1",
+       "t": "Press and hold three sad ones. Not interested.",
+       "at": 0.4
+      },
+      {
+       "n": "2",
+       "t": "Search two things she loves.",
+       "at": 2.8
+      },
+      {
+       "n": "3",
+       "t": "Still sad? Refresh the feed. It starts again.",
+       "at": 4.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gain",
+   "dur": 6.4,
+   "bg": "#F9F8F6",
+   "dark": false,
+   "fadeIn": 0.12,
+   "overlays": [
+    {
+     "kind": "science",
+     "y": 400,
+     "t0": 0.05,
+     "eyebrow": "What you get",
+     "claim": "She can steer it now. And you've seen it.",
+     "cite": ""
+    },
+    {
+     "kind": "caption",
+     "text": "What stage is your child? *guidedchildhood.com*",
+     "y": 1240,
+     "t0": 3.4,
+     "pace": 0.05,
+     "bare": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.05,
+     "vol": 0.22
+    }
+   ]
+  }
+ ],
+ "music": {
+  "file": "music-leberch.mp3",
+  "mediaStart": 80,
+  "lane": [
+   [
+    0,
+    0.18
+   ],
+   [
+    27.4,
+    0.18
+   ],
+   [
+    27.9,
+    0.26
+   ],
+   [
+    29.2,
+    0.26
+   ],
+   [
+    30.4,
+    0
+   ]
+  ]
+ }
+}

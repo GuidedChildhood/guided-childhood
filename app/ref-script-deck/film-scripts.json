@@ -207,5 +207,27 @@
   "not_this": "We will see. Stop asking. If you keep going on about it you will not get one at all.",
   "why_it_works": "The first phone lands with the move to secondary school. In the UK, ownership jumps from 56 percent of ten year olds to 83 percent of eleven year olds, and Ofcom calls starting senior school the tipping point. A parent who plans in Year 6 is planning in the one year when the phone is still an idea rather than an object, and every decision is easier before the box is opened.\n\nThree decisions carry almost all the evidence. Where it charges, because a device in the bedroom overnight, even switched off, costs sleep across 125,000 children, and the first phone shows up in sleep before it shows up anywhere else. What it is for, because a phone that starts narrow can widen, and one that starts wide cannot be narrowed without a war. And the no confiscation promise, because the Children's Commissioner found many children would not turn to their family first when something goes wrong online, and the reason is that telling has cost them the phone before.\n\nSaying all three now, out loud, in the child's hearing, does something a rule imposed in October cannot: it makes the child a co author of the plan, and children keep plans they helped write.",
   "tonight": "Tonight, ask them where they think the phone should charge at night and why. Whatever they say, you have started the plan, and you have not said no."
+ },
+ "9652": {
+  "sort_order": 9652,
+  "stage_id": "builder",
+  "category": "school-and-ai",
+  "title": "Ask the AI together, hints not answers",
+  "situation": "They have discovered that a chatbot will do the homework, or you have a feeling they are about to. Either way, they are meeting AI on their own, and you would rather be in the room.",
+  "say_this": "Show me how you ask it. Let us try it together. Here is our rule: it is allowed to explain and to quiz you, and it is not allowed to give you the answer. Ask it \"how would I work this out\" rather than \"what is the answer\". And then we check what it says, because it gets things wrong and sounds sure when it does.",
+  "not_this": "You are cheating. No AI in this house.",
+  "why_it_works": "The checking habit matters as much. Ofcom showed a picture made by AI to teenagers who said they could spot one, and a quarter of them got it wrong. A child who has caught the chatbot being wrong, sitting next to you, has a reason to check it next time. That is a good habit to start early.",
+  "tonight": "Tonight, sit together and use your account, with you doing the typing. ChatGPT, for one, is not meant for under 13s. Leave out names, school and photos. Ask it one homework question twice, first for the answer and then for how to work it out, and talk about the difference. Then ask it something you both know, and see whether it gets it right."
+ },
+ "908": {
+  "sort_order": 908,
+  "stage_id": "shaper",
+  "category": "school-and-ai",
+  "title": "Voice cloning and scams",
+  "situation": "When a child needs to understand that voices can now be faked to trick people.",
+  "say_this": "Scammers can now copy a voice well enough to sound like family in trouble. So if anyone ever calls asking for money or secrets in a panic, we will use a family password to check it is really us.",
+  "not_this": "Just never answer the phone to anyone you do not know and you will be fine.",
+  "why_it_works": "Avoiding all calls is neither realistic nor the actual risk, which is trusted voices. A shared password gives them a concrete defence and a calm response when a call feels urgent and frightening.",
+  "tonight": "Choose a family password together that only you would know and agree when to use it."
  }
 }
