@@ -81,8 +81,20 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   // the words, not a pitch for the words.
   const description = `"${script.say_this}"`.slice(0, 200)
   return {
-    title: `${script.title} · Guided Childhood`,
+    // The root layout adds " | Guided Childhood" to every title, so naming the
+    // brand here too printed it twice in a search result and a browser tab
+    // (search review, 21 December 2026).
+    title: script.title,
     description,
+    // SHARED, NOT SEARCHED (search review, 21 December 2026). There are 41 of
+    // these linked from the app pages, each about 210 words on an address
+    // made of an id. Google had already stopped fetching our thin pages
+    // (Crawl stats, 14 December), and these were 41 more for it to weigh the
+    // site by. noindex keeps them out of search; follow keeps the links on
+    // them counting, and a shared link opens exactly as before. If a script
+    // ever becomes a search page it gets a readable address and a full
+    // answer first, which is new page work.
+    robots: { index: false, follow: true },
     // Its own address as the canonical (14 December 2026): a shared link picks
     // up tracking parameters, and without this each one read as its own page.
     alternates: { canonical: absoluteUrl(`/say/${script.id}`) },

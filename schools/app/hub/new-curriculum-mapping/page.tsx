@@ -9,7 +9,14 @@ import {
 import CoverageBar from '@gc/shared/components/CoverageBar'
 import { PAGE_SHELL } from '@gc/shared/page-scale'
 
-export const metadata = { title: 'The new national curriculum, and what this scheme already teaches of it' }
+export const metadata = {
+  // Titles under 60 and descriptions under 160 characters, and a canonical on
+  // every open page (search review, 21 December 2026): past those lengths a
+  // search result cuts the line or writes its own.
+  title: { absolute: 'The new national curriculum, mapped to this scheme' },
+  description: 'The consultation on a new national curriculum, line by line in the Department\'s own words, with the lessons in this scheme that already teach each one.',
+  alternates: { canonical: 'https://schools.guidedchildhood.com/hub/new-curriculum-mapping' },
+}
 
 // THE NEW CURRICULUM MAP (30 November 2026). The government's consultation
 // on a new national curriculum puts misinformation, algorithms, AI made

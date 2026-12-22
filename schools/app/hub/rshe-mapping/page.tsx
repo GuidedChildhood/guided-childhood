@@ -8,7 +8,11 @@ import RequirementList from './RequirementList'
 import { PAGE_SHELL } from '@gc/shared/page-scale'
 
 export const metadata = {
-  title: 'RSHE 2026: every online requirement, and the lesson that teaches it',
+  // Titles under 60 and descriptions under 160 characters, and a canonical on
+  // every open page (search review, 21 December 2026): past those lengths a
+  // search result cuts the line or writes its own.
+  title: { absolute: 'RSHE 2026: every online requirement, mapped to a lesson' },
+  alternates: { canonical: 'https://schools.guidedchildhood.com/hub/rshe-mapping' },
   description: 'Every digital and online requirement in the RSHE statutory guidance in force from 1 September 2026, in its own words, with the lesson that teaches it.',
 }
 

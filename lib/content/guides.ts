@@ -96,6 +96,15 @@ export type Guide = {
   script?: { id: string; heading: string }
   /** Sources beyond the issue's own, for a claim the issue does not carry. */
   sources?: { name: string; url: string }[]
+  /**
+   * The free printables that belong with this guide, by their slug in
+   * content/printables/free-tasters.json (search review, 21 December 2026).
+   * The 34 printable pages were linked from /free and nowhere else, so a
+   * parent reading about the bedroom phone never met the sign for the kitchen
+   * shelf, and a crawler had one path to each. Only a printable that does the
+   * thing the guide describes goes here; one on hold is never shown.
+   */
+  printables?: string[]
 }
 
 export const GUIDES: Guide[] = [
@@ -113,8 +122,13 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 4 to 16',
     intro: 'The government has said that from 26 May 2027 the minimum age for social media rises to 16, under regulations laid in Parliament on 8 December 2026, which both Houses still have to approve. The duty falls on the platforms, which will have to check ages, and nothing in the rules falls on you or your child. What the rules settle is when. Getting a child ready for the day the feed switches on is still left to families, and that is the part you can start on now.',
     issueKey: 'ban_2027',
+    printables: ['road-to-16-board-game', 'passport'],
+    // Headings that name the topic (search review, 21 December 2026): these
+    // four still read "What works" and "If your child is younger".
+    worksHeading: 'What to do with the years before 16',
+    youngerHeading: 'How do I get ready for the ban with a younger child?',
     published: '2026-12-08',
-    updated: '2026-12-15',
+    updated: '2026-12-21',
     ownIssue: {
       key: 'ban_2027', bands: ['11-13', '8-10', '13-15'],
       name: 'The ban is coming and I do not know what it means for us',
@@ -168,6 +182,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 9 to 13',
     intro: 'Get your child ready for their first phone before the box is opened. Agree three things together: what the phone is for, where it charges at night, and a promise from you that telling you about something bad online will never cost them the phone. Set it up as a child\'s phone, linked to yours, with only the essentials on the first day, and open it up a step at a time as trust grows. Ofcom found phone ownership goes from 56 percent at ten to 83 percent at eleven, so for many families this Christmas is the moment. The free stage check tells you where your child is now.',
     issueKey: 'first_phone',
+    printables: ['phone-treasure-hunt', 'first-phone-kit'],
     published: '2026-11-29',
     updated: '2026-12-15',
     apps: ['whatsapp', 'snapchat', 'tiktok', 'youtube'],
@@ -229,8 +244,13 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 6 to 13',
     intro: 'Set it up before it is wrapped, on a child account linked to yours, with four things sorted: the age level, a daily play limit and bedtime, who they can talk to online, and whether it can spend money. Nintendo, Xbox, PlayStation and Amazon each have family settings, run from your own phone or account. The last thing is a conversation rather than a setting: how much Christmas money can go on the game, agreed before the first ask.',
     issueKey: 'in_game_spending',
+    printables: ['family-tech-rules', 'screens-at-grannys'],
+    // Headings that name the topic (search review, 21 December 2026): these
+    // four still read "What works" and "If your child is younger".
+    worksHeading: 'What keeps spending calm on a new tablet or console',
+    youngerHeading: 'When do I first talk to my child about spending in games?',
     published: '2026-11-29',
-    updated: '2026-12-02',
+    updated: '2026-12-21',
     apps: ['fortnite', 'roblox', 'minecraft', 'ea-sports-fc', 'call-of-duty'],
     why: {
       q: 'Why sort the spending before the first game?',
@@ -267,8 +287,13 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 4 to 13',
     intro: 'Agree a Christmas version of your usual rules together before the day, rather than making them up on Boxing Day: a longer screen day planned on purpose, the same night time lines, and a date when the holiday goes back to normal. The Christmas holidays run about two weeks, and the routine that holds a school day goes with them. A plan your child helped make is the one they keep when the new presents come out.',
     issueKey: 'holiday_creep',
+    printables: ['holiday-screen-deal', 'christmas-countdown'],
+    // Headings that name the topic (search review, 21 December 2026): these
+    // four still read "What works" and "If your child is younger".
+    worksHeading: 'What holds screen time together over Christmas',
+    youngerHeading: 'What do Christmas screen rules look like for a younger child?',
     published: '2026-11-28',
-    updated: '2026-11-28',
+    updated: '2026-12-21',
     apps: ['youtube', 'roblox', 'minecraft'],
     why: {
       q: 'Why do screen rules slip over Christmas?',
@@ -300,6 +325,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 8 to 13',
     intro: 'If every evening ends in the same row about five more minutes, you are not on your own. Ofcom found that 32 percent of parents find it hard to control their child\'s screen time. The short answer is to agree the amount once, at a calm time, and let a timer call the end. What you are really arguing about each night is who decides, and at the moment that gets decided fresh every evening.',
     issueKey: 'negotiation',
+    printables: ['earn-your-screen-time', 'screen-time-tokens'],
     published: '2026-11-02',
     updated: '2026-12-14',
     // The full answer, 14 December 2026 (plans/2026-12-14-guides-full-answer-plan.md).
@@ -342,6 +368,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 9 to 12',
     intro: 'There is no right age, and most UK families decide in Year 6. Ofcom found smartphone ownership jumps from 56 percent at ten to 83 percent at eleven, the year children move to secondary school. So when your child says everyone in the class has one, they are close to right. The question that will matter more a year from now is what the phone arrives into.',
     issueKey: 'first_phone',
+    printables: ['first-phone-kit', 'family-phone-agreement'],
     published: '2026-11-02',
     updated: '2026-12-14',
     apps: ['whatsapp', 'snapchat', 'tiktok'],
@@ -385,6 +412,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 8 to 13',
     intro: 'The short answer is one fixed amount a month, agreed before the next ask, with your card taken off the account. Robux, skins and loot boxes are built to ask your child, and you only hear about it afterwards. Ofcom found in 2025 that 53 percent of UK 8 to 17 year olds who play games spend money in them. A plan your child helped set holds better than a lock they are trying to get round.',
     issueKey: 'in_game_spending',
+    printables: ['star-swap-shop'],
     published: '2026-11-02',
     updated: '2026-12-15',
     apps: ['roblox', 'fortnite', 'brawl-stars', 'ea-sports-fc'],
@@ -434,6 +462,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 11 to 15',
     intro: 'For most families the answer is that the phone sleeps somewhere else, and that it is easier to start that way than to change it later. A study that tracked teenagers\' phones on school nights found 52 percent used them between midnight and 4am at least once. If you have ever seen the glow under the door at one in the morning, you already know the question.',
     issueKey: 'night_phone',
+    printables: ['where-phones-sleep', 'devices-sleep-here-sign'],
     published: '2026-11-28',
     updated: '2026-12-14',
     apps: ['tiktok', 'snapchat', 'youtube'],
@@ -478,6 +507,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 8 to 13',
     intro: 'Stop at the end of a match, agreed before the first one starts, and most of the fight goes. You say time is up, they say one more minute, and the shouting begins. Most of the time they are stuck: many online matches cannot be paused, and leaving early lets their team down. Ofcom found that 72 percent of 8 to 17 year olds play games online, so this is an ordinary evening in a lot of homes.',
     issueKey: 'gaming_stop',
+    printables: ['star-chart', 'weekly-routine-chart'],
     published: '2026-11-28',
     updated: '2026-12-15',
     apps: ['fortnite', 'roblox', 'call-of-duty', 'ea-sports-fc'],
@@ -521,6 +551,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 4 to 10',
     intro: 'The tears when the tablet goes off do not mean you have got it wrong. They are very common between four and ten, and the fix is smaller than it feels: let the episode or a timer end the screen, and stop counting down. When researchers asked families with children aged one to five to log every screen time ending for two weeks, the endings that came after a two minute warning were followed by more upset than the ones without.',
     issueKey: 'transition_off',
+    printables: ['calm-down-kit', 'star-breathing-poster'],
     published: '2026-11-28',
     updated: '2026-12-14',
     apps: ['youtube-kids', 'youtube', 'roblox'],
@@ -564,6 +595,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 4 to 13',
     intro: 'The foul mood after the tablet is common, and it usually eases when sessions get shorter, end the same way each day and lead straight into something else. The screen goes off and the next hour is the hardest of the day. You are not imagining the pattern. When researchers in Canada followed 315 preschool children through their parents\' reports, more tablet time at three and a half went with more anger a year later, and more anger then went with more tablet time the year after.',
     issueKey: 'post_screen_crash',
+    printables: ['feelings-cards', 'calm-down-kit'],
     published: '2026-11-28',
     updated: '2026-12-15',
     apps: ['fortnite', 'roblox', 'youtube'],
@@ -607,6 +639,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 4 to 10',
     intro: 'Turn autoplay off, agree where the watching ends before it starts, and let the device do the stopping. One more becomes five more, and then the argument. That says very little about your child\'s willpower. The next video is chosen and started for them, before they have had a moment to decide.',
     issueKey: 'autoplay',
+    printables: ['planet-day-flip-chart', 'routine-picture-cards'],
     published: '2026-11-28',
     updated: '2026-12-15',
     apps: ['youtube', 'youtube-kids', 'netflix'],
@@ -650,6 +683,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 9 to 13',
     intro: 'Most big apps set their own minimum age at 13, and the government has said that from 26 May 2027 the UK minimum rises to 16. The asking starts well before either, often at nine or ten, because a friend already has it. A flat no tends to teach a child to set the account up without you. A plan keeps it in the open.',
     issueKey: 'social_media_request',
+    printables: ['passport', 'road-to-16-board-game'],
     published: '2026-11-28',
     updated: '2026-12-14',
     apps: ['tiktok', 'instagram', 'snapchat', 'bereal'],
@@ -872,6 +906,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 9 to 15',
     intro: 'Put the phone in another room for homework, and help with the work instead of guarding the door. If homework stretches across the whole evening, the phone on the desk is usually part of why. Every buzz pulls them out of the work, and getting back in takes longer than the glance did. In a US study that tracked the phones of 203 children aged 11 to 17, the typical child received 237 notifications a day.',
     issueKey: 'homework_displacement',
+    printables: ['school-year-planner', 'jobs-board'],
     published: '2026-11-28',
     updated: '2026-12-16',
     // The full answer, 16 December 2026 (plans/2026-12-14-guides-full-answer-plan.md, week 4).
@@ -916,6 +951,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 4 to 15',
     intro: 'Make meals phone free for everyone at the table, grown ups included, and agree it together so it is a family rule. Dinner is often the only time in the day when the whole family is in one room. A phone at the table takes away the easy talk that happens there. The American Academy of Pediatrics names the dinner table as one of the places in a home to keep free of screens.',
     issueKey: 'mealtime_phones',
+    printables: ['table-talk-cards', 'family-tech-rules'],
     published: '2026-11-28',
     updated: '2026-12-16',
     // The full answer, 16 December 2026 (plans/2026-12-14-guides-full-answer-plan.md, week 4).
@@ -1046,6 +1082,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 13 to 16',
     intro: 'Stop handing the rules down and start writing them together, with a date to look at them again. By thirteen most children see their phone as their own business, so a rule that arrives from above gets resisted and then hidden. The nightly fight is usually a sign that the rules are due to be shared.',
     issueKey: 'constant_battle',
+    printables: ['jobs-board', 'screen-reset-journal'],
     published: '2026-11-28',
     updated: '2026-12-15',
     apps: ['tiktok', 'instagram', 'snapchat'],
@@ -1147,8 +1184,13 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 3 to 13',
     intro: 'Go back to it, today if you can. Say you shouted, say that was not okay, and tell them the shouting was yours and never their fault. Going back like this is called repair, and it is the part you can still do something about. The guilt is common too: parents on Mumsnet describe feeling awful for days, long after the child has moved on. It is more use spent on one short sentence to your child than on another bad night for you.',
     issueKey: 'shouted_guilt',
+    printables: ['say-this', 'feelings-cards'],
+    // Headings that name the topic (search review, 21 December 2026): these
+    // four still read "What works" and "If your child is younger".
+    worksHeading: 'What to say after you have shouted',
+    youngerHeading: 'How do I say sorry to a child under five?',
     published: '2026-12-08',
-    updated: '2026-12-08',
+    updated: '2026-12-21',
     ownIssue: {
       key: 'shouted_guilt', bands: ['4-7', '8-10', '11-13'],
       name: 'I shouted and I feel awful',

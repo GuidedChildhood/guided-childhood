@@ -17,7 +17,11 @@ import { PAGE, PAGE_SHELL } from '@gc/shared/page-scale'
 
 export const metadata: Metadata = {
   title: 'Pricing',
-  description: 'One annual licence per school, priced by phase and size, from £495 a year. Paid by invoice with 30 day terms. One code opens the whole curriculum for every teacher on your staff.',
+  // Titles under 60 and descriptions under 160 characters, and a canonical on
+  // every open page (search review, 21 December 2026): past those lengths a
+  // search result cuts the line or writes its own.
+  description: 'One annual licence per school, priced by phase and size, from £495 a year. Paid by invoice. One code opens the whole curriculum for every teacher.',
+  alternates: { canonical: 'https://schools.guidedchildhood.com/pricing' },
 }
 
 const eyebrow: React.CSSProperties = {

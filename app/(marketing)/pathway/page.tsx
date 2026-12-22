@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import { pageMetadata } from '@/lib/seo/meta'
 import Link from 'next/link'
 import { STAGES } from '@/lib/content/stages'
+import { TRY_LESSONS } from '@/lib/content/try-lessons'
 
 export const metadata: Metadata = pageMetadata({
   title: 'The full pathway, ages 4 to 16',
@@ -309,6 +310,31 @@ export default function PathwayPage() {
                       Read →
                     </Link>
                   </div>
+                </div>
+
+                {/* One real lesson per stage, open to anyone (search review, 21
+                    December 2026). Four of the five sample lessons were in the
+                    sitemap with no page linking to them, so a parent on this
+                    page could not reach them and a crawler had no path to
+                    them either. */}
+                <div style={{ padding: '0 28px 24px' }}>
+                  <Link
+                    href={`/try/${TRY_LESSONS[stage.id]}`}
+                    data-track={`pathway-try-${stage.id}`}
+                    style={{
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      minHeight: '44px',
+                      fontWeight: 700,
+                      fontSize: '.88rem',
+                      color: 'var(--ink)',
+                      textDecoration: 'underline',
+                      textDecorationColor: col.deep,
+                      textUnderlineOffset: '3px',
+                    }}
+                  >
+                    A free sample lesson from the {stage.name} stage
+                  </Link>
                 </div>
 
               </article>

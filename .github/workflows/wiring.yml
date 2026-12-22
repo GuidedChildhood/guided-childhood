@@ -241,6 +241,9 @@ jobs:
       # Our link is guidedchildhood.com. The .co.uk 404ed under every post in the
       # 19 October social week pack, so it may not come back into the copy.
       - run: node scripts/check-live-domain.mjs
+      # No parent can mark themselves as paid or restart their free days. The
+      # lock was undone once by a later migration without anybody noticing.
+      - run: node scripts/check-paid-columns.mjs
       # A crisis line that has closed is never given to a child or a parent.
       - run: node scripts/check-closed-helplines.mjs
       # Every parent piece ends at the stage check: the hook line plus its /v/

@@ -29,8 +29,8 @@
 // ── What the emails are allowed to claim ─────────────────────────────────────
 //
 // The same rule as the rest of the programme. Research names stay inside the
-// set the code already carries (screen-balance.ts: WHO, the American Academy of
-// Pediatrics, the RCPCH, Sue Atkins), described only at the breadth of their
+// set the code already carries (screen-balance.ts: WHO, the UK under 5s guidance,
+// the Canadian movement guidelines, Sue Atkins), described only at the breadth of their
 // published positions. No studies, no percentages, no numbers we cannot trace.
 // Where the honest claim is narrower than the impressive one, take the narrow
 // one. Everything about our own product is checkable in the app today.
