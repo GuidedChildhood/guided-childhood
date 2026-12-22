@@ -471,7 +471,9 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
               </span>
             </div>
           )}
-          <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(2rem, 7.5vw, 2.9rem)', fontWeight: 900, letterSpacing: '-0.03em', color: 'var(--ink)', lineHeight: 1.08, margin: '0 0 14px' }}>
+          {/* Never wider than its longest word allows, at the top of the iPhone's text
+              size dial (check-larger-text). */}
+          <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'min(clamp(2rem, 7.5vw, 2.9rem), 16vw)', fontWeight: 900, letterSpacing: '-0.03em', color: 'var(--ink)', lineHeight: 1.08, margin: '0 0 14px' }}>
             {headline.split(' ').map((word, i, arr) => (
               <span key={i} className="wow-word" style={{ display: 'inline-block', whiteSpace: 'pre' }}>{word}{i < arr.length - 1 ? ' ' : ''}</span>
             ))}
