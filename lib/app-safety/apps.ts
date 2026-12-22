@@ -125,7 +125,7 @@ export const APPS: AppEntry[] = [
       "sourceUrl": "https://www.tiktok.com/support/faq_detail?id=7543604781667867142",
       "steps": [
         "On your own phone, open TikTok, tap Profile, tap the Menu button, then Settings and privacy.",
-        "Tap Family Pairing, tap Continue, choose Parent, tap Next and follow the steps to link with your teen's account.",
+        "Tap Family Pairing, tap Continue as guardian and follow the steps to send your teen the invite.",
         "Set the daily screen time limit for your teen.",
         "Add Schedule time away for the hours you want TikTok off, such as overnight or school hours.",
         "Turn on Restricted Mode and add any filter keywords.",

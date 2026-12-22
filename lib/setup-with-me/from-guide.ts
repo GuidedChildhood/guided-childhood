@@ -80,7 +80,7 @@ const tiktokSteps: SetupStep[] = [
     id: 'tiktok_pair', first: true,
     title: 'Pair your account with theirs',
     path: ['Profile', 'Menu', 'Settings and privacy', 'Family Pairing'],
-    detail: 'On your own phone. Tap Continue, choose Parent, tap Next and follow the steps to link with your teen\'s account. Once paired, your teen can make settings stricter but cannot loosen them.',
+    detail: 'On your own phone. Tap Continue as guardian and follow the steps to send your teen the invite. Once paired, your teen can make settings stricter but cannot loosen them.',
     sourceUrl: TT, checked: tiktok.checked,
   },
   {
