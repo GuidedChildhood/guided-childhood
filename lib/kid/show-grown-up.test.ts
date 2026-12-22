@@ -5,7 +5,7 @@ import {
   PROMISE_WORDS, promiseKindFor, promiseBy, promiseDate, beforeTap, showsThreat, showsStatus, THREAT_LEAD, THREAT_STEPS,
   LITTLE_GO_NOW, SHOW_LABEL, statusWords, showStateOf, parentSteps, PARENT_ROUTES, showPush, showHref, reminderDue,
 } from './show-grown-up'
-import { SITUATION_KEYS, isAlertKey, isSituationKey } from './ask-before-tap'
+import { PHOTO_ASK_FIRST, SITUATION_KEYS, isAlertKey, isSituationKey } from './ask-before-tap'
 import { recordAskAlert, type AlertDb } from './ask-before-tap-alert'
 import { getNotifications } from '../notifications/collect'
 
@@ -206,4 +206,8 @@ test('the clear out runs on its own', () => {
 test('before migration 442 nothing is offered: never a button that cannot send', () => {
   assert.match(read('app/k/[token]/check/page.tsx'), /show=\{ready \?/)
   assert.match(read('app/api/children/show-promise/route.ts'), /showReady\(admin\)\)\) return NextResponse\.json\(\{ offer: null/)
+})
+
+test('the photo line is the same in the older alert and on this screen', () => {
+  assert.ok(parentSteps(null).includes(PHOTO_ASK_FIRST))
 })

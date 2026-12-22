@@ -154,8 +154,9 @@ export function helpLinesFor(key: SituationKey, stage: string): HelpLine[] {
 
 /** What the parent is told, in their words. Never the child's words, which are
  *  never kept: only which of the six they chose. */
-/** Said wherever a parent is told about a photo worry that came from the box. */
-export const PHOTO_ASK_FIRST = 'Ask what it is before you look. If it is a naked picture of a child, do not look at it, copy it or send it.'
+/** Said wherever a parent is told about a photo worry that came from the box.
+ *  The promise button's parent screen says it too, in the same words. */
+export const PHOTO_ASK_FIRST = 'Ask what it is before you look. If it is a naked picture of a child, do not look at it, copy it, save it or send it.'
 
 export const PARENT_LINE: Record<SituationKey, string> = {
   scam: 'They wanted to check whether something is a scam.',
