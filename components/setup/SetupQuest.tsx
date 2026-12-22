@@ -780,11 +780,12 @@ function CoreTimeStep({ childList }: { childList: SetupChild[] }) {
           </div>
         )
       })}
-      {/* The proof path. Four bodies, named, and the fact that they do not all
-          agree is the honest part rather than something to tidy away. */}
+      {/* The proof path. The bodies named, and the fact that they do not all
+          agree is the honest part rather than something to tidy away. The
+          minutes are ours, and the line says so. */}
       <p style={{ fontSize: 'var(--text-xs)', color: 'var(--ink-muted)', lineHeight: 1.5, margin: 0 }}>
         Where the guides come from: {SCREEN_GUIDE_SOURCES.map(g => `${g.body} ${g.year}`).join(', ')}. They do
-        not all agree, and the RCPCH says there is no single safe limit.
+        not all agree, and past age 5 only one of them names a figure. The minutes here are our own steer.
       </p>
 
       {/* Point three: encouraged, never required. Nothing is blocked if a

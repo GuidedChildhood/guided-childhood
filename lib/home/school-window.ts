@@ -90,7 +90,7 @@ export function openWindow(nowMinutes: number, targets: { morning: number; home:
 //
 // Every line traces to the briefing's verified ledger. The morning lines carry
 // the Chief Medical Officers' advice (screen free meals, phones out of the
-// bedroom at bedtime), RCPCH (agree the plan in a calm moment) and the NHS
+// bedroom at bedtime), RCPCH (agree the plan in a calm moment; its 2019 guide, archived in 2026) and the NHS
 // paediatric leaflet (a heads up, a short fixed sequence, the same cue phrase
 // every time). The after school lines carry Hiniker 2016 (a stop agreed in
 // advance beats a warning sprung in the moment) and the DfE and Ofcom

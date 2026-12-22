@@ -131,10 +131,10 @@ const SCIENTISTS: Voice[] = [
   {
     name: 'The Royal College of Paediatrics and Child Health',
     who: 'The UK professional body for children’s doctors',
-    holds: 'Its screen time guidance found no evidence for a single safe or harmful threshold and recommends families negotiate screen use around each child’s needs, protecting sleep, activity and time together.',
+    holds: 'Its 2019 screen time guidance set no single threshold and recommended that families negotiate screen use around each child’s needs, protecting sleep, activity and time together. The College archived that guidance in 2026 and does not currently endorse resources on screen time.',
     align: 'Negotiated, child specific screen agreements are what our routines modules teach children to build with their families.',
-    differ: 'The guidance predates the ban debate, so we cite it for the negotiation principle, not for any position on the ban.',
-    source: { label: 'RCPCH guidance', href: 'https://www.rcpch.ac.uk/resources/screen-time-online-harms-resources-members' },
+    differ: 'The guidance is archived and predates the ban debate, so we cite it as the origin of the negotiation principle, not as the College’s current position or any view on the ban.',
+    source: { label: 'RCPCH, screen time resources', href: 'https://www.rcpch.ac.uk/resources/screen-time-online-harms-resources-members' },
   },
 ]
 
