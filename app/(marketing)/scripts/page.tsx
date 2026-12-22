@@ -134,8 +134,8 @@ export default async function ScriptsPage() {
           </Link>
           <div style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
             <PrintButton />
-            <Link href="/join" className="btn btn-gold" style={{ fontSize: 'var(--text-sm)', padding: '10px 20px' }}>
-              Join →
+            <Link href="/starter-pack" className="btn btn-gold" style={{ fontSize: 'var(--text-sm)', padding: '10px 20px' }}>
+              Find my child&rsquo;s stage
             </Link>
           </div>
         </div>
@@ -398,7 +398,7 @@ export default async function ScriptsPage() {
             <Link href="/starter-pack" className="btn btn-gold" style={{ fontSize: 'var(--text-sm)' }}>
               Find my child's stage →
             </Link>
-            <Link href="/join" style={{
+            <Link href="/#pricing" style={{
               fontFamily: 'var(--font-mono)',
               fontSize: 'var(--text-xs)',
               fontWeight: 600,

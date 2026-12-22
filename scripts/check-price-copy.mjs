@@ -37,7 +37,7 @@ const check = (name, ok, detail = '') => {
 
 // Every page that names a price has to name the SAME one.
 const PAGES = [
-  ['app/(marketing)/join/page.tsx', [FOUNDER, STANDARD, ANNUAL]],
+  ['app/page.tsx', [FOUNDER, STANDARD, ANNUAL]],
   ['app/(marketing)/terms/page.tsx', [FOUNDER, STANDARD, ANNUAL]],
   ['app/(marketing)/pathway/page.tsx', [FOUNDER]],
   ['app/(marketing)/starter-pack/ResultScreen.tsx', [FOUNDER, STANDARD]],

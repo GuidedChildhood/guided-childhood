@@ -36,7 +36,6 @@ export const TRACKED_PATHS = [
   '/free',
   '/guides',
   '/get-started',
-  '/join',
   '/kids-app',
   '/agreement',
   '/digi-squad',

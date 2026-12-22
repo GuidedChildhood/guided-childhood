@@ -83,8 +83,8 @@ export default function PathwayPage() {
             </div>
             <span style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '.95rem', color: 'var(--ink)' }}>Guided Childhood</span>
           </Link>
-          <Link href="/join" className="btn btn-gold" style={{ fontSize: 'var(--text-sm)', padding: '10px 20px' }}>
-            Join as Founder →
+          <Link href="/starter-pack" className="btn btn-gold" style={{ fontSize: 'var(--text-sm)', padding: '10px 20px' }}>
+            Find my child&rsquo;s stage
           </Link>
         </div>
       </header>
@@ -374,8 +374,8 @@ export default function PathwayPage() {
             </div>
 
             <div style={{ display: 'flex', gap: '12px', alignItems: 'center', flexWrap: 'wrap' }}>
-              <Link href="/join" className="btn btn-gold" style={{ fontSize: 'var(--text-base)', padding: '16px 32px' }}>
-                Join as a Founder →
+              <Link href="/starter-pack" className="btn btn-gold" style={{ fontSize: 'var(--text-base)', padding: '16px 32px' }}>
+                Find my child&rsquo;s stage
               </Link>
               <span style={{ fontFamily: 'var(--font-mono)', fontSize: '.65rem', color: 'rgba(255,255,255,.4)', letterSpacing: '.04em' }}>
                 30 day money back. Cancel any time.
