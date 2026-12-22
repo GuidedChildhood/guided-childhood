@@ -24,7 +24,7 @@ export const MOMENT_PICKS: Record<MomentTile, Record<MomentStage, number[]>> = {
   'phone-handover': { foundation: [1302, 2],    builder: [103],       explorer: [1308, 10],  shaper: [10],        independent: [9624] },
   'bedtime':        { foundation: [102],        builder: [1352, 102], explorer: [1308, 10],  shaper: [10],        independent: [115] },
   'sibling-fight':  { foundation: [9504],       builder: [9505],      explorer: [9506],      shaper: [9506],      independent: [9506] },
-  // No homework script is open to a trial yet, so a trial is asked for one line.
+  // All three are open to a trial since migration 439.
   'homework':       { foundation: [1346],       builder: [1346],      explorer: [108],       shaper: [1108],      independent: [1108] },
 }
 
