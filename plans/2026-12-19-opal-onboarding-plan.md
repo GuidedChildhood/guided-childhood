@@ -93,3 +93,8 @@ Sizes: 0 small to medium, 1 medium, 2 small, 3 medium.
 - It stays three questions: nights a week takes the place of the time question and the plan starts at ten minutes.
 - The year view of what arguing costs did not pass. Six sources were opened: none measures a yearly count, one small study is about screens, all are correlation. Only the LSE survey line (2,032 UK parents, screen time among the three biggest causes of conflict) is on the screen.
 - Still to build: the payment ask after the report (step 2) and the day 14 comparison (step 3).
+
+## Built, 22 December 2026 (steps 2 and 3, for every new parent, no share)
+
+- The offer now follows the first five minutes: words, one tap, two doors (lib/setup/first-five.ts, components/setup/FirstFive.tsx). Not split in halves: too few families sign up to read a split, and the old path showed the offer to nobody.
+- The before and after moved from day 14 to day 4 and shows on the trial card (lib/working/first-days.ts). Trial stays four days.

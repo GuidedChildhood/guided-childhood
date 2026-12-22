@@ -281,3 +281,7 @@ less. Three were made again for free, answer by 6 seconds, real screens, no AI
 character or voice (Robux, group chat, bedroom phone). All stay drafts. The
 other eight wait for Justin. Detail: `youtube-review.md` in the 19 December
 Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
+## 22 December 2026: tonight's words, one check in, then the offer (trial stays four days)
+
+- No family who joined after 15 November could reach the offer on day one: it waited for a first score, and since 17 September the day one check in page takes none by design. A new parent now gets the words for their first worry, one tap on that worry alone, then the two doors. The tracker page still asks for nothing on day one, so the 17 September rule stands.
+- Justin turned down a 14 day trial: "we need to know quickly if this is a paid service". The before and after says day 4, and the trial card on Home shows day one against now, slips included. How we judge it: of the first 20 real parents who see the offer, 3 or more with a card in past day 4 means people pay; none means the offer or the product is wrong, not the traffic.
