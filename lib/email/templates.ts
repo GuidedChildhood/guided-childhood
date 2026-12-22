@@ -1386,8 +1386,8 @@ export function balanceTeaserEmail(unsubscribe: string = LEAD_UNSUB, cta: string
   return {
     subject: 'An hour a day, is that ok?',
     html: wrapper(
-      heading('The number, and where it comes from.') +
-      p(`Every parent asks it and no one gives a straight answer. Guided Childhood does. It shows our guide for recreational screen at your child's exact age, per day and per week, and says where it starts: the World Health Organization and the UK government's hour a day for under 5s, and Canada's 2 hours for ages 5 to 17. The steps in between are our own.`) +
+      heading('A number for their age, and where it comes from.') +
+      p(`Every parent asks it and nobody agrees on the answer. Guided Childhood gives you somewhere to start. It shows our guide for recreational screen at your child's exact age, per day and per week. The guide is ours, and it sits beside the few figures that are published: no more than an hour for under fives from the World Health Organization, and no more than two hours a day from 5 to 17 in the Canadian movement guidelines.`) +
       p(`Then it sets your child's real usage against it, so you can see at a glance where an hour a day actually sits. A calm steer for their age, never a hard cap.`) +
       starterButton(cta, reader),
       unsubscribe
@@ -1511,8 +1511,8 @@ export function balanceRevealEmail(params: { childName: string; unsubscribe: str
   return {
     subject: `Where ${childName}'s screen time actually sits`,
     html: wrapper(
-      heading('The balance, by the science.') +
-      p(`Your balance and stats now show our guide for recreational screen at ${childName}'s age, per day and per week. It starts from the published figures: the World Health Organization and the UK government's hour a day for under 5s, and Canada's 2 hours for ages 5 to 17. The steps in between are our own.`) +
+      heading('The balance, against our guide.') +
+      p(`Your balance and stats now show our guide for recreational screen at ${childName}'s age, per day and per week. The guide is ours. It sits beside the published figures from the World Health Organization, the government's guidance for under fives in England and the Canadian movement guidelines, and the balance report lists each one.`) +
       p(`It sets ${childName}'s real usage against that guide, so you can see in one glance whether a day sits inside it. A steer for their age, never a hard cap.`) +
       button('See the balance', `${APP}/dashboard/quests`),
       unsubscribe
@@ -2255,6 +2255,10 @@ export function paidReadAheadEmail(params: {
 
 // Paid 7 · The evidence under the balance number, and why it is a steer and
 // never a cap. This is the "why we run it the way we do" email.
+// Every body and figure here matches SCREEN_GUIDE_SOURCES and the block above
+// BAND in lib/quests/screen-balance.ts, re-read at the sources on 21 December
+// 2026. The guide is ours and "sits beside" the figures: never "set under",
+// because the holiday uplift goes past every published one.
 export function paidTheNumbersEmail(params: {
   childName: string
   unsubscribe: string
@@ -2263,9 +2267,9 @@ export function paidTheNumbersEmail(params: {
   return {
     subject: 'Where the screen time number comes from',
     html: wrapper(
-      heading('Where the number starts.') +
-      p(`The guide you see against ${childName}'s usage is ours, and it starts from the published figures. The World Health Organization and the UK government both say about an hour a day for under 5s. Canada's movement guidelines say no more than 2 hours for ages 5 to 17. The steps between those two are our own judgement, and we would rather say so.`) +
-      p(`Here is the part most apps leave out. Past age 5 the bodies who publish this do not agree on a number. The World Health Organization looked at ages 5 to 17 and found too little evidence to set one, and in 2026 the American Academy of Pediatrics replaced its old hour limits with guidance that gives no daily figure. What they keep coming back to is a different question: not how many hours, but what the hours are displacing. Sleep, moving about, being with people, the stuff a childhood is made of.`) +
+      heading('Where our number comes from.') +
+      p(`The guide you see against ${childName}'s usage is ours. Here is what it sits beside. For under fives, the World Health Organization says no more than an hour, and the government's guidance for England says try to keep it to an hour a day from 2 to 5. From 5 to 17, the Canadian movement guidelines say no more than two hours a day of recreational screen time. The steps in between are our own judgement.`) +
+      p(`Here is the part most apps leave out. Past age five those bodies do not agree on a number. The World Health Organization says to limit recreational screen time for school age children and sets no figure. The American Academy of Pediatrics replaced its earlier guidance in 2026 and gives no daily figure at all. So the more useful question is what the hours are displacing. Sleep, moving about, being with people, the stuff a childhood is made of.`) +
       p(`Which is why it is drawn as a range and called a steer, and why nothing here ever hard stops a child at a number. A cap tells you when to have a fight. A range tells you whether the shape of the week is right, and that is the thing you can actually act on.`) +
       button('See the balance', `${APP}/dashboard/quests`) +
       p(`If a day sits outside the range, that is information, not a verdict. Some weeks are like that and the sky stays up.`),

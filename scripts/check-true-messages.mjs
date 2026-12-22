@@ -51,7 +51,7 @@ check('and so does the weekly count of what they did', /lifecycleState\(p\) !== 
 
 // ── The free week back ──────────────────────────────────────────────────────
 check('a family who never started lands on the first five minutes', /neverStarted\(u\)/.test(code('app/api/comeback/route.ts')) && /'\/dashboard\/setup'/.test(code('app/api/comeback/route.ts')))
-check('seven days is seven days at the offer and at Stripe', ['app/(gate)/dashboard/choose/page.tsx', 'app/api/stripe/checkout/route.ts'].every(p => /onComeback \? COMEBACK_DAYS/.test(code(p))))
+check('seven days is seven days at the offer and at Stripe', ['app/(gate)/dashboard/choose/page.tsx', 'app/api/stripe/checkout/route.ts'].every(p => /promisedFreeDays\(/.test(code(p))))
 
 // ── The one question after the first words ──────────────────────────────────
 check('the evening question follows the words, before any price', /assign\('\/dashboard\/evening'\)/.test(code('components/setup/FirstFive.tsx')) && !/dashboard\/evening/.test(code('components/setup/FirstFive.tsx').split("beat === 'ask' && (")[1] ?? ''))

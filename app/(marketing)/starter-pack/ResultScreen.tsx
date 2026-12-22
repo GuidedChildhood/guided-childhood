@@ -890,9 +890,14 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
                   Theirs at breakfast, without asking. The day reaches {guide} minutes, and the last {guide - base} arrive with jobs, reading and time outside. Both numbers are yours to move.
                 </p>
                 {/* Said rather than implied: there is no medical threshold
-                    behind the number, and our own sources say so. */}
+                    behind the number, and our own sources say so. Each line
+                    read at the source on 21 December 2026: the UK Chief
+                    Medical Officers 2019 (live on GOV.UK), the AAP news
+                    release and parent explainer of January 2026, and Best
+                    Start in Life for the one UK figure, which only the
+                    youngest band can be told about. */}
                 <p style={{ ...BODY, color: 'var(--ink-soft)', margin: '0 0 16px' }}>
-                  Past age 5 there is no agreed number. The World Health Organization looked at ages 5 to 17 in 2020 and found too little evidence to set a limit, and in 2026 the American Academy of Pediatrics replaced its old hour limits with advice built around a family plan, which is what this is. What the evidence is clearer about is sleep, meals and time outside, which is why those are the parts nobody can buy.
+                  The UK Chief Medical Officers looked at the research in 2019 and found it &quot;insufficiently conclusive&quot; to set guidelines on how much screen use is best. The American Academy of Pediatrics replaced its earlier guidance in 2026, gives no daily figure now, and asks each family to make its own plan, which is what this is.{stage.ageBand === '4-7' ? ' The one UK figure is for ages 2 to 5, where the guidance for England says try to keep it to an hour a day.' : ''} What the evidence is clearer about is sleep, meals and time outside, which is why those are the parts nobody can buy.
                 </p>
                 <div style={{ margin: '4px 0 16px' }}><MockJars /></div>
                 <div style={{ display: 'grid', gap: 16 }}>
