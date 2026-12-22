@@ -160,6 +160,10 @@ The first AI homework film (30 December, draft) covers the same question. If v2
 goes out, that one stays a draft. Justin said yes to all seven on 22 December
 2026, so `config/content-engine.json` now allows approved search films.
 
+Not booked yet: each booking needs Justin's tap on an approval. When booking,
+give the Roblox and TikTok posts the files in this pack and the TikTok title and
+description above. The copies Metricool holds are from before script words changed.
+
 ## Facts, read at source on 22 December 2026
 
 | Claim | Source |

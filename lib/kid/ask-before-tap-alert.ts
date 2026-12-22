@@ -6,10 +6,10 @@
 // What it does: tells the parent by push (urgent, so it is not held back by the
 // nudge cap) and leaves the row their bell and Home read for ALERT_SHOW_HOURS.
 // What it never does: store anything the child wrote, or fail the child. The
-// child's screen says their grown up has been told only when the row landed;
+// child's screen says the message is in their app only when the row landed;
 // a push that does not arrive is still a row on the parent's Home.
 import {
-  isSituationKey, parentPush, ALERT_DEDUPE_MINUTES, ALERT_KEEP_DAYS, type SituationKey,
+  isSituationKey, parentPush, ALERT_DEDUPE_MINUTES, ALERT_KEEP_DAYS, ALERT_SHOW_HOURS, type SituationKey,
 } from '@/lib/kid/ask-before-tap'
 import { isAlertVia, type AlertVia } from '@/lib/kid/ask-box'
 
@@ -25,7 +25,7 @@ export interface AlertDb {
   purgeOlderThan(userId: string, beforeIso: string): Promise<void>
 }
 
-export type PushFn = (input: { userId: string; title: string; body: string; url: string; urgent: boolean }) => Promise<unknown>
+export type PushFn = (input: { userId: string; title: string; body: string; url: string; urgent: boolean; keepForSeconds: number }) => Promise<unknown>
 
 export type AlertOutcome =
   | { ok: true; status: 200; told: true; repeat: boolean }
@@ -56,7 +56,7 @@ export async function recordAskAlert(
   if (!link) return { ok: false, status: 404, error: 'unknown link' }
 
   // A worried child taps twice. One alert per situation per child in the
-  // window, and the second tap still hears that their grown up knows.
+  // window, and the second tap still hears that the message is in their grown up's app.
   const since = new Date(now.getTime() - ALERT_DEDUPE_MINUTES * 60_000).toISOString()
   if (await db.recentAlert(link.child_id, key, since)) {
     return { ok: true, status: 200, told: true, repeat: true }
@@ -70,7 +70,7 @@ export async function recordAskAlert(
   const name = await db.childName(link.child_id).catch(() => null)
   const msg = parentPush(key, name, via)
   try {
-    await push({ userId: link.user_id, title: msg.title, body: msg.body, url: '/dashboard/notifications', urgent: true })
+    await push({ userId: link.user_id, title: msg.title, body: msg.body, url: '/dashboard/notifications', urgent: true, keepForSeconds: ALERT_SHOW_HOURS * 3600 })
   } catch { /* the row on Home is the record; a push is best effort */ }
 
   // Housekeeping, never in the child's way.

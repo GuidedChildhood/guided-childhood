@@ -294,3 +294,18 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 - The long email programme is off behind `lib/email/lean.ts`. Marketing goes only to a ticked yes; a blank is a no.
 - Justin on the named quotes: friends who briefly tried the app. They are down, with the four on /join and the stage quotes. A quote returns when a family who used it says it, and a friend is named as one.
 - "Other families" is off (`lib/digi/family-evidence.ts`) until five real families stand behind a number.
+## 22 December 2026: yes to the seven search films and the promise button idea
+
+- Justin: "Yes to all". The seven films in `content/packs/2026-12-22-search-films/` go out 5 to 11 January at 19:00, so `config/content-engine.json` allows YouTube films he approves by name.
+- The promise button is planned, not built (`plans/2026-12-22-promise-button-plan.md`). It waits for his yes to the words and to one migration. "Never costs you the phone" is out, because it is not always true.
+- The check found a live fault. After Tell my grown up, a child read "Your grown up knows" when we only knew the message was saved. It now says so, and names Childline. A photo worry never sends a parent to look at the picture or screenshot it.
+## 22 December 2026: script service, the right words for the moment and the age
+
+- Each Moment tile now names one to three scripts per age, chosen by hand (`lib/scripts/moment-picks.ts`), own age first. Keyword scoring is gone: when nothing fitted, it still served whichever script came top.
+- The card leads with the opening sentences, then what to say if they push back, then what not to say. Words written for another age say so.
+- When nothing fits that a family can open, the sheet says so and asks for one line. Today that is homework on a trial at every age, because no homework script is in the starter set.
+- The "Did you get to say it?" step is held back: the check in changed the same day and its first 20 parents are still being judged.
+
+## 22 December 2026: three homework scripts open to trials (migration 439, applied)
+
+- Justin said yes to opening 1346, 108 and 1108 to families on a trial. Every Moment tile now has words a trial can open at every age. No wording changed.
