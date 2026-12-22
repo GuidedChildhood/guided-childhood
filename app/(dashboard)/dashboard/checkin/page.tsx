@@ -127,7 +127,8 @@ export default async function CheckInPage({
       .eq('user_id', user.id).gte('completed_at', since).is('worked', null)
       .order('completed_at', { ascending: false }).limit(8)
     const mine = (recent ?? []).find(r => r.child_id === childId || r.child_id === null)
-    if (mine) {
+    // A script already sitting with its worry below is asked about there, once.
+    if (mine && !rows.some(r => r.script?.sortOrder === mine.script_sort_order)) {
       const { data: s } = await supabase.from('scripts').select('title').eq('sort_order', mine.script_sort_order).maybeSingle()
       lastNight = { sortOrder: mine.script_sort_order as number, title: (s?.title as string | null) ?? 'the words you opened' }
     }

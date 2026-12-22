@@ -2,6 +2,7 @@ import { londonNow } from '@/lib/time/london'
 import type { createClient } from '@/lib/supabase/server'
 import { seedBaselineConcerns, seedChildBaseline } from '@/lib/concerns/baseline'
 import { restingConcernIds, TOP_BAND } from '@/lib/concerns/resting'
+import { scriptsInPlay, type ScriptInPlay } from '@/lib/checkin/script-in-play'
 import { readScores, type ScoredEvent } from '@/lib/concerns/scores'
 
 type SupabaseClient = Awaited<ReturnType<typeof createClient>>
@@ -66,6 +67,8 @@ export type CheckInRow = {
    * it only exists when there is genuinely something waiting.
    */
   followUp: { outcomeId: string; suggestion: string } | null
+  /** The words this family is using for this worry. Stays until it is sorted. */
+  script?: ScriptInPlay | null
 }
 
 export type TodayCheckIn = {
@@ -540,6 +543,8 @@ export async function getTodayCheckIn(
     }
   } catch { /* the stars are the job; the question is the bonus */ }
 
+  const inPlay = await scriptsInPlay(supabase, userId, current?.id ?? null, asked)
+
   return {
     acknowledge: null,
     baseline: asked.length > 0 && asked.every(c => freshIds.has(c.id)),
@@ -565,6 +570,7 @@ export async function getTodayCheckIn(
         // own, carried over from wherever they raised it.
         isNew: (lastScoreByConcern.get(c.id) ?? null) == null && !freshIds.has(c.id),
         followUp: waitingByConcern.get(c.id) ?? null,
+        script: inPlay.get(c.id) ?? null,
       }
     }),
   }

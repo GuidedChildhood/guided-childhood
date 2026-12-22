@@ -519,3 +519,13 @@ and how in three steps, and the button is a promise: I will do this tonight. The
 chatbot comparison is two cards, not a table, because it broke at Larger Text.
 When the four days end the upgrade page says why there is a price. The lock was
 walked in five states and ten pages and held in all of them.
+
+## 22 December 2026, the next step flashes, a script stays until it is solved, and Jobs has a first visit
+
+From the same phone walk. The next stone on Home now pulses until the path is
+finished, not only until the day's one tick, and the page goes to it when a step
+has just been done. A script a family opened sits on its worry at every check in,
+asked about until the answer is yes, with Mark as solved beside it. Jobs opens
+once as four short steps ending in the code for the child's phone (eight and
+over) or the fridge chart. No new family had ever seen that code, because it
+needs a name and sign up does not ask for one. PR 2137.

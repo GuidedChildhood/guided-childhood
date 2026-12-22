@@ -49,7 +49,7 @@ export default async function SetupPage() {
   // THE FIRST FIVE MINUTES come before the setup list (22 December 2026, the
   // whole reason is in lib/setup/first-five.ts). Read in the same wave as the
   // card below, after getTodayCheckIn has turned the sign up answers into rows.
-  let firstFive: { concern: FirstConcern; words: { sayThis: string; pushBack: string | null } | null } | null = null
+  let firstFive: { concern: FirstConcern; words: { sayThis: string; pushBack: string | null } | null; sortOrder: number | null } | null = null
   let firstWin: { worry: string; title: string; sayThis: string; sortOrder: number } | null = null
   try {
     const [{ data: opened }, { data: concerns }, { data: scripts }, { data: profile }] = await Promise.all([
@@ -71,7 +71,7 @@ export default async function SetupPage() {
         firstFive = { concern, words: script ? {
           sayThis: wordsForTonight(script.sayThis),
           pushBack: wordsForTonight(((scripts ?? []).find(s => s.sort_order === script.sortOrder)?.if_they_push_back as string | null) ?? '', 420) || null,
-        } : null }
+        } : null, sortOrder: script?.sortOrder ?? null }
       }
     }
   } catch { /* the steps still show; the card is a bonus */ }
@@ -83,6 +83,7 @@ export default async function SetupPage() {
         concern={{ id: firstFive.concern.id, label: firstFive.concern.label.trim() }}
         childName={name && name.toLowerCase() !== 'your child' ? name : null}
         words={firstFive.words}
+        script={firstFive.sortOrder ? { sortOrder: firstFive.sortOrder, childId: (child as { id?: string } | null)?.id ?? null } : null}
         digiHref={firstFive.words ? null : digiPromptHref(user.id, `${firstFive.concern.label.trim()}. What do I say tonight?`, { child: (child as { id?: string } | null)?.id ?? null, mode: 'draft' })}
       />
     )
