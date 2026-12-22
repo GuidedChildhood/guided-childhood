@@ -264,3 +264,8 @@ Justin asked to record every comment and reply to learn from and build posts fro
 
 - First live day: it cleared six PRs by itself. Two gaps showed. It only looked at PRs into main, so #2091, stacked on #2087's branch, went conflicted when the job updated #2087 and was never seen. And its pushes made GitHub start every workflow on the PR and then block them, leaving empty failed and approval required runs.
 - Now each PR is merged with its own base, a second pass catches a stacked PR whose base the first pass moved, and the job's merge commits carry `[skip ci]` (tested live: zero runs created). #2091 was cleared by hand.
+
+## 22 December 2026: tonight's words, one check in, then the offer (trial stays four days)
+
+- No family who joined after 15 November could reach the offer on day one: it waited for a first score, and since 17 September the day one check in page takes none by design. A new parent now gets the words for their first worry, one tap on that worry alone, then the two doors. The tracker page still asks for nothing on day one, so the 17 September rule stands.
+- Justin turned down a 14 day trial: "we need to know quickly if this is a paid service". The before and after says day 4, and the trial card on Home shows day one against now, slips included. How we judge it: of the first 20 real parents who see the offer, 3 or more with a card in past day 4 means people pay; none means the offer or the product is wrong, not the traffic.
