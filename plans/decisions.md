@@ -270,3 +270,14 @@ Justin asked to record every comment and reply to learn from and build posts fro
 - Justin: "Yes" to the three ideas borrowed from two public GitHub search skills (nothing installed). The scout now asks nine comparison, trust and cost questions and flags a wrong answer about us; a weekly row in content/seo/brand-presence.md counts who else mentions us; the question miner lists up to five threads for Justin to answer in his own words, never with a drafted reply.
 - The monthly real engine run keeps its same 20 questions, so its months stay comparable.
 - The six films in youtube-search-pack.md are Metricool drafts, 27 December to 4 January; publishing waits for Justin's yes. The YouTube channel joins lib/content/brand-profiles.ts (footer, sameAs, /llms.txt), its address read from his connected account.
+
+## 22 December 2026, the eleven Planet Friends YouTube films are not ready
+
+Justin asked for a check on repeats, look, words and hooks. All eleven share one
+layout, one track from the same second and one friend introduction, which is the
+pattern YouTube's spam policy describes; five repeat a subject already on the
+channel; the answer starts at 24 seconds when our Shorts hold people for 6 or
+less. Three were made again for free, answer by 6 seconds, real screens, no AI
+character or voice (Robux, group chat, bedroom phone). All stay drafts. The
+other eight wait for Justin. Detail: `youtube-review.md` in the 19 December
+Planet Friends pack, and `cuts/make-answer.py`. PR 2104.

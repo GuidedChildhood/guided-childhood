@@ -12,6 +12,9 @@ title, opens each description with the answer our own page gives, and links
 that page. The hook moves to the second line of the description; the film
 itself is unchanged.
 
+**22 December, later: read `youtube-review.md` first.** Robux, the group chat and
+the bedroom phone were made again and their words below are replaced there.
+
 Why it is worth doing: Google and the assistants only cite a source they can
 match to the question. Our pages are written that way already; these videos
 were not. Each one now points at the page with the full answer, so a parent
