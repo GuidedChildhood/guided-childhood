@@ -415,8 +415,8 @@ on DiGi. Told again at 10 minutes, 1 hour and 12 hours, and it stays on Home
 until opened. The button is not pinned, because the line above it says when not
 to press it. The words are fixed in `lib/kid/show-grown-up.ts` and a test holds
 them to the plan, so changing one needs his yes again. The parent's
-screen is open to families whose free days have ended. Until 442 is applied the tile does not show. **442 must be applied
-before the merge.** A person still has to read the ICO, Childline and NSPCC
+screen is open to families whose free days have ended. **442 was applied
+and checked on 22 December.** A person still has to read the ICO, Childline and NSPCC
 pages first.
 
 ## 22 December 2026: yes to the seven search films and the promise button idea
