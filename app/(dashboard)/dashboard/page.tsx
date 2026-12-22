@@ -1,3 +1,4 @@
+import { parentFirstName } from '@/lib/email/parent-name'
 import { createClient } from '@/lib/supabase/server'
 import { sessionUser } from '@/lib/supabase/session'
 import { isFirstRun } from '@/lib/home/first-run'
@@ -685,15 +686,10 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
     : STAGES[0]
 
   const isPaid = hasFullAccess(profile, user.email)
-  // The parent's first name, resolved from the best source we have: the
-  // profile, then the auth metadata set at signup, then the email local part,
-  // so a warm greeting almost never falls back to the bare "there".
-  const rawName =
-    profile?.full_name
-    || (user.user_metadata?.full_name as string | undefined)
-    || (user.user_metadata?.name as string | undefined)
-    || (user.email ? user.email.split('@')[0].replace(/[._-]+/g, ' ') : '')
-  const firstNameRaw = (rawName ?? '').trim().split(' ')[0]
+  // The parent's first name, or nothing. Never the start of their email and
+  // never anything with a symbol in it (lib/email/parent-name).
+  const firstNameRaw = parentFirstName(profile?.full_name, user.email)
+    ?? parentFirstName((user.user_metadata?.full_name ?? user.user_metadata?.name) as string | undefined, user.email)
   const firstName = firstNameRaw
     ? firstNameRaw.charAt(0).toUpperCase() + firstNameRaw.slice(1)
     : 'there'
@@ -1934,7 +1930,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
                 Monthly check in
               </div>
               <div style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-lg)', color: 'var(--ink)', marginBottom: '2px' }}>
-                A minute for you, {firstName}
+                {firstName === 'there' ? 'A minute for you' : `A minute for you, ${firstName}`}
               </div>
               <div style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.45 }}>
                 How have you been this month?

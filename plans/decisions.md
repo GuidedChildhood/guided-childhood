@@ -508,3 +508,14 @@ teasers. A sign up box on the home page, guides and scripts page starts them,
 because only 2 of 60 saved leads had ever said yes to emails. Members, stops,
 blanks and taster parents get none. Spam complaints and dead addresses now go
 on the shared stop list too. Look at the numbers on 31 January. PR 2135.
+
+## 22 December 2026, a password never becomes a name, and Tonight says why and how
+
+A password typed into the first name box at sign up was saved as the parent's
+name and greeted them on every card. The password screen now has one labelled box
+with Show, and no screen, email or referral code uses a name with a digit or
+symbol in it. The first name lives in Settings. Tonight's step says why it helps
+and how in three steps, and the button is a promise: I will do this tonight. The
+chatbot comparison is two cards, not a table, because it broke at Larger Text.
+When the four days end the upgrade page says why there is a price. The lock was
+walked in five states and ten pages and held in all of them.

@@ -1,3 +1,4 @@
+import { parentFirstName } from '@/lib/email/parent-name'
 import { createClient } from '@/lib/supabase/server'
 import { sessionUser } from '@/lib/supabase/session'
 import { getChildren } from '@/lib/children/server'
@@ -39,7 +40,7 @@ export default async function DailyPage({ searchParams }: { searchParams: Promis
   ])
 
   const child = childResult.child
-  const firstName = profileResult.data?.full_name?.split(' ')[0] ?? 'there'
+  const firstName = parentFirstName(profileResult.data?.full_name as string | null | undefined, user.email)
   // The child's name, for the cards below. A deck with Teo and Olga in the
   // switcher saying "your child" on every card is about neither of them.
   const kidName = child?.name && child.name !== 'Your child' ? child.name : null
@@ -251,6 +252,8 @@ export default async function DailyPage({ searchParams }: { searchParams: Promis
   // hand on the shoulder before the information.
   const ukHour = Number(new Date().toLocaleString('en-GB', { timeZone: 'Europe/London', hour: 'numeric', hour12: false }))
   const greeting = ukHour < 12 ? 'Morning' : ukHour < 18 ? 'Afternoon' : 'Evening'
+  // No name we trust, no name said: "Afternoon.", never "Afternoon, there."
+  const hello = firstName ? `${greeting}, ${firstName}` : greeting
 
   // Card 1 — Review (if there's a last script) or Welcome
   if (lastScript && review) {
@@ -271,12 +274,12 @@ export default async function DailyPage({ searchParams }: { searchParams: Promis
 
     const opener =
       review.reason === 'did-not-work'
-        ? `${greeting}, ${firstName}. You told us this one did not work.${when} Here is what it was trying to do:`
+        ? `${hello}. You told us this one did not work.${when} Here is what it was trying to do:`
       : review.reason === 'flagged'
-        ? `${greeting}, ${firstName}. This came up again in your check in, and you already have the words for it.${when} The thinking behind them:`
+        ? `${hello}. This came up again in your check in, and you already have the words for it.${when} The thinking behind them:`
       : review.reason === 'rotation'
-        ? `${greeting}, ${firstName}. One from your own shelf, number ${(dayIndex % review.total) + 1} of ${review.total}.${when} Why it works:`
-        : `${greeting}, ${firstName}. Last time you reached for the words for this one. Why they work:`
+        ? `${hello}. One from your own shelf, number ${(dayIndex % review.total) + 1} of ${review.total}.${when} Why it works:`
+        : `${hello}. Last time you reached for the words for this one. Why they work:`
 
     cards.push({
       id: 'review',
@@ -292,9 +295,9 @@ export default async function DailyPage({ searchParams }: { searchParams: Promis
     cards.push({
       id: 'welcome',
       type: 'review',
-      eyebrow: `Good to have you back, ${firstName}`,
+      eyebrow: firstName ? `Good to have you back, ${firstName}` : 'Good to have you back',
       headline: `Stage ${stage.id}: ${stage.name}`,
-      body: `${greeting}, ${firstName}. Two minutes, that is all this takes. Where your family is on the pathway right now:\n\n${stage.focus}`,
+      body: `${hello}. Two minutes, that is all this takes. Where your family is on the pathway right now:\n\n${stage.focus}`,
       accent: 'var(--terracotta)',
       icon: '◎',
     })

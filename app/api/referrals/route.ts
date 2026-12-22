@@ -1,3 +1,4 @@
+import { parentFirstName } from '@/lib/email/parent-name'
 import { NextResponse } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
 import { getOrCreateCode } from '@/lib/referrals/server'
@@ -17,7 +18,7 @@ export async function GET() {
   const { data: profile } = await supabase.from('profiles').select('full_name').eq('id', user.id).maybeSingle()
   let mine: { code: string; paypal_email: string | null }
   try {
-    mine = await getOrCreateCode(user.id, (profile?.full_name as string | null)?.split(/\s+/)[0])
+    mine = await getOrCreateCode(user.id, parentFirstName(profile?.full_name as string | null, user.email) ?? undefined)
   } catch {
     return NextResponse.json({ error: 'not ready' }, { status: 503 })
   }

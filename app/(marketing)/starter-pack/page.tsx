@@ -190,7 +190,7 @@ export default function StarterPackPage() {
   // the greeting drops the name gracefully for anyone who skips it
   // (lib/email/parent-name), so skipping is a supported answer rather than a
   // hole.
-  const [name, setName] = useState('')
+  const [showPassword, setShowPassword] = useState(false)
   const [childName, setChildName] = useState('')
   const [password, setPassword] = useState('')
   const [emailError, setEmailError] = useState('')
@@ -340,7 +340,7 @@ export default function StarterPackPage() {
       Object.keys(localStorage).filter(k => k.startsWith('gc_starter_')).forEach(k => localStorage.removeItem(k))
     } catch { /* private mode */ }
     resetChild()
-    setEmail(''); setName(''); setPassword('')
+    setEmail(''); setPassword('')
     setReturning(false); setResumed(false)
     setStep('intro')
     window.scrollTo({ top: 0 })
@@ -388,9 +388,6 @@ export default function StarterPackPage() {
       // the blob. Without this the screen says "your pathway" to a parent who
       // has been reading their child's name on every screen up to here.
       if (pending?.childName) setChildName(pending.childName)
-      // Their own name too, for the same reason: the round trip cleared it,
-      // and finish-setup writes it to the profile a few lines below.
-      if (pending?.parentName) setName(pending.parentName)
       const { data: { user } } = await supabase.auth.getUser()
       if (cancelled) return
       if (!user) {
@@ -475,11 +472,11 @@ export default function StarterPackPage() {
       // the result, and offer to take them straight there or to sign in, so
       // returning lands them in the right place, not back at Q1.
       const savedEmail = localStorage.getItem('gc_starter_email')
-      const savedName = localStorage.getItem('gc_starter_name')
+      // Kept until 22 December 2026, and could hold a mistyped password.
+      localStorage.removeItem('gc_starter_name')
       const savedChildName = localStorage.getItem('gc_starter_child_name')
       const savedAnswers = localStorage.getItem('gc_starter_answers')
       if (savedEmail) setEmail(savedEmail)
-      if (savedName) setName(savedName)
       if (savedChildName) setChildName(savedChildName)
       if (savedEmail && savedAnswers && !saved) {
         try {
@@ -761,7 +758,7 @@ export default function StarterPackPage() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           email: clean,
-          answers: { name: name.trim() || null, ...extra },
+          answers: extra,
           stageId: stage ? String(stage.id) : null,
           ...ask,
         }),
@@ -814,22 +811,11 @@ export default function StarterPackPage() {
     const { data, error } = await supabase.auth.signUp({
       email: clean,
       password,
-      // The name goes in the AUTH METADATA, because that is the only thing
-      // handle_new_user (migration 001) reads: it takes
-      // raw_user_meta_data->>'full_name' and falls back to the part of the
-      // email before the @. Setting profiles.full_name afterwards would work
-      // too and finish-setup does it as well, but this is the one that stops
-      // the wrong value ever being written in the first place.
-      //
-      // Omitted entirely when they skipped the box, rather than sent as an
-      // empty string, so the column stays null and the greeting knows it does
-      // not have a name.
       options: {
         // The confirm link lands on /auth/callback, which honours next the
         // same way (lib/auth/safe-next.ts). Only sent when there is one, so
         // every other sign up confirms exactly as before.
         emailRedirectTo: `${window.location.origin}/auth/callback${starterNext() ? `?next=${encodeURIComponent(starterNext()!)}` : ''}`,
-        ...(name.trim() ? { data: { full_name: name.trim() } } : {}),
       },
     })
     if (error) {
@@ -879,7 +865,7 @@ export default function StarterPackPage() {
   // thing. See lib/starter/finish-setup.ts for why the birthday has to travel
   // with it rather than be looked up from the older keys.
   function pendingNow(): PendingSetup {
-    return { ageBand, challenge, picks, worryOther, feeling, timeCommitment, childName, parentName: name.trim(), dob, ageYears }
+    return { ageBand, challenge, picks, worryOther, feeling, timeCommitment, childName, parentName: '', dob, ageYears }
   }
 
   // Write the account through: onboarding complete, the trial, the child. One
@@ -1182,32 +1168,37 @@ export default function StarterPackPage() {
                     Change
                   </button>
                 </p>
+                {/* ONE BOX ON THIS SCREEN (22 December 2026). A first name box sat
+                    under this one, the same shape, both named only by a grey hint
+                    that goes as you type. A password went in it, was saved as the
+                    parent's name and greeted them on every card. The name lives in
+                    Settings; the words here read well without one. */}
+                <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: 12 }}>
+                  <label htmlFor="save-password" style={{ fontSize: 'var(--text-base)', fontWeight: 700, color: 'var(--ink)' }}>
+                    Your password
+                  </label>
+                  <button type="button" onClick={() => setShowPassword(v => !v)} aria-pressed={showPassword} style={{ background: 'none', border: 'none', cursor: 'pointer', minHeight: 44, padding: '0 2px', font: 'inherit', fontSize: 'var(--text-base)', fontWeight: 700, color: 'var(--ink)', textDecoration: 'underline', textUnderlineOffset: 3 }}>
+                    {showPassword ? 'Hide' : 'Show'}
+                  </button>
+                </div>
                 <input
+                  id="save-password"
                   className="input"
-                  type="password"
+                  type={showPassword ? 'text' : 'password'}
                   autoComplete="new-password"
-                  placeholder="Create a password"
-                  aria-label="Create a password, at least 8 characters"
+                  autoCapitalize="none"
+                  autoCorrect="off"
+                  spellCheck={false}
+                  aria-describedby="save-password-help"
                   autoFocus
                   value={password}
                   onChange={e => { setPassword(e.target.value); if (emailError) setEmailError('') }}
                   onKeyDown={e => { if (e.key === 'Enter') submitAccount() }}
-                  style={{ fontSize: 'var(--text-md)', marginBottom: '12px' }}
+                  style={{ fontSize: 'var(--text-md)', marginBottom: '8px' }}
                 />
-                {/* Optional: nothing checks it, and the button works without
-                    it. Under the password now, because the password is the one
-                    thing this beat needs. */}
-                <input
-                  className="input"
-                  type="text"
-                  autoComplete="given-name"
-                  placeholder="Your first name"
-                  aria-label="Your first name, optional"
-                  maxLength={40}
-                  value={name}
-                  onChange={e => { setName(e.target.value); try { localStorage.setItem('gc_starter_name', e.target.value.trim()) } catch {} }}
-                  style={{ fontSize: 'var(--text-md)', marginBottom: '16px' }}
-                />
+                <p id="save-password-help" style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.45, margin: '0 0 18px' }}>
+                  At least 8 characters.
+                </p>
               </>
             )}
             {emailError && (
