@@ -93,11 +93,13 @@ export function starterCtaToken(email: string): string {
  * Click time knows both. The route sends anyone with an account to their
  * dashboard and everyone else to the pack.
  */
-export function starterCtaUrl(email: string): string {
+export function starterCtaUrl(email: string, from?: string): string {
   const origin = APP_ORIGIN
   // Sealed, like the stop link above, and for the same reason. The route
   // still reads the old ?e=&k= shape for links already in inboxes.
-  return `${origin}/api/go/starter?t=${sealEmail(email, 'cta')}`
+  // `from` names the email, so a visit can be counted against it. The route
+  // turns it into the UTMs and drops anything that is not one of our keys.
+  return `${origin}/api/go/starter?t=${sealEmail(email, 'cta')}${from ? `&n=${encodeURIComponent(from)}` : ''}`
 }
 
 /**

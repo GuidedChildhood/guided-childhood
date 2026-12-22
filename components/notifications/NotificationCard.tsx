@@ -33,6 +33,10 @@ function ctaLabel(n: Notification): string {
 /** A child's Tell my grown up, opened by the parent. Best effort, keepalive so
  *  it lands as the page navigates to DiGi. */
 export function markToldSeen(notificationId: string) {
+  // "I need to show you something" tells the child when it is opened, so only
+  // the page itself says so, once it is on screen (MarkShowOpened). A tap that
+  // never lands must not tell a child somebody has seen it.
+  if (notificationId.startsWith('show-')) return
   try {
     fetch('/api/notifications/told', {
       method: 'PATCH', headers: { 'Content-Type': 'application/json' },
@@ -71,7 +75,7 @@ function CardShell({ n, children }: { n: Notification; children: React.ReactNode
           </span>
         </span>
       </div>
-      <Teaser text={n.body} />
+      <Teaser text={n.body} whole={n.kind === 'tell'} />
       {children}
     </>
   )
@@ -83,11 +87,15 @@ function CardShell({ n, children }: { n: Notification; children: React.ReactNode
 // Slack, Reddit, Expedia and Luma: two lines of body, then a tap for the rest.
 // Short bodies (a school reminder, "a timer is running") show whole and get no
 // toggle, because a "Read more" that reveals nothing is a broken promise.
+//
+// Never a child asking for help (Justin, 22 December 2026: "Show them in
+// full"). On a phone the photo alert stopped at "Ask what it is before you
+// look. If it i...", which hid the one line that keeps a parent from looking.
 const TEASER_CHARS = 110
 
-function Teaser({ text }: { text: string }) {
+function Teaser({ text, whole = false }: { text: string; whole?: boolean }) {
   const [open, setOpen] = useState(false)
-  const long = text.length > TEASER_CHARS
+  const long = !whole && text.length > TEASER_CHARS
   const toggle = (e: React.MouseEvent) => {
     // The card is a link; reading more must not open it.
     e.preventDefault()

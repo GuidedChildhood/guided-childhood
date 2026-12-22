@@ -21,6 +21,7 @@ export type Job = {
 const LABELS: Record<string, string> = {
   '/api/cron/device-time': 'Device time sync',
   '/api/cron/watch-bookings': 'Watch together bookings',
+  '/api/cron/show-alerts': 'A child asked to show something',
   '/api/push/cron': 'Push queue',
   '/api/push/reengage': 'Re engage push',
   '/api/school/remind': 'School reminders',

@@ -406,6 +406,21 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 - The long email programme is off behind `lib/email/lean.ts`. Marketing goes only to a ticked yes; a blank is a no.
 - Justin on the named quotes: friends who briefly tried the app. They are down, with the four on /join and the stage quotes. A quote returns when a family who used it says it, and a friend is named as one.
 - "Other families" is off (`lib/digi/family-evidence.ts`) until five real families stand behind a number.
+## 22 December 2026: the promise button, words approved and built (plan in PR 2125, code in the PR after it)
+
+Justin: "Yes" to the exact words and to migration 442. A child can tap "I need
+to show you something" with no reason asked, see the promise their parent made,
+and see honestly whether it has been opened. The parent lands on six lines, not
+on DiGi. Told again at 10 minutes, 1 hour and 12 hours, and it stays on Home
+until opened. The button is not pinned, because the line above it says when not
+to press it. The words are fixed in `lib/kid/show-grown-up.ts` and a test holds
+them to the plan, so changing one needs his yes again. The parent's
+screen is open to families whose free days have ended. **442 was applied
+and checked on 22 December.** Three parent lines changed the same day with his
+yes, against UKCIS and the IWF (reasons in the plan). The older photo alert says
+"save it" too, and a test keeps the two the same. A child's alert is never cut to two lines. A person still has to read the ICO, Childline and NSPCC
+pages first.
+
 ## 22 December 2026: yes to the seven search films and the promise button idea
 
 - Justin: "Yes to all". The seven films in `content/packs/2026-12-22-search-films/` go out 5 to 11 January at 19:00, so `config/content-engine.json` allows YouTube films he approves by name.
@@ -438,7 +453,7 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 - Justin said yes: `/join` now goes to `/#pricing` for good. The home page gained the 30 day refund line and the partner question. Every button there still goes to `/starter-pack`.
 - LinkedIn is starting to pick up, so none of its routines are paused or changed.
 - Five parent groups and ten schools near Winscombe to ask from January: `content/campaigns/parent-groups/2026-12-22-local-list.md`. Justin sends every message himself.
-## 22 December 2026: the lock on the paid columns is back (migration 440, not applied yet)
+## 22 December 2026: the lock on the paid columns is back (migration 440, applied)
 
 - Migration 205 (18 August) gave parents write access to their whole profile and undid the lock from migration 175, so a signed in parent could set themselves to paid from a browser console. The one paid account has a Stripe record, so nobody has.
 - Now a trigger names the columns a parent may not change, so new ordinary columns still save. A guard fails if it is ever dropped.
@@ -449,6 +464,10 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 - After the third question there is one screen: the cost in their own numbers, four things we do and why, then "Open the app, free". The two flow test from 19 December ends early at Justin's ask, too small to call.
 - DiGi's sheet over Home is gone, and the check in leads the path with set up second. Both replace earlier rules (10 September, 17 August). Day one is the exception: tonight's words lead, ticked, and the check in is last.
 - Plan, what it is judged on and the risk: plans/2026-12-22-onboarding-value-first-plan.md.
+## 22 December 2026: the founding parents test (migration 441, applied)
+
+- Fourteen days with everything open for families who drifted, once each, started from a signed link in a note Justin sends himself. `/dashboard/admin/families` groups every family by what it has done and writes the note. The app sends nothing. Plan and what it is judged on: plans/2026-12-22-founding-parents-plan.md.
+- It merged at 11:14 without 441, so from about 11:17 to 11:29 the app could not read parents' accounts on Home, checkout and the plan choice. The logs show no family hit it. Apply before the merge, every time.
 ## 22 December 2026: DiGi asks which apps, then alerts (migration 443, not applied yet)
 
 - Justin said yes to "ask, then alert". A parent taps the apps their child uses; DiGi raises the settings for that age when they are due. A phone does not let us see a child's apps, so no line may say we noticed or detected.
@@ -479,3 +498,13 @@ up to six of their own, and one no script answers gets its words from DiGi. Unti
 the first check in, Home opens on the path with the countdown under it, which
 moves the 19 August "countdown on top" rule to after that. Reddit and Facebook
 could not be read, so the order rests on Mumsnet counts and UK surveys. PR 2130.
+## 2026-12-22, one note a week for parents who are interested but have not joined
+
+Justin: "build loops for emails to signups or anyone showing interest so we get
+them research info, encouragement to join free trials." Five emails, one a week,
+then silence: four checked findings chosen by the child's stage and the parent's
+worry, then a last one. They replace the generic day 1 nudge and the eight lead
+teasers. A sign up box on the home page, guides and scripts page starts them,
+because only 2 of 60 saved leads had ever said yes to emails. Members, stops,
+blanks and taster parents get none. Spam complaints and dead addresses now go
+on the shared stop list too. Look at the numbers on 31 January. PR 2135.

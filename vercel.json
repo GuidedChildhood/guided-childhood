@@ -59,6 +59,10 @@
       "schedule": "*/5 * * * *"
     },
     {
+      "path": "/api/cron/show-alerts",
+      "schedule": "*/5 * * * *"
+    },
+    {
       "path": "/api/push/cron",
       "schedule": "*/30 * * * *"
     },

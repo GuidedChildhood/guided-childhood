@@ -5,6 +5,7 @@ import { STAGES } from '@/lib/content/stages'
 import { characterForStage } from '@/lib/content/stage-characters'
 import { resolveTheme } from '@/lib/kid/theme'
 import { isSituationKey, stepsWithRule, helpLinesFor, type SituationKey } from '@/lib/kid/ask-before-tap'
+import { isPromiseKind } from '@/lib/kid/show-grown-up'
 
 // Dev fixture: Ask before you tap, the child's screen (DiGi feature F).
 // Made up child, no database: the answers are read from the migration file
@@ -17,6 +18,8 @@ import { isSituationKey, stepsWithRule, helpLinesFor, type SituationKey } from '
 //   /dev/ask-before-tap?box=1                  with Tell me what is happening (feature G)
 //   /dev/ask-before-tap?box=1&open=photo&from=box   the answer the box found
 //   /dev/ask-before-tap?box=1&none=1           the box could not tell
+//   /dev/ask-before-tap?show=1                 I need to show you something
+//   &promise=no_take|no_cross  &state=saved|unopened|opened  &parent=none
 //
 // Tell my grown up posts to the real route with a fixture token and fails,
 // which shows the did not send line.
@@ -35,7 +38,7 @@ function answersFor(stage: string): TapAnswer[] {
   })
 }
 
-export default async function AskBeforeTapFixture({ searchParams }: { searchParams: Promise<{ stage?: string; open?: string; told?: string; accent?: string; box?: string; from?: string; none?: string }> }) {
+export default async function AskBeforeTapFixture({ searchParams }: { searchParams: Promise<{ stage?: string; open?: string; told?: string; accent?: string; box?: string; from?: string; none?: string; show?: string; promise?: string; state?: string; parent?: string }> }) {
   const q = await searchParams
   const st = STAGES.find(s => s.name.toLowerCase() === q.stage) ?? STAGES[1]
   const slug = st.name.toLowerCase()
@@ -53,6 +56,13 @@ export default async function AskBeforeTapFixture({ searchParams }: { searchPara
       askBox={q.box === '1'}
       initialFromBox={q.from === 'box'}
       initialNone={q.none === '1'}
+      show={{
+        stage: slug, parentName: q.parent === 'none' ? null : 'Sam',
+        promise: isPromiseKind(q.promise) ? { kind: q.promise, madeAt: '2026-12-22T12:00:00Z' } : null,
+        state: q.state === 'saved' || q.state === 'unopened' || q.state === 'opened' ? q.state : 'none',
+        sentAt: q.state ? new Date().toISOString() : null,
+      }}
+      initialShow={q.show === '1'}
     />
   )
 }
