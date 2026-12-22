@@ -1,8 +1,8 @@
 # The promise button
 
 22 December 2026. Justin: "Yes to all", to the idea in
-`content/packs/2026-12-22-search-films/solutions.md`. Nothing is built until he
-has read the words below and said yes to the migration.
+`content/packs/2026-12-22-search-films/solutions.md`, then "Yes" the same day to
+the words below and to the migration (442). Being built.
 
 ## The problem
 
@@ -53,7 +53,7 @@ has. Everything below already includes the changes.
 
 No AI, no typing, no photo upload. It never opens the screenshot check.
 
-## The words, for Justin to approve
+## The words, approved by Justin on 22 December 2026
 
 **The promise, made by the parent:** "I will not take your phone away for
 telling me. If the police need it, or we have to pause an app to keep you safe,
@@ -103,7 +103,7 @@ grown up or call Childline."
 
 The alerts table only accepts six keys, so `show` is refused today. The
 migration adds that key, and one small table: who promised, for which child,
-when, and when it was taken back. **It waits for Justin's yes.**
+when, and when it was taken back. **Justin said yes on 22 December.**
 
 Rows are cleared only when the same family sends another alert, so "gone after
 30 days" is not reliably true now. The build adds a daily clear out.
