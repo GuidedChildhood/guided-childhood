@@ -211,3 +211,9 @@ test('before migration 442 nothing is offered: never a button that cannot send',
 test('the photo line is the same in the older alert and on this screen', () => {
   assert.ok(parentSteps(null).includes(PHOTO_ASK_FIRST))
 })
+
+test('an alert from a child is never cut to a teaser', () => {
+  const card = read('components/notifications/NotificationCard.tsx')
+  assert.match(card, /whole=\{n\.kind === 'tell'\}/)
+  assert.match(card, /const long = !whole && /)
+})
