@@ -613,7 +613,7 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
                   {noWordsFor ? 'Tell DiGi a little more' : 'Tell me what is happening'}
                 </h2>
                 <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.6, marginBottom: '16px' }}>
-                  {noWordsFor && <>We do not have words ready for this one at your child&rsquo;s age yet. </>}One line is enough. DiGi writes the words for your child&rsquo;s age.
+                  {noWordsFor && <>There is no ready script open to you for this one yet. </>}One line is enough. DiGi writes the words for your child&rsquo;s age.
                 </p>
                 <textarea
                   value={customInput}
