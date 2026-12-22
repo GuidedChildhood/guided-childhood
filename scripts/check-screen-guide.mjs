@@ -101,6 +101,28 @@ check('the sources list was found', sourcesBlock.includes('body:'))
 check('the panel does not cite the archived RCPCH guide', !/RCPCH|Royal College of Paediatrics/.test(sourcesBlock))
 check('the panel does not cite AAP 2016 as current', !/Pediatrics', year: 2016/.test(sourcesBlock))
 
+// ── NO OTHER SURFACE LEANS ON THE RETIRED RCPCH GUIDE ───────────────────────
+//
+// 21 December 2026, the follow up: four live emails, the starter pack result
+// and the schools philosophy page still named RCPCH as backing for our guide,
+// and two emails said the guide was "set under" the bodies. RCPCH archived its
+// guide and endorses nothing on screen time, and the holiday uplift goes past
+// every published figure, so neither line can come back. Comment lines are
+// skipped: they may say why RCPCH is gone.
+const OUTWARD = [
+  'lib/email/templates.ts',
+  'lib/email/weekly-programme.ts',
+  'lib/email/method-week.ts',
+  'app/(marketing)/starter-pack/ResultScreen.tsx',
+  'schools/app/philosophy/page.tsx',
+]
+for (const rel of OUTWARD) {
+  const copy = readFileSync(new URL('../' + rel, import.meta.url), 'utf8')
+    .split('\n').filter(l => !/^\s*(\/\/|\*|\{?\/\*)/.test(l)).join('\n')
+  check(`${rel} does not cite RCPCH as backing`, !/RCPCH|Royal College of Paediatrics/.test(copy))
+  check(`${rel} does not say the guide is set under the guidance`, !/set under (what|the guidance)/.test(copy))
+}
+
 // ── THE CEILING IS STILL A CEILING ──────────────────────────────────────────
 //
 // dayAllowance caps earned minutes at the gap. Without the cap a child rich in
