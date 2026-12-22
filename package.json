@@ -138,7 +138,7 @@
     "digi-baseline": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/digi-baseline.ts",
     "digi-compare": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/digi-compare.ts",
     "digi-safety-shots": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/digi-safety-shots.mjs",
-    "kid-safety-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/kid/ask-before-tap.test.ts lib/kid/ask-box.test.ts",
+    "kid-safety-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/kid/ask-before-tap.test.ts lib/kid/ask-box.test.ts lib/kid/show-grown-up.test.ts",
     "passport-catchup-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/pathway/passport-catchup.test.ts lib/pathway/catchup-plan.test.ts lib/demo/demo-family.test.ts",
     "demo-family": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/demo-family.mjs",
     "script-safety-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/rightnow/urgent.test.ts lib/scripts/nudge.test.ts lib/scripts/moment-picks.test.ts",

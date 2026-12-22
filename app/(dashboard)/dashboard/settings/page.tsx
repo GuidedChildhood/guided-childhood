@@ -15,6 +15,7 @@ import { createClient } from '@/lib/supabase/client'
 import { AGE_BAND_OPTIONS, getStageFromAgeBand, type AgeBand } from '@/lib/content/stages'
 import { bandForAge } from '@/lib/children/age'
 import AskBoxSwitch from '@/components/settings/AskBoxSwitch'
+import ShowPromise from '@/components/settings/ShowPromise'
 import { inStarterTrial, hasOpenAccess, trialDaysLeft } from '@/lib/access'
 import Link from 'next/link'
 import SchoolCodeBox from '@/components/school/SchoolCodeBox'
@@ -590,6 +591,8 @@ export default function SettingsPage() {
               {form.saved ? 'Saved' : form.saving ? 'Saving...' : 'Save child details'}
             </button>
           </form>
+          {/* The promise behind "I need to show you something" (migration 442). */}
+          <ShowPromise childId={kid.id} childName={kid.name} />
           {/* Tell me what is happening (DiGi feature G): per child, off by
               default, drawn only while the KID_ASK_BOX flag is on. */}
           <AskBoxSwitch childId={kid.id} childName={kid.name} />
