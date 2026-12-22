@@ -18,7 +18,21 @@ were not. Each one now points at the page with the full answer, so a parent
 who finds the video finds the guide, and an engine that reads the description
 finds the page.
 
-Drafts. Justin posts. Nothing is scheduled.
+**22 December: all six are in Metricool as drafts**, with these titles,
+descriptions and settings, one an evening at 19:00. A draft does not publish.
+
+| Date | Film |
+|---|---|
+| Sun 27 Dec | Roblox strangers |
+| Thu 31 Dec | Robux |
+| Fri 1 Jan | The switch off fight |
+| Sat 2 Jan | The class group chat |
+| Sun 3 Jan | The bedroom phone |
+| Mon 4 Jan | Social media at 16 |
+
+The dates fit around the second five, already booked for 22, 23, 28, 29 and 30
+December, keep one Short a day, and finish before the 30 day test starts on
+5 January. Metricool has no playlist setting, so that is added on YouTube.
 
 ## The order to post
 
@@ -173,10 +187,9 @@ media rises to 16 from 26 May 2027" with no attribution. The one above replaces 
 1. **Description**, in the words every other profile uses:
    "Guided Childhood helps UK parents get their children ready for each step, their first phone whenever it comes and social media at 16, ten minutes at a time, with the parent and child working on it together instead of fighting about it. For families with children aged 4 to 16."
 2. **Links:** add guidedchildhood.com as the channel's first link.
-3. **Send me the channel address.** It goes in `lib/content/brand-profiles.ts`,
+3. **The channel address: done, 22 December.** Read from Metricool and the public feed. It is in `lib/content/brand-profiles.ts`,
    which feeds the site's brand data that search and AI engines read, the
-   footer and /llms.txt. It joins the channel to the brand as one name. It is
-   not guessed, so it waits for you.
+   footer and /llms.txt. It joins the channel to the brand as one name.
 
 ## What changed from the first titles, and why
 

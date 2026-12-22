@@ -264,3 +264,9 @@ Justin asked to record every comment and reply to learn from and build posts fro
 
 - First live day: it cleared six PRs by itself. Two gaps showed. It only looked at PRs into main, so #2091, stacked on #2087's branch, went conflicted when the job updated #2087 and was never seen. And its pushes made GitHub start every workflow on the PR and then block them, leaving empty failed and approval required runs.
 - Now each PR is merged with its own base, a second pass catches a stacked PR whose base the first pass moved, and the job's merge commits carry `[skip ci]` (tested live: zero runs created). #2091 was cleared by hand.
+
+## 22 December 2026: three additions to the weekly AI check, and the six search films go in as drafts
+
+- Justin: "Yes" to the three ideas borrowed from two public GitHub search skills (nothing installed). The scout now asks nine comparison, trust and cost questions and flags a wrong answer about us; a weekly row in content/seo/brand-presence.md counts who else mentions us; the question miner lists up to five threads for Justin to answer in his own words, never with a drafted reply.
+- The monthly real engine run keeps its same 20 questions, so its months stay comparable.
+- The six films in youtube-search-pack.md are Metricool drafts, 27 December to 4 January; publishing waits for Justin's yes. The YouTube channel joins lib/content/brand-profiles.ts (footer, sameAs, /llms.txt), its address read from his connected account.
