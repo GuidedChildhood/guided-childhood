@@ -82,10 +82,12 @@ test('every family is in the group its own record says', () => {
 })
 
 test('the note reads right with and without a name and words, and has no dash', () => {
-  const full = foundingNote({ firstName: 'Sam', words: 'Time is still up.', link: 'https://x' })
+  const full = foundingNote({ firstName: 'Sam', words: 'Time is still up.', checkedIn: true, link: 'https://x' })
   assert.match(full.body, /^Hi Sam,\n/)
+  assert.match(full.body, /You checked in, and then/)
   assert.match(full.body, /“Time is still up\.”/)
-  const bare = foundingNote({ firstName: null, words: null, link: 'https://x' })
+  const bare = foundingNote({ firstName: null, words: null, checkedIn: false, link: 'https://x' })
+  assert.match(bare.body, /never got as far as a check in/)
   assert.match(bare.body, /^Hi,\n/)
   assert.doesNotMatch(bare.body + full.body, /[–—]|undefined|null|\n\n\n/)
 })

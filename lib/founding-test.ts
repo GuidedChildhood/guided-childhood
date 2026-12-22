@@ -103,7 +103,7 @@ export function mayAskToTest(p: GroupProfile, nowMs: number): boolean {
 // Plain text for Justin's own inbox. It opens with something to use tonight,
 // so it is worth reading by a parent who never comes back.
 
-export function foundingNote(p: { firstName: string | null; words: string | null; link: string }): { subject: string; body: string } {
+export function foundingNote(p: { firstName: string | null; words: string | null; checkedIn: boolean; link: string }): { subject: string; body: string } {
   const hi = p.firstName ? `Hi ${p.firstName},` : 'Hi,'
   const words = p.words
     ? `When you signed up you told us what was hardest at home. Here is something to say tonight, whether you come back or not:\n\n“${p.words}”\n\n`
@@ -112,7 +112,7 @@ export function foundingNote(p: { firstName: string | null; words: string | null
     subject: p.words ? 'Something to say tonight' : 'Would you test this with me?',
     body: `${hi}
 
-It is Justin, from Guided Childhood. You made an account and I have not seen you since. That is completely fine.
+It is Justin, from Guided Childhood. ${p.checkedIn ? 'You checked in, and then your free days ran out.' : 'You made an account and never got as far as a check in. That is completely fine.'}
 
 ${words}I am asking a few parents to test the app properly with me. You get everything open for ${FOUNDING_TEST_DAYS} days. No card, and nothing is charged at the end.
 

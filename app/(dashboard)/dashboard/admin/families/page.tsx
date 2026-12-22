@@ -53,7 +53,7 @@ export default async function FamiliesPage() {
     const kid = (kids ?? []).filter(k => k.parent_id === p.id).sort((a, b) => Number(b.is_primary) - Number(a.is_primary))[0]
     const worry = firstConcern(mine as FirstConcern[], p.onboarding_answers)
     const script = worry?.slug ? worryScripts([worry as EmailConcern], (kid?.stage_id as string | null) ?? null, (scripts ?? []) as EmailScript[], 1)[0] : undefined
-    return foundingNote({ firstName: p.first, words: script ? wordsForTonight(script.sayThis) : null, link: foundingTestUrl(p.id as string) })
+    return foundingNote({ firstName: p.first, words: script ? wordsForTonight(script.sayThis) : null, checkedIn: Boolean(p.first_checkin_at), link: foundingTestUrl(p.id as string) })
   }
   const checkInDays = (id: string) => new Set((looks ?? []).filter(l => l.user_id === id && (l.created_at as string) >= (startedAt.get(id) ?? '')).map(l => String(l.created_at).slice(0, 10))).size
 
