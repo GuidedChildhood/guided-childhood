@@ -273,3 +273,9 @@ Justin asked to record every comment and reply to learn from and build posts fro
 
 - No family who joined after 15 November could reach the offer on day one: it waited for a first score, and since 17 September the day one check in page takes none by design. A new parent now gets the words for their first worry, one tap on that worry alone, then the two doors. The tracker page still asks for nothing on day one, so the 17 September rule stands.
 - Justin turned down a 14 day trial: "we need to know quickly if this is a paid service". The before and after says day 4, and the trial card on Home shows day one against now, slips included. How we judge it: of the first 20 real parents who see the offer, 3 or more with a card in past day 4 means people pay; none means the offer or the product is wrong, not the traffic.
+
+## 22 December 2026: script service, help before words
+
+- A second panel of twelve chose "Ten seconds" as the design for the script service, in five pull requests: `plans/2026-12-22-script-service-plan.md`.
+- First one: a typed worry about blackmail, grooming or naked pictures in the Right Now box went to the model with no route to help. It now gets the fixed DiGi steps and UK routes before any model, and the same five guides open from a link on the sheet.
+- Reminders skip scripts about self harm, image abuse and a death unless a parent has told us, and reminders and first week emails only link to words that parent can open.

@@ -136,6 +136,11 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
 
   useEffect(() => { setMounted(true) }, [])
 
+  // Every new screen in the sheet starts at its top. The urgent list sits below
+  // the tiles, so without this a tap landed a parent halfway down the steps.
+  const sheetRef = useRef<HTMLDivElement>(null)
+  useEffect(() => { sheetRef.current?.scrollTo(0, 0) }, [picked, customMode])
+
   // ── ONE SHEET, OPENABLE FROM ANYWHERE ─────────────────────────────────────
   //
   // Justin, 18 September 2026, on the check in: "add moments [control] so they
@@ -506,6 +511,7 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
           would otherwise trap this fixed sheet inside the 64px bar */}
       {open && createPortal(
         <div
+          ref={sheetRef}
           className="rightnow-sheet"
           role="dialog"
           aria-modal="true"
@@ -663,7 +669,8 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
             ) : (
               <>
                 <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 600, letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--terracotta-dark)', marginTop: '8px' }}>
-                  {pickedLabel}
+                  {/* Never their own worst sentence back at them in capitals. */}
+                  {script?.crisis ? 'This moment' : pickedLabel}
                 </div>
                 <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', color: 'var(--ink)', letterSpacing: '-.02em', margin: '6px 0 16px' }}>
                   {script ? script.title : failed ? 'The words are with DiGi' : 'Getting your words'}
@@ -759,7 +766,7 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
                     />
                   )}
 
-                  {script && !script.steps && (
+                  {script && !script.crisis && (
                     <div style={{ display: 'flex', gap: '10px' }}>
                       <button
                         type="button"
@@ -825,7 +832,7 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
           `}</style>
           {/* Print the card prints this, not the sheet: a branded fridge card
               on one side of A4 (ScriptFridgeCard, 29 September 2026). */}
-          {script && !script.steps && !failed && <ScriptFridgeCard script={script} moment={pickedLabel} />}
+          {script && !script.crisis && !failed && <ScriptFridgeCard script={script} moment={pickedLabel} />}
         </div>,
         document.body
       )}
