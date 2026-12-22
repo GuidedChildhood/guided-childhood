@@ -269,6 +269,10 @@ Justin asked to record every comment and reply to learn from and build posts fro
 - Justin asked how to reach 100,000 views from people who would sign up, and how to bring parents and schools together. One plan joins the routines we have: `plans/reach/2026-12-22-right-viewers-system.md`. New one page gate, `right-viewer-gate.md`; scoreboard in the Friday review, section 1e.
 - The reason worth knowing: 100,000 on one post is about 1 in 40 even for accounts picked because they broke out, and 275,018 LinkedIn impressions brought 178 clicks. The winning advert reached UK adults at £2.85 a thousand with 2.0 stage checks a thousand, but none of its 20 checks made an account. So the page is tested before reach is bought or chased.
 - Running experiments and bookings are untouched; the 45 shots start 10 February. Justin said yes on 22 December to the £30 page test, the free lesson and the West Country pilots, and has raised the DiGi limit. Switch on steps: `content/ads/2027-01-04-page-test.md`.
+## 22 December 2026: How algorithms work free until 12 February, and the pilots become one West Country group
+
+- Justin said yes to both. `ks2-06` opens to any school until 12 February for Safer Internet Day (Tuesday 9 February) and shuts by itself: the date sits in `shared/timed-lessons.ts`, the pages and the pack letter both say it, and the taster guard checks it opens and closes. One timed lesson at a time.
+- All five pilot places are now for schools in the five areas, not two of them, with one short call each half term. Schools consult schools far more than suppliers, so five that know each other are worth more than five scattered. A school elsewhere can still ask, for the next round. The terms say the same.
 
 ## 22 December 2026: tonight's words, one check in, then the offer (trial stays four days)
 
