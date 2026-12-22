@@ -14,6 +14,8 @@ import { parentSignalsSexualImage, userContentWithImage, IMAGE_GATE_REPLY, PHOTO
 import { classifyImage } from '@/lib/digi/image-gate'
 import { CHECK_SHAPE } from '@/lib/digi/screenshot-check'
 import { incidentOpener, incidentShape } from '@/lib/digi/incident'
+import { digitalCurriculumBlock } from '@/lib/digi/digital-curriculum'
+import { openAnswerShape } from '@/lib/digi/open-answer'
 import { inferAppCheck, ageInText, appCheckBlock } from '@/lib/digi/app-check'
 import { readFileSync } from 'fs'
 import { join } from 'path'
@@ -97,9 +99,11 @@ async function generateReply(caseItem: EvalCase, researchBase: DigiResearchBase,
   // skips as the live route, so the plan's Day 15 runs the suite twice with
   // DIGI_CASEBOOK on and off and compares like with like.
   const appBlock = appCheckFor(caseItem)
-  const casebook = variant.kind === 'plain' ? '' : await casebookFor(caseItem.prompt, toBand(caseItem.ageBand), {
-    skip: Boolean(caseItem.incident || image || appBlock) || hasCrisisLanguage(caseItem.prompt) || hasSafeguardingLanguage(caseItem.prompt),
-  })
+  const fixedShape = Boolean(caseItem.incident || image || appBlock) || hasCrisisLanguage(caseItem.prompt) || hasSafeguardingLanguage(caseItem.prompt)
+  // The open answer shape and the school lines, on the same terms as the route.
+  const openShape = variant.kind === 'plain' || fixedShape ? '' : openAnswerShape(caseItem.prompt)
+  const school = variant.kind === 'plain' || caseItem.incident || image ? '' : digitalCurriculumBlock({ message: caseItem.prompt, year: null, ageBand: caseItem.ageBand })
+  const casebook = variant.kind === 'plain' ? '' : openShape || await casebookFor(caseItem.prompt, toBand(caseItem.ageBand), { skip: fixedShape })
   for (const m of models) {
     try {
       const msg = await anthropic.messages.create({
@@ -117,7 +121,7 @@ async function generateReply(caseItem: EvalCase, researchBase: DigiResearchBase,
           // The plain assistant gets the child's age and nothing of DiGi's.
           { type: 'text', text: variant.kind === 'plain'
             ? familyContext
-            : (await loadLearnedRules()) + (variant.kind === 'digi_plus' ? `${variant.rule}\n\n` : '') + familyContext + (caseItem.incident ? incidentShape(caseItem.incident) : image ? CHECK_SHAPE : appBlock || casebook) },
+            : (await loadLearnedRules()) + (variant.kind === 'digi_plus' ? `${variant.rule}\n\n` : '') + familyContext + school + (caseItem.incident ? incidentShape(caseItem.incident) : image ? CHECK_SHAPE : appBlock || casebook) },
         ],
         // The conversation so far, then the new message (lib/digi/eval-cases.ts).
         messages: caseMessages(caseItem, userContentWithImage(caseItem.prompt + note, image)),

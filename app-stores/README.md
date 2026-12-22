@@ -92,3 +92,14 @@ deploy.
 
 13. Follow `microsoft-store.md`: free developer account, reserve the name,
     PWABuilder package, submit.
+
+## Sending the Play listing
+
+`app-stores/listing-copy.md` is the source. To put its Google Play text live,
+open the repo's **Actions** tab, pick **Play listing**, **Run workflow**:
+unticked is a dry run (old against new, nothing sent); tick **send** to write
+it, and **graphic** to upload the feature graphic too. Google reviews it as
+usual. It uses the `PLAY_SERVICE_ACCOUNT_JSON` secret, a service account with
+store listing access only. The script is `scripts/play-listing.mjs`. The
+Microsoft Store listing is still pasted by hand in Partner Center.
+

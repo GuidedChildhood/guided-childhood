@@ -192,8 +192,9 @@ async function handler(request: Request) {
         <div style="border:1px solid #1A1A2E;border-radius:12px;padding:10px 12px;margin:0 0 8px;"><!-- hex-ok: email html, no custom properties in a mail client -->
           <p style="font-size:11px;letter-spacing:0.08em;text-transform:uppercase;margin:0 0 4px;">${p.kind === 'test' ? 'The test looks wrong' : 'Proposed rule'} · ${esc(p.case_id)}</p>
           <p style="font-size:14px;font-weight:bold;line-height:1.5;margin:0 0 6px;">${esc(p.rule)}</p>
-          <a href="${decideUrl(p.id)}" style="font-size:13px;font-weight:bold;">${p.kind === 'test' ? 'Read it' : 'Approve or decline'}</a>
+          <a href="${decideUrl(p.id)}" style="font-size:13px;font-weight:bold;">${p.kind === 'test' ? 'Read it' : 'Open it'}</a>
         </div>`).join('')}
+        ${proposals.some(p => p.kind === 'rule') ? '<p style="font-size:12px;line-height:1.6;margin:6px 0 0;">Each rule is tested at 07:00 on its own test and the safety cases, with and without it. A second email says which are ready: Approve only appears when it fixed something and broke nothing.</p>' : ''}
         <p style="font-size:12px;line-height:1.6;margin:6px 0 0;">Kept tests (cases DiGi failed before, re-run every week): <strong>${keptPassed}/${kept.length} passed</strong>. Rules DiGi has learned and follows: <strong>${liveRules}</strong> of ${MAX_LIVE_RULES}.${liveRules >= MAX_LIVE_RULES ? ' That is the ceiling: ask Claude to fold them into the main prompt so new ones can be added.' : ''}</p>`
 
     const rows = failing.map(r => `

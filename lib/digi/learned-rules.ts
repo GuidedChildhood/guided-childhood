@@ -211,6 +211,9 @@ export async function learnFromFailures(
         reply_excerpt: f.result.reply.slice(0, 600),
         kind: drafted.kind,
         rule: drafted.rule,
+        // The case itself, so the rule can be tested on it before anyone can
+        // approve it (lib/digi/rule-test.ts). A rotating case lives nowhere else.
+        test_case: f.caseItem,
       }).select('id, case_id, case_prompt, failure, kind, rule, status, created_at').single()
       if (data) made.push(data as ProposalRow)
     }

@@ -1,0 +1,56 @@
+name: Play listing
+
+# Sends the Google Play store listing in app-stores/listing-copy.md to Play.
+# The script and why: scripts/play-listing.mjs. By hand only, never on a push:
+# a listing change is public and goes to Google for review, so a person starts
+# it. Leave "send" unticked for a dry run, which shows old against new and
+# sends nothing. Needs the PLAY_SERVICE_ACCOUNT_JSON repository secret, a
+# service account with store listing access only (22 December 2026).
+
+on:
+  # A pull request that changes the copy only gets the limits check below.
+  pull_request:
+    paths:
+      - 'app-stores/listing-copy.md'
+      - 'scripts/play-listing.mjs'
+  workflow_dispatch:
+    inputs:
+      send:
+        description: 'Send to Play (unticked is a dry run that sends nothing)'
+        type: boolean
+        default: false
+      graphic:
+        description: 'Also upload the feature graphic (app-stores/screenshots/play-feature-graphic.png)'
+        type: boolean
+        default: false
+      language:
+        description: 'Listing language, e.g. en-GB (blank: the only one on Play, else en-GB)'
+        type: string
+        default: ''
+
+concurrency:
+  group: play-listing
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  listing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check the copy
+        run: node scripts/play-listing.mjs --parse-only
+      - name: Play
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          PLAY_SERVICE_ACCOUNT_JSON: ${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}
+          SEND: ${{ inputs.send && '--send' || '' }}
+          GRAPHIC: ${{ inputs.graphic && '--graphic' || '' }}
+          LANG_OPT: ${{ inputs.language != '' && format('--language {0}', inputs.language) || '' }}
+        run: node scripts/play-listing.mjs $SEND $GRAPHIC $LANG_OPT
