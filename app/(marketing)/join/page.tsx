@@ -93,7 +93,7 @@ const FEATURES = [
   },
   {
     icon: '◻',
-    title: '160 exact scripts',
+    title: 'Over 300 exact scripts',
     desc: 'Say this, not this, and why it works, grounded in the research, not guesswork. From the first tablet to the TikTok request at 13. Every hard conversation covered.',
     tag: 'For every hard moment',
     tagColor: 'var(--terracotta)',
@@ -162,37 +162,6 @@ const FEATURES = [
     tag: 'Every week',
     tagColor: 'var(--terracotta)',
     tagBg: 'var(--stage-1)',
-  },
-]
-
-const TESTIMONIALS = [
-  {
-    quote: 'The bedroom rule conversation took three minutes. I had been putting it off for months. The script made it feel possible.',
-    name: 'Sarah',
-    stage: 'Stage 2',
-    initials: 'S',
-    avatarBg: 'var(--stage-2)',
-  },
-  {
-    quote: 'Her mood was dropping every Sunday. DiGi was the first thing that helped me understand why and what to actually do about it.',
-    name: 'Emma',
-    stage: 'Stage 3',
-    initials: 'E',
-    avatarBg: 'var(--stage-3)',
-  },
-  {
-    quote: 'I was ready to just ban TikTok. The algorithm conversation changed everything. He actually thanks me for it now.',
-    name: 'Mark',
-    stage: 'Stage 3',
-    initials: 'M',
-    avatarBg: 'var(--stage-4)',
-  },
-  {
-    quote: 'Five minutes a week on the tracker. Sounds small. Has changed how I see what is happening with my daughter completely.',
-    name: 'Laura',
-    stage: 'Stage 4',
-    initials: 'L',
-    avatarBg: 'var(--stage-5)',
   },
 ]
 
@@ -291,7 +260,7 @@ export default async function JoinPage() {
           {/* Social proof row */}
           <div style={{ display: 'flex', gap: '24px', justifyContent: 'center', flexWrap: 'wrap', marginTop: '40px', paddingTop: '32px', borderTop: '1px solid var(--border)' }}>
             {[
-              { num: '160', label: 'Exact scripts' },
+              { num: '300+', label: 'Exact scripts' },
               { num: '5', label: 'Stages · Ages 4 to 16' },
               { num: '100', label: 'Lessons in the library' },
               { num: '5 min', label: 'A day is all it takes' },
@@ -362,9 +331,6 @@ export default async function JoinPage() {
                     {stage.ages}
                   </div>
 
-                  <p style={{ fontFamily: 'var(--font-display)', fontSize: '.82rem', fontStyle: 'italic', color: 'var(--ink)', lineHeight: 1.55, marginTop: 'auto', paddingTop: '12px', borderTop: '1px solid rgba(0,0,0,.08)', flex: 1 }}>
-                    {stage.parentQuote}
-                  </p>
 
                   <Link href="/starter-pack" style={{
                     display: 'inline-flex',
@@ -620,43 +586,6 @@ export default async function JoinPage() {
       </section>
 
       {/* ================================================================
-          TESTIMONIALS
-          ================================================================ */}
-      <section className="section-lg" style={{ background: 'var(--cream)' }}>
-        <div style={{ maxWidth: '1000px', margin: '0 auto' }}>
-          <div style={{ textAlign: 'center', marginBottom: '44px' }}>
-            <p className="eyebrow" style={{ color: 'var(--terracotta)', marginBottom: '12px' }}>What parents say</p>
-            <h2>
-              From parents who started{' '}
-              <em style={{ fontStyle: 'italic', fontWeight: 300, color: 'var(--terracotta)' }}>where you are</em>
-            </h2>
-          </div>
-
-          <div className="two-col-issues" style={{ gap: '14px', marginBottom: '16px' }}>
-            {TESTIMONIALS.map((t, i) => (
-              <div key={i} style={{ background: '#fff', border: '1px solid var(--border)', borderRadius: 'var(--radius-card)', padding: '28px', display: 'flex', flexDirection: 'column' }}>
-                <div style={{ color: 'var(--gold)', fontSize: '.95rem', letterSpacing: '2px', marginBottom: '14px' }}>★★★★★</div>
-                <p style={{ fontFamily: 'var(--font-display)', fontSize: '.92rem', color: 'var(--ink)', lineHeight: 1.68, fontStyle: 'italic', flex: 1, marginBottom: '18px' }}>
-                  "{t.quote}"
-                </p>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '10px', paddingTop: '14px', borderTop: '1px solid var(--border)' }}>
-                  <div style={{ width: '36px', height: '36px', borderRadius: '50%', background: t.avatarBg, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '.8rem', color: 'var(--ink-soft)', flexShrink: 0 }}>
-                    {t.initials}
-                  </div>
-                  <div>
-                    <div style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '.82rem', color: 'var(--ink)' }}>{t.name}</div>
-                    <span style={{ background: 'var(--stage-2)', color: 'var(--terracotta)', borderRadius: 'var(--radius-pill)', padding: '2px 8px', fontSize: '.62rem', fontWeight: 700, fontFamily: 'var(--font-mono)' }}>
-                      {t.stage}
-                    </span>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ================================================================
           NOT TOO LATE
           ================================================================ */}
       <section style={{ padding: 'clamp(48px, 6vw, 72px) 32px', background: 'var(--stage-5)', borderTop: '1px solid var(--stage-5)', borderBottom: '1px solid var(--stage-5)' }}>
@@ -743,7 +672,7 @@ export default async function JoinPage() {
                   'The screen timer, so time earned is time on the clock',
                   'All 5 stages, for life',
                   'Unlimited DiGi conversations',
-                  '160 exact scripts',
+                  'Over 300 exact scripts',
                   'Lessons, the homework decoder and the school coach',
                   'Wellbeing tracker with weekly check ins',
                   'Family agreement builder',
@@ -771,7 +700,7 @@ export default async function JoinPage() {
                 <span style={{ color: 'var(--ink-muted)', fontSize: '.82rem' }}> / month</span>
               </div>
               <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '9px', marginBottom: '24px' }}>
-                {['All 5 stages', 'Unlimited DiGi', '160 exact scripts', 'Wellbeing tracker', 'Cancel any time'].map((f, i) => (
+                {['All 5 stages', 'Unlimited DiGi', 'Over 300 exact scripts', 'Wellbeing tracker', 'Cancel any time'].map((f, i) => (
                   <li key={i} style={{ display: 'flex', gap: '9px', alignItems: 'center', fontSize: '.84rem', color: 'var(--ink-soft)' }}>
                     <span style={{ color: 'var(--terracotta)', fontWeight: 700, flexShrink: 0 }}>✓</span>
                     {f}

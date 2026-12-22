@@ -100,6 +100,8 @@ import FoldSection from '@/components/dashboard/FoldSection'
 import { getFamilyHandover, offerableChildren, reofferChildren } from '@/lib/handover/settled'
 import PhoneLaterCard from '@/components/home/PhoneLaterCard'
 import { getWhatYouKeep, keepsLine } from '@/lib/paywall/what-you-keep'
+import { getMovements } from '@/lib/working/movement'
+import { firstDaysLine } from '@/lib/working/first-days'
 import WatchBookingCard from '@/components/home/WatchBookingCard'
 import { homeCardFor } from '@/lib/lessons/watch-bookings-server'
 import { createAdminClient } from '@/lib/supabase/admin'
@@ -936,6 +938,11 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
   const trialKeepsLine = (showTrial || trialEnded) && profile?.plan_choice !== 'founder'
     ? keepsLine(await getWhatYouKeep(supabase, user.id))
     : null
+  // Day one against now, on both paths, so a parent whose card is about to be
+  // charged sees their own before and after first (lib/working/first-days.ts).
+  const trialFirstDays = showTrial || trialEnded
+    ? firstDaysLine(await getMovements(supabase, user.id).catch(() => []))
+    : null
 
   // The child's jobs, read across for DiGi's greeting: whether today's jobs are
   // done and the on time streak, so the parent line says if they are on track
@@ -960,7 +967,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
   const dayComplete = dailyDone
     // The one main tick (September 2026): the lead rung done makes the day,
     // the same reading TodayPathBig folds on, so the two never disagree.
-    || dailySteps.some(t => t.lead && t.done)
+    || dailySteps.some(t => (t.lead || t.key === 'checkin') && t.done)
     || investedMinutes(todayLoop) >= ((profile?.daily_minutes as number | null) ?? 10)
     || (dailySteps.length > 0 && dailySteps.every(t => t.done))
   const questsChildName = child?.name && child.name !== 'Your child' ? child.name : null
@@ -1255,6 +1262,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
           jobsTicked={(jtRes.data ?? []).filter(t => (t as { status?: string }).status === 'approved').length}
           streakCount={streak.count}
           keepsLine={trialKeepsLine}
+          firstDaysLine={trialFirstDays}
         />
       )}
 
@@ -1556,7 +1564,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
           Silent until the habit is done, so it never crowds the path. */}
       {dayComplete && (
         <Link href={nextUp.href} style={{ textDecoration: 'none', display: 'block', marginBottom: '22px' }}>
-          <div style={{ display: 'flex', alignItems: 'flex-start', gap: '15px', background: 'linear-gradient(135deg, #FFF7EA 0%, #FCEAC0 100%)', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-card)', padding: '18px 20px' }}>
+          <div style={{ display: 'flex', alignItems: 'flex-start', gap: '15px', background: 'var(--terracotta-lt)', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-card)', padding: '18px 20px' }}>
             <span style={{ flexShrink: 0, width: 52, height: 52, borderRadius: '15px', background: '#fff', border: 'var(--edge)', boxSizing: 'border-box', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 'var(--text-2xl)' }}>{nextUp.icon}</span>
             {/* The words own the whole width, and Open sits under them. As a
                 third column the fixed Open pill starved the title into one
@@ -1570,7 +1578,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
               <span style={{ display: 'block', fontSize: 'var(--text-md)', color: 'var(--ink-soft)', marginTop: '3px', lineHeight: 1.4 }}>
                 {nextUp.line}
               </span>
-              <span style={{ display: 'inline-block', marginTop: '10px', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)', background: 'var(--gold)', borderRadius: 'var(--radius-tile)', padding: '9px 18px', boxShadow: '0 4px 0 var(--gold-dark)' }}>Open</span>
+              <span style={{ display: 'inline-block', marginTop: '10px', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)', background: 'var(--terracotta)', borderRadius: 'var(--radius-tile)', padding: '9px 18px', boxShadow: '0 4px 0 var(--terracotta-dark)' }}>Open</span>
             </span>
           </div>
         </Link>

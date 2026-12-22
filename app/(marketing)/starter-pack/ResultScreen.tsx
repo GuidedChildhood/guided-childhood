@@ -102,6 +102,9 @@ type Props = {
   /** Felt cost flow only: nights a week a screen ends in an argument, as the
    *  parent told us on question three. Null in the old flow or when not sure. */
   nights?: number | null
+  /** The script for the worry they ticked first, read from the library while
+   *  the plan is being built. Null until it arrives, or when there is none. */
+  words?: { title: string; sayThis: string; notThis: string } | null
 }
 
 const WRAP: React.CSSProperties = { maxWidth: 640, margin: '0 auto', padding: '0 20px' }
@@ -290,7 +293,7 @@ function whatYouGet(they: string, ages: string): { icon: MethodId; problem: stri
 const TRIAL_LINE = 'Free for 4 days. No card, and we email you before it ends.'
 
 
-export default function ResultScreen({ stage, accent, challenge, worry, worries, worryOther, email, needsConfirm, childName, onJoin, ageYears, nights }: Props) {
+export default function ResultScreen({ stage, accent, challenge, worry, worries, worryOther, email, needsConfirm, childName, onJoin, ageYears, nights, words }: Props) {
   // The topic course for this age, if there is one. No age at all (a run saved
   // before question one asked it) reads Explorer as 11, its youngest year.
   const course = courseForAge(ageYears ?? (stage.ageBand === '11-13' ? 11 : null))
@@ -360,16 +363,12 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
   const priceAndSignIn = (
     <>
             <p style={{ textAlign: 'center', marginTop: 12, fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.55 }}>
-              {/* Where free stops, said plainly (Justin, 15 November 2026). The
-                  four days carry DiGi on a daily limit and the starter scripts
-                  (lib/access.ts inStarterTrial, lib/config/trial.ts), so
-                  "everything open" overclaimed. No number for the DiGi limit:
-                  it lives in platform_config and this is a client screen. */}
-              Free for four days, with DiGi a few times a day and the starter scripts. No card to start,
-              so nothing can charge you by accident. After that it is <strong>£7.99 a month</strong> at
-              the founder rate, held for life and limited to the first fifty, then £12.99, and that keeps
-              everything: DiGi whenever you need it, every script and the whole road to sixteen. We will
-              email you before the four days are up, not after.
+              {/* Where free stops, said plainly (Justin, 15 November 2026), in
+                  a third of the words (22 December). No DiGi number here: it
+                  lives in platform_config and this is a client screen. */}
+              Free for four days, with DiGi a few times a day and the starter scripts. No card.
+              Then <strong>£7.99 a month</strong> for the first fifty families, held for life, and £12.99
+              after that. We email you before the four days end.
             </p>
             <p style={{ textAlign: 'center', marginTop: 8, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)' }}>
               Already have an account? <Link href="/login" style={{ color: 'var(--terracotta-dark)', textDecoration: 'none', fontWeight: 700 }}>Sign in</Link>
@@ -527,6 +526,34 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
                   </li>
                 ))}
               </ul>
+              {/* ── THE WORDS, FOR THE WORRY THEY TICKED (22 December 2026) ──
+                  Question one promises them, and every parent of a ten year
+                  old was getting the bedroom phone script whatever they had
+                  ticked. Now the worry picks the script (lib/starter/
+                  worry-words.ts) and it comes before the Passport, because it
+                  is the thing they came for. The stage's own script stays as
+                  the fallback, named for what it is. */}
+              <section style={{ marginTop: 28 }} aria-labelledby="ready-talk" data-words={words ? 'worry' : 'stage'}>
+                <h2 id="ready-talk" className="wow-fu" style={H2}>{words ? 'What to say about it' : stage.script.title}</h2>
+                <div className="wow-fu" style={{ background: 'var(--white)', border: '2.5px solid var(--ink)', borderRadius: 'var(--radius-card)', overflow: 'hidden' }}>
+                  <div style={{ padding: 'clamp(16px, 4vw, 22px)', borderBottom: '1.5px solid var(--border)' }}>
+                    <div style={{ ...EYEBROW, marginBottom: 8 }}>Say this</div>
+                    <p style={{ margin: 0, fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 'var(--text-md)', lineHeight: 1.6, color: 'var(--ink)', whiteSpace: 'pre-line' }}>
+                      <WithGaps text={words ? words.sayThis : stage.script.sayThis} />
+                      {!words && stage.script.theirReason && <> <WithGaps text={stage.script.theirReason} /></>}
+                    </p>
+                  </div>
+                  <div style={{ padding: 'clamp(16px, 4vw, 22px)', background: 'var(--cream)' }}>
+                    <div style={{ ...EYEBROW, color: 'var(--danger)', marginBottom: 8 }}>Not this</div>
+                    <p style={{ ...BODY, whiteSpace: 'pre-line' }}>{words ? words.notThis : stage.script.notThis}</p>
+                  </div>
+                </div>
+                {(words ? words.sayThis : `${stage.script.sayThis} ${stage.script.theirReason ?? ''}`).includes('[') && (
+                  <p style={{ ...BODY, fontSize: 'var(--text-base)', color: 'var(--ink)', margin: '14px 0 0' }}>
+                    Fill the gap with something about {they}, not children in general. A reason that belongs to them is much harder to argue with.
+                  </p>
+                )}
+              </section>
               {/* ── THE PASSPORT OPENS (Justin, 12 December 2026) ────────────
                   "A burgundy opening animation of passport with each character
                   stamped in page and ticks of what achieved." The app's own
@@ -596,13 +623,13 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
                 <p style={{ ...BODY, fontSize: 'var(--text-base)', color: 'var(--ink)', margin: '6px 0 0' }}>{nights === 1 ? 'night' : 'nights'} a week end in an argument</p>
               </div>
               <div style={{ background: 'var(--butter-lt)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift)', padding: '16px 16px 18px' }}>
-                <div style={{ ...EYEBROW, color: 'var(--ink-soft)', marginBottom: 6 }}>Day 14</div>
+                <div style={{ ...EYEBROW, color: 'var(--ink-soft)', marginBottom: 6 }}>Day 4</div>
                 <p style={{ margin: 0, fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-2xl)', lineHeight: 1, color: 'var(--ink)' }}>?</p>
                 <p style={{ ...BODY, fontSize: 'var(--text-base)', color: 'var(--ink)', margin: '6px 0 0' }}>yours to fill in, one tap a day</p>
               </div>
             </div>
             <p className="wow-fu" style={{ ...BODY, fontSize: 'var(--text-base)', margin: '14px 0 0' }}>
-              Your first check in sets the starting point. After that you tap how each day went, and every later day is measured against that first one.
+              Your first check in sets the starting point. Tap how each day went, and you see day one next to where you are before the free days end.
             </p>
           </section>
         </div>
@@ -614,28 +641,6 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
           thing under the headline. */}
       {!helpFirst && (
         <div style={WRAP}>
-          {/* ── ONE CONVERSATION FOR THIS WEEK ──────────────────────────────
-              The stage's first script, with a gap for the child's own reason.
-              It took the place of the generic tip ("The timer is the rule,
-              not you") as the first thing a parent is handed. */}
-          <section style={SECTION} aria-labelledby="ready-talk">
-            <div className="wow-fu" style={EYEBROW}>One conversation for this week</div>
-            <h2 id="ready-talk" className="wow-fu" style={H2}>{stage.script.title}</h2>
-            <div className="wow-fu" style={{ background: 'var(--butter-lt)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift)', padding: '18px 18px 16px' }}>
-              <div style={{ ...EYEBROW, color: 'var(--ink-soft)', marginBottom: 8 }}>Say this</div>
-              <p style={{ margin: 0, fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 'var(--text-md)', lineHeight: 1.6, color: 'var(--ink)' }}>
-                <WithGaps text={stage.script.sayThis} />
-                {stage.script.theirReason && <> <WithGaps text={stage.script.theirReason} /></>}
-              </p>
-              <p style={{ ...BODY, fontSize: 'var(--text-base)', color: 'var(--ink)', margin: '14px 0 0' }}>
-                Fill the gap with something about {they}, not children in general. A reason that belongs to them is much harder to argue with.
-              </p>
-              <p style={{ ...BODY, fontSize: 'var(--text-base)', margin: '10px 0 0' }}>
-                <strong style={{ color: 'var(--ink)' }}>Not this:</strong> {stage.script.notThis}
-              </p>
-            </div>
-          </section>
-
           {/* ── WHAT HAPPENS NEXT (24 November 2026, rewritten 25 November) ──
               The ten Mumsnet parents who reached this page read for 25 to 90
               seconds and left, and the one who wrote back said she "wasn't

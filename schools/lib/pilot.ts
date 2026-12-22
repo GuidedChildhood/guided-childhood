@@ -13,17 +13,24 @@
 // the home page, the trusts page and the terms read them rather than typing
 // them, and the places left are counted against them (pilot-places.ts).
 //
+// ONE WEST COUNTRY GROUP (Justin, 22 December 2026): all five places are for
+// schools in those five areas, not two of them, and the group has one short
+// call with Justin each half term. Schools ask schools far more than they ask
+// suppliers, and five that know each other can be asked about; five scattered
+// ones cannot (plans/reach/2026-12-22-right-viewers-system.md, section 6). A
+// school outside the area can still ask, and is first in line for the next.
+//
 export const PILOT_PLACES = 5
-export const PILOT_LOCAL_PLACES = 2
+export const PILOT_REGION = 'West Country'
 export const PILOT_ROUND = 'this spring'
 export const PILOT_AREA = 'North Somerset, Bristol, Bath and North East Somerset, Somerset and South Gloucestershire'
 
 const WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten']
-/** The number of places as a word, for copy ("two local schools"). */
+/** The number of places as a word, for copy ("five schools"). */
 export function placesInWords(n: number = PILOT_PLACES): string {
   return WORDS[n] ?? String(n)
 }
-/** The same, with a capital, to start a sentence ("Two local schools"). */
+/** The same, with a capital, to start a sentence ("Five schools"). */
 export function placesInWordsCap(n: number = PILOT_PLACES): string {
   const w = placesInWords(n)
   return w.charAt(0).toUpperCase() + w.slice(1)

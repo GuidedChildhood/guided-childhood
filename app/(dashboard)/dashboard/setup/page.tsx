@@ -4,6 +4,8 @@ import { redirect } from 'next/navigation'
 import { getSetupState } from '@/lib/setup/flags'
 import { getTodayCheckIn } from '@/lib/checkin/today'
 import SetupQuest from '@/components/setup/SetupQuest'
+import FirstFive from '@/components/setup/FirstFive'
+import { firstConcern, owedFirstFive, wordsForTonight, type FirstConcern } from '@/lib/setup/first-five'
 import Link from 'next/link'
 import { worryScripts, type EmailConcern, type EmailScript } from '@/lib/email/worry-script'
 import { getStageFromAgeBand, type AgeBand } from '@/lib/content/stages'
@@ -43,20 +45,42 @@ export default async function SetupPage() {
   // Deci 2000), so the script for their top worry now sits above the steps.
   // The same picker as the welcome email (lib/email/worry-script.ts), so the
   // page and the inbox name the same words. Shown until a script is opened.
+  // THE FIRST FIVE MINUTES come before the setup list (22 December 2026, the
+  // whole reason is in lib/setup/first-five.ts). Read in the same wave as the
+  // card below, after getTodayCheckIn has turned the sign up answers into rows.
+  let firstFive: { concern: FirstConcern; words: { sayThis: string } | null } | null = null
   let firstWin: { worry: string; title: string; sayThis: string; sortOrder: number } | null = null
   try {
-    const [{ data: opened }, { data: concerns }, { data: scripts }] = await Promise.all([
+    const [{ data: opened }, { data: concerns }, { data: scripts }, { data: profile }] = await Promise.all([
       supabase.from('script_completions').select('id').eq('user_id', user.id).limit(1),
-      supabase.from('concerns').select('slug, label, status, times_flagged').eq('user_id', user.id),
+      supabase.from('concerns').select('id, slug, label, status, times_flagged').eq('user_id', user.id),
       supabase.from('scripts').select('sort_order, title, situation, category, stage_id, say_this'),
+      supabase.from('profiles').select('onboarding_complete, first_checkin_at, plan_choice, onboarding_answers').eq('id', user.id).maybeSingle(),
     ])
-    if (!opened?.length) {
+    const owed = owedFirstFive(profile)
+    if (!opened?.length || owed) {
       const band = (child as { age_band?: string | null } | null)?.age_band ?? null
       const stageIds = ['foundation', 'builder', 'explorer', 'shaper', 'independent']
       const stageId = band ? stageIds[getStageFromAgeBand(band as AgeBand).id - 1] ?? null : null
       firstWin = worryScripts((concerns ?? []) as EmailConcern[], stageId, (scripts ?? []) as EmailScript[], 1)[0] ?? null
+      const concern = owed ? firstConcern((concerns ?? []) as FirstConcern[], (profile as { onboarding_answers?: unknown } | null)?.onboarding_answers) : null
+      if (concern) {
+        const script = concern.slug ? worryScripts([concern as EmailConcern], stageId, (scripts ?? []) as EmailScript[], 1)[0] : undefined
+        firstFive = { concern, words: script ? { sayThis: wordsForTonight(script.sayThis) } : null }
+      }
     }
   } catch { /* the steps still show; the card is a bonus */ }
+
+  if (firstFive) {
+    const name = (child as { name?: string | null } | null)?.name?.trim() ?? ''
+    return (
+      <FirstFive
+        concern={{ id: firstFive.concern.id, label: firstFive.concern.label.trim() }}
+        childName={name && name.toLowerCase() !== 'your child' ? name : null}
+        words={firstFive.words}
+      />
+    )
+  }
 
   return (
     <div style={{ maxWidth: '640px', margin: '0 auto', padding: '24px 20px 48px' }}>

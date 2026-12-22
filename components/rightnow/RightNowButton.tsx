@@ -10,6 +10,10 @@ import DigiCharacter from '@gc/shared/components/DigiCharacter'
 import ScriptFridgeCard from '@/components/rightnow/ScriptFridgeCard'
 import ShareWithChildPanel, { type ShareChild } from '@/components/rightnow/ShareWithChildPanel'
 import { currentChildId } from '@/lib/children/current'
+import UrgentHelp, { UrgentPicker, UrgentRoutes } from '@/components/rightnow/UrgentHelp'
+import { urgentHelpForIncident, type HelpRoute } from '@/lib/rightnow/urgent'
+import type { IncidentKey } from '@/lib/digi/incident'
+import MomentWords from '@/components/rightnow/MomentWords'
 import HappyIcon from '@/components/kid/HappyIcon'
 import { digiHeldHref, holdDigiPrompt } from '@/lib/digi/handoff'
 
@@ -57,9 +61,18 @@ type ScriptResult = {
   title: string
   say_this: string
   not_this: string
+  /** The script's own words for when it does not land, as written. */
+  push_back?: string | null
+  /** Said when the words were written for another age. */
+  age_note?: string | null
   sort_order?: number
   custom?: boolean
   crisis?: boolean
+  /** Fixed steps from lib/rightnow/urgent.ts, shown instead of words to say. */
+  steps?: string[]
+  routes?: HelpRoute[]
+  /** The line DiGi is handed, so its own fixed help answers first too. */
+  message?: string
 }
 
 function BoltIcon() {
@@ -97,6 +110,8 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
   // spot, or steps through to the full moments library to pick the exact one.
   const [customMode, setCustomMode] = useState(false)
   const [customInput, setCustomInput] = useState('')
+  // The tile that had no words this account can open, so the box can say why.
+  const [noWordsFor, setNoWordsFor] = useState<string | null>(null)
 
   // Share with your child, when the child has the app. The parent always
   // reads the note before it lands on their child's screen.
@@ -127,6 +142,11 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
   }, [open])
 
   useEffect(() => { setMounted(true) }, [])
+
+  // Every new screen in the sheet starts at its top. The urgent list sits below
+  // the tiles, so without this a tap landed a parent halfway down the steps.
+  const sheetRef = useRef<HTMLDivElement>(null)
+  useEffect(() => { sheetRef.current?.scrollTo(0, 0) }, [picked, customMode])
 
   // ── ONE SHEET, OPENABLE FROM ANYWHERE ─────────────────────────────────────
   //
@@ -183,6 +203,7 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
     setFailed(false)
     setCustomMode(false)
     setCustomInput('')
+    setNoWordsFor(null)
     resetShare()
     setOpen(true)
   }
@@ -201,6 +222,7 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
       setPickedLabel('Something else')
       setScript(null)
       setFailed(false)
+      setNoWordsFor(null)
       setCustomMode(true)
       return
     }
@@ -218,8 +240,27 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
       body: JSON.stringify({ situation: key, child_id: currentChildId() }),
     })
       .then(res => (res.ok ? res.json() : Promise.reject(new Error('bad status'))))
-      .then((data: ScriptResult) => setScript(data))
+      .then((data: ScriptResult & { none?: boolean }) => {
+        if (!data.none) return setScript(data)
+        // Nothing written fits this child that this account can open. Say so
+        // and ask for a line, rather than hand over words about something else.
+        setNoWordsFor(label)
+        setCustomInput(`${label}. `)
+        setCustomMode(true)
+      })
       .catch(() => setFailed(true))
+  }
+
+  // No request and no model: the steps are in the app, so they show at once
+  // and with no signal.
+  function pickUrgent(key: IncidentKey) {
+    const help = urgentHelpForIncident(key)
+    setPicked('something-else')
+    setPickedLabel('Happening online')
+    setCustomMode(false)
+    setFailed(false)
+    resetShare()
+    setScript({ crisis: true, say_this: '', not_this: '', ...help })
   }
 
   function submitCustom() {
@@ -333,7 +374,7 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
   }
 
   // Held in the tab on the tap, never written into the URL (lib/digi/handoff.ts).
-  const digiAsk = script
+  const digiAsk = script?.message ? script.message : script
     ? `Happening right now: ${pickedLabel.toLowerCase()}. I just used the script ${script.title}. Talk me through what comes next.`
     : `Happening right now: ${pickedLabel.toLowerCase()}. Talk me through it.`
 
@@ -486,6 +527,7 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
           would otherwise trap this fixed sheet inside the 64px bar */}
       {open && createPortal(
         <div
+          ref={sheetRef}
           className="rightnow-sheet"
           role="dialog"
           aria-modal="true"
@@ -560,6 +602,7 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
                     </button>
                   ))}
                 </div>
+                <UrgentPicker onPick={pickUrgent} />
               </>
             ) : customMode ? (
               <>
@@ -567,10 +610,10 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
                   This moment
                 </div>
                 <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', color: 'var(--ink)', letterSpacing: '-.02em', margin: '6px 0 4px' }}>
-                  Tell me what is happening
+                  {noWordsFor ? 'Tell DiGi a little more' : 'Tell me what is happening'}
                 </h2>
                 <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.6, marginBottom: '16px' }}>
-                  One line is enough. DiGi writes the words for your child&rsquo;s age.
+                  {noWordsFor && <>There is no ready script open to you for this one yet. </>}One line is enough. DiGi writes the words for your child&rsquo;s age.
                 </p>
                 <textarea
                   value={customInput}
@@ -629,7 +672,7 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
 
                 <button
                   type="button"
-                  onClick={() => { setCustomMode(false); setPicked(null) }}
+                  onClick={() => { setCustomMode(false); setCustomInput(''); setPicked(null) }}
                   style={{
                     width: '100%', background: 'none', border: 'none', cursor: 'pointer',
                     fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 600,
@@ -642,9 +685,10 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
             ) : (
               <>
                 <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 600, letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--terracotta-dark)', marginTop: '8px' }}>
-                  {pickedLabel}
+                  {/* Never their own worst sentence back at them in capitals. */}
+                  {script?.crisis ? 'This moment' : pickedLabel}
                 </div>
-                <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', color: 'var(--ink)', letterSpacing: '-.02em', margin: '6px 0 16px' }}>
+                <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', color: 'var(--ink)', letterSpacing: '-.02em', lineHeight: 1.25, margin: '4px 0 12px' }}>
                   {script ? script.title : failed ? 'The words are with DiGi' : 'Getting your words'}
                 </h2>
                 {!script && !failed && (
@@ -653,7 +697,9 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
                   </p>
                 )}
 
-                {failed ? (
+                {script?.steps ? (
+                  <UrgentHelp steps={script.steps} routes={script.routes ?? []} />
+                ) : failed ? (
                   <div style={{ background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-btn)', padding: '20px', marginBottom: '16px' }}>
                     <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.6 }}>
                       We could not load the script just now. DiGi can talk you through it instead.
@@ -661,35 +707,8 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
                   </div>
                 ) : (
                   <>
-                    {/* SAY THIS */}
-                    <div style={{
-                      background: 'var(--tint-sage)', border: 'var(--edge)', borderRadius: 'var(--radius-btn)', padding: '20px',
-                      marginBottom: '12px',
-                      animation: script ? undefined : 'rightnow-pulse 1.2s ease-in-out infinite',
-                    }}>
-                      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '10px', marginBottom: '10px' }}>
-                        <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--ink-soft)' }}>
-                          Say this
-                        </div>
-                      </div>
-                      <p style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 'var(--text-xl)', lineHeight: 1.45, color: 'var(--ink)', minHeight: script ? undefined : '86px' }}>
-                        {script?.say_this ?? ''}
-                      </p>
-                    </div>
-
-                    {/* NOT THIS, or in a crisis the human beside you */}
-                    <div style={{
-                      background: 'var(--danger-bg)', border: '1px solid var(--danger-border)',
-                      borderRadius: 'var(--radius-btn)', padding: '18px 20px', marginBottom: '20px',
-                      animation: script ? undefined : 'rightnow-pulse 1.2s ease-in-out infinite',
-                    }}>
-                      <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--danger)', marginBottom: '8px' }}>
-                        {script?.crisis ? 'A human, right now' : 'Not this'}
-                      </div>
-                      <p style={{ fontSize: 'var(--text-md)', lineHeight: 1.55, color: 'var(--danger)', minHeight: script ? undefined : '44px' }}>
-                        {script?.not_this ?? ''}
-                      </p>
-                    </div>
+                    <MomentWords key={script?.id ?? script?.say_this ?? 'waiting'} script={script} />
+                    {script?.routes && <UrgentRoutes routes={script.routes} />}
                   </>
                 )}
 
@@ -697,7 +716,7 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
                     screen, offer the printables for real ideas, so the parent is
                     not left holding 'let us find something fun' with nothing to
                     reach for. Only on cards that actually suggest it. */}
-                {script && /\bfun\b|do together|do instead|something (else )?to do|off ?screen|offline/i.test(`${script.say_this ?? ''} ${script.title ?? ''}`) && (
+                {script && !script.crisis && /\bfun\b|do together|do instead|something (else )?to do|off ?screen|offline/i.test(`${script.say_this ?? ''} ${script.title ?? ''}`) && (
                   <Link
                     href="/dashboard/printables"
                     onClick={() => setOpen(false)}
@@ -719,50 +738,6 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
                 )}
 
                 <div className="no-print" style={{ marginTop: 'auto', display: 'flex', flexDirection: 'column', gap: '10px', paddingBottom: '12px' }}>
-                  {script && shareOpen && (
-                    <ShareWithChildPanel
-                      kids={shareKids}
-                      kidId={shareKidId}
-                      note={shareNote}
-                      blocked={shareBlocked}
-                      busy={shareBusy}
-                      sent={shareSent}
-                      onNote={setShareNote}
-                      onPick={id => draftFor(id)}
-                      onSend={sendNote}
-                      onCancel={() => setShareOpen(false)}
-                      onCopy={copyTheWords}
-                    />
-                  )}
-
-                  {script && (
-                    <div style={{ display: 'flex', gap: '10px' }}>
-                      <button
-                        type="button"
-                        onClick={openShare}
-                        style={{
-                          flex: 1, background: 'var(--white)', border: 'var(--edge)',
-                          color: 'var(--ink)', fontFamily: 'var(--font-display)', fontWeight: 700,
-                          fontSize: 'var(--text-base)', borderRadius: 'var(--radius-tile)', padding: '12px 10px',
-                          cursor: 'pointer', boxShadow: 'var(--lift)',
-                        }}
-                      >
-                        Share with your child
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => window.print()}
-                        style={{
-                          flex: 1, background: 'var(--white)', border: 'var(--edge)',
-                          color: 'var(--ink)', fontFamily: 'var(--font-display)', fontWeight: 700,
-                          fontSize: 'var(--text-base)', borderRadius: 'var(--radius-tile)', padding: '12px 10px',
-                          cursor: 'pointer', boxShadow: 'var(--lift)',
-                        }}
-                      >
-                        Print the card
-                      </button>
-                    </div>
-                  )}
                   <Link
                     href={digiHeldHref()}
                     onClick={() => { holdDigiPrompt(digiAsk); setOpen(false) }}
@@ -788,6 +763,57 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
                   >
                     Done, back to my day
                   </button>
+                  {script && !script.crisis && (
+                    <details>
+                      <summary style={{
+                        minHeight: 44, display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer',
+                        fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 'var(--text-base)', color: 'var(--ink)', textDecoration: 'underline',
+                      }}>
+                        Share or print these words
+                      </summary>
+                    <div style={{ display: 'flex', gap: '10px', marginTop: '8px' }}>
+                      <button
+                        type="button"
+                        onClick={openShare}
+                        style={{
+                          flex: 1, background: 'var(--white)', border: 'var(--edge)',
+                          color: 'var(--ink)', fontFamily: 'var(--font-display)', fontWeight: 700,
+                          fontSize: 'var(--text-base)', borderRadius: 'var(--radius-tile)', padding: '12px 10px',
+                          cursor: 'pointer', boxShadow: 'var(--lift)',
+                        }}
+                      >
+                        Share with your child
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => window.print()}
+                        style={{
+                          flex: 1, background: 'var(--white)', border: 'var(--edge)',
+                          color: 'var(--ink)', fontFamily: 'var(--font-display)', fontWeight: 700,
+                          fontSize: 'var(--text-base)', borderRadius: 'var(--radius-tile)', padding: '12px 10px',
+                          cursor: 'pointer', boxShadow: 'var(--lift)',
+                        }}
+                      >
+                        Print the card
+                      </button>
+                    </div>
+                    </details>
+                  )}
+                  {script && shareOpen && (
+                    <ShareWithChildPanel
+                      kids={shareKids}
+                      kidId={shareKidId}
+                      note={shareNote}
+                      blocked={shareBlocked}
+                      busy={shareBusy}
+                      sent={shareSent}
+                      onNote={setShareNote}
+                      onPick={id => draftFor(id)}
+                      onSend={sendNote}
+                      onCancel={() => setShareOpen(false)}
+                      onCopy={copyTheWords}
+                    />
+                  )}
                 </div>
               </>
             )}
@@ -801,7 +827,7 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
           `}</style>
           {/* Print the card prints this, not the sheet: a branded fridge card
               on one side of A4 (ScriptFridgeCard, 29 September 2026). */}
-          {script && !failed && <ScriptFridgeCard script={script} moment={pickedLabel} />}
+          {script && !script.crisis && !failed && <ScriptFridgeCard script={script} moment={pickedLabel} />}
         </div>,
         document.body
       )}

@@ -6,7 +6,7 @@ import { createClient } from '@supabase/supabase-js'
 import { interestUrl } from '@/lib/email'
 import { parentFirstName } from '@/lib/email/parent-name'
 import { sendEmail, emailConfigured, unsubscribeUrl, leadUnsubscribeUrl, starterCtaUrl, type EmailKind } from '@/lib/email'
-import { welcomeEmail, openTheirAppEmail, day2StageEmail, triedTheWordsEmail, day3TourEmail, day4DigiEmail, day7FounderEmail, weeklyDigestEmail, trialEndingEmail, winBackEmail, founderPrechargeEmail, leadNurtureEmail, childPhoneEmail, screenTimeEmail, lessonsEmail, schoolRemindersEmail, familyAgreementEmail, printablesRevealEmail, balanceRevealEmail, mentalHealthRevealEmail, passportRevealEmail, digiTeaserEmail, appsTeaserEmail, scriptsTeaserEmail, printablesTeaserEmail, balanceTeaserEmail, mentalHealthTeaserEmail, safetyTeaserEmail, passportTeaserEmail, founderLeadEmail, curriculumStrandsEmail, curriculumSchoolEmail, digiBrainEmail, digiLearnsEmail, digiFeedbackLoopEmail, digiChecksEmail, winBackUnusedEmail, winBackLastEmail, paidUnlockedEmail, paidAskMeEmail, paidCommonQuestionsEmail, pastDueEmail, paidChildSideEmail, paidTellYouEmail, paidReadAheadEmail, paidTheNumbersEmail, paidWholeFamilyEmail } from '@/lib/email/templates'
+import { welcomeEmail, howDidItGoEmail, openTheirAppEmail, day2StageEmail, triedTheWordsEmail, day3TourEmail, day4DigiEmail, day7FounderEmail, weeklyDigestEmail, trialEndingEmail, winBackEmail, founderPrechargeEmail, leadNurtureEmail, childPhoneEmail, screenTimeEmail, lessonsEmail, schoolRemindersEmail, familyAgreementEmail, printablesRevealEmail, balanceRevealEmail, mentalHealthRevealEmail, passportRevealEmail, digiTeaserEmail, appsTeaserEmail, scriptsTeaserEmail, printablesTeaserEmail, balanceTeaserEmail, mentalHealthTeaserEmail, safetyTeaserEmail, passportTeaserEmail, founderLeadEmail, curriculumStrandsEmail, curriculumSchoolEmail, digiBrainEmail, digiLearnsEmail, digiFeedbackLoopEmail, digiChecksEmail, winBackUnusedEmail, winBackLastEmail, paidUnlockedEmail, paidAskMeEmail, paidCommonQuestionsEmail, pastDueEmail, paidChildSideEmail, paidTellYouEmail, paidReadAheadEmail, paidTheNumbersEmail, paidWholeFamilyEmail } from '@/lib/email/templates'
 import type { EmailContent } from '@/lib/email/templates'
 import { founderStoryEmail, philosophyEmail, researchAnchorsEmail, wisdomInsightsEmail, jobsStarsEmail, checkinEvidenceEmail, scriptsDeepEmail, schoolWeekEmail, deviceTimeEmail, yearAheadEmail } from '@/lib/email/weekly-programme'
 import { METHOD_WEEK } from '@/lib/email/method-week'
@@ -21,9 +21,13 @@ import { TRIAL_DAYS } from '@/lib/access'
 import { STAGES, getStageFromAgeBand, type AgeBand } from '@/lib/content/stages'
 import { FOUNDER_CAP } from '@/lib/stripe'
 import { askUrl } from '@/lib/asks/stalled'
+import { howDue, howUrl, HOW_KEY } from '@/lib/asks/how-did-it-go'
+import { londonToday } from '@/lib/pathway/today'
+import { LONG_PROGRAMME } from '@/lib/email/lean'
 import { comebackUrl, COMEBACK_KEY } from '@/lib/comeback'
 import { getFamilyHandover, offerableChildren, childrenAwaitingApp } from '@/lib/handover/settled'
-import { worryScripts, type EmailConcern, type EmailScript } from '@/lib/email/worry-script'
+import { scriptsOpenTo } from '@/lib/scripts/openable'
+import { worryPath, worryScripts, type EmailConcern, type EmailScript } from '@/lib/email/worry-script'
 
 export const dynamic = 'force-dynamic'
 export const maxDuration = 60
@@ -141,8 +145,8 @@ async function handler(req: NextRequest) {
   if (newIds.length > 0) {
     try {
       const [{ data: cs }, { data: sc }] = await Promise.all([
-        supabase.from('concerns').select('user_id, slug, label, status, times_flagged').in('user_id', newIds),
-        supabase.from('scripts').select('sort_order, title, situation, category, stage_id, say_this'),
+        supabase.from('concerns').select('id, user_id, slug, label, status, times_flagged').in('user_id', newIds),
+        supabase.from('scripts').select('id, sort_order, title, situation, category, stage_id, say_this, starter_set'),
       ])
       for (const c of (cs ?? []) as (EmailConcern & { user_id: string })[]) {
         concernsByParent.set(c.user_id, [...(concernsByParent.get(c.user_id) ?? []), c])
@@ -215,7 +219,7 @@ async function handler(req: NextRequest) {
     return founderRemaining
   }
 
-  const results: Record<string, number> = { welcome: 0, openApp: 0, day2: 0, day3: 0, day4: 0, day7: 0, svcChildPhone: 0, svcScreenTime: 0, svcLessons: 0, svcSchool: 0, svcAgreement: 0, revealPrintables: 0, revealBalance: 0, revealMind: 0, revealPassport: 0, curriculumStrands: 0, curriculumSchool: 0, digiBrain: 0, digiLearns: 0, digiFeedbackLoop: 0, digiChecks: 0, weekFounder: 0, weekPhilosophy: 0, weekResearch: 0, weekWisdom: 0, weekJobsStars: 0, weekEvidence: 0, weekScripts: 0, weekSchoolWeek: 0, weekDeviceTime: 0, weekYearAhead: 0, methodTimer: 0, methodEarned: 0, methodOffline: 0, methodWeek: 0, trialEnding: 0, founderPrecharge: 0, winback: 0, winback2: 0, winback3: 0, winbackTease: 0, pastDue: 0, throttled: 0, paid1: 0, paid2: 0, paid3: 0, paid4: 0, paid5: 0, paid6: 0, paid7: 0, paid8: 0, leadNurture: 0, leadTeaser: 0, tasterStage: 0, tasterFullPack: 0, course: 0, turnsFour: 0, errors: 0 }
+  const results: Record<string, number> = { welcome: 0, day1How: 0, openApp: 0, day2: 0, day3: 0, day4: 0, day7: 0, svcChildPhone: 0, svcScreenTime: 0, svcLessons: 0, svcSchool: 0, svcAgreement: 0, revealPrintables: 0, revealBalance: 0, revealMind: 0, revealPassport: 0, curriculumStrands: 0, curriculumSchool: 0, digiBrain: 0, digiLearns: 0, digiFeedbackLoop: 0, digiChecks: 0, weekFounder: 0, weekPhilosophy: 0, weekResearch: 0, weekWisdom: 0, weekJobsStars: 0, weekEvidence: 0, weekScripts: 0, weekSchoolWeek: 0, weekDeviceTime: 0, weekYearAhead: 0, methodTimer: 0, methodEarned: 0, methodOffline: 0, methodWeek: 0, trialEnding: 0, founderPrecharge: 0, winback: 0, winback2: 0, winback3: 0, winbackTease: 0, pastDue: 0, throttled: 0, paid1: 0, paid2: 0, paid3: 0, paid4: 0, paid5: 0, paid6: 0, paid7: 0, paid8: 0, leadNurture: 0, leadTeaser: 0, tasterStage: 0, tasterFullPack: 0, course: 0, turnsFour: 0, errors: 0 }
 
   // ONE EMAIL PER PERSON PER RUN.
   //
@@ -468,7 +472,7 @@ async function handler(req: NextRequest) {
       ['wb-tease-safety', safetyTeaserEmail(unsubscribe, back, 'member'), 'safety'],
       ['wb-tease-passport', passportTeaserEmail(unsubscribe, back, 'member'), 'passport'],
     ]
-    if (state === 'lapsed') {
+    if (LONG_PROGRAMME && state === 'lapsed') {
       // One a week, in order, and only ever one per run: find the first unsent
       // one and check a week has passed since whatever went before it. Sending
       // the whole backlog at once to someone the cron reaches for the first
@@ -498,12 +502,30 @@ async function handler(req: NextRequest) {
     // welcome in an established parent's inbox on the next run.
     // The script for each worry they ticked: the welcome opens with the first,
     // day 2 with the second (lib/email/worry-script.ts).
-    const worries = child?.age_band
+    const picked = child?.age_band
       ? worryScripts(concernsByParent.get(profile.id) ?? [], SCRIPT_STAGES[stage.id - 1] ?? null, emailScripts)
       : worryScripts(concernsByParent.get(profile.id) ?? [], null, emailScripts)
+    const worries = picked.map(w => ({ ...w, ...worryPath(w, scriptsOpenTo(profile)) }))
+    // The day 3 question is answered on the script's own page, so it only goes
+    // to a parent that page will open for. Anyone else keeps the tour on day 3.
+    const tryable = worries[0]?.inApp ? worries[0] : null
 
     if (days <= 2 && !alreadySent(profile.id, 'welcome')) {
       await deliver(profile.id, profile.email, 'welcome', welcomeEmail({ parentName: greetName, childName, unsubscribe, worry: worries[0] ?? null }), 'welcome', trialKind)
+    }
+
+    // Day 1, how did it go. The morning after the first evening, about the one
+    // worry the welcome gave them words for, answered from the email with no
+    // sign in (lib/asks/how-did-it-go.ts). It goes ahead of everything else on
+    // day 1 because a second score is the only thing that shows a parent
+    // whether anything moved, and almost none came back to the app to give it.
+    const asked = picked[0]?.concernId ?? (concernsByParent.get(profile.id) ?? []).find(c => (c.status ?? 'open') !== 'settled')?.id
+    if (asked && howDue(profile.created_at) && !alreadySent(profile.id, HOW_KEY)) {
+      const about = (concernsByParent.get(profile.id) ?? []).find(c => c.id === asked)?.label.trim()
+      const today = londonToday()
+      if (about) await deliver(profile.id, profile.email, 'day1-how', howDidItGoEmail({
+        worry: about, url: band => howUrl(profile.id, asked, today, band), unsubscribe,
+      }), 'day1How', trialKind)
     }
 
     // Day 1, their app tonight. Days one to three only, so a family who opens
@@ -536,20 +558,21 @@ async function handler(req: NextRequest) {
     // Day 3 asks whether the welcome's words were tried (habit review, 28
     // November 2026). A parent with a worry script hears that first and the
     // tour moves to day 5; a parent without one keeps the tour on day 3.
-    if (worries[0] && days >= 3 && !alreadySent(profile.id, 'day3-tried')) {
-      await deliver(profile.id, profile.email, 'day3-tried', triedTheWordsEmail({ worry: worries[0], unsubscribe }), 'day3', trialKind)
+    // Not when day 1 already asked: one question about the same evening is plenty.
+    if (tryable && days >= 3 && !alreadySent(profile.id, 'day3-tried') && !alreadySent(profile.id, HOW_KEY) && !emailedThisRun.has(profile.id)) {
+      await deliver(profile.id, profile.email, 'day3-tried', triedTheWordsEmail({ worry: tryable, unsubscribe }), 'day3', trialKind)
     }
 
-    if (days >= (worries[0] ? 5 : 3) && !alreadySent(profile.id, 'day3-tour')) {
+    if (LONG_PROGRAMME && days >= (tryable ? 5 : 3) && !alreadySent(profile.id, 'day3-tour')) {
       // With a worry script the tour has given its day 3 slot to the question
       // above, so it arrives on day 5, after the free days, as a programme
       // email under the weekly floor. The trial clock still carries six.
       await deliver(profile.id, profile.email, 'day3-tour', day3TourEmail({
         parentName: name, childName, unsubscribe,
-      }), 'day3', worries[0] ? 'programme' : trialKind)
+      }), 'day3', tryable ? 'programme' : trialKind)
     }
 
-    if (days >= 4 && !alreadySent(profile.id, 'day4-digi')) {
+    if (LONG_PROGRAMME && days >= 4 && !alreadySent(profile.id, 'day4-digi')) {
       await deliver(profile.id, profile.email, 'day4-digi', day4DigiEmail({ childName, unsubscribe }), 'day4', trialKind)
     }
 
@@ -560,6 +583,9 @@ async function handler(req: NextRequest) {
       }
     }
 
+    // Everything from here to the end of pass A waits on the switch in
+    // lib/email/lean.ts.
+    if (LONG_PROGRAMME) {
     // ── The method week ──
     //
     // Justin, 10 August 2026: "emails to show this one week", about the timer,
@@ -701,6 +727,7 @@ async function handler(req: NextRequest) {
       }
     }
 
+    } // end of the long programme
     } // end pass A
 
     // ── Pass B · the state tracks, for everyone ──
@@ -787,10 +814,10 @@ async function handler(req: NextRequest) {
   }
 
   // CONSENT (13 November 2026, migration 396). Every lead read below skips
-  // marketing_consent = false: someone who took a free printable and left the
-  // optional tips box empty gets the printable and nothing else. null (before
-  // the box, or the stage check) is treated as before. If the column is not
-  // there yet, each read falls back to its unfiltered form, as for 104.
+  // anyone who did not tick the box. Until 22 December 2026 a blank counted as a
+  // yes, which was every stage check lead: they had been told their plan was
+  // saved, not asked about emails. The stage check asks now, so only true is a
+  // yes, and a read that fails sends nothing rather than dropping the filter.
   // THE TASTER NURTURE (11 November 2026). A lead who took a free taster on
   // /free/<slug> gets the stage check on day 1 and the rest of the pack on day
   // 7 (lib/magnets/taster-nurture.ts), the taster itself having gone at once.
@@ -811,10 +838,7 @@ async function handler(req: NextRequest) {
       .gte('taster_at', windowStart)
       .lte('taster_at', new Date(Date.now() - TASTER_STAGE_DAY * 86400000).toISOString())
       .limit(500)
-    let { data: tasterLeads, error: tasterErr } = await tasterQuery().is('unsubscribed_at', null).not('marketing_consent', 'is', false)
-    // Before 396 the consent column is missing: keep the stop filter, drop only consent.
-    if (tasterErr) ({ data: tasterLeads, error: tasterErr } = await tasterQuery().is('unsubscribed_at', null))
-    if (tasterErr) ({ data: tasterLeads, error: tasterErr } = await tasterQuery())
+    const { data: tasterLeads, error: tasterErr } = await tasterQuery().is('unsubscribed_at', null).eq('marketing_consent', true)
     const rows = tasterErr ? [] : (tasterLeads ?? []).filter(l => !!l.email && !!l.taster_slug)
     if (rows.length > 0) {
       const originals = rows.map(l => l.email as string)
@@ -987,10 +1011,7 @@ async function handler(req: NextRequest) {
   // email (the converted flag is not reliably set, so profiles is the source
   // of truth here).
   //
-  // Both lead reads skip anyone who has clicked stop, and both fall back to the
-  // unfiltered read if that column is not there yet. Without the fallback, a
-  // deploy landing before migration 104 would error the query, return nothing,
-  // and silently switch the whole lead programme off with nothing to say why.
+  // Skips anyone who has clicked stop and anyone who did not ask (CONSENT, above).
   const dayAgo = new Date(Date.now() - 86400000).toISOString()
   const nurtureQuery = () => supabase
     .from('starter_leads')
@@ -998,10 +1019,7 @@ async function handler(req: NextRequest) {
     .is('nurtured_at', null)
     .lte('created_at', dayAgo)
     .limit(200)
-  let { data: leads, error: leadsErr } = await nurtureQuery().is('unsubscribed_at', null).not('marketing_consent', 'is', false)
-  // Before 396 the consent column is missing: keep the stop filter, drop only consent.
-  if (leadsErr) ({ data: leads, error: leadsErr } = await nurtureQuery().is('unsubscribed_at', null))
-  if (leadsErr) ({ data: leads } = await nurtureQuery())
+  const { data: leads, error: leadsErr } = await nurtureQuery().is('unsubscribed_at', null).eq('marketing_consent', true)
 
   const leadEmails = (leads ?? []).map(l => l.email as string).filter(Boolean)
   if (leadEmails.length > 0) {
@@ -1065,7 +1083,7 @@ async function handler(req: NextRequest) {
   // Leads have no account id, so the sequence is deduped in lead_email_log,
   // mirroring the account email_log. Anyone who has
   // since made an account drops out, so a real member never gets a teaser.
-  {
+  if (LONG_PROGRAMME) {
     const teasers: { key: string; make: (unsub: string, cta: string) => EmailContent }[] = [
       { key: 'teaser-digi', make: (u, c) => digiTeaserEmail(u, c) },
       // Second on purpose: the free app guide gives before it asks.
@@ -1085,10 +1103,7 @@ async function handler(req: NextRequest) {
       .gte('created_at', windowStart)
       .lte('created_at', dayAgo)
       .limit(500)
-    let { data: teaserLeads, error: teaserErr } = await teaserQuery().is('unsubscribed_at', null).not('marketing_consent', 'is', false)
-    // Before 396 the consent column is missing: keep the stop filter, drop only consent.
-    if (teaserErr) ({ data: teaserLeads, error: teaserErr } = await teaserQuery().is('unsubscribed_at', null))
-    if (teaserErr) ({ data: teaserLeads } = await teaserQuery())
+    const { data: teaserLeads, error: teaserErr } = await teaserQuery().is('unsubscribed_at', null).eq('marketing_consent', true)
     const rows = (teaserLeads ?? []).filter(l => !!l.email)
     if (rows.length > 0) {
       const originals = rows.map(l => l.email as string)

@@ -31,7 +31,7 @@ const eyebrow: React.CSSProperties = {
 
 /** The slim line, for the player, where a form would wreck the very thing the
  *  teacher came to look at. */
-export function TasterStrip() {
+export function TasterStrip({ until }: { until?: string }) {
   return (
     <div style={{
       background: 'var(--tint-amber)', borderRadius: 'var(--radius-tile)',
@@ -39,7 +39,7 @@ export function TasterStrip() {
       display: 'flex', flexWrap: 'wrap', gap: 'var(--space-2) var(--space-3)',
       alignItems: 'center', justifyContent: 'center', textAlign: 'center',
     }}>
-      <span style={{ ...eyebrow, color: 'var(--stage-1-text)' }}>Free sample lesson</span>
+      <span style={{ ...eyebrow, color: 'var(--stage-1-text)' }}>{until ? `Free until ${until}` : 'Free sample lesson'}</span>
       <span style={{
         fontFamily: 'var(--font-body)', fontSize: 'var(--text-sm)',
         color: 'var(--stage-1-text)', lineHeight: 1.5,
@@ -50,7 +50,9 @@ export function TasterStrip() {
   )
 }
 
-export default function TasterBar({ moduleId, moduleTitle }: { moduleId: string; moduleTitle: string }) {
+/** `until` is the last day a timed lesson is open (shared/timed-lessons.ts),
+ *  and nothing for the standing sample. */
+export default function TasterBar({ moduleId, moduleTitle, until }: { moduleId: string; moduleTitle: string; until?: string }) {
   const [state, setState] = useState<'idle' | 'sending' | 'done'>('idle')
   const [error, setError] = useState('')
 
@@ -81,7 +83,8 @@ export default function TasterBar({ moduleId, moduleTitle }: { moduleId: string;
           color: 'var(--ink-soft)', lineHeight: 1.65, marginBottom: '18px', maxWidth: '54ch',
         }}>
           Pupil booklet, knowledge organiser, the two quizzes and the learning record, all
-          set for printing. Take them into a lesson and see how it lands. When you want the
+          set for printing.{until ? ` It stays open until ${until}, so print what you need before then.` : ''}{' '}
+          Take them into a lesson and see how it lands. When you want the
           other{' '}{MODULE_COUNT - 1}, the whole staff room runs on one code.
         </p>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--space-3)' }}>
@@ -97,7 +100,7 @@ export default function TasterBar({ moduleId, moduleTitle }: { moduleId: string;
       background: '#fff', border: '2px solid var(--terracotta)',
       borderRadius: 'var(--radius-card)', padding: 'clamp(20px, 4vw, 30px)', marginBottom: '28px',
     }}>
-      <p style={{ ...eyebrow, marginBottom: '10px' }}>Free sample · one of{' '}{MODULE_COUNT}{' '}modules</p>
+      <p style={{ ...eyebrow, marginBottom: '10px' }}>{until ? `Free until ${until}` : 'Free sample'} · one of{' '}{MODULE_COUNT}{' '}modules</p>
       <h2 style={{
         fontFamily: 'var(--font-display)', fontWeight: 900, color: 'var(--ink)',
         ...PAGE.section, marginBottom: 'var(--space-3)',
@@ -155,7 +158,7 @@ export default function TasterBar({ moduleId, moduleTitle }: { moduleId: string;
           fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)',
           color: 'var(--ink-muted)', lineHeight: 1.6,
         }}>
-          One email about {moduleTitle}, and the pack. No card, no trial that expires on you.
+          One email about {moduleTitle}, and the pack. {until ? `No card. The lesson is free for everyone until ${until}.` : 'No card, no trial that expires on you.'}
         </p>
       </form>
     </section>

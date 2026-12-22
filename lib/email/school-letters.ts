@@ -1,5 +1,6 @@
 import { LEGAL_LINE } from '@gc/shared/legal'
 import { CHARACTERS, CURRICULUM } from '@gc/shared/schools-curriculum'
+import { timedLesson } from '@gc/shared/timed-lessons'
 import { APP_ORIGIN } from '@/lib/config/site'
 import { packLink } from '@/lib/school/parent-pack'
 
@@ -128,12 +129,16 @@ export function schoolLetter(r: LetterboxRow): { subject: string; html: string }
 
   if (r.band === 'taster') {
     const moduleId = moduleFromNotes(r.notes)
+    // A lesson opened until a date (Safer Internet Day): the letter says when
+    // it shuts, so the pack link is never a door that closed without a word.
+    const timed = moduleId ? timedLesson(moduleId) : null
+    const lessonName = timed ? CURRICULUM.find(c => c.moduleId === moduleId)?.title ?? 'the lesson' : 'the sample lesson'
     const packLink = moduleId ? `${SITE}/print/${moduleId}` : `${SITE}/lesson/ks3-12-misinfo-deepfakes`
     return {
       subject: 'Your printable pack is open',
       html: wrap([
         `Hello ${name},`,
-        `The pack for the sample lesson is open for ${school}: <a href="${packLink}" style="color:#C99A28;font-weight:700">open the printable pack</a>. The pupil booklet, the knowledge organiser, the two quizzes and the learning record, all set for printing.`,
+        `The pack for ${esc(lessonName)} is open for ${school}: <a href="${packLink}" style="color:#C99A28;font-weight:700">open the printable pack</a>. The pupil booklet, the knowledge organiser, the two quizzes and the learning record, all set for printing.${timed ? ` It stays open until ${timed.lastDay}, so print what you need before then.` : ''}`,
         `Take it into a lesson and see how it lands. When you want the rest of the scheme, the whole staff room runs on one code: <a href="${SITE}/pilot" style="color:#C99A28;font-weight:700">ask for a free term</a> or <a href="${SITE}/pricing" style="color:#C99A28;font-weight:700">see the prices</a>.`,
         `If anything in the lesson did not land the way you expected, reply to this email and tell me. That is how it gets better.`,
         parentPackLine(),

@@ -1,0 +1,282 @@
+{
+  "fixes": [
+    {
+      "id": "4083e4af-aa73-465b-8779-d77c051214ab",
+      "sort_order": 512,
+      "title": "A mature conversation about image sharing and the law",
+      "score": 2,
+      "field": "say_this",
+      "problem": "Tells a 16 or 17 year old that consent is the test. In the UK, making, keeping or sharing a nude of someone under 18 is generally an offence even when both agreed. Needs a legal and safeguarding read before going live.",
+      "before": "You are an adult or nearly one, so I will speak to you straight. Sharing an intimate image of someone without their consent is not just unkind, it is against the law, and so is pressuring someone to send one. The principle underneath all of it is consent. Are you clear on where those lines are?",
+      "after": "There is something about nudes that hardly anyone explains properly. If the person in the picture is under 18, taking it, keeping it or sending it on is against the law, even if you both said yes, and even if it is of you. Once you are both adults, sharing one without a clear yes is still a crime. If anything like this ever happens to you, come to me. You will not be in trouble with me, and I will help.",
+      "sensitive": true,
+      "source": "CEOP Education, https://www.ceopeducation.co.uk/11_18/lets-talk-about/nudes/when-nudes-get-shared-around/ and Child Law Advice, https://childlawadvice.org.uk/information-pages/sexting/"
+    },
+    {
+      "id": "4083e4af-aa73-465b-8779-d77c051214ab",
+      "sort_order": 512,
+      "title": "A mature conversation about image sharing and the law",
+      "score": 2,
+      "field": "why_it_works",
+      "problem": "Repeats the legal gap by saying consent covers what a rule cannot. Under 18 it does not.",
+      "before": "Emerging adults need an honest, adult level grasp of consent and the legal reality around intimate images, because the stakes are serious and lifelong. Grounding the conversation in consent gives them a principle that covers situations a rule cannot anticipate. Speaking to them as a responsible adult makes them more likely to come to you if something goes wrong.",
+      "after": "It is easy to think that if both people agreed, a nude must be legal. Under 18 it is not. CEOP Education also says the law is there to protect young people, and that the police are not focused on those who sent a nude of themselves to someone who agreed to get it. They need to hear both halves, because fear of being in trouble can stop a young person asking for help. Consent matters at every age, but it does not make an under 18 image legal. Offering help in the same breath makes it easier for them to come to you.",
+      "sensitive": true,
+      "source": "CEOP Education, https://www.ceopeducation.co.uk/11_18/lets-talk-about/nudes/when-nudes-get-shared-around/"
+    },
+    {
+      "id": "4083e4af-aa73-465b-8779-d77c051214ab",
+      "sort_order": 512,
+      "title": "A mature conversation about image sharing and the law",
+      "score": 2,
+      "field": "tonight",
+      "problem": "Testing them on a definition repeats the gap and gives them nowhere to turn if an image is already out.",
+      "before": "Make sure they can state in their own words what consent means before an image is ever shared.",
+      "after": "Send them the link to Report Remove, from Childline and the Internet Watch Foundation. It helps anyone under 18 in the UK ask for a nude of themselves to be taken down. You could add, \"You may never need this, but a friend might.\"",
+      "sensitive": true,
+      "source": "Childline, https://www.childline.org.uk/remove and IWF, https://www.iwf.org.uk/our-technology/report-remove/"
+    },
+    {
+      "id": "791ea8fb-cfe6-40ea-87a4-66391b163f71",
+      "sort_order": 13,
+      "title": "Content causing distress",
+      "score": 4,
+      "field": "tonight",
+      "problem": "Tells the parent to keep a helpline number quiet for a child who may have seen self harm content. YoungMinds says to ask directly if you are worried, and that asking does not put the idea there. Needs a clinician's read.",
+      "before": "Research the PAPYRUS or Childline resources on what to do if your child has seen self-harm content. Have the number ready, but do not mention it unless they bring it up.",
+      "after": "If they are in danger right now, call 999. If you are worried they might hurt themselves, ask them plainly whether they are thinking about suicide. Asking does not put the idea in their head. Otherwise, text them Childline's number, 0800 1111, with \"No need to reply, I just want you to have this.\" If you want advice for yourself, you can ring Papyrus on 0800 068 4141.",
+      "sensitive": true,
+      "source": "YoungMinds, https://www.youngminds.org.uk/parent/a-z-guide/suicidal-thoughts/ and NHS listing for Papyrus, https://www.nhs.uk/services/service-directory/papyrus-prevention-of-young-suicide/N11017950"
+    },
+    {
+      "id": "31d61a49-04fc-4a2b-8949-01a13a53e560",
+      "sort_order": 115,
+      "title": "Late night phone use affecting sleep",
+      "score": 4,
+      "field": "tonight",
+      "problem": "An article on its own is unlikely to shift a 2am habit. A review of sleep education found knowledge usually rose, but sleep habits did not necessarily follow. The parent needs one small thing to try.",
+      "before": "Find one short, credible article about phones and sleep quality tonight and send it with a one-line message rather than a lecture, then leave it at that.",
+      "after": "Send one short article, then suggest a swap. For three nights, both your phones charge outside the bedroom, from a time they choose. On day four, ask how the mornings felt.",
+      "sensitive": false,
+      "source": "Blunden et al. 2012, review of sleep education programmes, https://pubmed.ncbi.nlm.nih.gov/22104441/ and Perrault et al. 2019, ages 12 to 19, two week baseline then two weeks of being asked to stop screens after 9pm on school nights, https://pubmed.ncbi.nlm.nih.gov/31260534/"
+    },
+    {
+      "id": "31d61a49-04fc-4a2b-8949-01a13a53e560",
+      "sort_order": 115,
+      "title": "Late night phone use affecting sleep",
+      "score": 4,
+      "field": "why_it_works",
+      "problem": "'The only approach that actually works' is not supported. Information alone is a weak way to change sleep. The proposed twenty minute figure was removed because it could not be checked, and the study asked teenagers to stop at 9pm rather than agreeing a time with them.",
+      "before": "Criticising appearance or lecturing about choices that feel autonomous to a young adult shuts the conversation down immediately. Offering information as something worth knowing rather than a corrective keeps the relationship collaborative. At this stage your job is to equip them with evidence and then trust them to act on it, which is also the only approach that actually works.",
+      "after": "Criticising how they look or lecturing them tends to end the conversation. Asking permission first keeps you on the same side. Facts alone do not always change a sleep habit though, so pair them with one small thing to try. In one study, 12 to 19 year olds were asked to stop using screens after nine on school nights for two weeks, and those who cut down tended to fall asleep earlier and sleep longer. Letting them choose the time, and doing it yourself too, helps it feel fair.",
+      "sensitive": false,
+      "source": "Perrault et al. 2019, ages 12 to 19, two week baseline then two weeks of being asked to stop screens after 9pm on school nights, https://pubmed.ncbi.nlm.nih.gov/31260534/ and Blunden et al. 2012, review of sleep education programmes, https://pubmed.ncbi.nlm.nih.gov/22104441/"
+    },
+    {
+      "id": "d2229dca-e667-46b4-8471-1d367c2ea736",
+      "sort_order": 511,
+      "title": "Sleep and study balance",
+      "score": 5,
+      "field": "why_it_works",
+      "problem": "States as fact that young adults sleep best when they own the decision. A study of 13 to 18 year olds leans the other way, though it only shows a link.",
+      "before": "Young adults regulate sleep best when they own the decision and understand the cost, because soon no one will set their bedtime. Sleep consolidates learning, so the trade off is concrete and worth naming plainly. Handing them the facts and the choice builds the self regulation they will need in every term and every job ahead.",
+      "after": "Sleep helps the brain hold on to what it has learned, so the trade off is real and worth naming plainly. Some structure may still help at this age. In one study of 13 to 18 year olds, those whose parents set a school night bedtime slept a little longer and felt less tired, though that only shows a link. A time they choose, and you both stick to, keeps some of that structure and gives them practice at running it before they leave home.",
+      "sensitive": false,
+      "source": "Short et al. 2011, Sleep, 385 adolescents in South Australia, cross sectional, https://pmc.ncbi.nlm.nih.gov/articles/PMC3098947"
+    },
+    {
+      "id": "d2229dca-e667-46b4-8471-1d367c2ea736",
+      "sort_order": 511,
+      "title": "Sleep and study balance",
+      "score": 5,
+      "field": "tonight",
+      "problem": "Sharing one more fact repeats what the script has just said and changes nothing about tonight.",
+      "before": "Share one fact about sleep and learning, then leave the decision genuinely with them.",
+      "after": "Ask them to pick their own cut off for school nights, and where the phone goes when it comes. Pick one for yourself too. On Sunday, ask each other how it went.",
+      "sensitive": false,
+      "source": ""
+    },
+    {
+      "id": "48d46561-7682-4ea2-b087-db91e4877c6f",
+      "sort_order": 3407,
+      "title": "Consent, in relationships, properly",
+      "score": 5,
+      "field": "why_it_works",
+      "problem": "Calls an active yes the legal position. In England and Wales the test is whether someone agreed by choice, with the freedom and capacity to choose. An active yes is a good standard to teach but it is not the legal wording. Needs a legal read.",
+      "before": "No means no describes the floor and leaves out everything above it, including pressure, drink, and the difference between compliance and enthusiasm. Framing it as an active yes that can be withdrawn is both the legal position and the useful one, and it is a conversation to have with sons and daughters equally.",
+      "after": "No means no describes the floor and leaves out everything above it, including pressure, drink, and the difference between going along with something and wanting it. In England and Wales, the law asks whether someone agreed by choice, and had the freedom and capacity to make that choice. Going along with it is not the same as agreeing. Looking for somebody who actively wants to is a clearer thing to teach than listening out for a no. Have this conversation with sons and daughters equally.",
+      "sensitive": true,
+      "source": "Crown Prosecution Service, consent chapter, section 74 and submission, https://www.cps.gov.uk/legal-guidance/rape-and-sexual-offences-chapter-6-consent"
+    },
+    {
+      "id": "fb478070-222a-4f0b-8abb-fa05c03c1fac",
+      "sort_order": 414,
+      "title": "Doxxing and online harassment",
+      "score": 6,
+      "field": "tonight",
+      "problem": "If a home address or a threat is out there, the platform's report button is not the first step. The police are never mentioned, nor what to do if the platform does nothing.",
+      "before": "Document everything that is happening tonight, take screenshots with dates and URLs, and look up the reporting process for the platform where it is happening as a first step.",
+      "after": "If anyone is in danger, or someone may be on their way to your home, call 999. Otherwise, sit with them and screenshot everything with dates and links, then report it to the platform together. If your address is out there, or it keeps happening, report it to the police on 101 too. If the platform does nothing, take it to Report Harmful Content.",
+      "sensitive": true,
+      "source": "Report Harmful Content, https://www.reportharmfulcontent.com/when-should-you-go-to-the-police/ and SWGfL, https://swgfl.org.uk/magazine/what-is-doxing-a-guide-for-professionals-parents-and-carers/"
+    },
+    {
+      "id": "b5c18306-08b2-4259-96fb-32fee4fd2e69",
+      "sort_order": 214,
+      "title": "Healthy gaming versus addiction",
+      "score": 5,
+      "field": "why_it_works",
+      "problem": "Parents do not diagnose, so 'overdiagnosed by worried parents' is wrong and blames them. Distress on stopping is not in the World Health Organization's description. A parent asking hobby or problem needs the actual signs.",
+      "before": "Gaming disorder is a genuine clinical condition but is also overdiagnosed by worried parents. The key indicators are not hours played but whether gaming is displacing things the person genuinely values and whether stopping causes significant distress. Asking someone to self-reflect rather than telling them they have a problem opens a far more honest conversation.",
+      "after": "Gaming disorder is a real condition, and the World Health Organization says it affects only a small share of people who play. Hours alone do not tell you. The signs are losing control over gaming, putting it before nearly everything else, and carrying on even though it is clearly costing them, normally for a year or more. If that sounds like home, or you are worried sooner, talk to your GP. If it does not, you may be looking at a hobby they love. Asking rather than telling makes an honest answer more likely.",
+      "sensitive": true,
+      "source": "World Health Organization, https://www.who.int/standards/classifications/frequently-asked-questions/gaming-disorder"
+    },
+    {
+      "id": "b5c18306-08b2-4259-96fb-32fee4fd2e69",
+      "sort_order": 214,
+      "title": "Healthy gaming versus addiction",
+      "score": 5,
+      "field": "say_this",
+      "problem": "No tired parent says 'pathologise' at 7pm, and the opening denies an accusation nobody has made.",
+      "before": "I'm not trying to pathologise what you enjoy. I'm just curious how you feel about your gaming. Do you feel like it's adding to your life or taking away from things that matter to you?",
+      "after": "I can see how much you love your gaming. What does it give you that other things don't? And after that, I'd like to hear if there is anything it gets in the way of.",
+      "sensitive": false,
+      "source": ""
+    },
+    {
+      "id": "6637f769-82ad-4131-9429-81ee2c50a2c2",
+      "sort_order": 320,
+      "title": "Social media fast or digital detox",
+      "score": 5,
+      "field": "why_it_works",
+      "problem": "Says research on short breaks shows measurable improvements in mood. A 2025 review pooling ten studies found no significant effect on mood or life satisfaction.",
+      "before": "A social media fast can be a genuinely valuable reset, but suggesting they should have done it sooner makes it feel like criticism rather than support. Asking what would make it easier shifts from talking about it to actually planning it. The research on even brief breaks from social media shows measurable improvements in mood and subjective wellbeing, which is worth sharing as motivation rather than as a lecture.",
+      "after": "Saying they should have done it sooner sounds like criticism. Asking what would make it easier moves you from talking about it to planning it. Be honest that a break may not change how they feel. When ten studies were pooled in 2025, there was no clear effect on mood or life satisfaction. So treat it as their own experiment. The useful part is noticing what they missed, what they did not, and what they want to keep.",
+      "sensitive": false,
+      "source": "Lemahieu et al. 2025, Scientific Reports, ten studies, 4,674 people, https://pubmed.ncbi.nlm.nih.gov/40038410/"
+    },
+    {
+      "id": "04f0566d-764d-4a28-a065-1cab7cb7c4b8",
+      "sort_order": 1315,
+      "title": "The 2am Discovery",
+      "score": 5,
+      "field": "say_this",
+      "problem": "Opens with a stage direction inside the words to say aloud. On a card or read by a voice, 'Nothing tonight. Tomorrow:' makes no sense. Change together with the tonight field, which takes over the timing.",
+      "before": "Nothing tonight. Tomorrow: I saw you were up late last night. I am not checking on you but I am a bit worried. What is going on?",
+      "after": "I saw you were up late last night. I am not checking on you, but I am a bit worried. What is going on?",
+      "sensitive": false,
+      "source": ""
+    },
+    {
+      "id": "04f0566d-764d-4a28-a065-1cab7cb7c4b8",
+      "sort_order": 1315,
+      "title": "The 2am Discovery",
+      "score": 5,
+      "field": "tonight",
+      "problem": "Contradicts the script's own advice to wait until tomorrow, and 'a genuine conversation about sleep' is a topic rather than a step.",
+      "before": "A genuine conversation about sleep, not a rule about phones. Share what you know about sleep and mood without turning it into a lecture.",
+      "after": "If it is the middle of the night, just say \"Night, love\" and go back to bed. Tomorrow, pick a moment side by side, in the car or making tea. Say the line, then stop talking and listen.",
+      "sensitive": false,
+      "source": ""
+    },
+    {
+      "id": "f20e18c6-b69b-42b1-abec-5d59cb6ccc89",
+      "sort_order": 516,
+      "title": "The lifelong, ongoing nature of this conversation",
+      "score": 5,
+      "field": "tonight",
+      "problem": "Only repeats the speech above it, so the parent has nothing to do.",
+      "before": "Tell them this conversation has no finish line, and that you are in it alongside them for good.",
+      "after": "Ask them to choose one small way you will stay in touch once they go, like a Sunday call, a photo of their tea or a shared playlist. Put the first one in both your phones tonight.",
+      "sensitive": false,
+      "source": ""
+    },
+    {
+      "id": "dde94019-5c8c-4df9-850f-015654d5dd8a",
+      "sort_order": 3404,
+      "title": "They failed something that mattered",
+      "score": 6,
+      "field": "tonight",
+      "problem": "'Do not plan anything', with options left for a week, is kind but could cost a place on A level results day, because popular Clearing courses can fill quickly. The source first offered did not say this, so it has been replaced.",
+      "before": "Let it be a bad day. Do not plan anything.",
+      "after": "Let it be a bad day. Check just one thing: is there a deadline this week? If it is A level results and they still want to go this year, popular Clearing courses can fill quickly, so offer to sit beside them while they make the call. Everything else can wait.",
+      "sensitive": false,
+      "source": "St Mary's University, https://www.stmarys.ac.uk/clearing/blog/clearing-advice-for-parents and SOAS, https://soas.ac.uk/clearing-advice-parents-and-guardians"
+    },
+    {
+      "id": "9a245d46-d36b-4ecb-8189-ac67df8dcbcb",
+      "sort_order": 3408,
+      "title": "University, or not",
+      "score": 6,
+      "field": "why_it_works",
+      "problem": "States as fact that a choice made to please a parent is the one most likely to be abandoned in the first year. No evidence was found for that. The research supports something softer.",
+      "before": "A decision made to satisfy a parent is the one most likely to be abandoned in the first year. Backing either route removes the need to rebel against the preferred one, and comparing real costs and outcomes gives them something to reason with rather than a verdict to accept.",
+      "after": "In one study of first year students in Italy, those who were there for their own reasons thought less about dropping out, and parents who backed their choices were part of that. Backing either route removes the need to rebel against the one you prefer, and comparing real costs and outcomes gives them something to reason with rather than a verdict to accept.",
+      "sensitive": false,
+      "source": "Girelli et al. 2018, 388 first year students at one Italian university, https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2018.00095/full"
+    },
+    {
+      "id": "65e4231f-5d3d-4971-99be-4aa2510f2c6d",
+      "sort_order": 114,
+      "title": "Managing their own screen time as a young adult",
+      "score": 6,
+      "field": "say_this",
+      "problem": "'Are you getting what you want out of life' is too big for a kitchen conversation, and the last line makes them pick between two unrelated answers. The likely reply is 'it's fine'.",
+      "before": "You're at an age where you get to decide how you use your time. I just want to ask how you feel it's going. Do you feel like you're getting what you want out of life, or does the screen time feel out of balance?",
+      "after": "How you spend your time is up to you now. I'm just curious. Is there anything you keep meaning to do that the phone eats up first? If there is, I'm happy to help you make room for it.",
+      "sensitive": false,
+      "source": ""
+    },
+    {
+      "id": "e5752103-15f5-466b-8004-176748f39e3c",
+      "sort_order": 319,
+      "title": "Social media for mental health versus escapism",
+      "score": 6,
+      "field": "say_this",
+      "problem": "The key question, 'more capable of dealing with things or more immersed in the difficulty', is too abstract to answer aloud. Asking how they feel afterwards gets at the same thing.",
+      "before": "Online mental health communities can be genuinely helpful and I don't want to dismiss what you're getting from them. I'm also curious whether they're helping you feel more capable of dealing with things or more immersed in the difficulty. What do you think?",
+      "after": "I'm glad you've found people who get it. When you put your phone down after talking to them, how do you usually feel? If it ever leaves you feeling worse, tell me, and we can find someone else for you to talk to as well.",
+      "sensitive": true,
+      "source": ""
+    },
+    {
+      "id": "d6bb1434-1905-4a2b-973c-57269d094729",
+      "sort_order": 708,
+      "title": "Helping them curate a healthier feed",
+      "score": 6,
+      "field": "say_this",
+      "problem": "Promises the whole feel of the feed will shift within a couple of weeks, which we cannot promise. It also misses the reset that Instagram offers.",
+      "before": "The good news is that the algorithm learns fast. You do not have to overhaul everything at once. Start by following a few accounts that make you feel curious or capable rather than inadequate, and over a couple of weeks the whole feel of the feed shifts.",
+      "after": "Your feed learns from what you do on it, so you can teach it something new. Shall we follow a few accounts that make you curious, and mute a few that make you feel rubbish? Some apps let you reset it and start again too. Then see in a couple of weeks if it feels any different.",
+      "sensitive": false,
+      "source": "Meta, on Instagram's recommendations reset, https://about.fb.com/news/2024/11/introducing-recommendations-reset-instagram/"
+    }
+  ],
+  "stars": [
+    {
+      "id": "fbb55cab-5337-457a-b4af-b9df4c75c626",
+      "sort_order": 3403,
+      "title": "They are anxious about leaving",
+      "score": 9,
+      "killer_line": "You can be ready and frightened at the same time.",
+      "why_wow": "Ten words that take the place of 'you will be fine' and let a frightened child stop reading nerves as a sign they cannot do it. It works for any big step, so parents of younger children can use it too."
+    },
+    {
+      "id": "4c7c92cb-577f-489e-b00f-510af13e2656",
+      "sort_order": 3400,
+      "title": "They cannot cook, wash or manage a bill",
+      "score": 8,
+      "killer_line": "I want to teach you the boring stuff before you go, because I would rather you learned it here than at midnight in a flat on your own.",
+      "why_wow": "Funny, tender and easy to recognise. It swaps nagging for one small lesson a week, and the result can be shown on camera: a teenager cooking a whole meal unaided."
+    },
+    {
+      "id": "81c3adca-ad47-4f80-b2bc-f29a6b35a467",
+      "sort_order": 1329,
+      "title": "When They Stop Talking to You and Talk to Their Phone",
+      "score": 8,
+      "killer_line": "I just want to know how you are. Not the detail. Just you.",
+      "why_wow": "Names a quiet hurt many parents of teenagers will know and gives them a line with no pressure in it. The next step is one car journey and one question."
+    }
+  ]
+}

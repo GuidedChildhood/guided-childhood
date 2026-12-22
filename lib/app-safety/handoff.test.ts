@@ -24,11 +24,14 @@ test('every worry named is one the stage check offers', () => {
 })
 
 test('age and app are read, and only valid ones', () => {
-  assert.deepEqual(appHandoff(q('age=12&app=tiktok')), { age: 12, worry: 'social_media', worries: ['social_media'] })
-  assert.deepEqual(appHandoff(q('age=3&app=nope')), { age: null, worry: null, worries: [] })
-  assert.deepEqual(appHandoff(q('age=17')), { age: null, worry: null, worries: [] })
-  assert.deepEqual(appHandoff(q('age=12abc&app=__proto__')), { age: null, worry: null, worries: [] })
+  assert.deepEqual(appHandoff(q('age=12&app=tiktok')), { age: 12, worry: 'social_media', worries: ['social_media'], tapped: false })
+  assert.deepEqual(appHandoff(q('age=3&app=nope')), { age: null, worry: null, worries: [], tapped: false })
+  assert.deepEqual(appHandoff(q('age=17')), { age: null, worry: null, worries: [], tapped: false })
+  assert.deepEqual(appHandoff(q('age=12abc&app=__proto__')), { age: null, worry: null, worries: [], tapped: false })
   assert.equal(appHandoff(q('')).age, null)
+  // Only a real tapped worry skips question two; the app's own guess never does.
+  assert.equal(appHandoff(q('age=12&app=tiktok&worry=bedtime_screens')).tapped, true)
+  assert.equal(appHandoff(q('age=12&app=tiktok&worry=nope')).tapped, false)
 })
 
 test('the worry a parent tapped on the page leads, and only a real one', () => {

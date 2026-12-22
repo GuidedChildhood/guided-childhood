@@ -6,9 +6,9 @@
 // The rules themselves are pure and tested in lib/scripts/nudge.ts.
 
 import type { SupabaseClient } from '@supabase/supabase-js'
-import { hasFullAccess } from '@/lib/access'
 import { momentFor, type MomentKey } from '@/lib/scripts/moments'
 import { nudgeAllowed, pickScript, type PastNudge } from '@/lib/scripts/nudge'
+import { canOpenScript, scriptsOpenTo } from '@/lib/scripts/openable'
 
 export type PreparedNudge = { id: string; sortOrder: number; say: string }
 
@@ -35,14 +35,19 @@ export async function prepareNudge(
   const child = (kids ?? []).find(k => k.id === opts.childId) ?? (kids ?? []).find(k => k.is_primary) ?? (kids ?? [])[0]
   const stage = (child?.stage_id as string | null) ?? null
   if (!stage) return null
-  const paid = hasFullAccess(profile as Parameters<typeof hasFullAccess>[0])
+  // What the script page will really open for them, so a tap never lands on a
+  // missing page: a trial gets the starter set, not the whole library.
+  const open = scriptsOpenTo(profile)
+  if (open === 'none') return null
   const pins = (pinRows ?? []).map(r => r.script_sort_order as number)
 
   const { data: rows } = await admin
-    .from('scripts').select('sort_order, title, situation, category, say_this, is_free')
+    .from('scripts').select('sort_order, title, situation, category, say_this, starter_set, only_on_signal')
     .eq('stage_id', stage)
   let candidates = (rows ?? [])
-    .filter(r => r.say_this && (paid || r.is_free))
+    // only_on_signal scripts (self harm, image abuse, a death) are never sent
+    // to a parent who has not told us it is happening.
+    .filter(r => r.say_this && !r.only_on_signal && canOpenScript(open, r))
     .filter(r => !opts.moment || momentFor({ title: r.title as string, situation: r.situation as string, category: r.category as string }) === opts.moment)
     .map(r => ({ sort_order: r.sort_order as number, say: r.say_this as string }))
   if (opts.preferSortOrder != null) {

@@ -92,18 +92,6 @@
    "attempts": 1
   },
   {
-   "stage": "PACK QA",
-   "verdict": "SKIPPED",
-   "by": "claude",
-   "reasons": [
-    "no pack waiting: Stage 2 holds only PACK documents already checked (GDC-089 v4, GDC-107 v1, earlier ones). No CHATGPT FEEDBACK document waiting. LinkedIn analytics inbox holds only the read me"
-   ],
-   "detail": null,
-   "at": "2026-12-21T09:30:26.573Z",
-   "commit": "5a5959a7",
-   "attempts": 1
-  },
-  {
    "stage": "APPROVAL DESK",
    "verdict": "PASS",
    "by": "claude",
@@ -114,7 +102,31 @@
    "at": "2026-12-21T09:30:26.663Z",
    "commit": "5a5959a7",
    "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "afternoon run: no pack waiting. Stage 2 holds only PACK documents already checked (GDC-107 v1, GDC-089 v2 to v4, GDC-062, GDC-063) and finished R1 to R4 v2, F1, F2, 132 to 136. ChatGPT 11:00 write status: 0 new packs, 0 revised, WHAT TO WRITE empty, one newsletter draft for 27 December saved (not a pack, outside this runbook)"
+   ],
+   "detail": null,
+   "at": "2026-12-21T13:23:32.228Z",
+   "commit": "bb508abe",
+   "attempts": 2
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "1 ChatGPT 08:00: no CANDIDATES document today, noted by morning run. 2 morning stages ran, start here 5a5959a7 CURRENT dated today. 3 WHAT TO WRITE empty so no pack owed. 4 no pack waiting, nothing new ready. 5 yesterday 14:30 ChatGPT step not visible from here, not reported as done. OPEN FINDING from ChatGPT write status: GDC-103 IG v2 (manual 22 Dec row) still says platforms have to do it from 26 May 2027 without conditional wording, matches DfE page but the regulations need Parliamentary approval. Not edited, left for Justin"
+   ],
+   "detail": null,
+   "at": "2026-12-21T13:23:33.289Z",
+   "commit": "bb508abe",
+   "attempts": 1
   }
  ],
- "updatedAt": "2026-12-21T09:30:26.704Z"
+ "updatedAt": "2026-12-21T13:23:33.325Z"
 }

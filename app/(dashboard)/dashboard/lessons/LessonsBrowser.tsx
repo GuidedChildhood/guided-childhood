@@ -831,7 +831,7 @@ function ModuleCard({ count, ages, onOpen }: { count: number; ages: string | nul
       onClick={onOpen}
       style={{
         width: '100%', textAlign: 'left', cursor: 'pointer', border: 'var(--edge)', boxShadow: 'var(--lift)',
-        background: 'linear-gradient(135deg, var(--stage-4) 0%, var(--stage-3) 100%)', borderRadius: 'var(--radius-card)',
+        background: 'var(--white)', borderRadius: 'var(--radius-card)',
         padding: '16px 18px', marginBottom: '16px', display: 'flex', alignItems: 'center', gap: '13px',
       }}
     >
@@ -875,7 +875,7 @@ function SocialMediaModule({ items, childId, childName, childStageNum, ages, onB
         ← All lessons
       </button>
 
-      <div style={{ background: 'linear-gradient(135deg, var(--stage-4) 0%, var(--stage-3) 100%)', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-card)', padding: '18px 20px', marginBottom: '20px' }}>
+      <div style={{ background: 'var(--white)', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-card)', padding: '18px 20px', marginBottom: '20px' }}>
         <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--terracotta-dark)', marginBottom: '4px' }}>
           Special module · {items.length} lessons{ages ? ` · ages ${ages}` : ''}
         </div>

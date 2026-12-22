@@ -88,6 +88,11 @@
   --tint-blue:         #D8E8F8;
   --tint-sage:         #E8F0EE;
   --tint-amber:        #F0E8D0;
+
+  /* The parent's own words in a chat. Solid ink, not the pale blue pill every
+     chat product ships with (22 December 2026, Justin: "fix the AI look"). */
+  --speech:            var(--ink);
+  --speech-ink:        var(--white);
   --tint-green:        #E8F4EE;
 
   /* ── CHILD APP BACKGROUND ── premium anthracite by default. The home screen

@@ -1,3 +1,5 @@
+import { timedLesson } from '@gc/shared/timed-lessons'
+
 // THE TASTER: one module of the catalogue, outside the licence wall on purpose.
 //
 // Decided 11 September 2026 (Justin): "how can I send that one sample lesson
@@ -20,14 +22,17 @@
 // down demo would sell the product worse than the product does, and would be
 // a second thing to keep in step with every migration.
 
-/** The modules anyone may see without a school code. Keep this SHORT. Every
+/** The modules anyone may always see without a school code. Keep this SHORT. Every
  *  entry is a lesson given away, and the reason it works is that it is the
  *  exception. ks3-12 is the pilot: thirty one slides, six animated beats, the
  *  full printable pack, and the one Justin sends. */
 export const TASTER_MODULES = ['ks3-12-misinfo-deepfakes'] as const
 
-export function isTasterModule(moduleId: string): boolean {
-  return (TASTER_MODULES as readonly string[]).includes(moduleId)
+/** Free to open right now: the standing sample, or a lesson opened until a
+ *  date (shared/timed-lessons.ts). The clock is asked every time, so a timed
+ *  lesson meets the code door again the moment its date passes. */
+export function isTasterModule(moduleId: string, now: Date = new Date()): boolean {
+  return (TASTER_MODULES as readonly string[]).includes(moduleId) || timedLesson(moduleId, now) !== null
 }
 
 /** THE STANDALONE LESSONS: free to open, and deliberately NOT part of the
@@ -138,8 +143,8 @@ export function isStandalonePath(pathname: string): boolean {
  *  under /print (the booklet, the organiser, the two quizzes, the record) is
  *  included on purpose, because "zero prep" is proved by the pack rather than
  *  by the slides. */
-export function isTasterPath(pathname: string): boolean {
-  return freeLessonPath(pathname, isTasterModule)
+export function isTasterPath(pathname: string, now: Date = new Date()): boolean {
+  return freeLessonPath(pathname, id => isTasterModule(id, now))
 }
 
 function freeLessonPath(pathname: string, isFree: (moduleId: string) => boolean): boolean {

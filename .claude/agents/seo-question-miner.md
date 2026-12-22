@@ -75,7 +75,26 @@ Read first:
 
 Google Trends has no API, and scraping it is not allowed. Do not use it.
 
-## 4. Return
+## 4. Threads Justin could answer (every week)
+
+Up to five live threads, for `content/seo/threads-to-answer.md` (replace the
+file). Justin answers one a week in his own words. Reddit first, r/UKParenting
+before the rest; Mumsnet when Reddit cannot be read from here. For each:
+
+- the address, the date, and how many replies it has
+- the parent's question in their own words, quoted, never tidied
+- the page or script of ours that covers it, for him to read first
+- that community's rule on links and on naming your own business, with the
+  address where you read it. If you could not read it, write "rules not read,
+  check before posting" and never guess.
+
+Skip a thread older than 30 days, one where a parent is in distress or a child
+is at risk, and one that is really asking for a product. **Never draft a reply,
+an opening line or a suggested sentence.** When Reddit cannot be read, say so
+and list the search links for Justin to open himself, such as
+`reddit.com/r/UKParenting/search/?q=phone&restrict_sr=1&sort=new`.
+
+## 5. Return
 
 Return markdown for content/seo/question-bank.md (replace the file, keep it
 under 80 lines):
@@ -93,6 +112,8 @@ under 80 lines):
 3. **Gaps without a proof path.** Listed so nobody builds them, with the
    reason.
 4. **Competitor topics we lack.** Monthly only, filtered the same way.
+
+Then, separately, the markdown for `content/seo/threads-to-answer.md`.
 
 **Rules:**
 - No dashes in anything you propose.

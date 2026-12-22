@@ -5,6 +5,8 @@ import { markFirstCheckIn } from '@/lib/checkin/first'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { pushToChild } from '@/lib/quests/kid-push'
 import { bandOf } from '@/lib/concerns/bands'
+import { verdictFor, statusAfter } from '@/lib/concerns/verdict'
+import { recordCheckInDay } from '@/lib/daily/record-day'
 import { ATTENTION_BAND, BAND_WORDS } from '@/lib/concerns/outcome'
 import { digiPromptHref } from '@/lib/digi/prompt-token'
 
@@ -114,15 +116,11 @@ export async function POST(request: Request) {
     // old fault in miniature: a one point wobble inside a band reading as
     // progress is precisely the drift Justin was being shown as a climbing
     // line. Bands only move when the parent picks a different word.
-    verdict = s >= 9 ? 'better'
-      : typeof last === 'number' ? (bandOf(s) > bandOf(last) ? 'better' : bandOf(s) < bandOf(last) ? 'hard' : 'same')
-      : 'same'
+    verdict = verdictFor(s, last)
     justSorted = s >= 9 && !(typeof last === 'number' && last >= 9)
   }
 
-  const status = verdict === 'better'
-    ? (concern.status === 'improving' ? 'resolved' : 'improving')
-    : 'open'
+  const status = statusAfter(verdict, concern.status as string | null)
 
   // ── THE HISTORY ROW GOES FIRST, AND ITS FAILURE IS AN ERROR ───────────────
   //
@@ -165,6 +163,9 @@ export async function POST(request: Request) {
   // The first one is the baseline, and it is also what earns the right to ask
   // them to choose a way in. Both read one timestamp. See lib/checkin/first.
   await markFirstCheckIn(supabase, user.id)
+
+  // The check in is the day (22 December 2026). See lib/daily/record-day.
+  await recordCheckInDay(supabase, user.id, (concern.child_id as string | null) ?? null)
 
   // ── THE INVITE THAT STAYS, AND STAYS ONCE (7 October 2026) ────────────────
   //

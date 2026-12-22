@@ -135,7 +135,7 @@ const CHECKS_FROM = 23.5
 const CHECKS_TO = 25.9
 const CHECKS: { at: number; line: string }[] = [
   { at: 23.7, line: 'Checking our reviewed research first' },
-  { at: 24.2, line: 'What worked for other families' },
+  { at: 24.2, line: 'Your own family history' },
   { at: 24.7, line: 'Never a flat yes or no' },
   { at: 25.2, line: 'Every answer is checked afterwards' },
 ]

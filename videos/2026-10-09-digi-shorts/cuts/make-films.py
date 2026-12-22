@@ -16,6 +16,9 @@ T1 = ENTER + 2600 + 3050                          # the first step is on screen,
 if mode == 'scenes':
   chip = {"'s mood drops after Instagram. What do I say tonight?": "'s friends are all online after school. What do I say?"}
   stage = {} if c['stage'] == 3 else {'Stage 3': f"Stage {c['stage']}", '11 to 13': c['range']}
+  # The fixture's suggested question says "an 11 to 13 year old". "An" is right for 8 and 11, not for 13 or 16
+  # (21 December 2026: "an 13 to 15 year old" was on screen in the films with a 14 year old).
+  if c['stage'] != 3 and not c['range'].startswith(('8', '11', '18')): stage['an 11 to 13'] = 'a ' + c['range']
   texts = raw['steps'] + ['Tonight']
   S = {
    'chat': {'url': '/ref-digi-chat?kids=1', 'swap': {**stage, **chip, **NAMES}, 'seconds': 19.5,
