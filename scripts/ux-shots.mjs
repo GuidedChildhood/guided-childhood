@@ -38,7 +38,7 @@ const WIDTHS = [390, 1024, 1920]
 const NOT_A_SCREEN = new Set(['/ref-og-card', '/ref-curriculum-sheet', '/ref-friends-poster'])
 
 const routes = [
-  '/', '/join', '/starter-pack',
+  '/', '/starter-pack',
   ...readdirSync('app/dev', { withFileTypes: true })
     .filter(d => d.isDirectory()).map(d => `/dev/${d.name}`),
 ].filter(r => !NOT_A_SCREEN.has(r))

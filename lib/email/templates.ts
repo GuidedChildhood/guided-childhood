@@ -642,11 +642,11 @@ export function leadNurtureEmail(unsubscribe: string = LEAD_UNSUB, cta: string =
 // out. No pressure, a reminder of what they would keep, one clear door.
 export function trialEndingEmail(params: {
   childName: string
-  daysLeft: number
+  /** From trialEndsWord in lib/email/lifecycle.ts: today, tomorrow or in N days. */
+  when: string
   unsubscribe: string
 }): EmailContent {
-  const { childName, daysLeft, unsubscribe } = params
-  const when = daysLeft <= 1 ? 'tomorrow' : `in ${daysLeft} days`
+  const { childName, when, unsubscribe } = params
   return {
     subject: `Your free trial ends ${when}`,
     html: wrapper(
@@ -738,7 +738,7 @@ export function winBackEmail(params: {
       heading('No rush, just a hello.') +
       p(`Your free days wrapped up, and everything you set up for ${childName} is saved. No guilt here.`) +
       (comebackUrl
-        ? p(`If the four days went by before you had a proper go, here is a free week back, on me. One tap opens everything again for seven days, no card, and nothing is charged when it ends.`) +
+        ? p(`If the four days went by before you had a proper go, here is a free week back, on me. One tap opens the app again for seven days, no card, and nothing is charged when it ends.`) +
           p(`And can I ask one thing? What stopped you carrying on is the most useful thing I can learn right now. It is one tap, and I read every answer myself.`) +
           twoButtons('Give me a free week', comebackUrl, 'Tell me what stopped you', askUrl)
         : p(`Can I ask one thing? What stopped you carrying on is the most useful thing I can learn right now. It is one tap, and I read every answer myself.`) +
@@ -1386,8 +1386,8 @@ export function balanceTeaserEmail(unsubscribe: string = LEAD_UNSUB, cta: string
   return {
     subject: 'An hour a day, is that ok?',
     html: wrapper(
-      heading('The number, settled by the science.') +
-      p(`Every parent asks it and no one gives a straight answer. Guided Childhood does. It shows our guide for recreational screen at your child's exact age, per day and per week, set under what the WHO, the American Academy of Pediatrics, the Canadian movement guidelines and the RCPCH say.`) +
+      heading('The number, and where it comes from.') +
+      p(`Every parent asks it and no one gives a straight answer. Guided Childhood does. It shows our guide for recreational screen at your child's exact age, per day and per week, and says where it starts: the World Health Organization and the UK government's hour a day for under 5s, and Canada's 2 hours for ages 5 to 17. The steps in between are our own.`) +
       p(`Then it sets your child's real usage against it, so you can see at a glance where an hour a day actually sits. A calm steer for their age, never a hard cap.`) +
       starterButton(cta, reader),
       unsubscribe
@@ -1512,7 +1512,7 @@ export function balanceRevealEmail(params: { childName: string; unsubscribe: str
     subject: `Where ${childName}'s screen time actually sits`,
     html: wrapper(
       heading('The balance, by the science.') +
-      p(`Your balance and stats now show our guide for recreational screen at ${childName}'s age, per day and per week, set under what the WHO, the American Academy of Pediatrics, the Canadian movement guidelines and the RCPCH say.`) +
+      p(`Your balance and stats now show our guide for recreational screen at ${childName}'s age, per day and per week. It starts from the published figures: the World Health Organization and the UK government's hour a day for under 5s, and Canada's 2 hours for ages 5 to 17. The steps in between are our own.`) +
       p(`It sets ${childName}'s real usage against that guide, so you can see in one glance whether a day sits inside it. A steer for their age, never a hard cap.`) +
       button('See the balance', `${APP}/dashboard/quests`),
       unsubscribe
@@ -1981,18 +1981,18 @@ export function winBackUnusedEmail(params: {
 }): EmailContent {
   const { childName, stageName, comebackUrl, unsubscribe } = params
   const door = comebackUrl
-    ? p(`And if you would like to try it properly, here is a free week back, on me. One tap opens everything again for seven days, no card, and nothing is charged when it ends.`) +
+    ? p(`And if you would like to try it properly, here is a free week back, on me. One tap opens the app again for seven days, no card, and nothing is charged when it ends.`) +
       twoButtons('Give me a free week', comebackUrl, 'Open my dashboard', `${APP}/dashboard`)
     : button('Open your dashboard', `${APP}/dashboard`)
   return {
     subject: `What is still sitting there for ${childName}`,
     html: wrapper(
-      heading('Still yours, still free.') +
-      p(`Nothing was deleted when the free days ended. Every check in, job and stamp is saved for the day you come back, and most of it is the part parents tell me they miss without realising they had it.`) +
+      heading('Still yours.') +
+      p(`Nothing was deleted when the free days ended. Whatever you set up is saved for the day you come back, and here is what is waiting behind the door.`) +
       bullets([
         `The <strong>${stageName}</strong> stage scripts, the exact words for the moment you are actually in`,
-        `The printables, star charts and the offline pack, still free to print tonight`,
-        `${childName}'s passport, which keeps every stamp they earned`,
+        `The star chart and the printables, for the fridge rather than another screen`,
+        `${childName}'s Passport, one page for each stage, from now to 16`,
       ]) +
       p(`It is all where you left it. No setting up again, no starting over.`) +
       door +
@@ -2009,12 +2009,31 @@ export function winBackUnusedEmail(params: {
 // last one, and the copy does not pretend to be. The weekly teases follow.
 export function winBackLastEmail(params: {
   childName: string
-  remaining: number
+  /** Places left, or null when this family is not offered the rate (lib/access.ts founderStillOffered). */
+  remaining: number | null
   /** The free week back, or null once it is used (lib/comeback.ts). */
   comebackUrl: string | null
   unsubscribe: string
 }): EmailContent {
   const { childName, remaining, comebackUrl, unsubscribe } = params
+  // Not on offer to this family, so it is not mentioned at all: the door it
+  // would open refuses them (22 December 2026).
+  if (remaining === null) {
+    return {
+      subject: 'Still here, whenever you are',
+      html: wrapper(
+        heading('No countdown on any of this.') +
+        p(`Everything you set up for ${childName} is saved, and it opens again the day you want it.`) +
+        (comebackUrl
+          ? p(`If you never had a proper go, the free week is still there: seven days, no card, and nothing is charged when it ends.`) +
+            twoButtons('Give me the free week', comebackUrl, 'See the plans', `${APP}/dashboard/upgrade`)
+          : p(`It is £12.99 a month or £99 a year if you decide it is worth it, and you can cancel in one tap.`) +
+            button('See the plans', `${APP}/dashboard/upgrade`)) +
+        p(`And if it was not for you, reply and tell me why. One line is plenty, and I read every one.`),
+        unsubscribe
+      ),
+    }
+  }
   const week = comebackUrl
     ? p(remaining > 0
         ? `If you would rather try it again before deciding, the free week is still there for you: seven days, no card, and the founding rate stays open while places last.`
@@ -2028,7 +2047,7 @@ export function winBackLastEmail(params: {
     subject: 'The bit that actually runs out',
     html: wrapper(
       heading('One thing here has a limit.') +
-      p(`Almost nothing about this is urgent. Everything you set up is saved, ${childName}'s passport keeps every stamp, and there is no countdown on any of it.`) +
+      p(`Almost nothing about this is urgent. Everything you set up is saved, and there is no countdown on any of it.`) +
       founder +
       p(`That is the whole pitch and I am not going to dress it up. If the timing is wrong, the timing is wrong.`) +
       week +
@@ -2244,9 +2263,9 @@ export function paidTheNumbersEmail(params: {
   return {
     subject: 'Where the screen time number comes from',
     html: wrapper(
-      heading('Nobody made that number up.') +
-      p(`The guide you see against ${childName}'s usage is ours, set under the guidance of the World Health Organization, the American Academy of Pediatrics, the Canadian movement guidelines and the Royal College of Paediatrics and Child Health. Four bodies, not one opinion.`) +
-      p(`Here is the part most apps leave out. Those bodies do not agree with each other on a single magic number, and the RCPCH in particular is careful to say the evidence does not support one. What the research actually supports is a different question: not how many hours, but what the hours are displacing. Sleep, moving about, being with people, the stuff a childhood is made of.`) +
+      heading('Where the number starts.') +
+      p(`The guide you see against ${childName}'s usage is ours, and it starts from the published figures. The World Health Organization and the UK government both say about an hour a day for under 5s. Canada's movement guidelines say no more than 2 hours for ages 5 to 17. The steps between those two are our own judgement, and we would rather say so.`) +
+      p(`Here is the part most apps leave out. Past age 5 the bodies who publish this do not agree on a number. The World Health Organization looked at ages 5 to 17 and found too little evidence to set one, and in 2026 the American Academy of Pediatrics replaced its old hour limits with guidance that gives no daily figure. What they keep coming back to is a different question: not how many hours, but what the hours are displacing. Sleep, moving about, being with people, the stuff a childhood is made of.`) +
       p(`Which is why it is drawn as a range and called a steer, and why nothing here ever hard stops a child at a number. A cap tells you when to have a fight. A range tells you whether the shape of the week is right, and that is the thing you can actually act on.`) +
       button('See the balance', `${APP}/dashboard/quests`) +
       p(`If a day sits outside the range, that is information, not a verdict. Some weeks are like that and the sky stays up.`),

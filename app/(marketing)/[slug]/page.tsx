@@ -8,7 +8,8 @@ import { PHONE_NOTES } from '@/lib/age-questions/phone'
 import { SCREEN_NOTES } from '@/lib/age-questions/screen-time'
 import { ageQuestionSegments, parseAgeQuestion, phonePath, phoneTitle, screenPath, screenTitle } from '@/lib/age-questions/paths'
 import { APPS, appBySlug } from '@/lib/app-safety/apps'
-import { agePath, appPageTitle, appPath, directAnswer, parseSegment } from '@/lib/app-safety/content'
+import { agePath, appPageTitle, appPath, parseSegment } from '@/lib/app-safety/content'
+import { appDescription } from '@/lib/app-safety/description'
 import { searchSnippet } from '@/lib/app-safety/snippets'
 import { isKeptAge } from '@/lib/app-safety/age-keepers'
 import { AGES, type Age } from '@/lib/app-safety/types'
@@ -80,7 +81,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     // Google stops cutting it off (Ahrefs audit, 23 November 2026: 281 titles
     // too long, these 220 among them). `npm run seo-titles` holds the line.
     title: appPageTitle(app, age),
-    description: directAnswer(app, age),
+    description: appDescription(app, age),
     path: age ? agePath(app.slug, age) : appPath(app.slug),
     type: 'article',
   })

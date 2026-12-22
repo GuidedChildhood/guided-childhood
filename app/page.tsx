@@ -43,6 +43,10 @@ export const viewport: Viewport = {
   themeColor: '#FFFFFF', // hex-ok: a meta tag value, it cannot read a CSS token (this is --white)
   width: 'device-width',
   initialScale: 1,
+  // Said out loud, because leaving it out did not work: Next merges this with
+  // the root viewport, so the live page still carried maximum-scale=1 and a
+  // parent could not pinch to zoom (search review, 21 December 2026).
+  maximumScale: 5,
   viewportFit: 'cover',
 }
 
@@ -174,6 +178,8 @@ const FAQS = [
   // their own proof paths. It names no model.
   { q: 'Why pay when I can ask a chatbot for free?',
     a: 'A free chatbot will answer a general question well. It starts from zero every night, so you explain your child again each time. DiGi remembers what you told it last week, the worry you are tracking and the words that worked. Your child has their own app with their jobs, stars and lessons. You tap a face for each worry from the first day and see where it started and where it is now. The scripts are written in advance from the research and you can print them. Every answer follows our rules: safety first, never a flat yes or no, and a worrying message gets the helpline before anything else.' },
+  { q: 'What if my partner is not on board?',
+    a: 'Plenty of parents start on their own. Pick one worry, try the words for a week, then show your partner what changed. That is an easier conversation than asking them to agree to a whole plan first.' },
   { q: 'How do I teach my child about AI and chatbots?',
     a: 'Guided Childhood includes age by age AI literacy lessons: what an AI chatbot is, why it sounds confident when it is wrong, how algorithms and recommendation feeds work, and how to spot AI generated content. By 16 your child is AI literate.' },
   { q: 'Is banning devices better than teaching digital literacy?',
@@ -835,11 +841,15 @@ export default function HomePage() {
               </div>
             ))}
           </div>
+          {/* From /join, which folded into this section on 22 December 2026. */}
+          <p className="body-copy fu" style={{ color: 'var(--ink-soft)', margin: '24px 0 0', maxWidth: '62ch' }}>
+            If you pay and it isn&rsquo;t for you, tell us within 30 days and you get your money back. You can cancel any time.
+          </p>
         </div>
       </section>
 
       {/* ================================================================
-          FAQS — the same ten answers the structured data carries,
+          FAQS — the same answers the structured data carries,
           visible, because a page must show what it tells Google it has
           ================================================================ */}
       <section id="faqs" aria-label="Questions parents ask" style={{ background: 'var(--white)' }}>
@@ -984,7 +994,7 @@ export default function HomePage() {
 
             <div className="ft-tools">
               <div className="ft-label">Tools</div>
-              {[['Free Trial', '/starter-pack'], ['Digital Health Check', 'https://www.guidedchildhood.com/digitalwellbeing'], ['Ask DiGi', '/starter-pack'], ['For Schools', 'https://schools.guidedchildhood.com'], ['Parent pack for schools', '/schools/parent-pack'], ['Five questions before a screen', '/five-questions'], ['Free family week pack', '/free/family-week'], ['The evidence', '/evidence'], ['Pricing', '#pricing']].map(([label, href]) => (
+              {[['Free Trial', '/starter-pack'], ['Digital Health Check', 'https://www.guidedchildhood.com/digitalwellbeing'], ['Ask DiGi', '/starter-pack'], ['For Schools', 'https://schools.guidedchildhood.com'], ['Parent pack for schools', '/schools/parent-pack'], ['Five questions before a screen', '/five-questions'], ['Free family week pack', '/free/family-week'], ['DiGi and the Planet Friends', '/digi-squad'], ['The evidence', '/evidence'], ['Pricing', '#pricing']].map(([label, href]) => (
                 <div key={label}>
                   <Link
                     href={href}

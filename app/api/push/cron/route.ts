@@ -11,6 +11,7 @@ import { familyTargets, windowPushFor, ukDayNumber, schoolDayNumber, bandGroup, 
 import { DEFAULT_REGION, isRegion } from '@/lib/learning/region'
 import type { Region } from '@/lib/learning/holidays'
 import { claimedFlashpoints, pickHeadsUp, headsUpPush, type ClaimedConcern } from '@/lib/push/flashpoint-heads-up'
+import { hasFullAccess, type AccessProfile } from '@/lib/access'
 
 // Called by Vercel Cron every 30 minutes — see vercel.json. Vercel cron
 // schedules are fixed UTC, but the promise shown in Settings is a UK
@@ -58,6 +59,21 @@ const WINDOW_MINUTES = 10
 
 const WINDOW_SLOT: Record<SchoolWindow, 'morning' | 'afternoon'> = { morning: 'morning', home: 'afternoon' }
 
+/**
+ * Families whose app is shut: the free days are over and nothing is paid. A
+ * daily alert to them opens the upgrade page, which is nagging (22 December
+ * 2026). The occasional comeback alert still goes (app/api/push/reengage). A
+ * family who came through a school may hold a school pass, so they are kept,
+ * and a failed read closes nobody.
+ */
+function closedFamilies(rows: unknown[] | null): Set<string> {
+  const out = new Set<string>()
+  for (const r of (rows ?? []) as (AccessProfile & { id: string; email?: string | null; school_link?: string | null })[]) {
+    if (!r.school_link && !hasFullAccess(r, r.email ?? null)) out.add(r.id)
+  }
+  return out
+}
+
 async function runWindowPass(nowMinutes: number) {
   // The earliest morning target is 06:30 (a 7:30 start less 50, rounded) and
   // the latest afternoon one 19:00; outside that there is nothing to do.
@@ -82,8 +98,9 @@ async function runWindowPass(nowMinutes: number) {
   const [kidsRes, profilesRes] = await Promise.all([
     admin.from('children').select('id, parent_id, name, age_band, is_primary, school_start_minutes, home_minutes').in('parent_id', users).order('is_primary', { ascending: false })
       .then(r => r.error ? admin.from('children').select('id, parent_id, name, age_band, is_primary').in('parent_id', users).order('is_primary', { ascending: false }) : r),
-    admin.from('profiles').select('id, school_region').in('id', users),
+    admin.from('profiles').select('id, email, school_region, subscription_status, trial_ends_at, created_at, school_link').in('id', users),
   ])
+  const closed = closedFamilies(profilesRes.data)
   type Kid = { id: string; parent_id: string; name: string | null; age_band: string | null; is_primary: boolean | null; school_start_minutes?: number | null; home_minutes?: number | null }
   const kidsOf = new Map<string, Kid[]>()
   for (const k of (kidsRes.data ?? []) as Kid[]) {
@@ -121,6 +138,7 @@ async function runWindowPass(nowMinutes: number) {
   const now = new Date()
   let due = 0, sent = 0, failed = 0, quiet = 0
   for (const user of users) {
+    if (closed.has(user)) continue
     const kids = kidsOf.get(user) ?? []
     const targets = familyTargets(kids)
     const slots = slotsOf.get(user)!
@@ -232,7 +250,7 @@ async function runEveningPass(nowMinutes: number) {
   const dayStart = londonDayStart()
   const fortnightAgo = addDays(today, -14)
   const [profilesRes, finishesRes, sessionsRes, momentsRes, ticksRes, feedbackRes, childrenRes] = await Promise.all([
-    admin.from('profiles').select('id, reminder_minutes, created_at').in('id', users),
+    admin.from('profiles').select('id, email, reminder_minutes, created_at, subscription_status, trial_ends_at, school_link').in('id', users),
     admin.from('daily_sessions').select('user_id, completed_at').in('user_id', users).gte('session_date', fortnightAgo).not('completed_at', 'is', null),
     admin.from('daily_sessions').select('user_id').in('user_id', users).eq('session_date', today).not('completed_at', 'is', null),
     admin.from('moment_completions').select('user_id').in('user_id', users).eq('completed_on', today),
@@ -268,7 +286,8 @@ async function runEveningPass(nowMinutes: number) {
 
   // Who is due now, and of those who has not shown up today: only they can be
   // on a long quiet run, so only they are read for it.
-  const dueUsers = users.filter(u => dueNow(nowMinutes, reminderTargetMinutes(chosen.get(u) ?? null, finishes.get(u) ?? [])))
+  const closed = closedFamilies(profilesRes.data)
+  const dueUsers = users.filter(u => !closed.has(u) && dueNow(nowMinutes, reminderTargetMinutes(chosen.get(u) ?? null, finishes.get(u) ?? [])))
   const dueOpen = dueUsers.filter(u => !done.has(u))
   const recent = dueOpen.length ? await lastShownUpOn(admin, dueOpen, today) : new Map<string, string[]>()
 

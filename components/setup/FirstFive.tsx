@@ -129,7 +129,7 @@ export default function FirstFive({ concern, childName, words, start = 'words' }
           </p>
           {/* A full page load on purpose: the middleware decides whether the
               choice is still owed, and it reads the stamp this tap just made. */}
-          <a href="/dashboard/choose?from=/dashboard" style={{ ...BUTTON, display: 'flex', alignItems: 'center', justifyContent: 'center', textDecoration: 'none', boxSizing: 'border-box' }}>
+          <a href="/dashboard/choose?from=/dashboard/evening" style={{ ...BUTTON, display: 'flex', alignItems: 'center', justifyContent: 'center', textDecoration: 'none', boxSizing: 'border-box' }}>
             Choose how to carry on
           </a>
         </>

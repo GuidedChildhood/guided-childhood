@@ -80,6 +80,27 @@ for (const { band, guide } of bands) {
   check(`${band}: the guide ${guide} stays under the recorded ${OFCOM_2026_AVERAGE_MINS}`, guide < OFCOM_2026_AVERAGE_MINS)
 }
 
+// ── THE GUIDE STAYS AT OR UNDER THE ONE PUBLISHED FIGURE ────────────────────
+//
+// Past age 5 the only daily figure we could read at the source is Canada's 2
+// hours (ages 5 to 17). The term time guides are ours, and the claim we can
+// stand behind is that they sit at or under it. The holiday uplift is a
+// separate, knowing decision (31 July 2026) and is not tested here.
+const CANADA_5_TO_17_MINS = 120
+for (const { band, guide } of bands) {
+  check(`${band}: the term time guide ${guide} is at or under Canada's ${CANADA_5_TO_17_MINS}`, guide <= CANADA_5_TO_17_MINS)
+}
+
+// ── THE PANEL ONLY NAMES GUIDANCE THAT IS CURRENT ───────────────────────────
+//
+// 21 December 2026: the AAP replaced its 2016 hour limits in January 2026 and
+// RCPCH archived its 2019 guide. Both were still on the parent's panel as if
+// current. A row for either coming back is a citation that is no longer true.
+const sourcesBlock = SRC.match(/export const SCREEN_GUIDE_SOURCES = \[([\s\S]*?)\] as const/)?.[1] ?? ''
+check('the sources list was found', sourcesBlock.includes('body:'))
+check('the panel does not cite the archived RCPCH guide', !/RCPCH|Royal College of Paediatrics/.test(sourcesBlock))
+check('the panel does not cite AAP 2016 as current', !/Pediatrics', year: 2016/.test(sourcesBlock))
+
 // ── THE CEILING IS STILL A CEILING ──────────────────────────────────────────
 //
 // dayAllowance caps earned minutes at the gap. Without the cap a child rich in

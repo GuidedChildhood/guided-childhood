@@ -33,12 +33,14 @@ when `npm run context-guard` says this file is over budget. Nothing is deleted.
 | `plans/decisions-archive/2026-09.md` | 2026-09-01 to 2026-09-30 | 297 |
 | `plans/decisions-archive/2026-10.md` | 2026-10-01 to 2026-10-22 | 128 |
 | `plans/decisions-archive/2026-11.md` | 2026-11-01 to 2026-11-30 | 234 |
+| `plans/decisions-archive/2026-12.md` | 2026-12-01 to 2026-12-19 | 148 |
 | `plans/decisions-archive/2026-12.md` | 2026-12-01 to 2026-12-20 | 149 |
 
 ## The last 120 decisions
 
 Titles only. Open the archive at the line number in its own index for the full entry.
 
+- 2026-12-02 · 2 December 2026: DiGi's word and step in get room to think · `plans/decisions-archive/2026-12.md`
 - 2026-12-02 · 2 December 2026: one minimum age table for every app · `plans/decisions-archive/2026-12.md`
 - 2026-12-02 · 2 December 2026: the public home page names the star chart · `plans/decisions-archive/2026-12.md`
 - 2026-12-02 · 2 December 2026: the star chart prints from inside the iPhone app · `plans/decisions-archive/2026-12.md`
@@ -164,6 +166,78 @@ Titles only. Open the archive at the line number in its own index for the full e
 
 <!-- roll:index:end -->
 
+## 17 December 2026: LinkedIn recovery, Justin's decisions
+
+- Publish the six December posts with auto publish off; schools series 090 to 097 off his profile to the company page; engagement target 3 percent including likes plus 20 real comments; signature visual is a real photo of a research page he has marked, never generated; first comments point to the newsletter. Detail: `plans/linkedin-recovery/12-30-day-experiment.md` section 10. ChatGPT told in Drive.
+
+## 17 December 2026: short form recovery (Instagram, TikTok, Facebook, Shorts, Pinterest)
+
+- Thirteen research lenses and a critic (`plans/short-form-recovery/`). Data only starts 2 to 5 Nov, so every finding is a hypothesis. Top causes: openings lose people in the first two seconds, generic topics instead of the week's decision, slots on our weakest shapes, and no way to see conversion. Posting time and missing shares fail the checks.
+- One change: the one concrete thing on screen and spoken from frame one, stage check line over the last live frame. One stop: unlabelled cloned voice, faceless first person hooks, cross posted captions, unplanned fills.
+- Crinkled paper is a capped lane (two a week on Instagram, topical only), not the default. TikTok is Business, reconnected 17 Dec.
+- 30 day test 5 Jan to 3 Feb 2027, free slots only, bookings untouched, no unplanned fills, decided at 7 days by a rule fixed in advance. Engine changes in config `shortForm`, Friday review 1d, ChatGPT rules section 6. Seven Drive docs beside METRICOOL LOG. PR 2054.
+
+## 17 December 2026: recovery posts drafted by the engine
+
+- Justin: "create the posts using the engine". Eleven of GDC 112 to 126 drafted from cleared facts and his documented positions (`content/packs/2027-01-06-linkedin-recovery/posts.md`); 116, 121, 122 and 123 stay recording briefs because they are his own stories. None is CLAUDE REVIEWED until his yes; the lines stating his view are listed per post. Real page images (CC BY) highlighted and the lesson fake stamped FAKE, all in Drive.
+
+## 17 December 2026: a check for repeats across the queue
+
+- Justin asked for a rule that catches the patterns the daily routine repeats until the feed reads as machine made. `npm run queue-repeats -- <files>` reads a batch and warns on what repeats across posts (same closer, a five word phrase in three or more posts, same opening twice running, stacked clipped openers, tidy threes, colon reveals, announced honesty, too many question endings), each with a swap to try. Never bans a phrase. In the daily loop (step 5a) and the Friday review; tests in CI.
+- Justin approved all eleven the same morning ("yes approve all 11"). They are in Drive with CLAUDE REVIEWED, NOT POSTED YET and RECOVERY for ChatGPT's 08:00 slots from 6 January. The own words rule now names that exception: a draft Justin approves by name or batch. This session is now titled "Post engine".
+
+## 17 December 2026: the one line story, each step and ten minutes at a time
+
+Justin chose hero line B: "The words for tonight's screen fight, and a plan for each step: their first phone, then social media at 16. Ten minutes at a time, together." "A day" read as a duty that busy families fail; "ready for a phone by 16" read as wait until 16, when most children get a first phone around 9 to 11 and 16 is the social media age. THE-STORY section 1 and the plan is ready screen now say the same. Never promise to keep a child safe online; promise the words, the plan and being ready.
+
+## 17 December 2026: no voice notes, four engine drafts fill the story slots
+
+- Justin confirmed the eSafety (112) and Ofcom (115) figures at source ("2 confirmed"). Both Drive documents were replaced and the first versions retitled OLD do not use.
+- He will not record voice notes, so 116, 121, 122 and 123 are parked as briefs. Four engine drafts, GDC 127 to 130, take the 14, 24, 26 and 28 January slots, each built on a real source (Orben 2022, the 2019 and 2022 papers side by side, the ban script, the timer guide). Justin approved all four the same afternoon ("Yes"); they are in Drive with CLAUDE REVIEWED, NOT POSTED YET and RECOVERY.
+
+## 17 December 2026: design guard upgraded from two outside skills
+
+- Justin approved weighing taste-skill (Leonxlnx) and frontend-design-deslop (samber/cc-skills), both MIT, as input only: nothing installed, run or copied. 30 points already covered, 23 adopted, 12 adapted, 15 declined (cream, 16px radius, mono caps, Nunito, Stage 5 lavender, drawn icons are ours), dark mode parked. Verdicts: `plans/2026-12-17-design-tells-sources-weighed.md`.
+- 17 new ratchet rules in `npm run design-tells` (existing hits seeded with the new `--seed` flag, so main passes), 18 new screenshot checks in design-tells.md, unit tests in `npm run design-tells-test` and CI. Branch `claude/design-tells-upgrade`.
+
+## 17 December 2026: hero film re-cut to the homepage as it is now (PR 2064)
+
+- The film's opening hand shot now shows the current homepage (logo, menu, Log in; the each step line; the drawn cover), then the stage check's first question. Its promise line in the app was "by sixteen, ten minutes a day" and now matches the one line story.
+- The logo alone on cream is cut from the film, so HeroFilm.tsx plays from 0 with the cover still first; every cue moved a second earlier. The panels after "Screens off" no longer rise over half faded text. Build: `videos/2026-12-15-hero-film/build11.sh`.
+
+## 18 December 2026: the news sweep, GDC 131 to 136 and Sunday's newsletter
+
+- Justin asked for new posts from Google Alerts and the week's news, founder posts like the Gran post, family posts and the newsletter. No alerts reach hello@guidedchildhood.com, so the sweep ran on the web; the fix is in the CLAUDE REPLY.
+- Five stories survived the verifier (YouGov Christmas phones, Ofcom draft age checks, NSPCC on messaging, the Frontiers longitudinal review, the Stony Brook sleep study with its minute figures demoted). Six LinkedIn drafts (131 to 136, 20 Dec to 2 Jan), two family posts and a newsletter were approved the same afternoon ("im happy with all"): 131 to 136 carry the markers in Drive, F1 and F2 wait for their cards, Justin posts the newsletter. Pack: content/packs/2026-12-18-christmas-and-the-rules/.
+
+## 19 December 2026: the stage check's lost button, and Opal style onboarding (PR 2075)
+
+- The stage check saved nothing after 30 November. Cause: on a phone the continue button on question 2 sat about 1,400px down a 660px screen. Week of 13 December: 298 parents reached question 2, 6 reached the next. It now stays in view from the first tick. No sign up errors were ever logged, so the account step is not shown to be broken; five people reaching it is too few to say.
+- Justin weighed the Opal growth video (feedback filter, table in plans/2026-12-19-opal-onboarding-plan.md) and decided: the promise is fewer screen fights; the felt number is arguments before 16, with a year view of the cost only on sources we have verified; the payment ask moves to straight after the report behind a flag; a hard paywall is declined; "proven" waits for 30 families with 14 days of check ins.
+
+## 19 December 2026: the felt cost flow goes to half of stage check visits (PR 2076)
+
+- Question three asks how many nights a week a screen ends in an argument, then shows the sum for a year and to 16, the good news, and a before and after block on the plan. Still three questions: the time question gives way and the plan starts at ten minutes. Justin: "merge 2076 at half", so `FELT_FLOW_SHARE` is 0.5; the old flow reports step q4 and the new one step nights, which is how they are compared.
+- The line on what a year of arguing costs a family was dropped: six sources opened, none carries it. Only the LSE 2018 survey line is shown.
+
+## 20 December 2026: Planet Friends research shorts, the pilot and five more (PR 2078)
+
+- Justin asked for short YouTube explainers on the research, a Planet Friend as the talking head on Muse 2, then the app solving the problem. Decided: the friend opens and DiGi closes, so the character guide stands; Shorts first; one `/v/yt-` link per film.
+- Six films made and approved by Justin, with Bloop, Orbit and Nova takes now the voice reference for each friend. Chosen by which problems already have real app recordings. 60 credits spent.
+- The AI homework film is out until its evidence is re-read: the Bastani figure was corrected on 23 November. Nothing is posted, and the stage check saving an account is still to confirm first. Detail in plans/2026-12-19-planet-friends-research-shorts-plan.md.
+
+## 21 December 2026: schedules and tokens review, and `npm run token-audit`
+
+- Measured 14 days from the transcripts on the Mac: interactive sessions 65% of usage, local routines 35%. Nine sessions left open for days were 60% on their own, so "one task per session, fresh past 200k" is the biggest lever and is now in CLAUDE.md.
+- Every run starts with about 90k tokens, so a routine that only runs a script is mostly start up cost. The cloud DiGi safety routine has failed every 6 hours since at least 19 December (no repo access); 89 cloud PR check-ins in four weeks. Rule: no PR check-in reminders.
+- Per routine verdicts (pause, slow, merge, Sonnet) in plans/2026-12-21-schedules-and-tokens-review.md. None applied yet: they wait for Justin's yes.
+## 21 December 2026: the balance report's sources brought up to date (PR 2087)
+
+- The "Where this guide comes from" panel showed AAP 2016 and RCPCH 2019 as current. The AAP replaced its hour limits on 20 January 2026 with a statement that gives no daily figure, and RCPCH archived its guide and endorses nothing on screen time. The panel now lists WHO 2019, the DfE and DHSC under 5s guidance (March 2026), Canada 2016, WHO 2020 (no figure) and AAP 2026 (no figure), each in the body's own wording. RCPCH is off the panel.
+- The closing line is now ours and says so: a steer for the age, not a rule to police, with the steps between the published figures named as our judgement. It no longer reads as a summary of bodies who word theirs as caps.
+- The minutes are unchanged. Plainly: 60 at 4 and 5 is the WHO and UK hour, 120 at 13 and up is Canada's figure, and 60 at 6 and 7, 75 and 90 are our own steps set under it. No body steps the figure by age. A guard now holds term time guides at or under 120 and keeps the two retired citations off the panel.
+- Justin, same day: "Fix other citations". The three balance emails, the weekly programme email, the starter pack result and the schools philosophy page no longer name AAP 2016 or RCPCH as current backing. They name the WHO and UK hour for under 5s and Canada's 2 hours, and say the steps between are ours. Two email headings changed because they claimed more than the sources do ("settled by the science", "Nobody made that number up").
+- Still open: the UK promises advice for ages 5 to 18 "in the New Year", so all of this needs a re-read then. The RCPCH entry on the schools philosophy page now says its guidance is archived; whether it stays on that page at all is Justin's call.
 ## 21 December 2026: weekly ad loop, nothing ran for a fourth week
 
 - Round 3 still at 0 reached and £0 (ad sets ended 30 November); no stage check begun on any ad code, only crawler opens. No verdicts, no variants, no round 4 built on an untested round: left out stays the control and the three round 3 cards stay the next test. The stage check save fix (PR 2075) means a paid test would now reach a page that saves, which it would not have from 30 November to 19 December.
@@ -177,6 +251,13 @@ The balance film (cuts/balance-sat.json, /v/balance) shows the parent balance re
 - Correction to 19 December: the drop after question 2 was mostly automated visits (no referrer, 1920 by 720 desktop, South America), 201 of 422 visitors in the week of 13 December, none ever past question 2. Real visitors are few and do get through. The filter every stage check number now uses is plans/review-board/real-visitors.md (Justin: "filter the bots"). The server side start count is still inflated under `direct`.
 - The Anthropic account reached its monthly usage limit on 20 December ("regain access on 2027-01-01"), seen in cron_runs for digi-wisdom and script-refresh. DiGi cannot answer until Justin raises the limit in the Claude Console.
 
+## 21 December 2026: the search review's seven small fixes (PR 2092)
+
+- Justin chose "Build fixes 1 to 7" on the review of 21 December, which finished the audit of 14 December against a crawl of all 287 live pages and the 21 schools pages.
+- `/say/<id>` is now noindex, follow: 41 pages of about 210 words on id addresses, shared rather than searched. A script becomes a search page only with a readable address and a full answer.
+- The schools site gains a robots file naming its sitemap, a canonical on every open page, titles under 60 and descriptions under 160 characters, en-GB and Organization data on every page.
+- No two pages of one app share a description (a test holds it), every sample lesson and /digi-squad is linked, 17 guides link the printables that belong with them, and public pages allow pinch zoom while the apps keep the root viewport.
+- Plan: plans/2026-12-21-search-review-fixes-plan.md.
 ## 21 December 2026: a handed off question two reaches PostHog on its first tap
 
 - Justin asked for the question two rate since the button went back (PR 2075). Raw: 140 reached question two, 5 went on. Of the 140, 135 arrived on it within a tenth of a second of the page opening, which only the `?age=` link from an app or age page does, and 130 of those are the 1920 by 720 visits. Of the 5 who tapped an age, 4 went on.
@@ -212,6 +293,13 @@ Justin asked to record every comment and reply to learn from and build posts fro
 - First live day: it cleared six PRs by itself. Two gaps showed. It only looked at PRs into main, so #2091, stacked on #2087's branch, went conflicted when the job updated #2087 and was never seen. And its pushes made GitHub start every workflow on the PR and then block them, leaving empty failed and approval required runs.
 - Now each PR is merged with its own base, a second pass catches a stacked PR whose base the first pass moved, and the job's merge commits carry `[skip ci]` (tested live: zero runs created). #2091 was cleared by hand.
 
+## 22 December 2026: films use real footage, nothing generated
+
+Justin, after approving the Planet Friends batch: new films "can not look AI, so
+make human". New conversion films use filmed hands and rooms, the live script
+card, plain type and hard cuts: no generated pictures, people or voices. First
+two in content/packs/2026-12-22-real-footage-films, not yet watched by him. The
+five approved Planet Friends shorts are booked on YouTube, 22 to 30 December.
 ## 22 December 2026: the right viewers system, reach that brings parents and schools
 
 - Justin asked how to reach 100,000 views from people who would sign up, and how to bring parents and schools together. One plan joins the routines we have: `plans/reach/2026-12-22-right-viewers-system.md`. New one page gate, `right-viewer-gate.md`; scoreboard in the Friday review, section 1e.
@@ -306,6 +394,10 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 - When nothing fits that a family can open, the sheet says so and asks for one line. Today that is homework on a trial at every age, because no homework script is in the starter set.
 - The "Did you get to say it?" step is held back: the check in changed the same day and its first 20 parents are still being judged.
 
+## 22 December 2026: the emails and alerts say only what the app then does
+
+- Three expert reviews of the win back track. Fixed: founder rate promised to parents who are refused it, "tomorrow" on the last day, praise for things a parent never did, daily alerts to a shut app, late onboarding to lapsed families, and the free week landing on a full Home. A new parent is asked once, after the plan choice, "Shall I ask how tonight went?". Plan and the five open questions: plans/2026-12-22-email-app-winback-plan.md. Nothing was sent.
+- Justin's four answers: a founding parents test for drifted families (14 days with everything open, a call, an honest yes or no); the founder rate is open again to every unpaid family while places last, which reverses 14 August; the weekly email is written by hand three times before anything is automated; parents stay in Resend with smart groups, Mailchimp is for schools only. PR 2114 carries the founder rate.
 ## 22 December 2026: three homework scripts open to trials (migration 439, applied)
 
 - Justin said yes to opening 1346, 108 and 1108 to families on a trial. Every Moment tile now has words a trial can open at every age. No wording changed.
@@ -314,6 +406,11 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 
 - C (DiGi plus the rule) scored 50 of 65. It fixes invented identity on the game invite and fresh turns (44 of 50, B 33) and does not add caution on controls.
 - It fails the third condition of the pass rule: allow_deny flags double, because it opens with a flat yes or no. Not live. Next: reword so it opens with the pathway, then score C again. Detail in plans/digi-evals/2026-12-22-version-c.md.
+## 22 December 2026: /join folds into the home page, LinkedIn is left alone
+
+- Justin said yes: `/join` now goes to `/#pricing` for good. The home page gained the 30 day refund line and the partner question. Every button there still goes to `/starter-pack`.
+- LinkedIn is starting to pick up, so none of its routines are paused or changed.
+- Five parent groups and ten schools near Winscombe to ask from January: `content/campaigns/parent-groups/2026-12-22-local-list.md`. Justin sends every message himself.
 ## 22 December 2026: the lock on the paid columns is back (migration 440, not applied yet)
 
 - Migration 205 (18 August) gave parents write access to their whole profile and undid the lock from migration 175, so a signed in parent could set themselves to paid from a browser console. The one paid account has a Stripe record, so nobody has.

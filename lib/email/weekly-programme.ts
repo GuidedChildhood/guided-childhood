@@ -14,8 +14,8 @@
 // Every claim below traces to the product as built or to a cited document.
 // Founder facts come from content/brand-story/founding-story.md and nowhere
 // else. Research names stay inside the set the code already carries
-// (screen-balance.ts: WHO, the American Academy of Pediatrics, the RCPCH,
-// Sue Atkins), described only at the breadth of their published positions,
+// (screen-balance.ts: WHO, the UK under 5s guidance, the Canadian movement
+// guidelines, Sue Atkins), described only at the breadth of their published positions,
 // never a specific study or number. Where the honest claim is narrower than
 // the impressive one, these take the narrow one.
 
@@ -107,7 +107,7 @@ export function researchAnchorsEmail(params: { unsubscribe: string }): EmailCont
       html: tone =>
         eyebrow('The evidence', tone) +
         h1('Where the advice comes from', tone) +
-        bp('The screen guides in this product lean on the bodies that publish this ground: the World Health Organization, the American Academy of Pediatrics and the RCPCH here in the UK. Their broad position is ours too. There is no single magic number of minutes. What matters is what screens displace: sleep, movement, real play and family time.', tone),
+        bp('The screen guides in this product start from the bodies that publish this ground: the World Health Organization, the UK government guidance for under 5s and the Canadian movement guidelines. Past age 5 they do not agree on a number of minutes, and the World Health Organization sets none. What they keep coming back to is what screens displace: sleep, movement, real play and family time.', tone),
     },
     {
       tone: 'white',

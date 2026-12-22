@@ -56,25 +56,24 @@ opens with an index giving the line number of every entry, so one decision is a
 ## CONTEXT BUDGET — what a session pays before it starts
 
 Every session reads CLAUDE.md, THE-STORY.md and the decisions index before it
-does any work, and carries them on every turn after that. On 16 September 2026
-the decisions log had reached 1 MB, roughly 250,000 tokens, so a session spent a
-quarter of a million tokens before the first question. That is what was reaching
-the daily model limit by the afternoon.
+does any work, and carries them on every turn after that (in September 2026 the
+decisions log alone was 250,000 tokens).
 
 - `npm run context-guard` prints what a session start costs and fails if any of
   those files is over budget. Run it before pushing a change that touches them.
 - `npm run roll-decisions` moves decisions older than two days into the month
-  archive and rebuilds the index. Nothing is deleted. Run it at session end.
+  archive and rebuilds the index. Nothing is deleted.
 - A decision entry is under a dozen lines: what was decided, the one reason
-  worth knowing, and the PR number where the detail lives. The reasoning belongs
-  in the code comments and the pull request body, which is what the reporting
-  rule below has always said.
-- Detail that only some tasks need belongs in a skill or a doc that loads on
-  demand, never in CLAUDE.md.
-- Reserve the deep model for work that needs it. A copy change, a layout pass or
-  a guard script is Sonnet work, and `/model sonnet` draws on a different limit.
-  That is a Claude Code setting for the session, nothing to do with DIGI_MODEL,
-  which stays claude-fable-5-1 for DiGi.
+  worth knowing, and the PR number where the detail lives. Reasoning goes in
+  code comments and the PR body.
+- Detail only some tasks need goes in a skill or doc, not CLAUDE.md.
+- Copy changes, layout passes, guard scripts and mechanical routines are Sonnet
+  work (`/model sonnet`, a different limit). DIGI_MODEL is unaffected.
+- One task per session: old sessions re-read all history each message (nine were
+  60% of usage, Dec 2026). Past 200k context or next day, start fresh.
+- No cloud PR check-in reminders: the app's PR monitor watches CI.
+- New schedule? Read plans/2026-12-21-schedules-and-tokens-review.md first;
+  `npm run token-audit` shows real costs.
 
 ## REVIEW STANDARD
 
@@ -178,5 +177,7 @@ Inside (the simplicity, big text, swipe to discard, DiGi comes up first).
 
 Monday: new session → read CLAUDE.md + decisions.md → write week-N-plan.md → approve → build
 Daily: check /plans/, update decisions.md with anything decided
-Session end: `npm run roll-decisions`, then log your work in the Command Centre (docs/command-centre.md)
+Session end: save what you learned where a fresh session reads it (skill,
+memory, CLAUDE.md, decisions.md), write a handoff in plans/, `npm run
+roll-decisions`, log it in docs/command-centre.md
 Friday: layout + console check → `npm run context-guard` → push → Vercel deploy

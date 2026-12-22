@@ -34,5 +34,9 @@ export async function POST(req: NextRequest) {
   const out = await grantComeback(comebackDb(), u, Date.now(), days)
   if (out.kind === 'failed') return offer(u, k, '&e=1')
   if (out.kind !== 'granted') return offer(u, k)
-  return NextResponse.redirect(`${APP_ORIGIN}/dashboard?comeback=1`, 303)
+  // A family who never gave a first score comes back to tonight's words and one
+  // tap (lib/setup/first-five.ts), not to a full Home they have never used.
+  // The page decides who that is, so everybody else is sent on as before.
+  const fresh = await comebackDb().neverStarted(u).catch(() => false)
+  return NextResponse.redirect(`${APP_ORIGIN}${fresh ? '/dashboard/setup' : '/dashboard'}?comeback=1`, 303)
 }

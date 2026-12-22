@@ -75,7 +75,7 @@ journey "758". On 25 December it sends an advert to 374 people. Pause 764, 749,
 2. In Vercel, check `MAILCHIMP_API_KEY` and `MAILCHIMP_SCHOOLS_AUDIENCE_ID` are
    set, so the nightly join works.
 3. Check the Anthropic usage limit is lifted. DiGi hit it on 20 December.
-4. Write down five local parent groups and ten schools where you know a name.
+4. Read the local list: `content/campaigns/parent-groups/2026-12-22-local-list.md`.
 
 **From 4 January, two hours a week.**
 - Monday, 20 minutes: message one group admin, in your words, with that group's
@@ -90,11 +90,14 @@ backs, the digest, the Mailchimp join, the Monday search report.
 
 ## Pause until families arrive
 
-LinkedIn ideas booking, the daily content fills, Social Billboard growth, weekly
+**LinkedIn stays as it is** (Justin, 22 December: it is starting to pick up).
+Nothing below is paused until he says so.
+
+The daily content fills outside LinkedIn, Social Billboard growth, weekly
 films. The content desk goes to weekly and the research radar to monthly. Keep the school drafts, the Monday
 search report, the first paying parent check and the Friday review. LinkedIn
-had 275,018 impressions in the year and 178 clicks: post when you want to, not
-as the plan. No paid ads until 40 people have finished the check from one test.
+had 275,018 impressions in the year and 178 clicks, so the thing to improve is
+the link in the first comment, not the number of posts. No paid ads until 40 people have finished the check from one test.
 
 ## Twelve weeks, and when to change course
 
@@ -122,8 +125,7 @@ places 16 April, the under 16 rules 26 May 2027.
 
 1. A test account flag, and real family counts by script and age.
 2. One school taken all the way through its own link.
-3. Turn /join into the home page's price section. It is the most AI looking page
-   we have. Needs a yes, because the rules name /join.
+3. Done 22 December: /join now opens the home page's price section.
 4. One real photo of a real home on the home page. Never a made up one.
 5. A starting group with a monthly live hour, once ten families are in.
 

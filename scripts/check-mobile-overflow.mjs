@@ -47,7 +47,7 @@ const NOT_A_PHONE_SCREEN = new Set([
 const routes = [
   ...readdirSync('app/dev', { withFileTypes: true }).filter(d => d.isDirectory()).map(d => `/dev/${d.name}`),
   ...readdirSync('app', { withFileTypes: true }).filter(d => d.isDirectory() && d.name.startsWith('ref-')).map(d => `/${d.name}`),
-  '/', '/join', '/starter-pack',
+  '/', '/starter-pack',
 ].filter(r => !NOT_A_PHONE_SCREEN.has(r))
 
 let failures = 0

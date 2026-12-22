@@ -29,9 +29,12 @@ import { FLAGGED_MODULES } from '@gc/shared/schools-curriculum'
 // researchers and the honest line is the credible line.
 
 export const metadata: Metadata = {
-  title: 'The Digital Literacy Curriculum for UK Schools, Reception to Year 13',
+  // Titles under 60 and descriptions under 160 characters, and a canonical on
+  // every open page (search review, 21 December 2026): past those lengths a
+  // search result cuts the line or writes its own.
+  title: 'UK Schools Digital Literacy Curriculum, Reception to Year 13',
   description:
-    `A complete digital literacy scheme of work for UK schools. ${MODULES.length} modules, Reception to Year 13, taught from an interactive player with word for word scripts, printable packs, parent notes and the statutory mapping a school can show. Mapped to the statutory RSHE guidance, KCSIE 2026 and all eight Education for a Connected World strands.`,
+    `A complete digital literacy scheme of work for UK schools, Reception to Year 13. ${MODULES.length} modules, zero prep, mapped to statutory RSHE and KCSIE 2026.`,
   alternates: { canonical: 'https://schools.guidedchildhood.com/' },
   openGraph: {
     images: [{ url: '/og.png', width: 1200, height: 630, alt: 'Guided Childhood Schools: the digital literacy curriculum, Reception to Year 13' }],

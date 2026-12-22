@@ -1,7 +1,8 @@
 import { NextResponse } from 'next/server'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { sendPush } from '@/lib/push/send'
-import { trialDaysLeft, lifecycleState } from '@/lib/email/lifecycle'
+import { trialDaysLeft, trialEndsWord, lifecycleState } from '@/lib/email/lifecycle'
+import { founderStillOffered } from '@/lib/access'
 import { withHeartbeat } from '@/lib/ops/heartbeat'
 import { FOUNDER_CAP } from '@/lib/stripe'
 
@@ -45,7 +46,7 @@ async function handler(request: Request) {
   // the three pushes live in. Payers drop out via lifecycleState below.
   const { data: profiles, error } = await supabase
     .from('profiles')
-    .select('id, subscription_status, trial_ends_at, onboarding_complete')
+    .select('id, subscription_status, trial_ends_at, onboarding_complete, plan_choice')
     .not('trial_ends_at', 'is', null)
     .gte('trial_ends_at', new Date(now).toISOString())
     .lte('trial_ends_at', new Date(now + 4 * 86400000).toISOString())
@@ -99,10 +100,12 @@ async function handler(request: Request) {
         : 'Three more free days. Tonight is a good night to try a script or ask DiGi anything.'
     } else if (key === 'push-trial-warn') {
       title = 'Two free days left'
-      body = 'After that the app waits for you until you join. The founder rate opens everything, capped at 50 families.'
+      body = founderStillOffered(p)
+        ? 'After that the app waits for you until you join. The founder rate opens everything, capped at 50 families.'
+        : 'After that the app waits for you until you join. Everything you have done is saved.'
     } else {
-      title = 'Your free days end tomorrow'
-      body = seatsLine
+      title = `Your free days end ${trialEndsWord(p.trial_ends_at)}`
+      body = founderStillOffered(p) ? seatsLine : 'Everything you have done is saved, and it opens again the day you join.'
     }
 
     const sent = await sendPush({ userId: p.id, title, body, url: '/dashboard/upgrade', nudge: true })

@@ -4,6 +4,7 @@ import { isSchoolHoliday } from '@/lib/learning/holidays'
 import { isRegion, DEFAULT_REGION } from '@/lib/learning/region'
 import { NextRequest, NextResponse } from 'next/server'
 import { emailConfigured, unsubscribeUrl } from '@/lib/email'
+import { lifecycleState } from '@/lib/email/lifecycle'
 import { weeklyDigestEmail } from '@/lib/email/templates'
 import { getWeekParentReport } from '@/lib/balance/week-report'
 import { STAGES, getStageFromAgeBand, type AgeBand } from '@/lib/content/stages'
@@ -65,7 +66,10 @@ async function handler(req: NextRequest) {
   // can say how many were left behind rather than leaving it to be guessed
   // from the absence of rows.
   const due = ((profiles ?? []) as ProfileRow[]).filter(p =>
-    p.email && !sentKeys.has(`${p.id}:${key}`) && daysSince(p.created_at) >= 7,
+    p.email && !sentKeys.has(`${p.id}:${key}`) && daysSince(p.created_at) >= 7
+    // Not to a lapsed family: it counts what they did this week and every
+    // button in it opens the paywall. They have the win back track instead.
+    && lifecycleState(p) !== 'lapsed',
   )
 
   let sent = 0, failed = 0, skipped = 0

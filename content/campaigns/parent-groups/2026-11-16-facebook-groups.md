@@ -23,11 +23,11 @@ three questions, the child's stage and what to say tonight, no sign up, free.
 
 | Link | Group |
 | --- | --- |
-| guidedchildhood.com/v/grp-1 | |
-| guidedchildhood.com/v/grp-2 | |
-| guidedchildhood.com/v/grp-3 | |
-| guidedchildhood.com/v/grp-4 | |
-| guidedchildhood.com/v/grp-5 | |
+| guidedchildhood.com/v/grp-1 | Friends of Banwell School PTA |
+| guidedchildhood.com/v/grp-2 | Winscombe Primary PTFA |
+| guidedchildhood.com/v/grp-3 | Friends of Worlebury St Paul's |
+| guidedchildhood.com/v/grp-4 | Sandford Primary PTA |
+| guidedchildhood.com/v/grp-5 | Help, It's The School Holidays (Somerset) |
 
 5. Stay and help. When someone asks a phone or screen question, answer it as a
    parent with no link (the reply below). Most groups welcome the person who
