@@ -228,7 +228,7 @@
       "minutes": 2,
       "emoji": "💭",
       "heading": "What helps afterwards",
-      "body": "Seeing something you were not ready for can keep coming back, uninvited. That is an ordinary response. It is not weakness, and not a sign anything is wrong with you. Two things shorten it: saying it out loud to one person, and knowing the free routes are there if it does not fade. Samaritans on 116 123, any age, day or night, not on the phone bill. Childline on 0800 1111 for under 19s. HOPELINE247 on 0800 068 4141 for anyone under 35, or worried about somebody else.",
+      "body": "Seeing something you were not ready for can keep coming back, uninvited. That is an ordinary response. It is not weakness, and not a sign anything is wrong with you. Two things shorten it: saying it out loud to one person, and knowing the free routes are there if it does not fade. Samaritans on 116 123, any age, day or night, not on the phone bill. Childline on 0800 1111 for under 19s. Or text SHOUT to 85258, any age, day or night.",
       "script": "This slide is the answer to the message on the last one, so say that out loud. The most useful sentence is that the re seeing is ordinary, because the pupil experiencing it right now believes they are the only one. Read all three numbers slowly and leave the slide up far longer than feels comfortable, because somebody is writing one down and does not want to be seen doing it. Two things worth knowing yourself. Samaritans has no minimum age at all, which pupils never assume. And not showing on the bill is not the same as leaving no trace: the number can stay in the handset call history, which is Childline's own advice to clear."
     },
     {
@@ -497,7 +497,7 @@
       "heading": "What to keep, and where to go",
       "points": [
         "You are not in trouble for seeing it, for being sent it, or for saying nothing for three weeks.",
-        "Seeing it again afterwards, at odd moments, is an ordinary response. Saying it out loud to one person is what shortens it. Samaritans is 116 123 at any age, Childline is 0800 1111 under 19, HOPELINE247 is 0800 068 4141 under 35.",
+        "Seeing it again afterwards, at odd moments, is an ordinary response. Saying it out loud to one person is what shortens it. Samaritans is 116 123 at any age, Childline is 0800 1111 under 19, Shout is by text: SHOUT to 85258, at any age.",
         "Most people who see it are not harmed by it. What repetition does is make a serious thing look ordinary, and that matters most for whoever is already struggling."
       ],
       "script": "Read the three steadily. Leave the first one hanging for a beat, because it is the one somebody in the room needs and will not ask for. Then read all three numbers slowly and leave the slide up longer than feels comfortable, because somebody is writing one down and does not want to be seen doing it."
@@ -730,7 +730,7 @@
       "Recommender systems optimise for holding attention, and distressing material holds attention, so it reaches people who never searched for anything.",
       "Being sent something is not the same as choosing it, and no pupil is in trouble for having seen, received, or not yet reported anything.",
       "Most people who see this content are not harmed by it, and repeated exposure makes a serious thing seem ordinary, which matters most for a young person already struggling. The lesson makes no causal claim in either direction, because both confident versions do damage.",
-      "Involuntary re seeing afterwards is an ordinary response, and saying it out loud to one person is what shortens it. The free routes are Samaritans at any age, Childline under 19 and HOPELINE247 under 35.",
+      "Involuntary re seeing afterwards is an ordinary response, and saying it out loud to one person is what shortens it. The free routes are Samaritans at any age, Childline under 19 and Shout by text at any age.",
       "Recruitment into drug supply begins as a friendly offer from somebody half known, and the debt that follows is the mechanism rather than an accident.",
       "Money out of proportion to the task is paying for a risk that has not been named.",
       "Stop it, report it, say it. Only stopping it is time critical, because forwarding cannot be undone, and because passing an offer on is the one route by which somebody who merely received something ends up in trouble."
@@ -887,9 +887,9 @@
         "status": "The mechanism is described by the NCA. No prevalence figure for the social media share exists, so the module claims none. The definition in circulation is the NPCC's from the 2018 Serious Crime Strategy rather than the NCA's own, which matters only if you are citing it."
       },
       {
-        "claim": "The support routes and their numbers: Samaritans 116 123, Childline 0800 1111, HOPELINE247 0800 068 4141, and Report Harmful Content.",
-        "source": "Samaritans, Childline, PAPYRUS and SWGfL",
-        "status": "Every number read aloud in a classroom was checked against the operating charity for hours, cost, billing and minimum age. Samaritans is 24 hours with no minimum age and does not appear on the bill. Childline is 24 hours by phone for under 19s, and its other routes have narrower hours. HOPELINE247 is 24 hours for under 35s and for anyone worried about a young person. Report Harmful Content is free from age 13 and escalates where a platform has not acted. Not showing on a bill is not the same as leaving no trace on the handset, which is in the teacher script."
+        "claim": "The support routes and their numbers: Samaritans 116 123, Childline 0800 1111, Shout by text on 85258, and Report Harmful Content.",
+        "source": "Samaritans, Childline, Shout and SWGfL",
+        "status": "Every number read aloud in a classroom was checked against the operating charity for hours, cost, billing and minimum age. Samaritans is 24 hours with no minimum age and does not appear on the bill. Childline is 24 hours by phone for under 19s, and its other routes have narrower hours. Shout is by text, 24 hours, for any age. The line it replaced here closed in September 2026. Report Harmful Content is free from age 13 and escalates where a platform has not acted. Not showing on a bill is not the same as leaving no trace on the handset, which is in the teacher script."
       },
       {
         "claim": "An app does not tell the person who reported them, and does tell them their content came down.",

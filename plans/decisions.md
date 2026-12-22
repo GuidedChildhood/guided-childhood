@@ -274,3 +274,7 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 - Script 417 changed in migration 436 the same day, so the bedroom phone film was made again with the live words. A film is checked against the scripts table on the day it is made.
 - `solutions.md` lists twelve problems and five new ideas, the promise button first. None is built or tested.
 - Detail: `content/packs/2026-12-22-search-films/`. PR 2104.
+## 22 December 2026: the closed Papyrus line, out of the KS4 lesson
+
+- HOPELINE247 closed in September. DiGi was corrected in November (PR 1746) but ks4-29 still told teachers to read the number to a class. Shout by text takes its place (migration 437, applied live on Justin's yes).
+- `check-closed-helplines` now fails the build if a closed line is given to a child or a parent again. When a line closes, add it there.
