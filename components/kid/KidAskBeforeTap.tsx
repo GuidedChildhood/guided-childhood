@@ -122,7 +122,7 @@ export default function KidAskBeforeTap({ token, childName, friend, answers, the
         body: JSON.stringify(via === 'box' ? { token, situation: key, via } : { token, situation: key }),
       })
       const body = await res.json().catch(() => null)
-      // Read the body, not the status: "your grown up knows" is only said when
+      // Read the body, not the status: "your message is in their app" is only said when
       // the server says the alert is saved.
       setSent(s => ({ ...s, [key]: res.ok && body?.told ? 'told' : 'failed' }))
     } catch {
@@ -269,14 +269,19 @@ function AnswerView({ a, state, onTell, theme, token, fromBox = false }: { a: Ta
         ))}
       </ol>
 
-      {/* The one primary action. */}
+      {/* The one primary action. Once told, the words say only what we know
+          (22 December 2026): the message is saved in the parent's app. We do
+          not know that anyone has read it, and a child told "your grown up
+          knows" may stop looking for one. */}
       {state === 'told' ? (
         <div role="status" data-told style={{ background: CRAYON.green, border: `2px solid ${INK}`, borderRadius: 16, padding: '18px', marginBottom: '18px', textAlign: 'center' }}>
-          <p style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', color: INK, margin: '0 0 4px' }}>Your grown up knows ✓</p>
+          <p style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', color: INK, margin: '0 0 6px' }}>Your message is in their app ✓</p>
           <p style={{ fontSize: 'var(--text-base)', color: INK, lineHeight: 1.5, margin: 0 }}>
-            {fromBox
-              ? 'They have a message saying what it is about, not what you wrote. Show them your screen when they come.'
-              : 'They have a message saying what you picked. Go and find them too if you can.'}
+            {fromBox ? 'It says what it is about, not what you wrote. ' : 'It says what you picked. '}
+            They may not have seen it yet, so go and find them if you can.
+          </p>
+          <p style={{ fontSize: 'var(--text-base)', color: INK, lineHeight: 1.5, margin: '8px 0 0' }}>
+            If nobody comes, tell another grown up you trust, or ring Childline free on <a href="tel:08001111" style={{ color: INK, fontWeight: 800, whiteSpace: 'nowrap' }}>0800 1111</a>.
           </p>
         </div>
       ) : (

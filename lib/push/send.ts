@@ -48,6 +48,12 @@ export type SendPushInput = {
   /** The handful of alerts a parent has to ACT on rather than read later. */
   urgent?: boolean
   /**
+   * How many seconds the push service keeps trying an urgent message on a
+   * phone that is off or out of signal. Ten minutes unless given, which suits a
+   * finished timer. A child asking for help is still worth hearing hours later.
+   */
+  keepForSeconds?: number
+  /**
    * A scheduled nudge that invites the parent back. Counts toward the two a
    * day ceiling in lib/push/nudge-cap.ts and is held once the parent has had
    * theirs. Needs userId; never for kids, never for an event or an ask.
@@ -97,7 +103,7 @@ const PERMANENT = new Set([404, 410])
  * returning three numbers rather than one.
  */
 export async function sendPush(input: SendPushInput): Promise<SendPushResult> {
-  const { title, body, url = '/dashboard', userId, audience, slot, urgent, childId, nudge } = input
+  const { title, body, url = '/dashboard', userId, audience, slot, urgent, keepForSeconds, childId, nudge } = input
 
   // Night time, for children only. Checked before anything else is read or
   // configured, so a held push costs one clock lookup rather than a round trip
@@ -199,7 +205,7 @@ export async function sendPush(input: SendPushInput): Promise<SendPushResult> {
   // batch it to save the device's battery. That is right for a school reminder
   // and wrong for "the timer has finished", which is worth nothing if it lands
   // ten minutes after the argument started.
-  const options = urgent === true ? { urgency: 'high' as const, TTL: 600 } : undefined
+  const options = urgent === true ? { urgency: 'high' as const, TTL: keepForSeconds ?? 600 } : undefined
 
   let sent = 0
   let failed = 0
