@@ -17,7 +17,7 @@ import { AGE_NOTES, gapSentence } from '@/lib/app-safety/ages'
 import { ageHref, agesCoveredBy } from '@/lib/app-safety/age-keepers'
 import { ageRuleFor, nextChangeLine } from '@/lib/app-safety/age-rules'
 import { ageBands } from '@/lib/app-safety/age-bands'
-import { HUB_PATH, agePath, appPath, directAnswer, faqs, leadAnswer, leadControl, notListed, shortRating, stageFor } from '@/lib/app-safety/content'
+import { HUB_PATH, agePath, appPath, directAnswer, faqs, leadAnswer, leadControl, notListed, shortRating, stageFor, appLastModified } from '@/lib/app-safety/content'
 import { aAge, type Age, type AppEntry, type Sourced } from '@/lib/app-safety/types'
 import { AGE_TABLE_PATH } from '@/lib/app-safety/age-table'
 import { CONSOLE_PAGES_FOR_APP, devicePage, devicePath } from '@/lib/device-setup/pages'
@@ -94,7 +94,11 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
       <JsonLd data={[
         faqPage(qa),
         {
-          '@context': 'https://schema.org', '@type': 'Article', headline: title, description: answer, dateModified: app.checked,
+          '@context': 'https://schema.org', '@type': 'Article', headline: title, description: answer,
+          // The same date the sitemap gives (search review, 21 December 2026): this
+          // said 22 November while the sitemap said 14 December, two answers to
+          // one question. The "Checked" date a parent sees is still the facts.
+          dateModified: appLastModified(app),
           mainEntityOfPage: url, author: FOUNDER_AUTHOR, publisher: { '@id': `${SITE_URL}/#organization` },
           about: { '@type': 'SoftwareApplication', name: app.name, author: { '@type': 'Organization', name: app.maker } },
         },

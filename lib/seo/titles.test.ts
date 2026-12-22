@@ -105,3 +105,20 @@ test('the Spotify and WhatsApp results name the minimum age the app sets', async
     }
   }
 })
+
+// 21 December 2026: a crawl of the live sitemap found Stumble Guys with one
+// description on five pages, and Brawl Stars and Clash Royale with one on
+// three each. The cut for length removed the only words that named the age.
+test('no two pages of one app share a description', async () => {
+  const { appDescription } = await import('../app-safety/description')
+  const { searchSnippet } = await import('../app-safety/snippets')
+  for (const app of APPS) {
+    const seen = new Map<string, number | null>()
+    for (const age of [null, ...AGES]) {
+      const shown = fitDescription(searchSnippet(app, age)?.description ?? appDescription(app, age))
+      assert.ok(!seen.has(shown), `${app.slug}: ${age} and ${seen.get(shown)} share "${shown}"`)
+      seen.set(shown, age)
+      assert.ok(!/[–—]| - /.test(shown), `no dashes: ${shown}`)
+    }
+  }
+})

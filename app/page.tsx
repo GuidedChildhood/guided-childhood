@@ -43,6 +43,10 @@ export const viewport: Viewport = {
   themeColor: '#FFFFFF', // hex-ok: a meta tag value, it cannot read a CSS token (this is --white)
   width: 'device-width',
   initialScale: 1,
+  // Said out loud, because leaving it out did not work: Next merges this with
+  // the root viewport, so the live page still carried maximum-scale=1 and a
+  // parent could not pinch to zoom (search review, 21 December 2026).
+  maximumScale: 5,
   viewportFit: 'cover',
 }
 
@@ -984,7 +988,7 @@ export default function HomePage() {
 
             <div className="ft-tools">
               <div className="ft-label">Tools</div>
-              {[['Free Trial', '/starter-pack'], ['Digital Health Check', 'https://www.guidedchildhood.com/digitalwellbeing'], ['Ask DiGi', '/starter-pack'], ['For Schools', 'https://schools.guidedchildhood.com'], ['Parent pack for schools', '/schools/parent-pack'], ['Five questions before a screen', '/five-questions'], ['Free family week pack', '/free/family-week'], ['The evidence', '/evidence'], ['Pricing', '#pricing']].map(([label, href]) => (
+              {[['Free Trial', '/starter-pack'], ['Digital Health Check', 'https://www.guidedchildhood.com/digitalwellbeing'], ['Ask DiGi', '/starter-pack'], ['For Schools', 'https://schools.guidedchildhood.com'], ['Parent pack for schools', '/schools/parent-pack'], ['Five questions before a screen', '/five-questions'], ['Free family week pack', '/free/family-week'], ['DiGi and the Planet Friends', '/digi-squad'], ['The evidence', '/evidence'], ['Pricing', '#pricing']].map(([label, href]) => (
                 <div key={label}>
                   <Link
                     href={href}
