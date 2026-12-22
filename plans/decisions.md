@@ -238,6 +238,17 @@ Justin chose hero line B: "The words for tonight's screen fight, and a plan for 
 - The minutes are unchanged. Plainly: 60 at 4 and 5 is the WHO and UK hour, 120 at 13 and up is Canada's figure, and 60 at 6 and 7, 75 and 90 are our own steps set under it. No body steps the figure by age. A guard now holds term time guides at or under 120 and keeps the two retired citations off the panel.
 - Justin, same day: "Fix other citations". The three balance emails, the weekly programme email, the starter pack result and the schools philosophy page no longer name AAP 2016 or RCPCH as current backing. They name the WHO and UK hour for under 5s and Canada's 2 hours, and say the steps between are ours. Two email headings changed because they claimed more than the sources do ("settled by the science", "Nobody made that number up").
 - Still open: the UK promises advice for ages 5 to 18 "in the New Year", so all of this needs a re-read then. The RCPCH entry on the schools philosophy page now says its guidance is archived; whether it stays on that page at all is Justin's call.
+
+## 21 December 2026: AAP and RCPCH corrected on the other surfaces (PR 2091)
+
+- Two sessions did this at once: PR 2087 pushed its own wording for the same files three minutes after this PR claimed them. This PR is stacked on 2087 and its wording wins where they differ, because each line here was checked at the source in the same run. Whether a UK Chief Medical Officers entry replaces RCPCH on the schools page is still Justin's call.
+- Follow up to PR 2087. Four live emails (balance teaser, balance reveal, paid 7, week 19), the starter pack result and the schools philosophy page still named the AAP and RCPCH as current backing. Each now says the guide is ours and "sits beside" the published figures: WHO for under fives, the England guidance for 2 to 5, Canada for 5 to 17, WHO and the AAP with no figure. Never "set under", because the holiday uplift goes past every figure.
+- RCPCH is off all of them. Its archived guide can only be had by email, so "no threshold" and "negotiate" can no longer be read at the source. The schools page entry is now the UK Chief Medical Officers 2019, live on GOV.UK, which says agree boundaries with the child (paragraph 7.1). The starter pack line leans on the same document.
+- Three headings went with it: "settled by the science", "by the science" and "Nobody made that number up" claimed more than the panel does.
+- The `11-13` line no longer says a couple of hours beside a 90 minute guide.
+- What was live: the teaser had gone to 20 leads and the reveal to 1 account; paid 7 and week 19 had never sent. All are built at send time, so only future sends change. The guard now fails if RCPCH or "set under" returns to these files.
+- Verifier notes kept for later: the AAP statement text is still unread (403), so "no daily figure" rests on AAP's own release and explainer; Scotland and Wales have parent pages we have not read, so no copy says "no UK body".
+
 ## 21 December 2026: weekly ad loop, nothing ran for a fourth week
 
 - Round 3 still at 0 reached and £0 (ad sets ended 30 November); no stage check begun on any ad code, only crawler opens. No verdicts, no variants, no round 4 built on an untested round: left out stays the control and the three round 3 cards stay the next test. The stage check save fix (PR 2075) means a paid test would now reach a page that saves, which it would not have from 30 November to 19 December.
@@ -354,6 +365,19 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 - A shared child note carried a test child's name. It is gone, and the generator is now told never to use one.
 - Found on the way: no script has an embedding, so nothing can match scripts by meaning yet.
 
+## 22 December 2026, Claude books the posts, and settings tutorials start
+
+- Justin: "Please do all upload work". Claude now books cleared posts in
+  Metricool itself. It never moves, edits or replaces a booking that exists.
+- Tutorials: one saveable film per app or device, made from the checked setup
+  steps (`npm run setup-tutorials`), 30 in five batches. Menu names as our own
+  cards, never a drawn copy of another app's screen.
+- App alert: we ask which apps a child uses, or read a screenshot the parent
+  sends. We do not read the child's phone. Apple hides app names and it is not
+  how we work. Not built yet.
+- TikTok's Family Pairing button is now "Continue as guardian". Our step, the
+  app page and the clip are corrected.
+- Plan: `plans/2026-12-22-settings-tutorials-and-app-alerts-plan.md`.
 ## 22 December 2026: seven films for the pages Google shows most, and a solutions list
 
 - Justin: more videos to match the best Google pages, and the best solutions to common online problems, AI included.
@@ -405,6 +429,10 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 ## 22 December 2026: the first page asks one thing
 
 - The stage check opens on one promise, one paragraph and all thirteen ages on a phone's first screen. The name box, ticks, stage colours and sibling box are gone. 7 of 30 real phone visits tapped an age before it. Plan and what it is judged on: plans/2026-12-22-first-page-plan.md.
+## 22 December 2026: DiGi Day 6, version C scored and held back
+
+- C (DiGi plus the rule) scored 50 of 65. It fixes invented identity on the game invite and fresh turns (44 of 50, B 33) and does not add caution on controls.
+- It fails the third condition of the pass rule: allow_deny flags double, because it opens with a flat yes or no. Not live. Next: reword so it opens with the pathway, then score C again. Detail in plans/digi-evals/2026-12-22-version-c.md.
 ## 22 December 2026: /join folds into the home page, LinkedIn is left alone
 
 - Justin said yes: `/join` now goes to `/#pricing` for good. The home page gained the 30 day refund line and the partner question. Every button there still goes to `/starter-pack`.
@@ -414,3 +442,8 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 
 - Migration 205 (18 August) gave parents write access to their whole profile and undid the lock from migration 175, so a signed in parent could set themselves to paid from a browser console. The one paid account has a Stripe record, so nobody has.
 - Now a trigger names the columns a parent may not change, so new ordinary columns still save. A guard fails if it is ever dropped.
+
+## 22 December 2026: the founding parents test (migration 441, not applied yet)
+
+- Fourteen days with everything open for families who drifted, once each, started from a signed link in a note Justin sends himself. `/dashboard/admin/families` groups every family by what it has done and writes the note. The app sends nothing. Plan and what it is judged on: plans/2026-12-22-founding-parents-plan.md.
+- Migrations 440 and 441 must be applied before this merges, because the app reads the new column.

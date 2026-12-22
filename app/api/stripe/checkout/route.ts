@@ -1,8 +1,7 @@
 import { createClient } from '@/lib/supabase/server'
 import { stripe, STRIPE_PRICES, FOUNDER_CAP, getFounderCount } from '@/lib/stripe'
 import { trialDaysToGrant, type AccessProfile } from '@/lib/access'
-import { COMEBACK_DAYS } from '@/lib/comeback'
-import { comebackDb } from '@/lib/comeback-db'
+import { promisedFreeDays } from '@/lib/free-days'
 import { getTrialConfig } from '@/lib/config/trial'
 import { NextResponse } from 'next/server'
 import { APP_ORIGIN } from '@/lib/config/site'
@@ -44,16 +43,6 @@ function fail(reason: string): NextResponse {
 // to get a 500, which reads as the payment system being down.
 export async function GET() {
   return fail('use_the_button')
-}
-
-// A lookup that fails, or a missing service key, must never stop a payment, so
-// building the client sits inside the try with the read.
-async function onFreeWeekBack(userId: string): Promise<boolean> {
-  try {
-    return await comebackDb().used(userId)
-  } catch {
-    return false
-  }
 }
 
 export async function POST(request: Request) {
@@ -119,7 +108,7 @@ export async function POST(request: Request) {
 
   const { data: profile } = await supabase
     .from('profiles')
-    .select('email, stripe_customer_id, trial_ends_at, subscription_status')
+    .select('email, stripe_customer_id, trial_ends_at, open_access_until, subscription_status')
     .eq('id', user.id)
     .single()
 
@@ -188,10 +177,10 @@ export async function POST(request: Request) {
   if (referral) await recordReferralStart(user.id, customerId, referral).catch(() => {})
 
   const isTrialDoor = body.from === 'onboarding' || body.from === 'choose'
-  const [{ days: usualDays }, onComeback] = await Promise.all([getTrialConfig(), onFreeWeekBack(user.id)])
-  // The free week back is seven days, so a card taken during it is not charged
-  // on day four of a week the parent was told was free.
-  const configuredTrialDays = onComeback ? COMEBACK_DAYS : usualDays
+  const { days: usualDays } = await getTrialConfig()
+  // Seven on the free week back, fourteen on the founding parents test, so a
+  // card taken early is never charged inside days the parent was told were free.
+  const configuredTrialDays = await promisedFreeDays(user.id, profile, usualDays)
   const trialDays = trialDaysToGrant(profile as AccessProfile | null, configuredTrialDays)
 
   let session

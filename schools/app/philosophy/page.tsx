@@ -132,12 +132,16 @@ const SCIENTISTS: Voice[] = [
     source: { label: 'Nature, 2024', href: 'https://www.nature.com/articles/d41586-024-00902-2' },
   },
   {
-    name: 'The Royal College of Paediatrics and Child Health',
-    who: 'The UK professional body for children’s doctors',
-    holds: 'Its 2019 screen time guidance set no single threshold and recommended that families negotiate screen use around each child’s needs, protecting sleep, activity and time together. The College archived that guidance in 2026 and does not currently endorse resources on screen time.',
-    align: 'Negotiated, child specific screen agreements are what our routines modules teach children to build with their families.',
-    differ: 'The guidance is archived and predates the ban debate, so we cite it as the origin of the negotiation principle, not as the College’s current position or any view on the ban.',
-    source: { label: 'RCPCH, screen time resources', href: 'https://www.rcpch.ac.uk/resources/screen-time-online-harms-resources-members' },
+    // Was the RCPCH 2019 screen time guide. RCPCH archived it in 2026 and
+    // endorses nothing on screen time, so the claim could no longer be read at
+    // the source. The Chief Medical Officers' advice is live on GOV.UK and
+    // carries the same principle (paragraphs 1.2 and 7.1, read 21 December 2026).
+    name: 'The UK Chief Medical Officers',
+    who: 'The chief medical officers of the United Kingdom',
+    holds: 'Their 2019 commentary found the research “insufficiently conclusive” to set guidelines on how much screen use is best. Instead they encourage parents and carers to agree boundaries with children around time on screens, with screen free meal times and phones left outside the bedroom at bedtime.',
+    align: 'Agreed boundaries are what our routines modules teach children to build with their families.',
+    differ: 'The advice dates from 2019 and predates the ban debate, so we cite it for the agreed boundaries principle, not for any position on the ban.',
+    source: { label: 'UK Chief Medical Officers, 2019', href: 'https://www.gov.uk/government/publications/uk-cmo-commentary-on-screen-time-and-social-media-map-of-reviews' },
   },
 ]
 

@@ -1,0 +1,109 @@
+import Link from 'next/link'
+import { redirect } from 'next/navigation'
+import { createClient } from '@/lib/supabase/server'
+import { createAdminClient } from '@/lib/supabase/admin'
+import { sessionUser } from '@/lib/supabase/session'
+import { firstConcern, wordsForTonight, type FirstConcern } from '@/lib/setup/first-five'
+import { worryScripts, type EmailConcern, type EmailScript } from '@/lib/email/worry-script'
+import { FOUNDING_TEST_KEY, GROUP_LABEL, familyGroup, foundingNote, foundingTestUrl, mayAskToTest, type FamilyGroup } from '@/lib/founding-test'
+
+// Founder only. Where every family stands, and a note ready to send to the ones
+// who drifted (plans/2026-12-22-founding-parents-plan.md).
+//
+// THE APP SENDS NOTHING FROM HERE. The button opens Justin's own mail app with
+// the note filled in, so he reads and changes it before it goes to anybody.
+
+const FOUNDER_EMAIL = (process.env.FOUNDER_NOTIFY_EMAIL ?? 'justin@thesocialbillboard.com').toLowerCase()
+const ORDER: FamilyGroup[] = ['paying', 'testing', 'trying', 'drifted', 'setup']
+
+const text: React.CSSProperties = { fontSize: 'var(--text-md)', lineHeight: 1.55, color: 'var(--ink)', margin: 0 }
+const h2: React.CSSProperties = { fontFamily: 'var(--font-display)', fontSize: 'var(--text-lg)', fontWeight: 900, color: 'var(--ink)', margin: '28px 0 10px' }
+const card: React.CSSProperties = { background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', padding: '14px 16px 16px', marginBottom: 12 }
+const day = (iso: string) => new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', timeZone: 'Europe/London' }).format(new Date(iso))
+
+export default async function FamiliesPage() {
+  const supabase = await createClient()
+  const user = await sessionUser(supabase)
+  if (!user) redirect('/login')
+  if ((user.email ?? '').toLowerCase() !== FOUNDER_EMAIL) redirect('/dashboard')
+
+  const admin = createAdminClient()
+  const now = new Date().getTime()
+  const { data: rows, error } = await admin.from('profiles')
+    .select('id, email, full_name, created_at, subscription_status, trial_ends_at, open_access_until, onboarding_complete, onboarding_answers, first_checkin_at, email_opt_out')
+    .order('created_at', { ascending: false })
+  const people = (rows ?? []).map(p => ({ ...p, group: familyGroup(p, now), first: String(p.full_name ?? '').trim().split(/\s+/)[0] || null }))
+  const testing = people.filter(p => p.group === 'testing')
+  // Asked nothing of us, so asked nothing by us: an opt out is honoured here too.
+  const ask = people.filter(p => mayAskToTest(p, now) && p.email && !p.email_opt_out)
+  const ids = [...ask, ...testing].map(p => p.id as string)
+
+  const none = { data: [] as never[] }
+  const [{ data: concerns }, { data: kids }, { data: scripts }, { data: started }, { data: looks }] = await Promise.all([
+    ids.length ? admin.from('concerns').select('id, user_id, slug, label, status, times_flagged').in('user_id', ids) : none,
+    ids.length ? admin.from('children').select('parent_id, stage_id, is_primary').in('parent_id', ids) : none,
+    admin.from('scripts').select('sort_order, title, situation, category, stage_id, say_this'),
+    ids.length ? admin.from('email_log').select('user_id, sent_at').eq('email_key', FOUNDING_TEST_KEY).in('user_id', ids) : none,
+    ids.length ? admin.from('concern_events').select('user_id, created_at').not('score', 'is', null).in('user_id', ids) : none,
+  ])
+  const startedAt = new Map((started ?? []).map(s => [s.user_id as string, s.sent_at as string]))
+
+  const noteFor = (p: typeof people[number]) => {
+    const mine = (concerns ?? []).filter(c => c.user_id === p.id)
+    const kid = (kids ?? []).filter(k => k.parent_id === p.id).sort((a, b) => Number(b.is_primary) - Number(a.is_primary))[0]
+    const worry = firstConcern(mine as FirstConcern[], p.onboarding_answers)
+    const script = worry?.slug ? worryScripts([worry as EmailConcern], (kid?.stage_id as string | null) ?? null, (scripts ?? []) as EmailScript[], 1)[0] : undefined
+    return foundingNote({ firstName: p.first, words: script ? wordsForTonight(script.sayThis) : null, checkedIn: Boolean(p.first_checkin_at), link: foundingTestUrl(p.id as string) })
+  }
+  const checkInDays = (id: string) => new Set((looks ?? []).filter(l => l.user_id === id && (l.created_at as string) >= (startedAt.get(id) ?? '')).map(l => String(l.created_at).slice(0, 10))).size
+
+  return (
+    <div style={{ maxWidth: 760, margin: '0 auto', padding: '24px 18px 60px' }}>
+      <Link href="/dashboard/admin/health" className="tap-target" style={{ ...text, fontWeight: 700 }}>← Admin</Link>
+      <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-2xl)', fontWeight: 900, color: 'var(--ink)', margin: '10px 0 6px' }}>Families</h1>
+      <p style={text}>{error ? 'The families could not be read. Nothing below is right until this loads.' : 'Worked out from what each family has done. Your own test accounts are counted too.'}</p>
+
+      <ul style={{ listStyle: 'none', padding: 0, margin: '18px 0 0' }}>
+        {ORDER.map(g => (
+          <li key={g} style={{ ...text, display: 'flex', justifyContent: 'space-between', padding: '8px 0', borderBottom: '1px solid var(--border)' }}>
+            <span>{GROUP_LABEL[g]}</span><strong>{people.filter(p => p.group === g).length}</strong>
+          </li>
+        ))}
+      </ul>
+
+      {testing.length > 0 && <h2 style={h2}>Testing now</h2>}
+      {testing.map(p => {
+        const n = checkInDays(p.id as string)
+        return (
+          <div key={p.id as string} style={card}>
+            <p style={{ ...text, fontWeight: 800 }}>{p.first ?? 'A parent'}</p>
+            <p style={text}>Checked in on {n} day{n === 1 ? '' : 's'} of the three. Ends {day(p.open_access_until as string)}.</p>
+          </div>
+        )
+      })}
+
+      <h2 style={h2}>Ask these families</h2>
+      {ask.length === 0 && <p style={text}>Nobody to ask just now.</p>}
+      {ask.map(p => {
+        const note = noteFor(p)
+        return (
+          <div key={p.id as string} style={card}>
+            <p style={{ ...text, fontWeight: 800 }}>{p.first ?? 'A parent'}</p>
+            <p style={{ ...text, color: 'var(--ink-soft)' }}>Joined {day(p.created_at as string)}. {p.first_checkin_at ? 'Checked in at least once.' : 'Never checked in.'}{startedAt.has(p.id as string) ? ' Has already had the fourteen days.' : ''}</p>
+            {!startedAt.has(p.id as string) && (
+              <>
+                <details style={{ margin: '10px 0 14px' }}>
+                  <summary className="tap-target" style={{ ...text, cursor: 'pointer', fontWeight: 700 }}>Read the note</summary>
+                  <p style={{ ...text, whiteSpace: 'pre-wrap', overflowWrap: 'anywhere', marginTop: 10 }}>{note.subject}{'\n\n'}{note.body}</p>
+                </details>
+                <a className="btn btn-gold" href={`mailto:${encodeURIComponent(p.email as string)}?subject=${encodeURIComponent(note.subject)}&body=${encodeURIComponent(note.body)}`}>
+                  Open in my email
+                </a>
+              </>
+            )}
+          </div>
+        )
+      })}
+    </div>
+  )
+}

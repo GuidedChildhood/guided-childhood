@@ -3,8 +3,7 @@ import { redirect } from 'next/navigation'
 import { cookies } from 'next/headers'
 import { needsPlanChoice, trialDaysToGrant, type AccessProfile } from '@/lib/access'
 import { getTrialConfig } from '@/lib/config/trial'
-import { COMEBACK_DAYS } from '@/lib/comeback'
-import { comebackDb } from '@/lib/comeback-db'
+import { promisedFreeDays } from '@/lib/free-days'
 import { getFounderCount, FOUNDER_CAP } from '@/lib/stripe'
 import TwoDoors from '@/components/access/TwoDoors'
 import FreeDoor from '@/components/access/FreeDoor'
@@ -31,7 +30,7 @@ export default async function ChoosePage({
 
   const { data: profile } = await supabase
     .from('profiles')
-    .select('subscription_status, trial_ends_at, plan_choice, onboarding_complete, first_checkin_at')
+    .select('subscription_status, trial_ends_at, open_access_until, plan_choice, onboarding_complete, first_checkin_at')
     .eq('id', user.id)
     .maybeSingle()
 
@@ -79,15 +78,14 @@ export default async function ChoosePage({
   // And what this family has already made, from their own rows, so the ask
   // names Teo and the worry rather than a feature list (review board, 16
   // October 2026). Best effort inside, so it can never hold the page up.
-  const [held, { days: configuredDays }, keep, onComeback] = await Promise.all([
+  const [held, { days: configuredDays }, keep] = await Promise.all([
     getFounderCount().catch(() => 0),
     getTrialConfig(),
     getWhatYouKeep(supabase, user.id),
-    comebackDb().used(user.id).catch(() => false),
   ])
-  // A family on the free week back was promised seven days, so both doors say
-  // what is left of the seven rather than capping at the usual four.
-  const trialDays = onComeback ? COMEBACK_DAYS : configuredDays
+  // The free week back is seven days and the founding parents test fourteen, so
+  // both doors say what is left of those rather than capping at the usual four.
+  const trialDays = await promisedFreeDays(user.id, profile, configuredDays)
 
   return (
     <TwoDoors
