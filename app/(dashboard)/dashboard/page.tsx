@@ -100,6 +100,8 @@ import FoldSection from '@/components/dashboard/FoldSection'
 import { getFamilyHandover, offerableChildren, reofferChildren } from '@/lib/handover/settled'
 import PhoneLaterCard from '@/components/home/PhoneLaterCard'
 import { getWhatYouKeep, keepsLine } from '@/lib/paywall/what-you-keep'
+import { getMovements } from '@/lib/working/movement'
+import { firstDaysLine } from '@/lib/working/first-days'
 import WatchBookingCard from '@/components/home/WatchBookingCard'
 import { homeCardFor } from '@/lib/lessons/watch-bookings-server'
 import { createAdminClient } from '@/lib/supabase/admin'
@@ -936,6 +938,11 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
   const trialKeepsLine = (showTrial || trialEnded) && profile?.plan_choice !== 'founder'
     ? keepsLine(await getWhatYouKeep(supabase, user.id))
     : null
+  // Day one against now, on both paths, so a parent whose card is about to be
+  // charged sees their own before and after first (lib/working/first-days.ts).
+  const trialFirstDays = showTrial || trialEnded
+    ? firstDaysLine(await getMovements(supabase, user.id).catch(() => []))
+    : null
 
   // The child's jobs, read across for DiGi's greeting: whether today's jobs are
   // done and the on time streak, so the parent line says if they are on track
@@ -1255,6 +1262,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
           jobsTicked={(jtRes.data ?? []).filter(t => (t as { status?: string }).status === 'approved').length}
           streakCount={streak.count}
           keepsLine={trialKeepsLine}
+          firstDaysLine={trialFirstDays}
         />
       )}
 
