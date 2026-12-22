@@ -292,6 +292,12 @@ Justin asked to record every comment and reply to learn from and build posts fro
 - A shared child note carried a test child's name. It is gone, and the generator is now told never to use one.
 - Found on the way: no script has an embedding, so nothing can match scripts by meaning yet.
 
+## 22 December 2026: sensitive script words without a clinician
+
+- Justin: "we are not getting clinician on board yet so need a better solution". The 97 held edits are sorted by risk. Everyday ones need no specialist. Sensitive ones may only follow a published UK professional page (NHS, NSPCC, CEOP, YoungMinds and similar). Active danger carries no advice of ours, only official help.
+- We may say "based on NHS guidance" where it is true, never "approved by" or "clinician reviewed".
+- 110 fields on 69 scripts are ready in `plans/script-review-2026-12-22/for-approval.md` (migration 438), applied live on Justin's yes.
+- The script cards take the flat green, red and ink look from PR 2104. No second design.
 ## 22 December 2026: the closed Papyrus line, out of the KS4 lesson
 
 - HOPELINE247 closed in September. DiGi was corrected in November (PR 1746) but ks4-29 still told teachers to read the number to a class. Shout by text takes its place (migration 437, applied live on Justin's yes).

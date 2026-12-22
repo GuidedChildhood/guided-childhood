@@ -1,3 +1,5 @@
+> **Superseded on 22 December 2026.** There is no clinician on board, so these edits were sorted by risk and rewritten against published guidance. Use `for-approval.md`.
+
 # Script edits that wait for a specialist
 
 Touches abuse, self harm, health, consent or the law. Nothing here is live and nothing goes live without a named clinician or safeguarding lead signing it. Every edit to a script on this list waits together, so its fields never disagree.
