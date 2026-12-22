@@ -40,6 +40,9 @@ import { casebookFor } from '@/lib/digi/casebook'
 import { schoolSubjectFor, learningContextFor, learningRules } from '@/lib/learning/digi-context'
 import { asksAboutNextTerm, buildTermPreview, previewRules } from '@/lib/learning/term-preview'
 import { getFamilyRegion } from '@/lib/learning/region'
+import { yearGroupFor } from '@/lib/learning/term'
+import { digitalCurriculumBlock } from '@/lib/digi/digital-curriculum'
+import { openAnswerShape } from '@/lib/digi/open-answer'
 import { deviceLabel } from '@/lib/quests/device-time'
 import { recommendedDailyMinutes } from '@/lib/quests/screen-balance'
 import { createAdminClient } from '@/lib/supabase/admin'
@@ -57,6 +60,9 @@ const anthropic = new Anthropic({
   timeout: 45_000,
   maxRetries: 1,
 })
+
+// The ceiling on one streamed reply, thinking included. See the main call below.
+const CHAT_MAX_TOKENS = 4000
 
 const WARM_ERROR = 'DiGi took too long to think just then. Ask again, your message was not lost.'
 const BUSY_ERROR = 'DiGi is helping a lot of parents right now. Give it a minute and ask again, your message was not lost.'
@@ -291,7 +297,9 @@ export async function POST(request: Request) {
     // the wrong real one.
     supabase
       .from('children')
-      .select('id, name, age_band, stage_id, streak_weeks, actions_this_week, device_trust, is_primary')
+      // date_of_birth rides along for the school year. Without it the next term
+      // preview below read undefined for every family and never once fired.
+      .select('id, name, age_band, stage_id, streak_weeks, actions_this_week, device_trust, is_primary, date_of_birth')
       .eq('parent_id', user.id)
       .order('is_primary', { ascending: false }),
     supabase
@@ -386,7 +394,7 @@ export async function POST(request: Request) {
   type DigiChild = {
     id: string; name: string | null; age_band: string | null; stage_id: string | null
     streak_weeks: number | null; actions_this_week: number | null
-    device_trust: string | null; is_primary: boolean | null
+    device_trust: string | null; is_primary: boolean | null; date_of_birth: string | null
   }
   const children = (childResult.data ?? []) as DigiChild[]
   // ── WHICH CHILD DiGi IS TALKING ABOUT, AND FILING AGAINST ────────────────
@@ -950,11 +958,20 @@ When a parent asks whether or for how long their child should use any device, do
   // birthday, an age outside years 1 to 6, or an empty curriculum map all mean
   // DiGi answers exactly as it did before.
   let schoolKnowledge = ''
+  // What school teaches about being online and AI (22 December 2026), from the
+  // same maps the schools site uses. No query and no model call. Outside the try
+  // because it reads nothing that can fail.
+  const childYear = child?.date_of_birth
+    ? yearGroupFor(new Date(`${String(child.date_of_birth).slice(0, 10)}T00:00:00Z`), new Date())
+    : null
+  if (!incident && !image) {
+    schoolKnowledge = digitalCurriculumBlock({ message: String(message), year: childYear, ageBand: child?.age_band ?? null })
+  }
   try {
     const subject = schoolSubjectFor(message)
     if (subject) {
-      const learning = await learningContextFor(user.id, subject)
-      if (learning) schoolKnowledge = `\n\n${learningRules(learning)}`
+      const learning = await learningContextFor(user.id, subject, new Date(), child?.id ?? null)
+      if (learning) schoolKnowledge += `\n\n${learningRules(learning)}`
     }
 
     // What is coming NEXT, which is a different question from what they are
@@ -1006,9 +1023,12 @@ When a parent asks whether or for how long their child should use any device, do
   // DIGI_CASEBOOK=on, and never on a turn that already has a fixed shape (a
   // bad night, a photo check, an app check, a setup walk) or that carries
   // crisis or safeguarding language: those answers come from their own route.
-  const casebook = await casebookFor(message, asBand(child?.age_band as string | null), {
-    skip: Boolean(incident || image || appCheck || setupAsk) || hasCrisisLanguage(message) || hasSafeguardingLanguage(message),
-  })
+  const fixedShape = Boolean(incident || image || appCheck || setupAsk) || hasCrisisLanguage(message) || hasSafeguardingLanguage(message)
+  // A straight question gets a straight answer (lib/digi/open-answer.ts). Off
+  // unless DIGI_OPEN_ANSWERS=on, and on the same skips as the Casebook, whose
+  // examples are all in the coaching shape, so the two never ride together.
+  const openShape = fixedShape ? '' : openAnswerShape(String(message))
+  const casebook = openShape || await casebookFor(message, asBand(child?.age_band as string | null), { skip: fixedShape })
   const familyContext = buildSystemPrompt(
     stage,
     child,
@@ -1074,10 +1094,13 @@ When a parent asks whether or for how long their child should use any device, do
       // Headroom for the main reply AND the reflective question that follows the
       // --- marker. At 700 a long lesson ate the whole budget and the reflection
       // came through chopped mid word, so it gets its own room here.
-      // 900 is room for a how to with three steps and a Tonight line; the shape
-      // asks for under 120 words, and 1600 was paying for replies the prompt no
-      // longer wants.
-      max_tokens: 900,
+      // The model's thinking comes out of the same number, and Fable cannot be
+      // told not to think. At 900 (13 September to 22 December 2026) 24 of 51
+      // logged messages were cut off, four of them never finished, and the rest
+      // made the parent wait for a second call. The shape keeps replies short. This is only the
+      // ceiling, and only what is written is paid for. The evals learned the
+      // same thing on 30 November and use 6000.
+      max_tokens: CHAT_MAX_TOKENS,
       system: [
         { type: 'text', text: CACHED_SYSTEM, cache_control: { type: 'ephemeral' } },
         // A cleared photo turns this into an "Is this OK?" check, whose shape
@@ -1463,7 +1486,7 @@ When a parent asks whether or for how long their child should use any device, do
       const rescuePlain = async () => {
         try {
           const rescue = await callDigiStream({
-            max_tokens: 1600,
+            max_tokens: CHAT_MAX_TOKENS,
             system: [
               { type: 'text', text: CACHED_SYSTEM, cache_control: { type: 'ephemeral' } },
               { type: 'text', text: learnedRules + familyContext },
@@ -1527,7 +1550,7 @@ When a parent asks whether or for how long their child should use any device, do
             failReason = 'cut: max_tokens'
             try {
               const more = await callDigiStream({
-                max_tokens: 1600,
+                max_tokens: CHAT_MAX_TOKENS,
                 system: [
                   { type: 'text', text: CACHED_SYSTEM, cache_control: { type: 'ephemeral' } },
                   { type: 'text', text: learnedRules + familyContext },
@@ -1621,7 +1644,7 @@ When a parent asks whether or for how long their child should use any device, do
           conversation.push({ role: 'user', content: results })
 
           stream = await callDigiStream({
-            max_tokens: 1600,
+            max_tokens: CHAT_MAX_TOKENS,
             system: [
               { type: 'text', text: CACHED_SYSTEM, cache_control: { type: 'ephemeral' } },
               { type: 'text', text: learnedRules + familyContext },
