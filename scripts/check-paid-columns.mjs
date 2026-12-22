@@ -9,7 +9,7 @@
 
 import { readFileSync, readdirSync } from 'node:fs'
 
-const COLUMNS = ['id', 'created_at', 'subscription_status', 'subscription_tier', 'is_founder', 'trial_ends_at', 'trial_started_at', 'plan_choice', 'plan_choice_at', 'school_link', 'stripe_customer_id']
+const COLUMNS = ['id', 'created_at', 'subscription_status', 'subscription_tier', 'is_founder', 'trial_ends_at', 'trial_started_at', 'open_access_until', 'plan_choice', 'plan_choice_at', 'school_link', 'stripe_customer_id']
 let failures = 0
 const check = (name, ok, detail = '') => { if (!ok) failures++; console.log(`${ok ? 'PASS' : 'FAIL'}  ${name}${detail ? '  ' + detail : ''}`) }
 

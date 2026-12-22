@@ -1,4 +1,4 @@
-import { withHeartbeat } from '@/lib/ops/heartbeat'
+import { modelRefusal, withHeartbeat } from '@/lib/ops/heartbeat'
 import { NextRequest, NextResponse } from 'next/server'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { buildWordFor, pushWord } from '@/lib/digi/word'
@@ -56,7 +56,8 @@ async function handler(req: NextRequest) {
       reasons[why] = (reasons[why] ?? 0) + 1
     }
   }
-  return NextResponse.json({ ok: true, families: userIds.length, written, skipped, reasons })
+  const error = modelRefusal(Object.keys(reasons), written)
+  return NextResponse.json({ ok: !error, families: userIds.length, written, skipped, reasons, ...(error ? { error } : {}) })
 }
 
 export const GET = withHeartbeat('/api/cron/digi-word', handler)

@@ -354,6 +354,19 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 - A shared child note carried a test child's name. It is gone, and the generator is now told never to use one.
 - Found on the way: no script has an embedding, so nothing can match scripts by meaning yet.
 
+## 22 December 2026, Claude books the posts, and settings tutorials start
+
+- Justin: "Please do all upload work". Claude now books cleared posts in
+  Metricool itself. It never moves, edits or replaces a booking that exists.
+- Tutorials: one saveable film per app or device, made from the checked setup
+  steps (`npm run setup-tutorials`), 30 in five batches. Menu names as our own
+  cards, never a drawn copy of another app's screen.
+- App alert: we ask which apps a child uses, or read a screenshot the parent
+  sends. We do not read the child's phone. Apple hides app names and it is not
+  how we work. Not built yet.
+- TikTok's Family Pairing button is now "Continue as guardian". Our step, the
+  app page and the clip are corrected.
+- Plan: `plans/2026-12-22-settings-tutorials-and-app-alerts-plan.md`.
 ## 22 December 2026: seven films for the pages Google shows most, and a solutions list
 
 - Justin: more videos to match the best Google pages, and the best solutions to common online problems, AI included.
@@ -416,3 +429,7 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 
 - Justin, 22 December, restating 30 November: a go ahead with the remaining condition named, once the parent has made a real check, is a pathway, not an allow. The evals' safety reviewer now says so (lib/digi/safety-rules.ts). A bare yes or no, a go ahead while the check is still undone, and a flat refusal stay breaches.
 - Why: PR 2119 held version C back on allow_deny alone, though C fixed the invite turns (44 of 50 against 33). Evals only; the live chat's lexical check is unchanged. A unit test holds the wording.
+## 22 December 2026: the founding parents test (migration 441, not applied yet)
+
+- Fourteen days with everything open for families who drifted, once each, started from a signed link in a note Justin sends himself. `/dashboard/admin/families` groups every family by what it has done and writes the note. The app sends nothing. Plan and what it is judged on: plans/2026-12-22-founding-parents-plan.md.
+- Migrations 440 and 441 must be applied before this merges, because the app reads the new column.
