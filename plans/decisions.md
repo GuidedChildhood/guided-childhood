@@ -527,3 +527,12 @@ smartphone around secondary, social media at 16, practice in between. We never s
 "in line with government guidance", because it is not written. GDC 102 is on hold:
 it said "the law". LinkedIn heads towards everyday family moments in plain text,
 with no booking or test rule changed. `plans/2026-12-23-in-line-with-the-advice.md`.
+
+## 23 December 2026, the LinkedIn profile, and four percentages retired
+
+Six reviews agreed the profile: first phone in the first words, stage check first in
+Featured, schools next, a cover that asks the same question. Final words and steps:
+`content/linkedin/profile-landing-page.md`. The beta = 0.061 post leaves Featured,
+because its shares (poverty 32 percent, social media 3 percent) have no source.
+Never reuse them: viral-post skill, Part 9, rule 0. Profile frozen from 6 January
+to 12 February.
