@@ -204,17 +204,17 @@ export default function BanWorkaroundsPage() {
       {/* Hero */}
       <section style={{ background: 'var(--terracotta)', padding: 'clamp(56px, 8vw, 96px) 24px clamp(48px, 6vw, 80px)' }}>
         <div className="container" style={{ textAlign: 'center' }}>
-          <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', background: 'rgba(255,255,255,.18)', border: '1px solid rgba(255,255,255,.3)', borderRadius: 'var(--radius-pill)', padding: '5px 14px', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 600, letterSpacing: '.12em', textTransform: 'uppercase', color: '#fff', marginBottom: '24px' }}>
-            <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: '#fff', display: 'inline-block', animation: 'pulse 2s infinite' }} />
+          <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', background: 'rgba(255,255,255,.4)', border: '1px solid rgba(255,255,255,.3)', borderRadius: 'var(--radius-pill)', padding: '5px 14px', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 600, letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--ink)', marginBottom: '24px' }}>
+            <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: 'var(--ink)', display: 'inline-block', animation: 'pulse 2s infinite' }} />
             New rules from 26 May 2027
           </div>
-          <h1 style={{ color: '#fff', fontSize: 'clamp(2.2rem, 5vw, 3.6rem)', lineHeight: 1.1, maxWidth: '820px', margin: '0 auto 20px' }}>
+          <h1 style={{ color: 'var(--ink)', fontSize: 'clamp(2.2rem, 5vw, 3.6rem)', lineHeight: 1.1, maxWidth: '820px', margin: '0 auto 20px' }}>
             If your child finds a way round.<br />What to do first.
           </h1>
-          <p style={{ color: 'rgba(255,255,255,.88)', fontSize: 'clamp(1rem, 2vw, 1.2rem)', lineHeight: 1.65, maxWidth: '600px', margin: '0 auto 36px' }}>
+          <p style={{ color: 'var(--ink)', fontSize: 'clamp(1rem, 2vw, 1.2rem)', lineHeight: 1.65, maxWidth: '600px', margin: '0 auto 36px' }}>
             From 26 May 2027 the big social media platforms will have to keep under 16s off, once Parliament approves the rules. Some children will look for a way round. Here is how to spot it, why it leaves them less protected, and how to talk about it so they keep telling you things.
           </p>
-          <Link href="/starter-pack" className="btn btn-gold">
+          <Link href="/starter-pack" className="btn btn-gold" style={{ background: 'var(--white)' }}>
             Start my pathway free
           </Link>
         </div>
