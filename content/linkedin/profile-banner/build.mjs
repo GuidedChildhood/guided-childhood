@@ -16,17 +16,15 @@ const steps = [['4 to 7', 1], ['8 to 10', 2], ['11 to 12', 3], ['13 to 15', 4], 
 const ink = token('ink')
 const html = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><style>
 ${font('Nunito', '400 1000', '../featured-banner/nunito-latin.woff2')}
-${font('Plex', 600, '../featured-banner/plexmono-latin.woff2')}
 *{box-sizing:border-box;margin:0}
 body{width:1584px;height:396px;background:${token('stage-1')};color:${ink};font-family:Nunito;position:relative;overflow:hidden}
-.t{position:absolute;left:520px;top:46px;width:700px}
-.e{font:600 21px Plex;letter-spacing:.02em;margin-bottom:14px}
-h1{font-weight:900;font-size:78px;line-height:.98;letter-spacing:-.035em}
-p{font-weight:700;font-size:31px;line-height:1.25;margin-top:20px}
+.t{position:absolute;left:512px;top:44px;width:800px}
+h1{font-weight:900;font-size:82px;line-height:1;letter-spacing:-.035em}
+p{font-weight:700;font-size:42px;line-height:1.2;margin-top:24px}
 .s{position:absolute;bottom:0;width:100px;border:2.5px solid ${ink};border-bottom:0;border-radius:16px 16px 0 0;font-weight:900;font-size:21px;text-align:center;padding-top:14px}
 img{position:absolute;height:118px}
 </style></head><body>
-<div class="t"><div class="e">The rules say when. We help with how.</div><h1>What stage is<br>your child?</h1><p>Three questions, no sign up.<br>First link in Featured, just below.</p></div>
+<div class="t"><h1>First phone coming,<br>or already here?</h1><p>Three questions, no sign up.<br>First link in Featured.</p></div>
 ${steps.map(([l, n], i) => `<div class="s" style="left:${1040 + i * 100}px;height:${62 + i * 46}px;background:${token(`stage-${n}-bold`)}">${l}</div>`).join('')}
 <img src="data:image/png;base64,${b64('../../../public/digi-squad/DiGi-star-3d.png')}" style="left:1432px;top:30px" alt="">
 </body></html>`
