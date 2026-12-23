@@ -54,8 +54,15 @@ import type { SupabaseClient } from '@supabase/supabase-js'
 //   own device, and it is the closest thing to Justin's "selects that they
 //   want to co view". So it settles only above the youngest band.
 
-/** Age bands where the child app is only ever offered as co-view anyway. */
-const YOUNGEST = new Set(['4-7'])
+/** Age bands where we never ask a parent to put the app on a child's device.
+ *  Eight to ten joined on 23 December 2026: the government will consult on
+ *  advice against smartphones at primary age, and our own ladder already said
+ *  a basic phone at most (docs/11). The offer still arrives at eleven, and a
+ *  parent who wants it sooner finds the code in Jobs. */
+const YOUNGEST = new Set(['4-7', '8-10'])
+
+/** Old enough for us to be the ones who bring up a phone. */
+export const phoneAgeBand = (band: string | null | undefined): boolean => !!band && !YOUNGEST.has(band)
 
 export type ChildHandover = {
   id: string

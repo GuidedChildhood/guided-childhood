@@ -27,7 +27,7 @@ import { howDue, howUrl, HOW_KEY } from '@/lib/asks/how-did-it-go'
 import { londonToday } from '@/lib/pathway/today'
 import { LONG_PROGRAMME } from '@/lib/email/lean'
 import { comebackUrl, COMEBACK_KEY } from '@/lib/comeback'
-import { getFamilyHandover, offerableChildren, childrenAwaitingApp } from '@/lib/handover/settled'
+import { getFamilyHandover, offerableChildren, childrenAwaitingApp, phoneAgeBand } from '@/lib/handover/settled'
 import { scriptsOpenTo } from '@/lib/scripts/openable'
 import { worryPath, worryScripts, type EmailConcern, type EmailScript } from '@/lib/email/worry-script'
 
@@ -628,7 +628,7 @@ async function handler(req: NextRequest) {
     // Olga has no phone is the product not listening. Reads the same predicate
     // every other surface now reads, and fails soft to the old behaviour so a
     // drip run never dies over a handover check.
-    if (days >= 14 && !alreadySent(profile.id, 'svc-childphone') && !!child?.age_band && child.age_band !== '4-7') {
+    if (days >= 14 && !alreadySent(profile.id, 'svc-childphone') && phoneAgeBand(child?.age_band as string | null | undefined)) {
       const { data: links } = await supabase.from('kid_links').select('child_id').eq('user_id', profile.id)
       const linked = new Set((links ?? []).map(l => l.child_id as string))
       let stillOffering = linked.size === 0

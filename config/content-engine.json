@@ -1,7 +1,7 @@
 {
   "schema": "gdc.content-engine-settings/1.0",
   "about": "The one place the content engine's settings live (Justin, 24 November 2026). The radar code, START HERE, the Metricool handoff and the skills read this file. Change a setting here, not in code. config/README.md says what each part does and where it takes effect. GitHub's post register stays the only place a GDC number is claimed.",
-  "updated": "2026-12-17",
+  "updated": "2026-12-23",
   "pause": {
     "all": false,
     "scheduling": false,
@@ -19,6 +19,25 @@
       "developmental readiness (the five stages)"
     ],
     "noFiller": true
+  },
+  "position": {
+    "since": "2026-12-23",
+    "lead": "The first phone, for parents of 8 to 12s: not yet, and how to get them ready.",
+    "tonight": "The nightly screen fight: bedtime, coming off, gaming. The reason to open the app tonight.",
+    "gap": "Most children have a phone by 11 and social media waits until 16. The five years between are the practice, and we help a family use them.",
+    "line": "The rules say when. We help with how.",
+    "say": [
+      "Under 11, say screens rather than phones. Most of what we solve happens on a tablet, a console or a TV.",
+      "Smartphone advice for primary age children is guidance the government will consult on. Say advice, never law.",
+      "A parent whose young child already has a phone has done nothing wrong. Start from the phone they have."
+    ],
+    "never": [
+      "The government is banning phones",
+      "A smartphone ban for under 16s",
+      "The ban is coming, are you ready",
+      "Any claim about how many families use us"
+    ],
+    "source": "docs/11-social-media-law.md"
   },
   "voice": {
     "skill": ".claude/skills/founder-voice-review/SKILL.md",

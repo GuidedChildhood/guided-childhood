@@ -366,11 +366,11 @@ export const GUIDES: Guide[] = [
     question: 'When should my child get their first phone?',
     description: 'Most UK children get a phone at ten or eleven. What to decide before the box is opened, so the phone lands on a plan rather than an argument.',
     ages: 'Ages 9 to 12',
-    intro: 'There is no right age, and most UK families decide in Year 6. Ofcom found smartphone ownership jumps from 56 percent at ten to 83 percent at eleven, the year children move to secondary school. So when your child says everyone in the class has one, they are close to right. The question that will matter more a year from now is what the phone arrives into.',
+    intro: 'There is no right age, and most UK families decide in Year 6. Ofcom found smartphone ownership jumps from 56 percent at ten to 83 percent at eleven, the year children move to secondary school. So when your child says everyone in the class has one, they are close to right. In December 2026 the government said it will consult on guidance advising that primary age children should not have smartphones. That is advice, still to be written, and nothing in it falls on you. The question that will matter more a year from now is what the phone arrives into.',
     issueKey: 'first_phone',
     printables: ['first-phone-kit', 'family-phone-agreement'],
     published: '2026-11-02',
-    updated: '2026-12-14',
+    updated: '2026-12-23',
     apps: ['whatsapp', 'snapchat', 'tiktok'],
     // The full answer, 14 December 2026 (plans/2026-12-14-guides-full-answer-plan.md).
     worksHeading: 'What to decide before the first phone',

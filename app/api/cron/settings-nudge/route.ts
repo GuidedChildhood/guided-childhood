@@ -2,7 +2,7 @@ import { withHeartbeat } from '@/lib/ops/heartbeat'
 import { NextResponse } from 'next/server'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { sendPush } from '@/lib/push/send'
-import { getFamilyHandover, offerableChildren } from '@/lib/handover/settled'
+import { getFamilyHandover, offerableChildren, phoneAgeBand } from '@/lib/handover/settled'
 
 // The settled subscriber nudge. Once a family is paying, one gentle push
 // every few weeks for the single most valuable thing still missing in their
@@ -91,7 +91,7 @@ async function handler(request: Request) {
         // a deliberate co-view all count. Fails soft to the old behaviour if
         // the read throws: this cron must never stop sending the birthday and
         // device guide nudges over a handover check.
-        let offerable = kids.filter(k => k.age_band && k.age_band !== '4-7' && !linked.has(k.id))
+        let offerable = kids.filter(k => phoneAgeBand(k.age_band) && !linked.has(k.id))
         try {
           const family = await getFamilyHandover(admin, userId)
           const allowed = new Set(offerableChildren(family, linked as Set<string>).map(c => c.id))
