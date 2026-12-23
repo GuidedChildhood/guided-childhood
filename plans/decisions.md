@@ -537,7 +537,7 @@ because its shares (poverty 32 percent, social media 3 percent) have no source.
 Never reuse them: viral-post skill, Part 9, rule 0. Profile frozen from 6 January
 to 12 February.
 
-### Two published newsletters corrected, and the data tool behind them is not safe to link (23 December 2026)
+## 23 December 2026, two newsletters corrected, and the data tool behind them is not safe to link
 
 - "The Effect Size That Changes Everything" (28 June) and "The Wrong Villain" (27 May) used shares for poverty, adversity and social media (32, 24, 14, 3 and others) that have no source. Paste ready corrections: `content/newsletter/corrections-2026-12/`. Justin pastes them.
 - The Wrong Villain also claimed poverty and mental health moved together. The national surveys were 1999, 2004 and 2017 with nothing between, so no year can be named as a turning point. The Nordic comparison was wrong.

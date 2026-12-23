@@ -18,6 +18,8 @@ import { aAge } from '@/lib/app-safety/types'
 export const PHONE_AGES = [8, 9, 10, 11, 12, 13, 14] as const
 export type PhoneAge = (typeof PHONE_AGES)[number]
 
+export const isPhoneAge = (age: number | null): age is PhoneAge => (PHONE_AGES as readonly (number | null)[]).includes(age)
+
 export const SCREEN_AGES = [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15] as const
 export type ScreenAge = (typeof SCREEN_AGES)[number]
 
