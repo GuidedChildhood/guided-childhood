@@ -476,3 +476,5 @@ Places: schools first, local family magazines second, no big Facebook groups or
 Reddit. Ofcom's 56 percent at 10 and 83 percent at 11 are for any phone, never
 "smartphone", whatever the government release says. The January test's weekdays
 were one day out, so go by the date. Plan and pack: `content/packs/2026-12-23-first-phone-campaign/`. PR 2145.
+Newsletters, Justin the same day: 27 December "Why did you open it?", 30 December the family
+chat one, then the three first phone letters on 3, 10 and 17 January. The rest move back three weeks.

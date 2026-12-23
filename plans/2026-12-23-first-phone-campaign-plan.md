@@ -42,8 +42,8 @@ corrected, 2 dropped) and one critical reader who read everything twice.
 - **In Drive for ChatGPT:** nine LinkedIn posts, 9 February to 1 March, after the
   test. Three paper briefs for slots inside the short form test.
 - **For Justin to publish:** three newsletters, `newsletters.html` in the pack.
-  They want 3, 10 and 17 January, which the running order already gives to other
-  issues. He chooses.
+  Justin put them first: 3, 10 and 17 January. The other issues move back three
+  weeks.
 - **On the site:** the app pages now link to the phone pages, which had no Google
   impressions against 48,697 for the app pages.
 - **Withdrawn:** posts 148 and 150.
