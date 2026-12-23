@@ -8,7 +8,7 @@ import { appBySlug } from '@/lib/app-safety/apps'
 import { ageHref } from '@/lib/app-safety/age-keepers'
 import { appPageTitle } from '@/lib/app-safety/content'
 import { GUIDES } from '@/lib/content/guides'
-import { PHONE_NOTES, phoneFaqs, phoneStageLine } from '@/lib/age-questions/phone'
+import { PHONE_NOTES, phoneFaqs, phoneStageLine, policyLine } from '@/lib/age-questions/phone'
 import { PHONE_AGES, PHONE_HUB_PATH, SCREEN_AGES, ageCheckHref, phonePath, phoneTitle, screenPath, screenTitle, type PhoneAge } from '@/lib/age-questions/paths'
 
 import StageStart from '@/components/marketing/StageStart'
@@ -27,6 +27,7 @@ export default function PhoneAgePage({ age }: { age: PhoneAge }) {
   const apps = n.apps.map(appBySlug).filter(a => a !== null)
   const guides = n.guides.map(s => GUIDES.find(g => g.slug === s)).filter(g => g !== undefined)
   const check = ageCheckHref(age, 'asking_for_phone')
+  const policy = policyLine(age)
 
   return (
     <main style={WRAP}>
@@ -34,7 +35,7 @@ export default function PhoneAgePage({ age }: { age: PhoneAge }) {
       <JsonLd data={[
         faqPage(qa),
         {
-          '@context': 'https://schema.org', '@type': 'Article', headline: title, description: n.answer, dateModified: '2026-11-28',
+          '@context': 'https://schema.org', '@type': 'Article', headline: title, description: n.answer, dateModified: '2026-12-23',
           mainEntityOfPage: url, author: { '@id': `${SITE_URL}/#organization` }, publisher: { '@id': `${SITE_URL}/#organization` },
         },
         {
@@ -58,6 +59,7 @@ export default function PhoneAgePage({ age }: { age: PhoneAge }) {
         <h2 id="ready" style={H2}>What {age} year olds are usually ready for</h2>
         <p style={P}>{n.readyFor}</p>
         <p style={SMALL}>{phoneStageLine(age)}</p>
+        <p style={P}>{policy.text} <a href={policy.url} rel="noopener" target="_blank" style={LINK}>{policy.label}</a>.</p>
       </section>
 
       <section aria-labelledby="first">

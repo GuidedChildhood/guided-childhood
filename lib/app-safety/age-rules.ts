@@ -1,3 +1,4 @@
+import { AGE_16_LINE, BANNED_PLATFORMS, fullBanActive } from '@gc/shared/social-media-law'
 import type { AppEntry } from './types'
 
 // WHAT THE APP ITSELF DOES AT EACH AGE.
@@ -31,7 +32,7 @@ import type { AppEntry } from './types'
 // nothing at 16 (Snapchat, WhatsApp) the last rule is 18. Minecraft and Discord
 // have nothing sourced after 13, so their 13 rule runs on and the page shows no
 // "Coming up" line. Under 13 on an app with no younger version, `set` is the
-// plan for 13, because there is no setting to choose yet.
+// plan for later, because there is no setting to choose yet.
 
 export type AgeRule = {
   /** First age the rule covers, inclusive. */
@@ -143,7 +144,7 @@ export const AGE_RULES: Record<string, AgeRule[]> = {
       does: 'Under 13 TikTok does not offer an account. Its terms set the minimum age at 13, with higher ages for some features: 16 for direct messages, and 18 for TikTok LIVE and virtual items.',
       set: [
         'The rule said plainly at home: TikTok itself sets 13.',
-        'A plan for 13 agreed together, with Family Pairing linked from your own phone on the first day.',
+        `A plan agreed together for when an account does come, with Family Pairing linked from your own phone on the first day. ${AGE_16_LINE}`,
         'Their real date of birth used when the account is opened, since TikTok sets direct messages, screen time and notifications by age.',
       ],
     },
@@ -169,7 +170,7 @@ export const AGE_RULES: Record<string, AgeRule[]> = {
       does: 'Under 13 Instagram does not offer an account: its terms set the minimum age at 13. From 13, everyone under 18 is placed in a Teen Account with stricter settings.',
       set: [
         'The rule said plainly at home: Instagram itself sets 13.',
-        'A plan for 13 agreed together, with Supervision in Family Centre linked from the first day.',
+        `A plan agreed together for when an account does come, with Supervision in Family Centre linked from the first day. ${AGE_16_LINE}`,
         'Their real date of birth used when the account is opened, because the Teen Account settings depend on it.',
       ],
     },
@@ -195,7 +196,7 @@ export const AGE_RULES: Record<string, AgeRule[]> = {
       does: 'Under 13 Snapchat does not offer an account. Its terms set the minimum age at 13, and Snap says it terminates accounts it finds belong to under 13s.',
       set: [
         'The rule said plainly at home: Snapchat itself sets 13, and Snap closes under 13 accounts it finds.',
-        'A plan for 13 agreed together, with Family Centre linked from the first day.',
+        `A plan agreed together for when an account does come, with Family Centre linked from the first day. ${AGE_16_LINE}`,
         'Their real date of birth used when the account is opened, because the teen default settings are for 13 to 17 year olds.',
       ],
     },
@@ -306,7 +307,7 @@ export const AGE_RULES: Record<string, AgeRule[]> = {
       does: 'Under 13 Discord does not offer an account. Its terms set a minimum age of 13, and there is no version for younger children.',
       set: [
         'The rule said plainly at home: Discord itself sets 13.',
-        'A plan for 13 agreed together, with Family Center linked on both accounts from the first day.',
+        `A plan agreed together for when an account does come, with Family Center linked on both accounts from the first day. ${AGE_16_LINE}`,
         'The first settings to change agreed now: Allow direct messages from server members switched off, and Everyone unticked under Friend Requests.',
       ],
     },
@@ -338,6 +339,9 @@ export function nextAgeRule(slug: string, age: number): { rule: AgeRule; years: 
 export function nextChangeLine(app: Pick<AppEntry, 'slug' | 'name'>, age: number): string | null {
   const next = nextAgeRule(app.slug, age)
   if (!next) return null
+  // Once social media starts at 16, "At 13 TikTok allows an account" is no longer
+  // something coming up for a child in the UK.
+  if (fullBanActive && next.rule.from < 16 && BANNED_PLATFORMS.includes(app.name)) return null
   const when = next.years === 1 ? 'next birthday' : `in ${next.years} years`
   return `Coming up ${when}: ${next.rule.does}`
 }

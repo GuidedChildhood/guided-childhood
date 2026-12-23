@@ -2,7 +2,7 @@
   "schema": "gc.evidence-carousel/1.0",
   "gdc": "102",
   "title": "The right age for a first phone, every number on one card",
-  "status": "AWAITING JUSTIN: GDC 102 draft, not approved; Ofcom line to be checked before posting",
+  "status": "ON HOLD 23 December 2026: words corrected (planned, never the law), slides not rendered again yet",
   "clearedFrom": [
     "content/packs/2026-12-10-first-phone-age-card/102-first-phone-age-card.md"
   ],
@@ -26,9 +26,9 @@
       ]
     },
     {
-      "kicker": "The law, and other families",
+      "kicker": "The new rules, and other families",
       "lines": [
-        "UK social media: 16 from May 2027.",
+        "UK social media: 16, planned for May 2027.",
         "Own a phone, say parents:",
         "56% at 10.",
         "==83% at 11.=="

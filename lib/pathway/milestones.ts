@@ -68,9 +68,9 @@ export function nextMilestone(args: {
 
   if (args.schoolYear !== null && args.schoolYear >= 5 && args.schoolYear <= 6) {
     return {
-      key: 'phone', badge: 'Phone', title: 'The first phone, around now',
-      line: '8 in 10 children have their own phone by 11 (Ofcom, 2026). Talk before secondary school.',
-      link: { label: 'How to set it up, our way', href: `/dashboard/phone-setup${q}` },
+      key: 'phone', badge: 'Phone', title: 'The phone question, around now',
+      line: '8 in 10 have their own phone by 11 (Ofcom, 2026). Before then, calls and texts cover the walk home. A smartphone can wait for secondary.',
+      link: { label: 'What phone, at what age', href: `/dashboard/phone-setup${q}` },
     }
   }
   if (to13 > 0 && to13 <= 36) {
