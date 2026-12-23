@@ -63,12 +63,12 @@ export const AGE_NOTES: Record<Age, AgeNote> = {
   },
   12: {
     years: 'Year 7 or Year 8',
-    changes: 'At twelve the pull towards the apps friends use gets strong, a year before most of them set their own minimum age. A plain no tends to send it out of sight; a plan for thirteen keeps it in the open.',
-    thisMonth: 'Agree what will change at thirteen and what will not, so the birthday is a step you both planned.',
+    changes: 'At twelve the pull towards the apps friends use gets strong, a year before most of them set their own minimum age. A plain no tends to send it out of sight; a plan you both know keeps it in the open.',
+    thisMonth: 'Agree what will change over the next year and what will not, so each step is one you both planned.',
   },
   13: {
     years: 'Year 8 or Year 9',
-    changes: 'Thirteen is the minimum age most big apps set, but a birthday is not a readiness test. Teen accounts and their default protections are designed for exactly this age, if the date of birth entered is real.',
+    changes: 'Thirteen is the minimum age most big apps set today, but a birthday is not a readiness test. Teen accounts and their default protections are designed for exactly this age, if the date of birth entered is real.',
     thisMonth: 'Set up any new account together with their real date of birth, so the teen protections switch on, and go through the settings side by side.',
   },
   14: {

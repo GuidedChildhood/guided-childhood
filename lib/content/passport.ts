@@ -34,17 +34,20 @@ export const PASSPORT_EVIDENCE: EvidencePoint[] = [
   // paraphrase in his name, the Australia line added a finding about friends
   // the paper does not make, and the national academies line said the report
   // found harms it did not conclude. Each now says only what its source says.
+  // Item 2 again on 23 December 2026: the authors revised the paper, and their
+  // June survey found 6 percent of 14 and 15 year olds sticking to the ban, from
+  // 27 percent in March and April (home.uchicago.edu/bursztyn/SocialMediaBans.pdf).
   {
     headline: 'Preparing beats postponing',
     detail:
-      'A ban moves the moment to 16. It does not teach a child to handle what is waiting there. Responding to the UK plans, Cambridge psychologist Sander van der Linden said: "At the moment, there just isn’t the evidence base to support bans." He has called for digital literacy from a young age, and gradual, supervised exposure is the idea the pathway is built on.',
+      'A ban moves the moment to 16. It does not teach a child to handle what is waiting there. Responding to the UK plans, Cambridge psychologist Sander van der Linden said: "At the moment, there just isn’t the evidence base to support bans." He has called for digital literacy from a young age, and gradual, supervised practice is the idea the pathway is built on.',
     source: 'Prof. Sander van der Linden, University of Cambridge, expert reaction, June 2026',
   },
   {
     headline: 'A wall is not a plan',
     detail:
-      'Four months into Australia’s ban, only about one in four 14 and 15 year olds complied, and the most influential teenagers were the most likely to stay on, so the social norm barely moved. Workarounds leave a child alone with whatever they meet next. Guidance travels with them, a ban does not.',
-    source: 'Bursztyn, Duckworth, Sunstein and colleagues, NBER Working Paper 35162, 2026',
+      'Four months into Australia’s ban, only about one in four 14 and 15 year olds were sticking to it. Two months later it was about one in twenty. Workarounds leave a child alone with whatever they meet next. Guidance travels with them, a ban does not.',
+    source: 'Bursztyn, Duckworth, Sunstein and colleagues, NBER Working Paper 35162, 2026, revised',
   },
   {
     headline: 'Harms to take seriously, and real benefits',
@@ -108,7 +111,7 @@ export const PHONE_LADDER: PhoneRung[] = [
     ages: 'Ages 13 to 15',
     device: 'A smartphone with agreed guidelines',
     detail:
-      'The heavy training years. Social media introduced slowly and watched, not opened all at once. Each step earned, each step talked through, the run up to 16.',
+      'The heavy training years, the run up to 16. Group chats, games and how a feed chooses what to show, one step at a time and each one talked through. Social media itself waits for 16, the age the UK plans to move to from May 2027.',
   },
   {
     ages: '16',
@@ -152,7 +155,7 @@ export const STAGE_READINESS: Record<number, StageReadiness> = {
     moment: 'The passport builds',
     title: 'Before the algorithm learns them',
     body:
-      'Habits set now, before any feed starts studying your child. The bedroom rule, a first restricted device, and the earliest idea of what an algorithm even is. Quiet groundwork for the bigger conversations coming next.',
+      'Habits set now, before any feed starts studying your child. The bedroom rule, shared screens with limits, and the earliest idea of what an algorithm even is. Quiet groundwork for the bigger conversations coming next.',
     focus:
       'Name the algorithm out loud in a simple way. A child who knows a feed is trying to keep them watching is already harder to hook.',
   },

@@ -36,7 +36,7 @@ export const WORKSHOPS: Workshop[] = [
     ],
   },
   {
-    id: 'b', years: 'Years 5 to 6', title: 'Ready for your first smartphone?', minutes: '45 or 60 minutes', flagship: true,
+    id: 'b', years: 'Years 5 to 6', title: 'Before your first smartphone', minutes: '45 or 60 minutes', flagship: true,
     does: [
       'Sort age from readiness: what an app age limit is really for',
       'Choose what to do when a class group chat turns unkind, then practise the words',

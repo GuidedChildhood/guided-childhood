@@ -1,4 +1,7 @@
+import { fullBanActive } from '@gc/shared/social-media-law'
+import { PHONE_GUIDANCE_SOURCE } from '@gc/shared/phone-guidance'
 import { AGE_NOTES, stageFor } from '@/lib/app-safety/ages'
+import { BAN_SOURCE_URL } from '@/lib/app-safety/ban-2027'
 import { aAge } from '@/lib/app-safety/types'
 
 import { PHONE_AGES, phoneTitle, type PhoneAge } from './paths'
@@ -88,10 +91,10 @@ export const PHONE_NOTES: Record<PhoneAge, PhoneNote> = {
     sources: [],
   },
   10: {
-    answer: 'At 10, many children are ready to start on a first phone set up as a basic one, with calls, texts and maps and the app store kept to you, and with the plan for it written before the box is opened.',
-    description: 'At 10 many children are ready for a first phone set up as a basic one. The Year 6 plan to write first, where it sleeps, and which apps wait.',
-    hubLabel: 'A first phone set up as a basic one',
-    readyFor: 'Ten is when the first phone conversation usually starts. Ofcom found phone ownership rises from 56 percent at ten to 83 percent at eleven, the year children move to secondary school. A basic phone, or a smartphone set up to work like one, gives them the journey and the calls home while the apps wait. Year 5 is the year to write the plan, while it is still a plan.',
+    answer: 'At 10, most children are ready for a phone that calls and texts, for the journey and the calls home, while the smartphone and its apps wait and you write the plan together.',
+    description: 'At 10 a phone that calls and texts covers the journey and calls home. The Year 6 plan to write first, where it sleeps, and which apps wait.',
+    hubLabel: 'A phone that calls and texts, if one is needed',
+    readyFor: 'Ten is when the first phone conversation usually starts. Ofcom found phone ownership rises from 56 percent at ten to 83 percent at eleven, the year children move to secondary school. A phone that calls and texts gives them the journey and the calls home while the apps wait. If yours already has a smartphone, you have done nothing wrong: start from the one they have, with downloads set to need your approval. Year 5 is the year to write the plan, while it is still a plan.',
     waits: 'Social media and WhatsApp each set 13 as their own minimum age, and the class group chat often starts in Year 6 anyway. Decide how you will handle the group before the invitation arrives, not on the night it does.',
     apps: ['whatsapp', 'youtube', 'fortnite'],
     agreement: 'Write the Year 6 phone plan together: what the phone is for, what it is not for yet, and the date you will look at the plan again.',
@@ -118,13 +121,13 @@ export const PHONE_NOTES: Record<PhoneAge, PhoneNote> = {
     sources: ['ofcom'],
   },
   12: {
-    answer: 'At 12, most children are ready for a smartphone with limits they helped set and you review on a date, while the social apps wait for the age each one sets and a plan you agree for thirteen.',
+    answer: 'At 12, most children are ready for a smartphone with limits they helped set and you review on a date, while the social apps wait and you agree a plan together for the years to 16.',
     description: 'At 12 most children are ready for a smartphone with limits they helped set. What to agree before 13, where the phone sleeps and the next step.',
     hubLabel: 'A smartphone with limits they helped set',
     readyFor: 'If your child already has a phone, twelve is the year to move from your settings to shared ones: they suggest a limit, you agree it, and you look at it again in a month. If they do not have one yet, a basic phone, or a smartphone where downloads need your approval, is still a calm place to start.',
-    waits: 'TikTok, Snapchat, Instagram, WhatsApp and Discord all set their own minimum age at 13. The pull towards them is strong now, and a plain no tends to send the account out of sight, where a plan for thirteen keeps it in the open.',
+    waits: 'TikTok, Snapchat, Instagram, WhatsApp and Discord all set their own minimum age at 13. The pull towards them is strong now, and a plain no tends to send the account out of sight, where a plan you both know keeps it in the open.',
     apps: ['snapchat', 'tiktok', 'instagram', 'discord'],
-    agreement: 'Update the agreement with them in the room, and add what will change at thirteen and what will not, so the birthday is a step you both planned.',
+    agreement: 'Update the agreement with them in the room, and add what will change as they get older and what will not, so each step is one you both planned.',
     sleeps: 'The phone still sleeps outside the bedroom. Twelve is when late night group chats start, and a phone within reach of the pillow is the hardest one to put down.',
     everyone: 'Swap the argument about the app for a question: what would they do on it, and who with? Their answer tells you which settings matter first.',
     next: 'Open their favourite app together for ten minutes and ask why they think it showed them that. Curious, not checking.',
@@ -133,16 +136,16 @@ export const PHONE_NOTES: Record<PhoneAge, PhoneNote> = {
     sources: [],
   },
   13: {
-    answer: 'At 13, most children are ready for a smartphone with agreed family guidelines, and a first social account can be set up together, one app at a time, with their real date of birth so the teen protections switch on.',
-    description: 'At 13 most children are ready for a smartphone with agreed guidelines and a first account set up together. What to agree and what still waits.',
+    answer: 'At 13, most children are ready for a smartphone with guidelines you agreed together, and the years to 16 are for practice: group chats, games and how a feed chooses what to show.',
+    description: 'At 13 most children are ready for a smartphone with agreed guidelines. What to practise in the years to 16, what to agree, and what still waits.',
     hubLabel: 'A smartphone with agreed family guidelines',
-    readyFor: 'Thirteen is the age most big apps set, which means a child can sign up, not that every child is ready to. A smartphone with guidelines you agreed together suits most thirteen year olds. Add apps one at a time rather than all at once, so you can both see how each one sits in their week.',
+    readyFor: 'Thirteen is the age most big apps set today, which means a child can sign up, not that every child is ready to. A smartphone with guidelines you agreed together suits most thirteen year olds. Add things one at a time rather than all at once, so you can both see how each one sits in their week.',
     waits: 'Some features wait longer by the apps\' own rules: TikTok sets 16 for direct messages, and Character AI sets 16 in the UK. Check the app\'s page for thirteen year olds before each new one.',
     apps: ['instagram', 'snapchat', 'tiktok', 'discord'],
     agreement: 'Rewrite the agreement together for the teenage years: fewer rules, more of them set by your child, and a date each term to look at it again.',
     sleeps: 'Phones go to bed outside the bedroom, the adults\' phones too. At thirteen it lands better as a house rule than as one aimed at them.',
-    everyone: 'By now most of their year does. Set up the account side by side, so you see the settings and they see that you trust them.',
-    next: 'Set up any new account together with their real date of birth, and go through the settings side by side before they use it alone.',
+    everyone: 'By now much of their year does, so say so. If they already have a social account, keep it in the open and go through it side by side. If they do not, ask what they would want one for, and whether a group chat or a game does that already.',
+    next: 'Check that any account they already have uses their real date of birth, so the teen protections are on, and go through the settings side by side.',
     scripts: ['teenAccount', 'phoneToBed'],
     guides: ['what-age-social-media', 'child-sneaking-phone', 'phone-in-bedroom-at-night'],
     sources: [],
@@ -165,6 +168,29 @@ export const PHONE_NOTES: Record<PhoneAge, PhoneNote> = {
 }
 
 export type Faq = { q: string; a: string }
+
+/**
+ * What the government has said that touches a phone at this age, in one place so
+ * the day either thing changes is one edit. Primary ages get the smartphone
+ * advice (a plan to consult, shared/phone-guidance.ts); 11 and up get the age 16
+ * change (shared/social-media-law.ts), whose wording follows the law flag.
+ */
+export function policyLine(age: PhoneAge): { text: string; url: string; label: string } {
+  if (age <= 10) {
+    return {
+      text: 'In December 2026 the government said it will consult on guidance advising that children of primary school age should not have smartphones. It is advice still to be written rather than a law, and it does not mention phones that only call and text. If your child already has a smartphone, you have broken no rule.',
+      url: PHONE_GUIDANCE_SOURCE,
+      label: 'Read the announcement on gov.uk',
+    }
+  }
+  return {
+    text: fullBanActive
+      ? 'In the UK social media platforms now have to keep under 16s off, so the years before 16 are for practice. Messaging and games sit outside that rule.'
+      : 'The government plans to move the age for social media to 16 from 26 May 2027, once Parliament approves. Messaging and games sit outside that plan, so group chats are worth practising first.',
+    url: BAN_SOURCE_URL,
+    label: 'Read the announcement on gov.uk',
+  }
+}
 
 /** The questions on the page, word for word as shown, for FAQPage. */
 export function phoneFaqs(age: PhoneAge): Faq[] {

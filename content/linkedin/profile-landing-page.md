@@ -7,15 +7,16 @@ does the selling and every post points at it.
 
 Paste these in. Nothing here goes live until Justin pastes it.
 
-## Headline (LinkedIn allows 220 characters; this is 153)
+## Headline (LinkedIn allows 220 characters; this is 157)
 
 ```
-Founder of Guided Childhood. Getting children to 16 ready for a phone and social media, ten minutes a day. Follow for the research on kids, phones and AI
+Founder of Guided Childhood. Helping parents get children ready for a first phone, and for social media at 16. Follow for the research on kids, phones and AI
 ```
 
-Why it is shaped this way: what he does, then the promise in the one line
-story's own words (THE-STORY.md section 1), then "Follow for", which is the
-line that turns a stranger reading one post into a follower.
+Changed 23 December 2026. The old line said "getting children to 16 ready for a
+phone", and most children have a phone by eleven. The age 16 is for social media,
+once Parliament approves. "Helping parents" because we never promise an outcome
+for a child. "Follow for" turns a stranger reading one post into a follower.
 
 ## The profile button and the website link (22 December 2026)
 
@@ -50,17 +51,41 @@ more than the contents of three and four.
 
 ## About, the first three lines
 
-These are all that show before "see more".
+These are roughly what shows before "see more". Paste them above whatever is there.
 
 ```
 Most parents are fighting about screens every night with no plan for what comes next.
-I built Guided Childhood to give them one: ten minutes a day, parent and child together, so a child reaches 16 ready for a phone rather than handed one.
-Start with the stage check. Three questions, no sign up. It's the first link in Featured.
+I built Guided Childhood to give them one: ten minutes a day, parent and child together, from the first tablet to the first phone, and on to social media at 16.
+The rules say when. We help with how. Start with the stage check: three questions, no sign up, first link in Featured.
 ```
 
 ## The banner
 
-Donnelly's banner works like a landing page with one pointer to Featured.
-Ours should say one thing: `What stage is your child? Three questions, no sign up. See Featured.`
-Not yet built. It would be rendered the same way as the schools banner, from
-the real tokens and fonts, at LinkedIn's cover size of 1584 by 396.
+`content/linkedin/profile-banner/banner-1584x396.png`, built 23 December 2026
+(`build.mjs` beside it). The left third is empty because the profile photo sits
+there. It points at Featured, so set Featured first.
+
+## The steps, in order (about fifteen minutes, best on a computer)
+
+Button names are from LinkedIn's own help pages, read 23 December 2026.
+
+1. **Stop the announcements.** Me, Settings & Privacy, Visibility, Share profile
+   updates, Off. (help a529062)
+2. **Featured.** On the profile, scroll to Featured, press the Edit icon. Add the
+   stage check link with the title and description above, then press Reorder and
+   put it first and the newsletter second. (a550399) Removing an item cannot be
+   undone, so reorder rather than remove.
+3. **Headline.** Edit icon in the top box, replace the headline, Save. (a547248)
+4. **About.** Edit icon beside About, paste the three lines on top, Save. (a553140)
+5. **The button.** Same Edit icon in the top box, scroll to Custom button, Edit
+   custom button, choose Visit my website, paste the button address, Done.
+   (a1484520) **Edit it, never press Remove.** LinkedIn's page says it can be
+   edited any time, but in May 2025 Social Media Today reported that some older
+   links could not be added again once removed. It needs a Premium Business,
+   Sales Navigator or Recruiter Lite plan. No button shown means skip this step.
+6. **Website.** Contact info, Edit icon, change the website address to the contact
+   one above, Save. Up to three are allowed. (a548010)
+7. **Banner.** Camera or Edit icon on the cover, Change photo, upload the file,
+   Apply. (a568217)
+8. **Check it on the phone, signed out or as a visitor.** Tap the button and the
+   first Featured link. Both should open question one of the stage check.

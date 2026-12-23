@@ -113,7 +113,7 @@ const HOME_STAGES = [
   },
   {
     num: '04', name: 'Shaper', ks: 'KS3 and KS4, Year 9 to 10', ages: 'Ages 13 to 15',
-    device: 'Monitored social',
+    device: 'Smartphone, rules agreed',
     tags: ['VPNs', 'Unknown accounts', 'Reputation'],
     quote: '"He has accounts I do not know about. What do I do?"',
     want: 'To be the first person they call when something online goes wrong.',
@@ -165,7 +165,7 @@ const FAQS = [
   { q: 'How do I deal with screen time arguments every day?',
     a: 'Screen time arguments happen when limits are inconsistent or when structure is missing. Guided Childhood gives you the exact scripts for the most common daily battles including after school TV demands, bedtime phone fights, and gaming meltdowns. One consistent routine takes most of the daily negotiation out of it, and you rate the worry each day and watch your own number move.' },
   { q: 'When should children be allowed on social media?',
-    a: 'The UK minimum age for most platforms is 13. Research by Dr Amy Orben at Cambridge identifies ages 11 to 13 as the highest sensitivity window, particularly for girls. Guided Childhood Stage 3 covers exactly this: the conversation to have before access, what to watch for during access, and the boundaries that protect without destroying trust.' },
+    a: 'Most big apps say 13 today. The government plans to move the age for social media to 16 from 26 May 2027, once Parliament approves. Research by Dr Amy Orben at Cambridge identifies ages 11 to 13 as the highest sensitivity window, particularly for girls. Guided Childhood uses the years before 16 as practice: how a feed chooses what to show, what comparison does, group chats, and telling you when something feels wrong.' },
   { q: 'Is screen time really harmful for children?',
     a: 'The research is more nuanced than most headlines suggest. Professor Candice Odgers at UC Irvine and Professor Andrew Przybylski at Oxford both find that the effects depend heavily on context, vulnerability, and structure. Screen time is not uniformly harmful. Too much, too early, without structure, for already vulnerable children is where risk concentrates.' },
   { q: 'What is Guided Childhood and how does it work?',

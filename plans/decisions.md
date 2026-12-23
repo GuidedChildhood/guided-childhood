@@ -513,3 +513,13 @@ reason to open the app. DiGi, Muse, THE-STORY and config/content-engine.json
 (`position`) all say it. Jobs leads with the fridge chart below 11. Nothing new is
 built until ten real families have used it for a week: only four sign ups so far
 are real. Plan: plans/2026-12-23-first-phone-shift-plan.md.
+
+## 23 December 2026, our stages wait for the same ages the advice will
+
+A second pass after the first phone shift. The app argued for a locked down
+smartphone at 9 to 10 and the Passport introduced social media at 13 to 15. Both now
+say what our ladder and the 2027 plan say: calls and texts at primary if needed,
+smartphone around secondary, social media at 16, practice in between. We never say
+"in line with government guidance", because it is not written. GDC 102 is on hold:
+it said "the law". LinkedIn heads towards everyday family moments in plain text,
+with no booking or test rule changed. `plans/2026-12-23-in-line-with-the-advice.md`.

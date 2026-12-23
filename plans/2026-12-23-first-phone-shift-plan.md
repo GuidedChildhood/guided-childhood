@@ -29,3 +29,5 @@ Justin asked whether the under 16 rules, and talk of a smartphone rule, leave a 
 | /ban-workarounds | Fixed. It opened with "The ban is coming" and explained the ways round; it now says what to look for and what to say |
 | Research and social settings | In line through `position` in config/content-engine.json |
 | Schools site | Left. Its line is about what schools teach, and heads buy on RSHE |
+
+A second pass the same day found more. See `plans/2026-12-23-in-line-with-the-advice.md`.

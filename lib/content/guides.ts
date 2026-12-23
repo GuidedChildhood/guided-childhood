@@ -221,7 +221,7 @@ export const GUIDES: Guide[] = [
     byAge: {
       q: 'How does getting ready for a first phone change between 9 and 13?',
       items: [
-        { age: 'Ages 9 to 10', body: 'Just over half of ten year olds have a phone. A first phone at this age is usually about getting home or calling you. A basic phone, or a smartphone set up to work like one, covers that. Practise messaging on a family device first.' },
+        { age: 'Ages 9 to 10', body: 'Just over half of ten year olds have a phone. A first phone at this age is usually about getting home or calling you. A phone that calls and texts covers that, and messaging can be practised on a family device first. If they already have a smartphone, start from the one they have.' },
         { age: 'Ages 11 to 12', body: 'The year of secondary school, a longer journey and the class group chat. Start with the essentials and name what comes next, so the group chat is a step they reach with you rather than the first thing on the phone. Keep the night rule fixed.' },
         { age: 'Age 13', body: 'Thirteen is the age most big apps set for an account, which is the app\'s rule rather than a sign your child is ready. Give them more say over what gets added and keep a weekly check in. Social media stays its own decision, made when the readiness is there.' },
       ],
@@ -366,7 +366,7 @@ export const GUIDES: Guide[] = [
     question: 'When should my child get their first phone?',
     description: 'Most UK children get a phone at ten or eleven. What to decide before the box is opened, so the phone lands on a plan rather than an argument.',
     ages: 'Ages 9 to 12',
-    intro: 'There is no right age, and most UK families decide in Year 6. Ofcom found smartphone ownership jumps from 56 percent at ten to 83 percent at eleven, the year children move to secondary school. So when your child says everyone in the class has one, they are close to right. In December 2026 the government said it will consult on guidance advising that primary age children should not have smartphones. That is advice, still to be written, and nothing in it falls on you. The question that will matter more a year from now is what the phone arrives into.',
+    intro: 'There is no right age, and most UK families decide in Year 6. Ofcom found that 56 percent of ten year olds have their own phone, rising to 83 percent of eleven year olds, the year children move to secondary school. So when your child says everyone in the class has one, they are close to right. In December 2026 the government said it will consult on guidance advising that primary age children should not have smartphones. That is advice, still to be written, and nothing in it falls on you. The question that will matter more a year from now is what the phone arrives into.',
     issueKey: 'first_phone',
     printables: ['first-phone-kit', 'family-phone-agreement'],
     published: '2026-11-02',
@@ -389,7 +389,7 @@ export const GUIDES: Guide[] = [
       q: 'What is a child ready for at 9, 10, 11 and 12?',
       items: [
         { age: 'Age 9', body: 'The asking starts. Borrowed time on a family device, with you nearby, lets them practise messaging without owning anything. It is the year to start writing the plan.' },
-        { age: 'Ages 10 to 11', body: 'When most phones arrive. A basic phone, or a smartphone set up to work like one, gives them the journey and the calls home while the apps wait.' },
+        { age: 'Ages 10 to 11', body: 'When most phones arrive. At ten, a phone that calls and texts gives them the journey and the calls home while the apps wait. For secondary school, a smartphone works if it starts with limits.' },
         { age: 'Age 12', body: 'Most of the class has a phone and the group chat is where plans get made. Add things one at a time, and keep the night rule fixed.' },
       ],
     },
@@ -401,7 +401,7 @@ export const GUIDES: Guide[] = [
         { title: 'Waiting on your own', body: 'Holding out is a fair choice, and it goes better with company. If you plan to wait, find two or three other parents in the class doing the same, so your child is one of a group.' },
       ],
     },
-    why: { q: 'Why does the phone question arrive in Year 6?', a: 'Because in that year the line your child uses is close to true. Smartphone ownership goes from just over half of children at ten to more than four in five at eleven. The same year brings a new school, a longer journey, a new set of friends and plans made in a group chat. So the phone gets tied to belonging as well as safety, and saying no starts to feel like keeping them out of something. The date matters less than what is agreed before it. Rules that exist before the first day are far easier to keep than rules added after.' },
+    why: { q: 'Why does the phone question arrive in Year 6?', a: 'Because in that year the line your child uses is close to true. Phone ownership goes from just over half of children at ten to more than four in five at eleven. The same year brings a new school, a longer journey, a new set of friends and plans made in a group chat. So the phone gets tied to belonging as well as safety, and saying no starts to feel like keeping them out of something. The date matters less than what is agreed before it. Rules that exist before the first day are far easier to keep than rules added after.' },
     youngerHeading: 'What can I do years before the first phone?',
     script: { id: '7c9229cc-875c-46a1-b3cf-596828ae85fb', heading: 'What do I say when the phone question starts?' },
   },
