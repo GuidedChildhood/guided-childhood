@@ -93,18 +93,6 @@
    "attempts": 1
   },
   {
-   "stage": "PACK QA",
-   "verdict": "SKIPPED",
-   "by": "claude",
-   "reasons": [
-    "no pack awaiting review in the Stage 2 folder this morning; 137 and 138 are already CLAUDE REVIEWED"
-   ],
-   "detail": null,
-   "at": "2026-12-23T09:30:34.264Z",
-   "commit": "8cc5117c",
-   "attempts": 1
-  },
-  {
    "stage": "APPROVAL DESK",
    "verdict": "PASS",
    "by": "claude",
@@ -115,7 +103,31 @@
    "at": "2026-12-23T09:30:34.354Z",
    "commit": "8cc5117c",
    "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "afternoon run: Stage 2 folder holds no PACK awaiting QA; ChatGPT's 11:00 write status says zero new packs"
+   ],
+   "detail": null,
+   "at": "2026-12-23T13:23:24.870Z",
+   "commit": "4383ad85",
+   "attempts": 2
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "ChatGPT 11:00 wrote zero new packs (handoff 49h old, WHAT TO WRITE empty); 14:30 step not visible from here"
+   ],
+   "detail": null,
+   "at": "2026-12-23T13:23:24.994Z",
+   "commit": "4383ad85",
+   "attempts": 1
   }
  ],
- "updatedAt": "2026-12-23T09:30:34.398Z"
+ "updatedAt": "2026-12-23T13:23:25.032Z"
 }
