@@ -36,6 +36,23 @@ surface agrees. A change needs a redeploy.
 | partial_ban | Most apps say 13. The UK is moving social media to 16. | The UK line for social media, expected from spring 2027 once the rules are made. |
 | full_ban_u16 | Most messaging apps say 13. Group chats and games are where the practice starts. | The UK line for social media. The Making choices page plans the first week. |
 
+## Smartphones are a separate thing (23 December 2026)
+
+Kept in `shared/phone-guidance.ts` and read by DiGi and the Muse connector
+whatever the flag says. From gov.uk, 17 December 2026: the government "will
+consult on new guidance advising that children of primary school age or younger
+should not have smartphones", and will publish "screen use advice for parents of
+children aged 5-18 in the New Year". Advice, not a law. No duty on parents.
+
+- Sources: gov.uk "Reclaiming childhood" and "Hope for Britain", both 17 December
+  2026. The Education Hub blog of 18 December words it slightly differently, so
+  quote the press release.
+- Our phone ladder already says it: no personal phone at 4 to 8, a basic one if
+  needed at 9 to 10, smartphone later (`PHONE_LADDER`, lib/content/passport.ts).
+- So nothing of ours nudges a primary age child towards a phone. The jobs first
+  visit and the handover card lead with the code from 11 only.
+- Look again when the January advice is published and when the consultation opens.
+
 ## The rules every line keeps
 
 Ban neutral (a deadline is not a plan; the product is the plan). Never allow

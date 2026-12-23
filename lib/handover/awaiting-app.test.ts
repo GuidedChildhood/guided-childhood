@@ -23,6 +23,7 @@ test('no device, paper, co view and the youngest band are never asked', () => {
   assert.equal(childrenAwaitingApp(fam([kid('a')], 'paper'), []).length, 0)
   assert.equal(childrenAwaitingApp(fam([kid('a', { useMode: 'coview' })]), []).length, 0)
   assert.equal(childrenAwaitingApp(fam([kid('a', { ageBand: '4-7' })]), []).length, 0)
+  assert.equal(childrenAwaitingApp(fam([kid('a', { ageBand: '8-10' })]), []).length, 0)
 })
 
 test('the email names the children and carries no dash', () => {

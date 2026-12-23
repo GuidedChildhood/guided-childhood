@@ -2,7 +2,7 @@
   "id": "/dashboard",
   "name": "Guided Childhood",
   "short_name": "GC",
-  "description": "A staged digital parenting pathway for children aged 4 to 16. Five stages, DiGi AI advisor, conversation scripts, and a weekly wellbeing tracker.",
+  "description": "From first tablet to first phone. The words for tonight's screen fight, and a plan for each step, for UK parents of children aged 4 to 16.",
   "start_url": "/dashboard",
   "display": "standalone",
   "orientation": "portrait",

@@ -1,3 +1,4 @@
+import { phoneContextForDigi } from '@gc/shared/phone-guidance'
 import { SOCIAL_MEDIA_LAW, banContextForDigi, BANNED_PLATFORMS, banIsActive, fullBanActive } from '@gc/shared/social-media-law'
 import { readFileSync } from 'fs'
 import { join } from 'path'
@@ -50,7 +51,7 @@ export function researchBlockFor(base: DigiResearchBase): string {
 
 // Exported for the surfaces that cannot carry the whole static prompt (the
 // Muse connector), so the social_media_law flag reaches them too (docs/11).
-export const BAN_CONTEXT = banContextForDigi[SOCIAL_MEDIA_LAW]
+export const BAN_CONTEXT = [banContextForDigi[SOCIAL_MEDIA_LAW], phoneContextForDigi].filter(Boolean).join('\n\n')
 // Before the ban starts (partial_ban) the regulations still need Parliament's
 // approval and Ofcom's list is not out, so the guards speak of platforms the
 // government expects to be covered, never of banned platforms or a legal surface.

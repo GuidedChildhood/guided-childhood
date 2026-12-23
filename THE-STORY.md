@@ -53,6 +53,25 @@ Good Inside and follow the Smartphone Free Childhood conversation. They do not
 want a ban and they do not want surrender, they want a plan. They will repeat
 one sentence to another parent if we give them one worth repeating.
 
+**Where the market is going** (23 December 2026, the sources are in docs/11).
+Social media moves to 16 on 26 May 2027. The government will consult on
+guidance advising no smartphone at primary age: advice, not a law, and no
+smartphone rule for under 16s is planned. 83 percent of 11 year olds have a
+phone. So the asking, the waiting and the day it arrives are the biggest
+unhelped moment in family life, and we lead there.
+
+- **Lead with the first phone**, for parents of 8 to 12s: not yet, and how to
+  get them ready. The nightly screen fight is why they open the app tonight.
+- **Then own the five years after it** (Justin, 23 December 2026): most have a
+  phone by 11 and social media waits until 16. The years between are the
+  practice: group chats, games, what a feed does, telling someone. They are the
+  Explorer and Shaper stages, and why a family stays once the phone arrives.
+- **The rules say when. We help with how.** Never "the ban is coming".
+- **Most of what we solve needs no phone**: tablet, console, TV, bedtime. Say
+  screens, not phones, for under 11s, and show the fridge chart before the code.
+- **Never blame a parent whose young child already has one.** Start from there.
+- **Not proven yet.** Four real families so far. No claim of numbers.
+
 ## 3. The philosophy
 
 Five commitments, and every feature either honours them or does not ship.

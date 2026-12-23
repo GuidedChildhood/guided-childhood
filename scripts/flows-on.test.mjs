@@ -51,9 +51,17 @@ test('the first visit to Jobs is only for a child with no name, no app and nothi
   const gate = page.slice(page.indexOf('const first = (kids'), page.indexOf('return <JobsStart'))
   for (const need of ["'Your child'", 'links', 'quest_ticks', 'count === 0']) assert.ok(gate.includes(need), need)
 })
-test('and it ends in the code for eight and over, the fridge for younger', () => {
+test('it ends in the code from eleven, and the fridge chart leads below that', () => {
   const start = read('components/quests/JobsStart.tsx')
   assert.match(start, /ownPhone \? 'phone' : 'paper'/)
+  assert.match(start, /Use a family tablet instead/)
+  const page = read('app/(dashboard)/dashboard/quests/page.tsx')
+  assert.equal(page.match(/phoneAgeBand\(/g).length, 2)
   assert.match(start, /ShareQrButton/)
   assert.match(start, /JOBS_ALERTS/)
+})
+test('DiGi is told the smartphone advice is advice, and never that phones are banned', () => {
+  const say = read('shared/phone-guidance.ts')
+  for (const need of ['It is not a law', 'has done nothing wrong', 'Never say phones are banned']) assert.ok(say.includes(need), need)
+  assert.match(read('lib/digi/system.ts'), /phoneContextForDigi\]/)
 })

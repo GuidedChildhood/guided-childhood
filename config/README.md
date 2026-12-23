@@ -18,6 +18,7 @@ to main, and the next run uses it. Nothing else needs changing for these.
 | Scheduling rule | `scheduling` | START HERE, the Metricool handoff |
 | What runs without asking | `permissions` (A to F) | every stage; automatic publishing only turns on with the exact word `"on"` |
 | Daily report | `notifications` | ChatGPT's 14:30 task |
+| What we lead with, and what we never say about phones and the law | `position` | every content skill; the reasons are in docs/11 |
 | Philosophy, voice, audiences, research checks | `philosophy`, `voice`, `audiences`, `research` | the founder voice skill, the research review |
 
 Rules that are not settings, and never change here:
