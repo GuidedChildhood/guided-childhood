@@ -7,88 +7,105 @@ does the selling and every post points at it.
 
 Paste these in. Nothing here goes live until Justin pastes it.
 
-## Headline (LinkedIn allows 220 characters; this is 157)
+**Final version, 23 December 2026**, after six separate reviews: Chris Donnelly's
+published advice, Matt Gray's, nine other LinkedIn voices, LinkedIn's own help
+pages, four cold readers, and our own numbers. Nobody named here has seen the
+profile. No reviewer found a controlled test of any profile element, so our tagged
+links are the evidence that counts.
+
+## Headline (181 characters, limit 220)
 
 ```
-Founder of Guided Childhood. Helping parents get children ready for a first phone, and for social media at 16. Follow for the research on kids, phones and AI
+I help parents with the first phone, before and after it arrives. Founder of Guided Childhood, for families and schools, ages 4 to 16. Follow for the research on kids, phones and AI
 ```
 
-Changed 23 December 2026. The old line said "getting children to 16 ready for a
-phone", and most children have a phone by eleven. The age 16 is for social media,
-once Parliament approves. "Helping parents" because we never promise an outcome
-for a child. "Follow for" turns a stranger reading one post into a follower.
+Beside a comment only about the first 40 to 60 characters show, so they now say who
+it is for and what about. "Before and after" keeps the parent who already said yes.
+Donnelly's published formula is who you are, who you help, what they get.
 
-## The profile button and the website link (22 December 2026)
+## About
 
-Most people who reach us from LinkedIn arrive by an untagged link (12 of 18 UK
-visits, 14 to 22 December), so we cannot tell the button from anything else. Paste these in place of whatever is
-there now. They open the same page.
+```
+Is your child asking for a phone, or have they already got one? Either way, there is a next step. Start with the stage check: three questions, no sign up, first link in Featured.
+
+I'm a dad, and I built Guided Childhood to show parents what that next step is and give them the words for it.
+
+I used to think screens were mostly bad for children. Real family life was more mixed. The same tablet can start a row and teach a child something in the same afternoon.
+
+Delaying something and preparing a child for it are different jobs. Both matter.
+
+For families, ages 4 to 16:
+A plan for your child's stage
+Words for the hard conversations
+Short lessons to do together
+Jobs and stars that earn screen time
+
+The government plans to move social media to 16 from 26 May 2027, once Parliament approves. The rules will say when. We help with how.
+
+Heads and safeguarding leads: our online safety lessons are mapped to the RSHE guidance and Education for a Connected World. schools.guidedchildhood.com
+
+I post about the research on children, phones and AI, including where researchers disagree. I'm a founder, not an academic.
+```
+
+The stage check is in the first 180 characters because "see more" hides the rest.
+
+## Featured
+
+1. Stage check: `https://www.guidedchildhood.com/starter-pack?utm_source=linkedin&utm_medium=profile&utm_campaign=featured-readiness-check`
+   Title `Find your child's stage`. Description `Three questions, no sign up. A plan for their age and the words to use tonight.`
+   It was added on 11 December, so edit it rather than add a second one.
+2. Free school online safety checklist (already there since 11 December).
+3. Free classroom pilot (already there since 11 December).
+
+**The newsletter goes second, but not yet.** Two public issues carry the unsourced
+percentages, "The Wrong Villain" (27 May 2026) and "The Effect Size That Changes
+Everything" (28 June 2026), and the last issue went out on 16 October 2026, so never
+say "every Sunday". Once those two are corrected, add
+`https://justiniphillips.substack.com/?utm_source=linkedin&utm_medium=profile&utm_campaign=featured-newsletter`
+with the title `My newsletter on children, phones and AI` and the description
+`The research on children, phones and AI, in plain words.`
+
+**The beta = 0.061 post comes out of Featured** (Remove from featured, never Delete,
+which deletes the post). Its closing ratio, poverty 32 percent against social media
+3 percent, has no source we or the citation check could find. See Part 9 of the
+viral-post skill.
+
+## Button, website and Experience links
 
 - Button: `https://www.guidedchildhood.com/starter-pack?utm_source=linkedin&utm_medium=profile&utm_campaign=profile-button`
-  Button words, if LinkedIn offers a choice: `Visit my website`
-- Website, in Contact info: `https://www.guidedchildhood.com/starter-pack?utm_source=linkedin&utm_medium=profile&utm_campaign=profile-contact`
+- Contact info: `https://www.guidedchildhood.com/starter-pack?utm_source=linkedin&utm_medium=profile&utm_campaign=profile-contact`
+- Experience, current role: `https://www.guidedchildhood.com/starter-pack?utm_source=linkedin&utm_medium=profile&utm_campaign=profile-experience`
 
-## Featured, in this order
+## Banner
 
-The school checklist and the classroom pilot were added on 11 December. They stay,
-below the first two. The parent link leads because parents are who the posts are
-reaching now (`plans/linkedin-recovery/18-sign-ups-from-reach.md`).
+`content/linkedin/profile-banner/banner-1584x396.png` (`build.mjs` beside it). The
+left is empty because the photo sits there. It asks the headline's question and
+points at the first Featured link.
 
-1. **Link, the stage check, first (22 December 2026):**
-   `https://www.guidedchildhood.com/starter-pack?utm_source=linkedin&utm_medium=profile&utm_campaign=featured-readiness-check`
-   Title: `What stage is your child?`
-   Description: `Three questions, no sign up. You get the words to use tonight and a plan for your child's age.`
-2. **The Substack newsletter: https://open.substack.com/pub/justiniphillips**
-   The second thing a stranger can own, the follower who is his rather than
-   LinkedIn's.
-3. **The beta = 0.061 post** (75,842 impressions). The best proof that the
-   account is worth following, and the first card in the series.
-4. **The schools banner** (`content/linkedin/featured-banner/banner-1200x627.png`),
-   already built, for heads and DSLs.
+## Steps, checked against LinkedIn's help pages on 23 December 2026
 
-Only the first two get seen without a scroll on a phone, so the order matters
-more than the contents of three and four.
+1. Copy the old headline, About, Featured links, button and website into a note.
+   Download the current banner and profile photo, and screenshot Featured in its
+   order. Write down followers, profile views and button clicks.
+2. Settings & Privacy, Visibility, Share profile updates, Off (a529062).
+3. Featured (a550399, a552452). Add is the plus icon and new items land first. Edit,
+   then Reorder. "Remove from featured" cannot be undone; Delete removes the post.
+4. Headline: Edit icon in the introduction (a542926).
+5. About (a553140).
+6. Button: Edit custom button, Visit my website, Increase button visibility On, Done
+   (a1484520). Premium. It replaces any Services shown on the profile. The earlier
+   "never press Remove" warning is withdrawn: Social Media Today corrected that
+   story on 28 May 2025, and LinkedIn says the button can be edited or deleted.
+7. Website: Contact info (a548010). It may need Remove, then Add website.
+8. Banner (a568217). Skip the slideshow, it is Premium.
+9. Experience, current role: add the link as media, Notify network Off (a545605).
+10. Followers: Make follow primary, On (a528011). Leave "Everyone on LinkedIn":
+    choosing "Your connections" removes the other followers.
+11. Photo: recent, face filling the circle, visibility Anyone (a545557).
+12. The next day, a friend checks the button and the first Featured link, signed in.
 
-## About, the first three lines
-
-These are roughly what shows before "see more". Paste them above whatever is there.
-
-```
-Many parents are fighting about screens at night with no plan for what comes next.
-I built Guided Childhood to give them one: ten minutes a day, parent and child together, from the first tablet to the first phone, and on to social media at 16.
-For social media, the rules will say when. We help with how. Start with the stage check: three questions, no sign up, first link in Featured.
-```
-
-## The banner
-
-`content/linkedin/profile-banner/banner-1584x396.png`, built 23 December 2026
-(`build.mjs` beside it). The left third is empty because the profile photo sits
-there. It points at Featured, so set Featured first.
-
-## The steps, in order (about fifteen minutes, best on a computer)
-
-Button names are from LinkedIn's own help pages, read 23 December 2026.
-
-0. **Keep a copy.** Paste your current headline, About, button address and website
-   into a note first.
-1. **Stop the announcements.** Me, Settings & Privacy, Visibility, Share profile
-   updates, Off. (help a529062)
-2. **Featured.** On the profile, scroll to Featured, press the Edit icon. Add the
-   stage check link with the title and description above, then press Reorder and
-   put it first and the newsletter second. (a550399) Removing an item cannot be
-   undone, so reorder rather than remove.
-3. **Headline.** Edit icon in the top box, replace the headline, Save. (a547248)
-4. **About.** Edit icon beside About, paste the three lines on top, delete any older
-   version of them, including "ready for a phone", Save. (a553140)
-5. **The button.** Same Edit icon in the top box, scroll to Custom button, Edit
-   custom button, choose Visit my website, paste the button address, Done.
-   (a1484520) **Edit it, never press Remove.** LinkedIn's page says it can be
-   edited any time, but in May 2025 Social Media Today reported that some older
-   links could not be added again once removed. It needs a Premium Business,
-   Sales Navigator or Recruiter Lite plan. No button shown means skip this step.
-6. **Website.** Contact info, Edit icon, change the website address to the contact
-   one above, Save. Up to three are allowed. (a548010)
-7. **Banner.** Camera or Edit icon on the cover, Change photo, upload the file,
-   Apply. (a568217)
-8. **Ask a friend to check it, signed in to their own LinkedIn.** They tap the button
-   and the first Featured link. Both should open question one of the stage check.
+**Finish before 6 January, then leave it alone until 12 February, except to correct a
+fact**: the 30 day test
+says the headline, About and Featured do not change during it. The 15 January
+reading can show which link people used, never which wording worked: the numbers are
+too small.
