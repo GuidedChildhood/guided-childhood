@@ -33,26 +33,12 @@ when `npm run context-guard` says this file is over budget. Nothing is deleted.
 | `plans/decisions-archive/2026-09.md` | 2026-09-01 to 2026-09-30 | 297 |
 | `plans/decisions-archive/2026-10.md` | 2026-10-01 to 2026-10-22 | 128 |
 | `plans/decisions-archive/2026-11.md` | 2026-11-01 to 2026-11-30 | 234 |
-| `plans/decisions-archive/2026-12.md` | 2026-12-01 to 2026-12-20 | 149 |
+| `plans/decisions-archive/2026-12.md` | 2026-12-01 to 2026-12-21 | 163 |
 
 ## The last 120 decisions
 
 Titles only. Open the archive at the line number in its own index for the full entry.
 
-- 2026-12-02 · 2 December 2026: one minimum age table for every app · `plans/decisions-archive/2026-12.md`
-- 2026-12-02 · 2 December 2026: the public home page names the star chart · `plans/decisions-archive/2026-12.md`
-- 2026-12-02 · 2 December 2026: the star chart prints from inside the iPhone app · `plans/decisions-archive/2026-12.md`
-- 2026-12-02 · 2 December 2026, the checker is called the free online safety checklist · `plans/decisions-archive/2026-12.md`
-- 2026-12-02 · 2 December 2026: LinkedIn posts get shorter and stop pointing at the comments · `plans/decisions-archive/2026-12.md`
-- 2026-12-02 · 2 December 2026, every checklist gap says who closes it · `plans/decisions-archive/2026-12.md`
-- 2026-12-03 · 3 December 2026: the short LinkedIn versions are approved, and the week is Tue Wed Thu 12:30 · `plans/decisions-archive/2026-12.md`
-- 2026-12-03 · 3 December 2026: the child's job list reads like the chart · `plans/decisions-archive/2026-12.md`
-- 2026-12-03 · 3 December 2026: sun and moon on the big picture chart · `plans/decisions-archive/2026-12.md`
-- 2026-12-03 · 3 December 2026: the day sheet, one day at a time · `plans/decisions-archive/2026-12.md`
-- 2026-12-03 · 3 December 2026: jobs seen on the passport, and a bigger small passport · `plans/decisions-archive/2026-12.md`
-- 2026-12-03 · 3 December 2026: bigger job pictures on the day sheet, drawn by us · `plans/decisions-archive/2026-12.md`
-- 2026-12-05 · 5 December 2026: the five a day's jobs row ticks when the jobs are agreed · `plans/decisions-archive/2026-12.md`
-- 2026-12-05 · 5 December 2026: owed stars are a real ledger (migration 429) · `plans/decisions-archive/2026-12.md`
 - 2026-12-05 · 5 December 2026: the child's star chart is the family's star chart · `plans/decisions-archive/2026-12.md`
 - 2026-12-05 · 5 December 2026, Muse's build list weighed · `plans/decisions-archive/2026-12.md`
 - 2026-12-06 · 6 December 2026: the parent tabs measure themselves back to the bottom · `plans/decisions-archive/2026-12.md`
@@ -159,90 +145,24 @@ Titles only. Open the archive at the line number in its own index for the full e
 - 2026-12-19 · 19 December 2026: the stage check's lost button, and Opal style onboarding (PR 2075) · `plans/decisions-archive/2026-12.md`
 - 2026-12-19 · 19 December 2026: the felt cost flow goes to half of stage check visits (PR 2076) · `plans/decisions-archive/2026-12.md`
 - 2026-12-20 · 20 December 2026: Planet Friends research shorts, the pilot and five more (PR 2078) · `plans/decisions-archive/2026-12.md`
+- 2026-12-21 · 21 December 2026: schedules and tokens review, and `npm run token-audit` · `plans/decisions-archive/2026-12.md`
+- 2026-12-21 · 21 December 2026: the balance report's sources brought up to date (PR 2087) · `plans/decisions-archive/2026-12.md`
+- 2026-12-21 · 21 December 2026: AAP and RCPCH corrected on the other surfaces (PR 2091) · `plans/decisions-archive/2026-12.md`
+- 2026-12-21 · 21 December 2026: weekly ad loop, nothing ran for a fourth week · `plans/decisions-archive/2026-12.md`
+- 2026-12-21 · 21 December 2026: the 23 Jan balance film leaves the sources panel out · `plans/decisions-archive/2026-12.md`
+- 2026-12-21 · 21 December 2026: most stage check traffic was automated, and DiGi hit the API spend limit · `plans/decisions-archive/2026-12.md`
+- 2026-12-21 · 21 December 2026: the search review's seven small fixes (PR 2092) · `plans/decisions-archive/2026-12.md`
+- 2026-12-21 · 21 December 2026: a handed off question two reaches PostHog on its first tap · `plans/decisions-archive/2026-12.md`
+- 2026-12-21 · 21 December 2026: a LinkedIn comment log, filled by the comment helper session · `plans/decisions-archive/2026-12.md`
+- 2026-12-21 · 21 December 2026: a GitHub job clears decisions log conflicts by itself · `plans/decisions-archive/2026-12.md`
+- 2026-12-21 · 21 December 2026: Planet Friends research shorts, the second five, in the Opal shape (PR 2099) · `plans/decisions-archive/2026-12.md`
+- 2026-12-21 · 21 December 2026: the weekly news sweep, and what goes straight to ChatGPT · `plans/decisions-archive/2026-12.md`
+- 2026-12-21 · 21 December 2026: the 97 percent taken out of the 6 September briefing · `plans/decisions-archive/2026-12.md`
+- 2026-12-21 · 21 December 2026: the decisions log fixer handles stacked PRs and stops leaving empty failed runs · `plans/decisions-archive/2026-12.md`
 
 ## Not yet rolled (the last 2 days, in full)
 
 <!-- roll:index:end -->
-
-## 21 December 2026: schedules and tokens review, and `npm run token-audit`
-
-- Measured 14 days from the transcripts on the Mac: interactive sessions 65% of usage, local routines 35%. Nine sessions left open for days were 60% on their own, so "one task per session, fresh past 200k" is the biggest lever and is now in CLAUDE.md.
-- Every run starts with about 90k tokens, so a routine that only runs a script is mostly start up cost. The cloud DiGi safety routine has failed every 6 hours since at least 19 December (no repo access); 89 cloud PR check-ins in four weeks. Rule: no PR check-in reminders.
-- Per routine verdicts (pause, slow, merge, Sonnet) in plans/2026-12-21-schedules-and-tokens-review.md. None applied yet: they wait for Justin's yes.
-
-## 21 December 2026: the balance report's sources brought up to date (PR 2087)
-
-- The "Where this guide comes from" panel showed AAP 2016 and RCPCH 2019 as current. The AAP replaced its hour limits on 20 January 2026 with a statement that gives no daily figure, and RCPCH archived its guide and endorses nothing on screen time. The panel now lists WHO 2019, the DfE and DHSC under 5s guidance (March 2026), Canada 2016, WHO 2020 (no figure) and AAP 2026 (no figure), each in the body's own wording. RCPCH is off the panel.
-- The closing line is now ours and says so: a steer for the age, not a rule to police, with the steps between the published figures named as our judgement. It no longer reads as a summary of bodies who word theirs as caps.
-- The minutes are unchanged. Plainly: 60 at 4 and 5 is the WHO and UK hour, 120 at 13 and up is Canada's figure, and 60 at 6 and 7, 75 and 90 are our own steps set under it. No body steps the figure by age. A guard now holds term time guides at or under 120 and keeps the two retired citations off the panel.
-- Justin, same day: "Fix other citations". The three balance emails, the weekly programme email, the starter pack result and the schools philosophy page no longer name AAP 2016 or RCPCH as current backing. They name the WHO and UK hour for under 5s and Canada's 2 hours, and say the steps between are ours. Two email headings changed because they claimed more than the sources do ("settled by the science", "Nobody made that number up").
-- Still open: the UK promises advice for ages 5 to 18 "in the New Year", so all of this needs a re-read then. The RCPCH entry on the schools philosophy page now says its guidance is archived; whether it stays on that page at all is Justin's call.
-
-## 21 December 2026: AAP and RCPCH corrected on the other surfaces (PR 2091)
-
-- Two sessions did this at once: PR 2087 pushed its own wording for the same files three minutes after this PR claimed them. This PR is stacked on 2087 and its wording wins where they differ, because each line here was checked at the source in the same run. Whether a UK Chief Medical Officers entry replaces RCPCH on the schools page is still Justin's call.
-- Follow up to PR 2087. Four live emails (balance teaser, balance reveal, paid 7, week 19), the starter pack result and the schools philosophy page still named the AAP and RCPCH as current backing. Each now says the guide is ours and "sits beside" the published figures: WHO for under fives, the England guidance for 2 to 5, Canada for 5 to 17, WHO and the AAP with no figure. Never "set under", because the holiday uplift goes past every figure.
-- RCPCH is off all of them. Its archived guide can only be had by email, so "no threshold" and "negotiate" can no longer be read at the source. The schools page entry is now the UK Chief Medical Officers 2019, live on GOV.UK, which says agree boundaries with the child (paragraph 7.1). The starter pack line leans on the same document.
-- Three headings went with it: "settled by the science", "by the science" and "Nobody made that number up" claimed more than the panel does.
-- The `11-13` line no longer says a couple of hours beside a 90 minute guide.
-- What was live: the teaser had gone to 20 leads and the reveal to 1 account; paid 7 and week 19 had never sent. All are built at send time, so only future sends change. The guard now fails if RCPCH or "set under" returns to these files.
-- Verifier notes kept for later: the AAP statement text is still unread (403), so "no daily figure" rests on AAP's own release and explainer; Scotland and Wales have parent pages we have not read, so no copy says "no UK body".
-
-## 21 December 2026: weekly ad loop, nothing ran for a fourth week
-
-- Round 3 still at 0 reached and £0 (ad sets ended 30 November); no stage check begun on any ad code, only crawler opens. No verdicts, no variants, no round 4 built on an untested round: left out stays the control and the three round 3 cards stay the next test. The stage check save fix (PR 2075) means a paid test would now reach a page that saves, which it would not have from 30 November to 19 December.
-- Competitors: Qustodio holiday discount (14 Dec); Balance Phone's long running "everyone in the class" video logged as proof the moment keeps paying. No card needs a rewrite. Good Inside watchlist link moved to the exact phrase. Detail in content/ads/results-log.md.
-
-## 21 December 2026: the 23 Jan balance film leaves the sources panel out
-The balance film (cuts/balance-sat.json, /v/balance) shows the parent balance report but not its "Where this guide comes from" panel. The citation verifier found AAP 2016 was replaced in January 2026 and RCPCH 2019 archived, and "never a hard cap" overstates against WHO and Canada. Evidence or silence, so the film stays silent and the panel is queued as its own task. PR 2085.
-
-## 21 December 2026: most stage check traffic was automated, and DiGi hit the API spend limit
-
-- Correction to 19 December: the drop after question 2 was mostly automated visits (no referrer, 1920 by 720 desktop, South America), 201 of 422 visitors in the week of 13 December, none ever past question 2. Real visitors are few and do get through. The filter every stage check number now uses is plans/review-board/real-visitors.md (Justin: "filter the bots"). The server side start count is still inflated under `direct`.
-- The Anthropic account reached its monthly usage limit on 20 December ("regain access on 2027-01-01"), seen in cron_runs for digi-wisdom and script-refresh. DiGi cannot answer until Justin raises the limit in the Claude Console.
-
-## 21 December 2026: the search review's seven small fixes (PR 2092)
-
-- Justin chose "Build fixes 1 to 7" on the review of 21 December, which finished the audit of 14 December against a crawl of all 287 live pages and the 21 schools pages.
-- `/say/<id>` is now noindex, follow: 41 pages of about 210 words on id addresses, shared rather than searched. A script becomes a search page only with a readable address and a full answer.
-- The schools site gains a robots file naming its sitemap, a canonical on every open page, titles under 60 and descriptions under 160 characters, en-GB and Organization data on every page.
-- No two pages of one app share a description (a test holds it), every sample lesson and /digi-squad is linked, 17 guides link the printables that belong with them, and public pages allow pinch zoom while the apps keep the root viewport.
-- Plan: plans/2026-12-21-search-review-fixes-plan.md.
-
-## 21 December 2026: a handed off question two reaches PostHog on its first tap
-
-- Justin asked for the question two rate since the button went back (PR 2075). Raw: 140 reached question two, 5 went on. Of the 140, 135 arrived on it within a tenth of a second of the page opening, which only the `?age=` link from an app or age page does, and 130 of those are the 1920 by 720 visits. Of the 5 who tapped an age, 4 went on.
-- So the automated visits open the handed off link and tap nothing. The start count already waits for a tap there (10 starts under `direct` in the same two days, against 130 of those visits). PostHog did not, and now does: no question one for a screen never shown, and question two sent on the first tap.
-- The filter in plans/review-board/real-visitors.md is still needed for anything before this ships.
-
-## 21 December 2026: a LinkedIn comment log, filled by the comment helper session
-Justin asked to record every comment and reply to learn from and build posts from. content/analytics/linkedin-comment-log.jsonl, one line per comment (first name and role only, the point paraphrased, a post seed), added each time he pastes a thread; seven from GDC-074 and GDC-131 to start. The Friday review reads it in section 1b3: qualifying comments, objections seen three times, replies that earned a reply. PR to follow.
-
-## 21 December 2026: a GitHub job clears decisions log conflicts by itself
-
-- Justin's choice. GitHub ignores the merge=union driver on `plans/decisions.md`, so PRs were marked conflicted whenever two sessions added a decision the same day, though a local merge is clean. It blocked PRs on four days, 3 of 4 open ones today, each cleared by hand.
-- `.github/workflows/decisions-union-merge.yml` runs `scripts/decisions-union-merge.sh` on every push to main and every PR update. It merges main into a PR only when the decisions log is its sole conflict, refuses unless every decision heading survives in the log or the archive, and pushes a plain fast forward. A conflict in code is left for a person, as a warning on the run.
-- Known cost: the merge commit is not re-checked, since pushes by the workflow token start no workflows. It only brings in main, already checked.
-
-## 21 December 2026: Planet Friends research shorts, the second five, in the Opal shape (PR 2099)
-
-- Five more films on reviewed question films: chatbot as a friend and AI homework (Orbit), the second account (Nova), YouTube alone and asking for a phone (Bloop). 40 credits, four new clips; "seen something upsetting" dropped because its lesson is DiGi's alone.
-- Justin asked for Opal's order: the pain, the cost, the plan, the win. From batch two a cost card shows arithmetic on the example family's number, only on a film about a fight that repeats, and a win card says what the app gives the parent. No film turns hours into years, and no cost is invented where there is no count. Detail in the pack's batch-2-posting-plan.md.
-
-## 21 December 2026: the weekly news sweep, and what goes straight to ChatGPT
-
-- Justin made the news sweep weekly, every Monday 07:42 UK (scheduled task in the Post engine session), and kept the one off on Wednesday 23 December.
-- Standing approval, his choice "Research posts auto, stories wait": verified research and practical posts with no founder scene and nothing AMBER go straight to Drive with CLAUDE REVIEWED and NOT POSTED YET for ChatGPT to book. Founder stories, AMBER items, the newsletter and unfinished family posts wait for his yes. Rule in `.claude/skills/content-engine/autonomous-loop.md`.
-
-## 21 December 2026: the 97 percent taken out of the 6 September briefing
-
-- Justin: "fix the 97 percent in the 6 September briefing". The briefing said 97 percent of UK 8 to 17s play games online, in two places, and its ledger called it confirmed. It is not in the report it credited (PR 2014). Both lines now carry the 53 percent with its base and year, and the ledger says what was rechecked.
-- The content pack's card stat and the 27 December short's check note carry the same correction. Migration 435 was already live (applied 15 December).
-
-## 21 December 2026: the decisions log fixer handles stacked PRs and stops leaving empty failed runs
-
-- First live day: it cleared six PRs by itself. Two gaps showed. It only looked at PRs into main, so #2091, stacked on #2087's branch, went conflicted when the job updated #2087 and was never seen. And its pushes made GitHub start every workflow on the PR and then block them, leaving empty failed and approval required runs.
-- Now each PR is merged with its own base, a second pass catches a stacked PR whose base the first pass moved, and the job's merge commits carry `[skip ci]` (tested live: zero runs created). #2091 was cleared by hand.
 
 ## 22 December 2026: films use real footage, nothing generated
 
@@ -474,6 +394,7 @@ stepped in once, ever. Justin: "yes build the 7 day fix." A waiting card now
 holds DiGi for seven days, then stays on Home without holding (lib/digi/holding.ts).
 The Sunday fridge chart never holds, because it is replaced weekly and would
 silence 12 families for good. Two a week and never two days running are unchanged.
+
 ## 22 December 2026, a password never becomes a name, and Tonight says why and how
 
 A password typed into the first name box at sign up was saved as the parent's
@@ -508,6 +429,7 @@ the reading on 15 January. `plans/linkedin-recovery/18-sign-ups-from-reach.md`.
 
 - 137 (primary age phone guidance) and 138 (why teenagers open the app) cleared under the 21 December standing approval and went to Drive with the markers for 3 and 4 January. Justin approved the rest the same morning ("yes approve all"): 139 for Fri 5 Feb with the markers, F3 and F4 copy (cards not built, no markers), the 27 December newsletter for him to post. Pack: content/packs/2026-12-23-how-not-how-long/.
 - The verifier traced the guides' "56 percent at ten" Ofcom figure only to Reuters; flagged for a check before the next guide update.
+
 ## 23 December 2026, we lead with the first phone, and no pivot
 
 Social media moves to 16 on 26 May 2027. On smartphones the government will only
@@ -536,3 +458,26 @@ Featured, schools next, a cover that asks the same question. Final words and ste
 because its shares (poverty 32 percent, social media 3 percent) have no source.
 Never reuse them: viral-post skill, Part 9, rule 0. Profile frozen from 6 January
 to 12 February.
+
+## 23 December 2026, two newsletters corrected, and the data tool behind them is not safe to link
+
+- "The Effect Size That Changes Everything" (28 June) and "The Wrong Villain" (27 May) used shares for poverty, adversity and social media (32, 24, 14, 3 and others) that have no source. Paste ready corrections: `content/newsletter/corrections-2026-12/`. Justin pastes them.
+- The Wrong Villain also claimed poverty and mental health moved together. The national surveys were 1999, 2004 and 2017 with nothing between, so no year can be named as a turning point. The Nordic comparison was wrong.
+- evidence.guidedchildhood.com (repo `wrong-villain`) repeats all of it, draws yearly points between surveys as if measured, and works out its adversity bar from the poverty bar. Never link to it or quote it until it is rebuilt.
+- Never write one percentage for poverty beside one for social media. Nobody has measured the two on one scale.
+
+## 23 December 2026, the first phone campaign
+
+Justin: go heavy on first phones, government announcements included, without the
+Bloop films. Nine LinkedIn posts (GDC 141 to 151, less 148 and 150) are in Drive
+for 9 February to 1 March, after the LinkedIn test. Three newsletters wait for him.
+Paper films take first phones as their subject inside the January short form test.
+Places: schools first, local family magazines second, no big Facebook groups or
+Reddit. Ofcom's 56 percent at 10 and 83 percent at 11 are for any phone, never
+"smartphone", whatever the government release says. The January test's weekdays
+were one day out, so go by the date. Plan and pack: `content/packs/2026-12-23-first-phone-campaign/`. PR 2145.
+Newsletters, Justin the same day: 27 December "Why did you open it?", 30 December the family
+chat one, then the three first phone letters on 3, 10 and 17 January. The rest move back three weeks.
+Later the same day ("give everything to chat to auto upload"): the three 26 December film posts now publish
+automatically, the messaging line is in GDC 136, and ChatGPT holds one booking list for every cleared post.
+Substack and LinkedIn newsletters stay by hand, because Metricool can't post them.

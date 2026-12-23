@@ -38,7 +38,7 @@ Just before Christmas, the government said it will consult on new guidance advis
 
 It's guidance, not a law. Nobody is going to check your child's pocket.
 
-But it lands on the year most families decide. The government's own announcement says 83% of 11 year olds now own a smartphone, citing Ofcom.
+And plenty of 11 year olds already have a phone of their own. Ofcom puts it at 83%.
 
 So for a lot of parents the question isn't really whether. It's how, and when. That part no guidance can settle for you.
 
@@ -144,7 +144,7 @@ Just before Christmas, the government said it will consult on guidance advising 
 
 It's guidance, not a law. Nobody will check your child's pocket, and every family will still make its own call.
 
-But it lands on the year most of us decide. The government says 83% of 11 year olds now own a smartphone, citing Ofcom.
+But it lands on the year most of us decide. Ofcom says 83% of 11 year olds have their own phone.
 
 What helps most is the year before. A message to a grandparent on a family device. A search with you nearby. Switching off when the time is up. And if you're planning to wait, find two or three other families in the class doing the same. It's much easier as a group.
 

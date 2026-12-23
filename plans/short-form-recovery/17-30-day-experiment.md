@@ -9,9 +9,9 @@ Metricool booking stays where it is. No spend.
 
 | Period | Dates | What it is |
 |---|---|---|
-| Shakedown | Fri 18 December to Sun 4 January | Fix the preconditions, post the Christmas setup walkthroughs and the booked series. Logged and read, **not counted**: the holidays flatter everything and the week also tests the plumbing |
-| Main test | Mon 5 January to Tue 3 February 2027 | The experiments below. Every decision uses the 7 day read |
-| Final read | Tue 10 February | 7 day reads of the last posts, verdicts written to the register |
+| Shakedown | Fri 18 December to Mon 4 January | Fix the preconditions, post the Christmas setup walkthroughs and the booked series. Logged and read, **not counted**: the holidays flatter everything and the week also tests the plumbing |
+| Main test | Tue 5 January to Wed 3 February 2027 | The experiments below. Every decision uses the 7 day read |
+| Final read | Wed 10 February | 7 day reads of the last posts, verdicts written to the register |
 
 LinkedIn runs its own recovery test from 6 January to 4 February on Justin's
 personal profile at 08:00. The two never share a variable.
@@ -113,6 +113,9 @@ time is held constant. **Booked** means already in Metricool; it stays, and is
 logged in the register under its lane but is not an experiment arm. Codes in
 brackets are concepts from file 18.
 
+**Weekdays corrected 23 December 2026.** They were one day out. The dates never
+changed, so anything booked by date is right.
+
 ### Shakedown, 18 December to 4 January
 
 Existing bookings run as booked (Christmas phone setup 26 Dec, Call of Duty 27
@@ -125,51 +128,51 @@ Pinterest starts its first ten site pins. Everything is logged; nothing counts.
 
 | Day | Instagram | TikTok | Facebook (native) |
 |---|---|---|---|
-| Mon 5 | E1 pair 1 arm A (Trial) | E3 walkthrough | E3 walkthrough |
-| Tue 6 | E3 walkthrough | **Booked** sextortion advice (photo post) | E6 native lesson clip |
-| Wed 7 | E1 pair 1 arm B (Trial) | E1 pair 1 arm B | E1 pair 1 arm B |
-| Thu 8 | **Booked** Roblox age rating | **Booked** Roblox age rating | E6 native words to use |
-| Fri 9 | E3 words to use | E1 pair 1 arm A | E3 words to use |
-| Sat 10 | E2 pair 1 arm A | E3 words to use | E2 pair 1 arm A |
-| Sun 11 | **Booked** Discord age limit | **Booked** Discord age limit | E6 native walkthrough |
+| Tue 5 | E1 pair 1 arm A (Trial) | E3 walkthrough | E3 walkthrough |
+| Wed 6 | E3 walkthrough | **Booked** sextortion advice (photo post) | E6 native lesson clip |
+| Thu 7 | E1 pair 1 arm B (Trial) | E1 pair 1 arm B | E1 pair 1 arm B |
+| Fri 8 | **Booked** Roblox age rating | **Booked** Roblox age rating | E6 native words to use |
+| Sat 9 | E3 words to use | E1 pair 1 arm A | E3 words to use |
+| Sun 10 | E2 pair 1 arm A | E3 words to use | E2 pair 1 arm A |
+| Mon 11 | **Booked** Discord age limit | **Booked** Discord age limit | E6 native walkthrough |
 
 ### Week 2, 12 to 18 January
 
 | Day | Instagram | TikTok | Facebook (native) |
 |---|---|---|---|
-| Mon 12 | E1 pair 2 arm B (Trial) | E1 pair 2 arm A | E1 pair 2 arm B |
-| Tue 13 | E4 pair 1 scripted (Trial) | E3 walkthrough | E3 walkthrough |
-| Wed 14 | E1 pair 2 arm A (Trial) | E1 pair 2 arm B | E6 native lesson clip |
-| Thu 15 | E4 pair 1 unscripted (Trial) | E3 Justin answer (unscripted take) | E3 Justin answer |
-| Fri 16 | E3 walkthrough | E2 pair 1 arm B | E2 pair 1 arm B |
-| Sat 17 | E2 pair 1 arm B | E3 words to use | E3 words to use |
-| Sun 18 | E3 words to use | lesson clip control | lesson clip control |
+| Tue 12 | E1 pair 2 arm B (Trial) | E1 pair 2 arm A | E1 pair 2 arm B |
+| Wed 13 | E4 pair 1 scripted (Trial) | E3 walkthrough | E3 walkthrough |
+| Thu 14 | E1 pair 2 arm A (Trial) | E1 pair 2 arm B | E6 native lesson clip |
+| Fri 15 | E4 pair 1 unscripted (Trial) | E3 Justin answer (unscripted take) | E3 Justin answer |
+| Sat 16 | E3 walkthrough | E2 pair 1 arm B | E2 pair 1 arm B |
+| Sun 17 | E2 pair 1 arm B | E3 words to use | E3 words to use |
+| Mon 18 | E3 words to use | lesson clip control | lesson clip control |
 
 ### Week 3, 19 to 25 January
 
 | Day | Instagram | TikTok | Facebook (native) |
 |---|---|---|---|
-| Mon 19 | E1 pair 3 arm A (Trial) | E1 pair 3 arm B | E1 pair 3 arm A |
-| Tue 20 | E4 pair 2 unscripted (Trial) | E3 walkthrough | E3 walkthrough |
-| Wed 21 | E1 pair 3 arm B (Trial) | E1 pair 3 arm A | E1 pair 3 arm B |
-| Thu 22 | E4 pair 2 scripted (Trial) | E3 Justin answer | E3 Justin answer |
-| Fri 23 | E3 walkthrough | E2 pair 2 arm A | E2 pair 2 arm A |
-| Sat 24 | E7 arm A topical Reel, or E5 if a story breaks | paper lane photo post | E6 native evidence piece |
-| Sun 25 | E3 words to use | E3 words to use | E3 words to use |
+| Tue 19 | E1 pair 3 arm A (Trial) | E1 pair 3 arm B | E1 pair 3 arm A |
+| Wed 20 | E4 pair 2 unscripted (Trial) | E3 walkthrough | E3 walkthrough |
+| Thu 21 | E1 pair 3 arm B (Trial) | E1 pair 3 arm A | E1 pair 3 arm B |
+| Fri 22 | E4 pair 2 scripted (Trial) | E3 Justin answer | E3 Justin answer |
+| Sat 23 | E3 walkthrough | E2 pair 2 arm A | E2 pair 2 arm A |
+| Sun 24 | E7 arm A topical Reel, or E5 if a story breaks | paper lane photo post | E6 native evidence piece |
+| Mon 25 | E3 words to use | E3 words to use | E3 words to use |
 
 ### Week 4, 26 January to 1 February, and 2 to 3 February
 
 | Day | Instagram | TikTok | Facebook (native) |
 |---|---|---|---|
-| Mon 26 | E4 pair 3 scripted (Trial) | E2 pair 2 arm B | E2 pair 2 arm B |
-| Tue 27 | E7 arm B topical Reel with Story sticker | E3 walkthrough | E3 walkthrough |
-| Wed 28 | E4 pair 3 unscripted (Trial) | E3 Justin answer | E3 Justin answer |
-| Thu 29 | E3 walkthrough | E8 arm A (inset) | E8 arm A |
-| Fri 30 | E7 arm C topical Reel, comment keyword | E3 words to use | E3 words to use |
-| Sat 31 | E3 words to use | digital literacy challenge, one post | digital literacy challenge |
-| Sun 1 | E5 run 2 if a story broke, else lesson control | lesson clip control | lesson clip control |
-| Mon 2 | E8 arm B (cropped) | E8 arm B | E8 arm B |
-| Tue 3 | building in public, only if Justin has a real change to show | free | free |
+| Tue 26 | E4 pair 3 scripted (Trial) | E2 pair 2 arm B | E2 pair 2 arm B |
+| Wed 27 | E7 arm B topical Reel with Story sticker | E3 walkthrough | E3 walkthrough |
+| Thu 28 | E4 pair 3 unscripted (Trial) | E3 Justin answer | E3 Justin answer |
+| Fri 29 | E3 walkthrough | E8 arm A (inset) | E8 arm A |
+| Sat 30 | E7 arm C topical Reel, comment keyword | E3 words to use | E3 words to use |
+| Sun 31 | E3 words to use | digital literacy challenge, one post | digital literacy challenge |
+| Mon 1 | E5 run 2 if a story broke, else lesson control | lesson clip control | lesson clip control |
+| Tue 2 | E8 arm B (cropped) | E8 arm B | E8 arm B |
+| Wed 3 | building in public, only if Justin has a real change to show | free | free |
 
 **YouTube Shorts:** copies only, of the week's best Instagram Reel by three
 second rate, two a week, read on engaged views. No original Shorts.

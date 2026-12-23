@@ -13,6 +13,22 @@ Justin approved "Are we measuring childhood risk, or just counting headlines?"
 issue 1 below has not gone out yet, everything in the table moves back one week.
 The order itself does not change.
 
+## 23 December: December's two letters, then first phones, then the rest
+
+Justin, 23 December 2026. The first phone letters go first and both December drafts
+go out, on different days. Rows 6 to 13 below move back three weeks and keep their order.
+
+| Date | Issue | Where the words are |
+|---|---|---|
+| Sun 27 Dec | Why did you open it? | content/packs/2026-12-23-how-not-how-long/newsletter.md |
+| Wed 30 Dec | Before you forward that to the family chat (LinkedIn: When a good person shares a wrong answer) | content/packs/2026-12-23-how-not-how-long/newsletter-30-december.md |
+| Sun 3 Jan | I already said yes. Is it too late? | content/packs/2026-12-23-first-phone-campaign/ |
+| Sun 10 Jan | What happened in the schools that waited together | same folder |
+| Sun 17 Jan | Three phone stories, one tired parent. Recheck if the government's screen advice is out | same folder |
+
+If the date rows in the Readiness Papers are still March when they come round, fix them
+before 1 February, not 11 January.
+
 ## The order
 
 | | Week of | Issue | Pack | Why here |
@@ -22,14 +38,14 @@ The order itself does not change.
 | 3 | 30 Nov | The thing parents want least is being sold | six-more | Lands before Christmas buying, which is the week a parent decides about an AI toy |
 | 4 | 7 Dec | Nobody gets a free pass | six | The Meta filings, and the argument about motives. Pairs with the Ferguson issue two weeks later |
 | 5 | 14 Dec | The one number that measures something | six-more | Closes the year on the ban, which is where the news will be in January |
-| 6 | 4 Jan | He is describing me | six-more | Opens the new year on the hardest thing we publish, which is a criticism of us |
-| 7 | 11 Jan | The age was never the hard part | six | **Readiness Paper one.** The series runs four weeks unbroken from here |
-| 8 | 18 Jan | What a check can and cannot buy | six | Readiness Paper two |
-| 9 | 25 Jan | What a deadline teaches while we wait | six | Readiness Paper three |
-| 10 | 1 Feb | What to do before March | six | Readiness Paper four, the only one that asks for anything, and it lands six weeks before the date |
-| 11 | 8 Feb | The rule parents set least | six-more | Gaming, a different lane, after ten weeks of the ban and the evidence |
-| 12 | 15 Feb | The rules are written for the eight percent | six-more | Children and AI, the newest lane |
-| 13 | 22 Feb | Two governments, same mistake | six | Sweden and the trial. Evergreen, so it holds the last slot without decaying |
+| 6 | 25 Jan | He is describing me | six-more | Opens the new year on the hardest thing we publish, which is a criticism of us |
+| 7 | 1 Feb | The age was never the hard part | six | **Readiness Paper one.** The series runs four weeks unbroken from here |
+| 8 | 8 Feb | What a check can and cannot buy | six | Readiness Paper two |
+| 9 | 15 Feb | What a deadline teaches while we wait | six | Readiness Paper three |
+| 10 | 22 Feb | What to do before March | six | Readiness Paper four, the only one that asks for anything, and it needs its title and dates changed to May first |
+| 11 | 1 Mar | The rule parents set least | six-more | Gaming, a different lane, after ten weeks of the ban and the evidence |
+| 12 | 8 Mar | The rules are written for the eight percent | six-more | Children and AI, the newest lane |
+| 13 | 15 Mar | Two governments, same mistake | six | Sweden and the trial. Evergreen, so it holds the last slot without decaying |
 
 **Not in the order: A year of posting, and the thirteen clicks.** That one is a
 LinkedIn newsletter about our own numbers rather than a Substack issue for
