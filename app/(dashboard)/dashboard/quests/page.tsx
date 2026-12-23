@@ -3,6 +3,7 @@ import { redirect } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
 import { sessionUser } from '@/lib/supabase/session'
 import BackTo from '@/components/nav/BackTo'
+import { phoneAgeBand } from '@/lib/handover/settled'
 import JobsStart from '@/components/quests/JobsStart'
 import QuestBoard from '@/components/quests/QuestBoard'
 import NoPhoneButton from '@/components/quests/NoPhoneButton'
@@ -109,7 +110,7 @@ export default async function QuestsPage({ searchParams }: { searchParams: Promi
     if (first && first.is_primary && (!first.name || first.name === 'Your child') && !(links ?? []).some(l => l.child_id === first.id)) {
       const { count, error } = await supabase.from('quest_ticks').select('id', { count: 'exact', head: true }).eq('user_id', user.id)
       if (!error && count === 0) {
-        return <JobsStart userId={user.id} childId={first.id} ownPhone={!!first.age_band && !['4-7', '8-10'].includes(first.age_band)} ownApp={!!first.age_band && first.age_band !== '4-7'} home={`/dashboard?child=${first.id}#today`} />
+        return <JobsStart userId={user.id} childId={first.id} ownPhone={phoneAgeBand(first.age_band)} ownApp={!!first.age_band && first.age_band !== '4-7'} home={`/dashboard?child=${first.id}#today`} />
       }
     }
     // Both signatures, not the row. A draft agreement is written as clauses
@@ -138,7 +139,7 @@ export default async function QuestsPage({ searchParams }: { searchParams: Promi
     // A child ready to run their own side: old enough, named, not yet linked,
     // and not one the parent has said has no phone.
     const ready = (kids ?? []).find(k =>
-      k.age_band && !['4-7', '8-10'].includes(k.age_band) && !linked.has(k.id) && !noPhone.has(k.id) && k.name && k.name !== 'Your child'
+      phoneAgeBand(k.age_band) && !linked.has(k.id) && !noPhone.has(k.id) && k.name && k.name !== 'Your child'
     )
     handoverName = ready?.name ?? null
     handoverId = ready?.id ?? null

@@ -3,8 +3,8 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Under 16 ban workarounds, and how to lock accounts down',
-  description: 'The under 16 social media ban is set to start on 26 May 2027 and workarounds are already happening. What children try, why it matters, and how to lock down every account.',
+  title: 'Under 16 social media workarounds: what parents should look for',
+  description: 'The age for social media rises to 16 on 26 May 2027 and some children will look for a way round. What to look for, why it matters, and what to say.',
   path: '/ban-workarounds',
 })
 
@@ -12,7 +12,7 @@ const WORKAROUNDS = [
   {
     icon: '🔒',
     label: 'VPNs',
-    desc: 'Hides location and identity. Platforms designed for adults are freely available on any app store. A 10 year old can install a VPN in under two minutes.',
+    desc: "An app that hides where a phone is. It has honest uses, so finding one is a reason to ask, not proof of anything.",
     tag: 'Most common',
     tagBg: 'var(--stage-1)',
     tagColor: 'var(--terracotta)',
@@ -20,7 +20,7 @@ const WORKAROUNDS = [
   {
     icon: '📅',
     label: 'False date of birth',
-    desc: 'Most platforms ask for a date of birth at signup. There is no verification. Children have entered false ages since social media began and will continue to do so.',
+    desc: "The oldest one. Today most apps take a birthday on trust. From 26 May 2027 the big platforms will have to check properly, so an account made this way may not last.",
     tag: 'Always existed',
     tagBg: 'var(--stage-5)',
     tagColor: 'var(--terracotta)',
@@ -28,7 +28,7 @@ const WORKAROUNDS = [
   {
     icon: '👤',
     label: 'Parent or sibling account',
-    desc: 'Borrowing a logged-in adult account bypasses the ban entirely. No detection, no flag, no log. The algorithm treats them as an adult from that moment on.',
+    desc: "Using yours, or an older brother's or sister's. The app thinks it is talking to an adult, so none of the protections for children are on.",
     tag: 'Very common',
     tagBg: 'var(--stage-1)',
     tagColor: 'var(--terracotta)',
@@ -44,7 +44,7 @@ const WORKAROUNDS = [
   {
     icon: '🌍',
     label: 'International app versions',
-    desc: 'A VPN plus a non-UK App Store account gives access to app versions without UK age restrictions. The ban covers UK users, and an account that looks as if it is abroad can slip past the checks.',
+    desc: "An app store set to another country. If a phone shows prices in a different currency, ask about it.",
     tag: 'Growing fast',
     tagBg: 'var(--stage-2)',
     tagColor: 'var(--terracotta)',
@@ -206,13 +206,13 @@ export default function BanWorkaroundsPage() {
         <div className="container" style={{ textAlign: 'center' }}>
           <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', background: 'rgba(255,255,255,.18)', border: '1px solid rgba(255,255,255,.3)', borderRadius: 'var(--radius-pill)', padding: '5px 14px', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 600, letterSpacing: '.12em', textTransform: 'uppercase', color: '#fff', marginBottom: '24px' }}>
             <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: '#fff', display: 'inline-block', animation: 'pulse 2s infinite' }} />
-            Ban starts 26 May 2027
+            New rules from 26 May 2027
           </div>
           <h1 style={{ color: '#fff', fontSize: 'clamp(2.2rem, 5vw, 3.6rem)', lineHeight: 1.1, maxWidth: '820px', margin: '0 auto 20px' }}>
-            The ban is coming.<br />Workarounds already are.
+            If your child finds a way round.<br />What to do first.
           </h1>
           <p style={{ color: 'rgba(255,255,255,.88)', fontSize: 'clamp(1rem, 2vw, 1.2rem)', lineHeight: 1.65, maxWidth: '600px', margin: '0 auto 36px' }}>
-            From 26 May 2027 the big social media platforms will have to keep under 16s off, once Parliament approves the rules. Children are already learning how to get around it. Here is what that looks like, why it is dangerous, and exactly what to do.
+            From 26 May 2027 the big social media platforms will have to keep under 16s off, once Parliament approves the rules. Some children will look for a way round. Here is how to spot it, why it leaves them less protected, and how to talk about it so they keep telling you things.
           </p>
           <Link href="/starter-pack" className="btn btn-gold">
             Start my pathway free
@@ -224,10 +224,10 @@ export default function BanWorkaroundsPage() {
       <section className="section-lg">
         <div className="container">
           <div style={{ textAlign: 'center', marginBottom: '48px' }}>
-            <p className="eyebrow" style={{ marginBottom: '12px' }}>How they get in</p>
-            <h2>Six workarounds every parent needs to know</h2>
+            <p className="eyebrow" style={{ marginBottom: '12px' }}>What it looks like</p>
+            <h2>Six things worth recognising</h2>
             <p style={{ color: 'var(--ink-soft)', fontSize: 'var(--text-md)', maxWidth: '560px', margin: '16px auto 0', lineHeight: 1.65 }}>
-              None of these require technical skill. Most take under five minutes. All of them are already being shared in school corridors.
+              You do not need to know how any of these work. You only need to know what they are when you see one.
             </p>
           </div>
           <div className="three-col">
@@ -249,7 +249,7 @@ export default function BanWorkaroundsPage() {
       <section className="section-lg" style={{ background: 'var(--cream)', borderTop: '1px solid var(--border)', borderBottom: '1px solid var(--border)' }}>
         <div className="container">
           <div style={{ textAlign: 'center', marginBottom: '48px' }}>
-            <p className="eyebrow" style={{ marginBottom: '12px' }}>Why workarounds are worse than no ban</p>
+            <p className="eyebrow" style={{ marginBottom: '12px' }}>Why it matters</p>
             <h2>Getting through is not the same as being safe</h2>
             <p style={{ color: 'var(--ink-soft)', fontSize: 'var(--text-md)', maxWidth: '580px', margin: '16px auto 0', lineHeight: 1.65 }}>
               When a child accesses a platform via a workaround, every safety feature designed for under-16s is gone. They are treated as an adult. That changes everything.

@@ -98,7 +98,7 @@ import { pickChild } from '@/lib/children/select'
 import { readNudgeFacts } from '@/lib/home/nudge-facts'
 import HabitNudge from '@/components/home/HabitNudge'
 import FoldSection from '@/components/dashboard/FoldSection'
-import { getFamilyHandover, offerableChildren, reofferChildren } from '@/lib/handover/settled'
+import { getFamilyHandover, offerableChildren, phoneAgeBand, reofferChildren } from '@/lib/handover/settled'
 import PhoneLaterCard from '@/components/home/PhoneLaterCard'
 import { getWhatYouKeep, keepsLine } from '@/lib/paywall/what-you-keep'
 import { getMovements } from '@/lib/working/movement'
@@ -416,10 +416,9 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
   )
   const hasSchoolConnection = !!schoolConnectionResult.data
   // The child phone link step only belongs once a child is old enough to
-  // have a phone. We record around 9 as the point that starts, so any band
-  // above Foundation (4 to 7) shows it. If the parent set an even younger
+  // have a phone: eleven and over (lib/handover/settled.ts). If the parent set an even younger
   // child, the step simply waits until they move up.
-  const phoneAge = !!child?.age_band && child.age_band !== '4-7'
+  const phoneAge = phoneAgeBand(child?.age_band)
   const hasKidLink = (kidLinksResult.data ?? []).some(k => k.child_id === child?.id)
 
   // What the child has left today, and their sticker count, is childDay from

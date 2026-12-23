@@ -56,7 +56,7 @@ test('it ends in the code from eleven, and the fridge chart leads below that', (
   assert.match(start, /ownPhone \? 'phone' : 'paper'/)
   assert.match(start, /Use a family tablet instead/)
   const page = read('app/(dashboard)/dashboard/quests/page.tsx')
-  assert.equal(page.match(/\['4-7', '8-10'\]\.includes/g).length, 2)
+  assert.equal(page.match(/phoneAgeBand\(/g).length, 2)
   assert.match(start, /ShareQrButton/)
   assert.match(start, /JOBS_ALERTS/)
 })

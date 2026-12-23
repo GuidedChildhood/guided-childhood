@@ -60,7 +60,7 @@ export function GET() {
     link('/kids-app', 'The child app', 'how jobs earn stars and stars buy screen time'),
     link('/agreement', 'The family agreement', 'one page of screen rules a family signs together'),
     link('/evidence', 'The evidence', 'the research stance the product is built on'),
-    link('/ban-workarounds', 'Under 16 ban workarounds', 'what children try and how to lock accounts down'),
+    link('/ban-workarounds', 'Under 16 ban workarounds', 'what to look for, why it matters and what to say'),
     link('/#pricing', 'Plans and prices', 'what is included and what it costs'),
     '',
     '## Guides',
