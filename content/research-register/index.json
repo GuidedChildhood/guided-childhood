@@ -30864,7 +30864,7 @@
    "foundBy": [
     "crossref"
    ],
-   "status": "VERIFIED",
+   "status": "REJECTED",
    "relevanceScore": 8,
    "relevanceBand": "ADJACENT",
    "relevanceParts": {
@@ -30882,11 +30882,11 @@
     "until": "2026-12-15"
    },
    "studyId": "GDC-RR-29464bc814",
-   "version": 2,
+   "version": 5,
    "firstFound": "2026-12-15T09:30:29.812Z",
-   "lastChecked": "2026-12-15T09:30:30.399Z",
-   "changeReason": "automatic dossier: RECORD CONFIRMED",
-   "changedBy": "radar:dossier",
+   "lastChecked": "2026-12-23T09:30:20.735Z",
+   "changeReason": "REVIEW: PASS",
+   "changedBy": "radar:pipeline",
    "dossier": {
     "studyId": "GDC-RR-29464bc814",
     "checkedAt": "2026-12-15T09:30:30.246Z",
@@ -30943,7 +30943,102 @@
     "citedBy": 0,
     "automaticVerdict": "RECORD CONFIRMED"
    },
-   "claudeStatus": "PENDING"
+   "claudeStatus": "CLAUDE REVIEWED",
+   "gate": {
+    "verdict": "PASS",
+    "stage": "REVIEW",
+    "reasons": [],
+    "at": "2026-12-23T09:30:20.726Z"
+   },
+   "claudeReview": {
+    "reviewedAt": "2026-12-23T09:30:20Z",
+    "reviewedBy": "Claude Code, scheduled morning run, 23 December 2026",
+    "proposedTitle": null,
+    "proposedAngle": null,
+    "recommendedPlatforms": [],
+    "verifiedStatistics": [],
+    "productImplications": {
+     "digitalPathwayOS": "No change.",
+     "schoolLesson": "No change.",
+     "parentTool": "No change.",
+     "digi": "No change.",
+     "historyChecker": "No change."
+    },
+    "studyId": "GDC-RR-29464bc814",
+    "verdict": "REJECT",
+    "editorialPriority": "LOW",
+    "reviewBasis": "The full text PDF of the article at doi.org/10.52225/narra.v6i3.3164 (Narra J, Hajar and colleagues, published 15 December 2026), read in this run: abstract, introduction, methods, results, discussion, limitations, conclusion, ethics and funding. Tables were read as text.",
+    "claims": [
+     {
+      "claim": "120 students in grades 5 and 6 at one Islamic elementary school in Banda Aceh, Indonesia, were studied in 2024.",
+      "status": "VERIFIED",
+      "basis": "Methods and Table 1: 120 included, 53 boys and 67 girls, ages 9 to 11, total sampling of one school."
+     },
+     {
+      "claim": "73.5 percent (25 of 34) of children with more than 5 hours a day of parent reported screen time had myopia, against 30.2 percent (26 of 86) of those with 5 hours or less.",
+      "status": "QUALIFIED",
+      "basis": "Results, Table 2. Parent reported on a single questionnaire item at home. 42.5 percent of all children (51 of 120) had myopia."
+     },
+     {
+      "claim": "More than 5 hours a day was associated with greater odds of myopia (crude OR 6.41, 95% CI 2.63 to 15.61, p<0.001).",
+      "status": "QUALIFIED",
+      "basis": "Results. Crude, unadjusted, from a 2 by 2 table. The conclusion itself says \"unadjusted odds\". The CI is wide because only 34 children were in the high group."
+     },
+     {
+      "claim": "Screen time causes myopia in children.",
+      "status": "UNSUPPORTED",
+      "basis": "The authors state the cross sectional design precludes any temporal or causal inference, and that outdoor exposure, near work, viewing distance and parental myopia were not accounted for."
+     }
+    ],
+    "notQuotable": [
+     "That screens cause short sightedness",
+     "The odds ratio as an effect size: it is unadjusted and from one school",
+     "The 5 hour threshold as a UK limit: UK children in this age range do not report anything like that and the paper does not test other cutoffs",
+     "Any figure as a prevalence for Indonesia or anywhere else"
+    ],
+    "urgency": "None. Rejected.",
+    "evidenceConfidence": "HIGH that the paper says what is written here, because the full text was read. LOW as a GDC story: one school, 120 children, a crude odds ratio, and none of the known confounders (outdoor time above all) measured.",
+    "limitations": [
+     "Cross sectional, so no order of events and no cause.",
+     "One private Islamic elementary school in one city, total sampling of 120. Not representative of Indonesia and not UK children.",
+     "Screen time was parent reported on one item, split at 5 hours, which may hide any dose response.",
+     "Myopia was found by Snellen acuity then refractive assessment, with no cycloplegic refraction.",
+     "No adjustment. Outdoor time, near work, viewing distance and parental myopia were not measured.",
+     "No external funding. Ethical approval was stated."
+    ],
+    "contradictoryEvidence": [
+     "The authors themselves note that the ratio of near work to outdoor exposure may be more informative than screen duration, and that the link varies across studies.",
+     "Not searched in this run: larger longitudinal work on near work, outdoor time and myopia, which would be the right basis for any story."
+    ],
+    "whatThisDoesNotProve": [
+     "That screens cause myopia.",
+     "That screen time matters once outdoor time is counted.",
+     "That anything here applies to UK children."
+    ],
+    "mediaMisrepresentation": "Coverage was not searched in this run. The likely misreading is \"children who use screens more than 5 hours are six times more likely to be short sighted\", which drops the word unadjusted and the single school.",
+    "gdcBeliefs": [
+     "Evidence or silence. The finding is real in this small sample and too weak to build on.",
+     "Connection is the protection. Nothing here changes what we teach."
+    ],
+    "recommendedAudience": "Nobody.",
+    "unresolvedQuestions": [
+     "Is there a large, adjusted, longitudinal study that separates screen time from outdoor time, and does it support a calm line for parents?"
+    ],
+    "verification": {
+     "originalSource": "Read the full text PDF on the journal site in this run. It matches the abstract held in the register.",
+     "publicationDate": "Published 15 December 2026 in Narra J volume 6, issue 3, read on the article page.",
+     "statisticsAndDenominators": "120 included. 51 of 120 (42.5 percent) myopic. 25 of 34 (73.5 percent) in the over 5 hour group and 26 of 86 (30.2 percent) in the 5 hour or less group. Crude OR 6.41, 95% CI 2.63 to 15.61.",
+     "sampleAndPopulation": "Students in grades 5 and 6, ages 9 to 11, at one Islamic elementary school in Banda Aceh, Indonesia, all eligible students invited. Not a random or national sample, and not UK.",
+     "researchDesign": "Cross sectional questionnaire plus clinical screening, with a chi squared test and a crude odds ratio. No multivariable model.",
+     "correlationOrCausation": "Association only, unadjusted. Copy would have to say \"was associated with\" and the authors say causal inference is not possible.",
+     "counterEvidence": "Within the paper: the authors cite that outdoor time may protect and that the link varies across studies. No outside search was run in this run.",
+     "strongestObjection": "A careful sceptic would say one school, 120 children and no control for outdoor time or parental myopia means the odds ratio mostly reflects who spends hours indoors.",
+     "practicalImplications": "None we could stand behind. The paper itself calls only for further study.",
+     "claimsNotToMake": "Do not say screens cause myopia, do not quote the odds ratio as a risk, do not use 5 hours as a threshold, and do not apply it to UK children."
+    },
+    "storedAt": "scripts/radar/reviews/GDC-RR-29464bc814.json"
+   },
+   "editorialPriority": "LOW"
   },
   "GDC-RR-92bdeb1a72": {
    "title": "Metaphorical Pathologization of Urban Attachment: A Study of the Seoul Syndrome Phenomenon in Short Video Meme Communication",
@@ -34239,7 +34334,7 @@
    "foundBy": [
     "crossref"
    ],
-   "status": "VERIFIED",
+   "status": "REJECTED",
    "relevanceScore": 8,
    "relevanceBand": "ADJACENT",
    "relevanceParts": {
@@ -34256,11 +34351,11 @@
     "until": "2026-12-21"
    },
    "studyId": "GDC-RR-cf676bfd18",
-   "version": 2,
+   "version": 5,
    "firstFound": "2026-12-21T09:25:47.604Z",
-   "lastChecked": "2026-12-21T09:25:48.493Z",
-   "changeReason": "automatic dossier: RECORD CONFIRMED",
-   "changedBy": "radar:dossier",
+   "lastChecked": "2026-12-23T09:30:20.603Z",
+   "changeReason": "REVIEW: PASS",
+   "changedBy": "radar:pipeline",
    "dossier": {
     "studyId": "GDC-RR-cf676bfd18",
     "checkedAt": "2026-12-21T09:25:48.314Z",
@@ -34315,7 +34410,94 @@
     "citedBy": 0,
     "automaticVerdict": "RECORD CONFIRMED"
    },
-   "claudeStatus": "PENDING"
+   "claudeStatus": "CLAUDE REVIEWED",
+   "gate": {
+    "verdict": "PASS",
+    "stage": "REVIEW",
+    "reasons": [],
+    "at": "2026-12-23T09:30:20.595Z"
+   },
+   "claudeReview": {
+    "reviewedAt": "2026-12-23T09:30:20Z",
+    "reviewedBy": "Claude Code, scheduled morning run, 23 December 2026",
+    "proposedTitle": null,
+    "proposedAngle": null,
+    "recommendedPlatforms": [],
+    "verifiedStatistics": [],
+    "productImplications": {
+     "digitalPathwayOS": "No change.",
+     "schoolLesson": "No change.",
+     "parentTool": "No change.",
+     "digi": "No change.",
+     "historyChecker": "No change."
+    },
+    "studyId": "GDC-RR-cf676bfd18",
+    "verdict": "REJECT",
+    "editorialPriority": "LOW",
+    "reviewBasis": "The full text of the perspective article at doi.org/10.3389/fdgth.2026.2040992 (Frontiers in Digital Health, Benosman, published 21 December 2026, accepted 3 December), read in this run: abstract, introduction, developmental section, discussion, conclusion, funding, conflict and generative AI statements. The reference list was not checked item by item.",
+    "claims": [
+     {
+      "claim": "Highly attuned conversational AI can act as a stable transference target for users, and children and adolescents may be more susceptible.",
+      "status": "UNSUPPORTED",
+      "basis": "Introduction and developmental section. These are hypotheses drawn from psychoanalytic theory. The paper says so itself (\"we hypothesize\", \"warranting further empirical investigation\"). No data are reported."
+     },
+     {
+      "claim": "Repeated exposure to low friction AI interaction may reinforce expectations of unfrustrated responsiveness in young people.",
+      "status": "UNSUPPORTED",
+      "basis": "Developmental section, stated as a hypothesis. The paper also says responsive AI may offer developmental opportunities, including self reflection and emotional expression."
+     },
+     {
+      "claim": "A five layer pipeline from theory to detection and modulation can reduce relational risk.",
+      "status": "UNSUPPORTED",
+      "basis": "Proposed, not tested. Table 1 lists candidate indicators with alternative interpretations and says they need construct validation."
+     }
+    ],
+    "notQuotable": [
+     "Any sentence that says AI causes attachment, dependency or harm to children",
+     "That children are more susceptible than adults: it is a hypothesis in the paper",
+     "The paper as research: it is a position paper with no sample, no measure and no result"
+    ],
+    "urgency": "None. Rejected.",
+    "evidenceConfidence": "HIGH that the paper is a theory piece with no empirical content, because the full text was read. NONE as evidence for any claim about children.",
+    "limitations": [
+     "A perspective article by one author, with no sample, no method and no result.",
+     "Psychoanalytic framing, which is one lens among several and is not tested here.",
+     "The generative AI statement says a chatbot was used for proofreading and improving the text. The ideas are the author's.",
+     "No funding and no conflicts declared."
+    ],
+    "contradictoryEvidence": [
+     "The paper itself says responsive AI can also offer developmental opportunities, so it does not support a one directional risk story.",
+     "Not searched in this run: empirical work on children and AI companions. A story on that topic would need that evidence, not this paper."
+    ],
+    "whatThisDoesNotProve": [
+     "That conversational AI harms attachment in children.",
+     "That children are more vulnerable than adults to AI relationships.",
+     "That any detection or modulation method works."
+    ],
+    "mediaMisrepresentation": "Coverage was not searched in this run. The likely misreading is \"study finds AI is rewiring children's attachment\", which a theory paper with no data cannot support.",
+    "gdcBeliefs": [
+     "Evidence or silence. A hypothesis cannot be quoted as a finding.",
+     "Connection is the protection. The paper's worry about low friction relationships fits our line, but fitting it makes it more important to refuse it as proof."
+    ],
+    "recommendedAudience": "Nobody. It may be useful background for a person reading about AI companions, never as a cited result.",
+    "unresolvedQuestions": [
+     "Is there a measured, peer reviewed study of children and AI companions that a story could be built on instead?"
+    ],
+    "verification": {
+     "originalSource": "Read the full text on the Frontiers site in this run. It is a perspective article, and the abstract calls it a position paper.",
+     "publicationDate": "Received 25 October, revised 23 November, accepted 3 December, published 21 December 2026, all read on the article page.",
+     "statisticsAndDenominators": "There are no statistics and no denominators. Nothing in it can be cleared as a figure.",
+     "sampleAndPopulation": "There is no sample. The paper discusses children and adolescents in general terms from theory.",
+     "researchDesign": "Conceptual framework and research agenda by a single author from a psychoanalytic and developmental perspective. No data collection.",
+     "correlationOrCausation": "Neither is tested. The paper proposes mechanisms. Copy must never say AI causes or leads to anything on this basis.",
+     "counterEvidence": "The paper concedes AI interaction may offer developmental opportunities. No outside search was run in this run, so no empirical counter evidence is recorded.",
+     "strongestObjection": "A careful sceptic would say this is untested theory, that the transference idea is hard to measure at all, and that Table 1 admits the indicators have competing explanations.",
+     "practicalImplications": "None for a parent. It is a research agenda for designers and researchers.",
+     "claimsNotToMake": "Do not say research shows AI harms children, that children form attachments to chatbots, or that any figure supports it. Do not present a position paper as a study."
+    },
+    "storedAt": "scripts/radar/reviews/GDC-RR-cf676bfd18.json"
+   },
+   "editorialPriority": "LOW"
   },
   "GDC-RR-bfba6380eb": {
    "title": "Screen time and associated factors in the first two years of life in a Primary Health Care setting.",
@@ -35517,15 +35699,15 @@
     "uk": []
    },
    "windowSearched": {
-    "since": "2026-12-18",
-    "until": "2026-12-21"
+    "since": "2026-12-20",
+    "until": "2026-12-23"
    },
    "studyId": "GDC-RR-5ba0ecaeb5",
-   "version": 2,
+   "version": 3,
    "firstFound": "2026-12-21T09:25:47.928Z",
-   "lastChecked": "2026-12-21T09:25:49.241Z",
-   "changeReason": "automatic dossier: RECORD CONFIRMED",
-   "changedBy": "radar:dossier",
+   "lastChecked": "2026-12-23T09:27:10.209Z",
+   "changeReason": "discovery run, streams 19,24",
+   "changedBy": "radar:discover",
    "dossier": {
     "studyId": "GDC-RR-5ba0ecaeb5",
     "checkedAt": "2026-12-21T09:25:48.994Z",
@@ -35925,28 +36107,28 @@
    "title": "Digital Meditation Training for Stress Reduction with Parent-Child Dyads: Protocol for a Four-Arm Randomized Controlled Trial.",
    "doi": "10.1097/psy.0000000000001558",
    "pmid": "43222473",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43222473/",
+   "url": "https://doi.org/10.1097/psy.0000000000001558",
    "journal": "Biopsychosocial science and medicine",
    "published": "2026-12-21",
-   "authors": "Guan J, Barbieri-Low N, Goldin P, Hostinar CE",
-   "abstract": "Background: A 2024 U.S. Surgeon General’s Advisory on the Mental Health and Well-being of Parents (Office of the Surgeon General, 2024) raised the alarm about the ongoing mental health crisis among parents and children, emphasizing the interrelatedness of parents’ and children’s stress and emotional well-being. Methods: Building on robust digital mindfulness research in adults and developing avenues in the child and adolescent population, this protocol describes a four-arm randomized controlled trial that will test the mental health and well-being effects of a commercially available digital mindfulness platform with parents practicing alone, children (13-17 years old) practicing alone, parents and children practicing together, and a waitlist control condition. Discussion: Intervention effects will be examined using multilevel models to examine group differences and changes in emotion regulation, perceived stress, and mental health (depressive symptoms and generalized anxiety) at the end of the 8-week trial period. Longitudinal structural equation model analyses will examine bidirectional spillover effects between parents and children (in the child-only and parent-only conditions). We will additionally explore whether improvements in attention regulation, psychological flexibility, and self-compassion at week 4 mediate intervention effects on week 8 emotion regulation, stress, and mental health outcomes. We hypothesize that engaging both parents and children in mindfulness practices together will maximize the benefits of stress reduction and improved mental health for the parent-child dyad relative to the other conditions.",
+   "authors": "Guan J, Barbieri-Low N, Goldin P, Hostinar CE.",
+   "abstract": "<h4>Background</h4>A 2024 U.S. Surgeon General's Advisory on the Mental Health and Well-being of Parents (Office of the Surgeon General, 2024) raised the alarm about the ongoing mental health crisis among parents and children, emphasizing the interrelatedness of parents' and children's stress and emotional well-being.<h4>Methods</h4>Building on robust digital mindfulness research in adults and developing avenues in the child and adolescent population, this protocol describes a four-arm randomized controlled trial that will test the mental health and well-being effects of a commercially available digital mindfulness platform with parents practicing alone, children (13-17 years old) practicing alone, parents and children practicing together, and a waitlist control condition.<h4>Discussion</h4>Intervention effects will be examined using multilevel models to examine group differences and changes in emotion regulation, perceived stress, and mental health (depressive symptoms and generalized anxiety) at the end of the 8-week trial period. Longitudinal structural equation model analyses will examine bidirectional spillover effects between parents and children (in the child-only and parent-only conditions). We will additionally explore whether improvements in attention regulation, psychological flexibility, and self-compassion at week 4 mediate intervention effects on week 8 emotion regulation, stress, and mental health outcomes. We hypothesize that engaging both parents and children in mindfulness practices together will maximize the benefits of stress reduction and improved mental health for the parent-child dyad relative to the other conditions.",
    "isPreprint": false,
    "peerReviewed": true,
    "pubTypes": "Journal Article",
    "grants": [],
    "streams": [
-    "19",
-    "22",
     "01",
     "03",
     "05",
     "08",
     "15",
+    "19",
+    "22",
     "23"
    ],
    "foundBy": [
-    "pubmed",
-    "crossref"
+    "europepmc",
+    "pubmed"
    ],
    "status": "REJECTED",
    "relevanceScore": 11,
@@ -35963,15 +36145,15 @@
     "uk": []
    },
    "windowSearched": {
-    "since": "2026-12-19",
-    "until": "2026-12-22"
+    "since": "2026-12-20",
+    "until": "2026-12-23"
    },
    "studyId": "GDC-RR-59cd3f9057",
-   "version": 5,
+   "version": 6,
    "firstFound": "2026-12-22T09:27:52.196Z",
-   "lastChecked": "2026-12-22T09:30:15.346Z",
-   "changeReason": "REVIEW: PASS",
-   "changedBy": "radar:pipeline",
+   "lastChecked": "2026-12-23T09:27:10.083Z",
+   "changeReason": "discovery run, streams 01,03,05,08,15,19,22,23",
+   "changedBy": "radar:discover",
    "dossier": {
     "studyId": "GDC-RR-59cd3f9057",
     "checkedAt": "2026-12-22T09:27:52.579Z",
@@ -36104,7 +36286,10 @@
     ],
     "storedAt": "scripts/radar/reviews/GDC-RR-59cd3f9057.json"
    },
-   "editorialPriority": "LOW"
+   "editorialPriority": "LOW",
+   "pmcid": null,
+   "citedBy": 0,
+   "openAccess": false
   },
   "GDC-RR-b37a6b53f2": {
    "title": "After-school physical activity in preschool-aged children: a scoping review of definitions, levels and correlates",
@@ -36162,16 +36347,21 @@
    "journal": "PloS one",
    "published": "2026-12-21",
    "authors": "Schemmer J, Schwarz S, Beckmann C, Ahmetovic M, Streit B, Maurer T, Hubmann M, Bürg K, Monks S, Traute M, Binder P, Stentzel U, Schade S, van den Berg N, Ettl J, Bauer I, Martin D",
-   "abstract": "",
+   "abstract": "<h4>Background</h4>Studies show that excessive screen time can have negative effects on child development. The German media guideline provides pediatricians and parents with important recommendations to raise awareness about age-appropriate screen media use. The aim of this study is to evaluate the effectiveness of an intervention being implemented as part of an early regular health examination.<h4>Methods</h4>Pediatric practices are cluster-randomized 1:1 into an intervention group and a control group. The estimated number of parent-child dyads to be recruited is 14,320 (7,160 IG; 7,160 KG). The baseline assessment takes place in a mobile app. Based on the child's screen time reported in the survey, participants in the intervention group are assigned to two subgroups: Parent-child dyads with < 60 minutes/day (normal findings) receive a 1-minute sticker-based education from the pediatrician as part of their regular health examination at the age of three. Parent-child dyads with ≥ 60 minutes/day (excessive screen time) receive approximately 15 minutes of intense media coaching in addition to the signal sticker. The control group receives standard care. After three, six, and nine months, participants answer a question about their child's screen time. The follow-up survey takes place twelve months after the baseline survey. Primary outcome: Screen time after twelve months among children who had excessive screen time prior the intervention. Secondary Outcomes: Screen time and screen media usage, use of AI systems, child development, parental internet use, family activity patterns, walkability of parks and playgrounds, demographics, screen-related diagnoses based on the International Statistical Classification of Diseases and Related Health Problems, 10th Revision, and health care costs. The study consists of an evaluation of effectiveness, a process evaluation, and a health economic evaluation.<h4>Discussion</h4>The study evaluates the effect of sticker-based parent education, both on its own and in combination with media coaching provided by pediatricians during a regular health examination at the age of three. In addition, the diagnoses and costs covered by statutory health insurance that are associated with high screen time are identified.<h4>Trial registration</h4>German Clinical Trials Register DRKS00038600. Registered on 22 December 2025. https://drks.de/search/en/trial/DRKS00038600.",
    "isPreprint": false,
    "peerReviewed": true,
-   "pubTypes": "Journal Article; Clinical Trial Protocol",
+   "pubTypes": "Journal Article; Clinical Trial Protocol; Research Support, Non-U.S. Gov't",
    "grants": [],
    "streams": [
-    "22"
+    "22",
+    "01",
+    "08",
+    "09",
+    "19"
    ],
    "foundBy": [
-    "pubmed"
+    "pubmed",
+    "europepmc"
    ],
    "status": "VERIFIED",
    "relevanceScore": 5,
@@ -36189,15 +36379,15 @@
     "uk": []
    },
    "windowSearched": {
-    "since": "2026-12-19",
-    "until": "2026-12-22"
+    "since": "2026-12-20",
+    "until": "2026-12-23"
    },
    "studyId": "GDC-RR-db49a56709",
-   "version": 2,
+   "version": 3,
    "firstFound": "2026-12-22T09:27:52.258Z",
-   "lastChecked": "2026-12-22T09:27:53.647Z",
-   "changeReason": "automatic dossier: RECORD CONFIRMED",
-   "changedBy": "radar:dossier",
+   "lastChecked": "2026-12-23T09:27:10.172Z",
+   "changeReason": "discovery run, streams 22,01,08,09,19",
+   "changedBy": "radar:discover",
    "dossier": {
     "studyId": "GDC-RR-db49a56709",
     "checkedAt": "2026-12-22T09:27:53.431Z",
@@ -36462,6 +36652,778 @@
     "automaticVerdict": "RECORD CONFIRMED"
    },
    "claudeStatus": "PENDING"
+  },
+  "GDC-RR-608eae1b14": {
+   "title": "What makes mothers sacrifice for their children? From the perspective of tourism affordances",
+   "doi": "10.1108/apjml-03-2026-0623",
+   "pmid": null,
+   "url": "https://doi.org/10.1108/apjml-03-2026-0623",
+   "journal": "Asia Pacific Journal of Marketing and Logistics",
+   "published": "2026-12-23",
+   "authors": "Jose Weng Chou Wong, Liu Xu, Jorge Arnanz, Jun (Justin) Li",
+   "abstract": "Purpose This study explores what makes mothers sacrifice for their children when traveling with their children based on affordance theory and examines how maternal learned helplessness and tourist engagement influence willingness to sacrifice with fathers' involvement as a moderator. Design/methodology/approach A mixed research approach was used. Study 1 identified tourism affordances via online blogs, including two types of freedom and three constraints, and Study 2 validated the model using 377 valid samples. Findings This study extends affordance theory and provides a measurement tool for tourism affordances, emphasizing the combination of positive and negative factors in a mother's willingness to sacrifice for their children. Originality/value This study extends and conceptualizes tourism affordances theory in family tourism, reveals the mechanisms of mothers' willingness to sacrifice for their children and examines how fathers' involvement moderates this effect. This study also discusses the managerial implications for family tourism.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [
+    "Guangdong Provincial Philosophy and Social Sciences Planning Project"
+   ],
+   "citedBy": 0,
+   "streams": [
+    "08",
+    "19"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-20",
+    "until": "2026-12-23"
+   },
+   "studyId": "GDC-RR-608eae1b14",
+   "version": 1,
+   "firstFound": "2026-12-23T09:27:10.008Z",
+   "lastChecked": "2026-12-23T09:27:10.008Z",
+   "changeReason": "discovery run, streams 08,19",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-6cce37957a": {
+   "title": "Impact of Digital Literacy and TVET Competencies on Business Competitiveness among Young Entrepreneurs: The Mediating Effect of Entrepreneurial Innovation",
+   "doi": "10.61688/ajpbs.v7i2.583",
+   "pmid": null,
+   "url": "https://doi.org/10.61688/ajpbs.v7i2.583",
+   "journal": "The Asian Journal of Professional &amp; Business Studies",
+   "published": "2026-12-23",
+   "authors": "Ifeanyi Emmanuel Nuel Okoli, Chinenye Maureen Nuel Okoli",
+   "abstract": "The main objective of this study was to examine the impact of digital literacy and TVET competencies on business competitiveness among young entrepreneurs in Nigeria, with entrepreneurial innovation serving as a mediating variable. The study adopted a survey research design, and the population comprised young entrepreneurs operating businesses across Nigeria. A sample size of 384 respondents was selected through the snowball sampling technique. Primary data were collected using a structured questionnaire designed on a five-point Likert scale, and the instrument was subjected to face and content validity, while its reliability was established using Cronbach's Alpha coefficient. Descriptive statistics comprising frequencies, and means, were used to summarise the data, whereas the hypotheses were tested using Structural Equation Modeling (SEM) with the aid of STATA version 14 at a 5 percent level of significance. The findings revealed that: digital literacy had a positive and significant effect on business competitiveness among young entrepreneurs (β = 0.2118, p = 0.000); TVET competencies had a positive and significant effect on business competitiveness among young entrepreneurs (β = 0.4220, p = 0.000); entrepreneurial innovation had a positive and significant mediating effect on the effect of digital literacy on business competitiveness among young entrepreneurs (Indirect β = 0.1017, p = 0.000); entrepreneurial innovation had a positive and significant mediating effect on the effect of TVET competencies on business competitiveness among young entrepreneurs (Indirect β = 0.1531, p = 0.000). The study concluded that investments in developing digital capabilities and vocational competencies have broader economic value because they enhance the capacity of young entrepreneurs to remain competitive in dynamic markets. Therefore, government agencies responsible for youth entrepreneurship development, such as the National Directorate of Employment (NDE) should organise regular digital literacy training programmes for young entrepreneurs, covering digital marketing, e-commerce, business analytics, financial technology, and business management software to strengthen their competitiveness in the marketplace.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "08",
+    "09",
+    "22"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 3,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [
+     "+3 \\bdigital literacy|media literacy\\"
+    ],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-20",
+    "until": "2026-12-23"
+   },
+   "studyId": "GDC-RR-6cce37957a",
+   "version": 1,
+   "firstFound": "2026-12-23T09:27:10.030Z",
+   "lastChecked": "2026-12-23T09:27:10.030Z",
+   "changeReason": "discovery run, streams 08,09,22",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-2aba04a4eb": {
+   "title": "The moderating role of body type stress in the association between psychosocial stress and social anxiety among children with strabismus",
+   "doi": "10.3389/fpsyg.2026.1894435",
+   "pmid": null,
+   "url": "https://doi.org/10.3389/fpsyg.2026.1894435",
+   "journal": "Frontiers in Psychology",
+   "published": "2026-12-23",
+   "authors": "Shuyue Zhang, Siyu Chen, Shiling Huang, Lijie Wang, Kaichen Yu, Xian Li, Meijie Chu, Xiaojun Ren, Ya Gao, Yi-Chen Chiang",
+   "abstract": "This study is a cross-sectional survey aimed at exploring the impact of different types of stress on the social anxiety experienced by children with strabismus, and analyzing how body type stress moderates these associations and affect social anxiety. The research employed an online questionnaire to collect data from 236 children aged 7–18 years with strabismus at a tertiary eye specialist hospital between June 2022 and October 2023. Utilizing regression analysis, the study investigated the influence of multiple stress sources on children’s social anxiety under the framework of the effects of academic stress, body type stress, and teacher interaction stress. The findings revealed that academic stress ( β = 0.57, p &amp;lt; 0.05), body type stress ( β = 0.76, p &amp;lt; 0.01), and stress from teacher interactions ( β = 0.48, p &amp;lt; 0.1) significantly positively associated with social anxiety in children with strabismus. What is particularly important is that the research has revealed the cumulative effect of these stressors. In particular, body type stress, when experienced by children in the context of friend interaction stress ( β = 0.43, p &amp;lt; 0.01) and teacher interaction stress ( β = 0.53, p &amp;lt; 0.01), significantly amplifies their social anxiety. The significance of this study lies in that by identifying the key stress factors associated with social anxiety in children with strabismus, it can provide a basis for formulating targeted intervention measures and alleviating their social distress. By precisely locating the main stressors, more effective strategies can be developed to reduce social anxiety.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "03",
+    "08",
+    "22"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": -4,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [
+     "-4 \\bprimary care|clinician|physician"
+    ],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-20",
+    "until": "2026-12-23"
+   },
+   "studyId": "GDC-RR-2aba04a4eb",
+   "version": 1,
+   "firstFound": "2026-12-23T09:27:10.048Z",
+   "lastChecked": "2026-12-23T09:27:10.048Z",
+   "changeReason": "discovery run, streams 03,08,22",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-8fc57697a3": {
+   "title": "My mom makes incredible cookies: when and why entrepreneurs’ children serve as effective brand messengers",
+   "doi": "10.1108/jpbm-03-2026-6855",
+   "pmid": null,
+   "url": "https://doi.org/10.1108/jpbm-03-2026-6855",
+   "journal": "Journal of Product &amp; Brand Management",
+   "published": "2026-12-23",
+   "authors": "Yoni Yoon",
+   "abstract": "Purpose Entrepreneurs’ family members, especially their children, increasingly speak for their brands on social media. However, extant research has largely focused on entrepreneurs’ own voices. This study aims to examine whether, why and when a child-voiced message elicits more positive consumer responses than the same message voiced by the entrepreneur. Design/methodology/approach Three online experiments (n = 659) with US and UK participants compared posts voiced by entrepreneurs with those voiced by their children. PROCESS bootstrapping analyses examined the sequentially mediating roles of perceived consumer-brand closeness and communal motive. To test a boundary condition, Study 3 manipulated brand positioning (mainstream versus premium). Findings Child-voiced posts elicit higher purchase intention and a more favorable brand attitude than otherwise identical entrepreneur-voiced posts. This effect is explained by a serial mediation mechanism whereby child-voiced posts increase perceived consumer-brand closeness, which, in turn, strengthens communal motive. Two alternative explanations, perceived product quality and perceived financial need, are not supported. Brand positioning moderates the effect: the child-voice advantage emerges for mainstream brands but not for premium brands. Practical implications This research shows that a brand message can be more persuasive when voiced by the entrepreneur’s child than by the entrepreneur. When choosing between themselves and their children as brand messengers, entrepreneurs should consider their brand positioning, as the child-voice advantage observed for mainstream brands is not evident for premium brands. Originality/value Social media has made child-voiced brand communication an increasingly common practice and this research provides experimental evidence of its branding value. It advances understanding of this phenomenon by identifying the underlying serial mechanism involving perceived consumer-brand closeness and communal motive, as well as the moderating role of brand positioning.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "08",
+    "19"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "VERIFIED",
+   "relevanceScore": 8,
+   "relevanceBand": "ADJACENT",
+   "relevanceParts": {
+    "core": [
+     "+5 \\bsocial media\\b"
+    ],
+    "method": [],
+    "penalty": [],
+    "uk": [
+     "+3 \\bUnited Kingdom|\\bUK\\b|Britain|Br"
+    ]
+   },
+   "windowSearched": {
+    "since": "2026-12-20",
+    "until": "2026-12-23"
+   },
+   "studyId": "GDC-RR-8fc57697a3",
+   "version": 2,
+   "firstFound": "2026-12-23T09:27:10.067Z",
+   "lastChecked": "2026-12-23T09:27:10.738Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-8fc57697a3",
+    "checkedAt": "2026-12-23T09:27:10.481Z",
+    "doi": "10.1108/jpbm-03-2026-6855",
+    "doiResolves": true,
+    "canonicalTitle": "My mom makes incredible cookies: when and why entrepreneurs’ children serve as effective brand messengers",
+    "indexedDate": "2026-12-23",
+    "crossrefOnlineDate": "2026-12-23",
+    "datesAgree": true,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "Journal of Product &amp; Brand Management",
+    "sampleSize": null,
+    "ageRange": null,
+    "country": "UK, US",
+    "design": null,
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": false,
+     "hasEffectSize": false,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": [
+      "n = 659"
+     ]
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": false,
+    "abstractAvailable": true,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "sample size not extractable: do not quote an N",
+     "no effect size found in the available text: do not describe the size of the finding",
+     "no confidence interval found: do not present the estimate as precise"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
+  },
+  "GDC-RR-a89a94ae12": {
+   "title": "Children (and adults) who attend to sources are better at discerning the truth of online news.",
+   "doi": "10.1016/j.cogpsych.2026.101867",
+   "pmid": "43217880",
+   "pmcid": null,
+   "url": "https://doi.org/10.1016/j.cogpsych.2026.101867",
+   "journal": "Cognitive psychology",
+   "published": "2026-12-20",
+   "authors": "Shtulman A, Wang X.",
+   "abstract": "In a news environment polluted by misinformation, the task of discriminating between real news and fake news is an epistemic challenge. How do internet novices approach this task? In two studies, we asked elementary-school-aged children (n = 263) to judge the veracity of stories that had circulated on the internet, some real and some fake. Children were also asked to explain their judgments (Study 1) or were queried on whether they would like more information to make their judgments (Study 2). Children overwhelmingly focused on the plausibility of a story's content rather than the credibility of its source, both when justifying their judgments and when requesting more information. Tutorials encouraging children to focus on source credibility did not improve their truth judgments, though children who spontaneously focused on sources in their justifications and information requests (i.e., before receiving training) were more discerning in their truth judgments as individuals, even when controlling for age and cognitive reflection. Adults (n = 226) who spontaneously focused on sources were also more discerning. These findings indicate that attentiveness to sources is a hallmark of mature news evaluation and that children who exhibit this attentiveness are better positioned to detect online misinformation.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Journal Article",
+   "grants": [],
+   "citedBy": 0,
+   "openAccess": false,
+   "streams": [
+    "05",
+    "11"
+   ],
+   "foundBy": [
+    "europepmc"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-20",
+    "until": "2026-12-23"
+   },
+   "studyId": "GDC-RR-a89a94ae12",
+   "version": 1,
+   "firstFound": "2026-12-23T09:27:10.100Z",
+   "lastChecked": "2026-12-23T09:27:10.100Z",
+   "changeReason": "discovery run, streams 05,11",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-225d9c1e63": {
+   "title": "The development and expert content validation of a pediatric Qatari Arabic speech audiometry tool using AI-generated text-to-speech: a potentially replicable methodology for global languages",
+   "doi": "10.3389/fauot.2026.2048856",
+   "pmid": null,
+   "url": "https://doi.org/10.3389/fauot.2026.2048856",
+   "journal": "Frontiers in Audiology and Otology",
+   "published": "2026-12-23",
+   "authors": "Jarreth Noël Andreas, Lucretia Petersen",
+   "abstract": "Objective To develop and establish content validity of the first pediatric Qatari Arabic (QA) word identification assessment tool using generative AI text-to-speech. Design An exploratory sequential mixed methods design comprised two phases: stimulus development and expert content validation. Candidate words ( n = 70) were selected from published QA corpora with Large Language Model filtering using Google Gemini 2.5 Flash and prespecified QA linguistic criteria, followed by neural text-to-speech synthesis and acoustic normalization. Content was validated through a modified Delphi expert consensus process. Study sample A multidisciplinary panel of four experts (50% native QA speakers) participated in lexical content validation. Two experts evaluated the TTS-generated speech stimuli in the second Delphi round. Results High expert consensus was achieved for the overall materials (S-CVI = 0.95; mean scores = 3.75/4). During initial TTS evaluation, experts independently selected the same preferred Fahad-generated stimulus for each of the 70 candidate words; Version 1 was selected for 25/70 items (35.7%), Version 2 for 25/70 (35.7%), and Version 3 for 20/70 (28.6%). Following item-level comparison with a newer available voice profile (Nasser), consensus selection resulted in an aggregated 44/64 Nasser-generated (68.8%) and 20/64 Fahad-generated (31.3%) final stimuli. The process yielded four phonetically balanced wordlists (16 items each; n = 64) with no significant differences in mean normalized RMS levels ( p = 0.8307) across the generated speech samples. Conclusions The AI-generated QA wordlists and stimuli demonstrate high expert content validity and acoustic normalization, providing a set of candidate speech materials for subsequent psychometric validation in Qatari children. The paper offers a replicable methodology that can potentially be adapted for pediatric speech audiometry in global audiology contexts and underrepresented languages.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "06",
+    "11"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "VERIFIED",
+   "relevanceScore": 4,
+   "relevanceBand": "ADJACENT",
+   "relevanceParts": {
+    "core": [
+     "+4 \\bAI companion|chatbot|conversatio"
+    ],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-20",
+    "until": "2026-12-23"
+   },
+   "studyId": "GDC-RR-225d9c1e63",
+   "version": 2,
+   "firstFound": "2026-12-23T09:27:10.119Z",
+   "lastChecked": "2026-12-23T09:27:11.226Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-225d9c1e63",
+    "checkedAt": "2026-12-23T09:27:10.980Z",
+    "doi": "10.3389/fauot.2026.2048856",
+    "doiResolves": true,
+    "canonicalTitle": "The development and expert content validation of a pediatric Qatari Arabic speech audiometry tool using AI-generated text-to-speech: a potentially replicable methodology for global languages",
+    "indexedDate": "2026-12-23",
+    "crossrefOnlineDate": "2026-12-23",
+    "datesAgree": true,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "Frontiers in Audiology and Otology",
+    "sampleSize": null,
+    "ageRange": null,
+    "country": null,
+    "design": null,
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": true,
+     "hasEffectSize": false,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": [
+      "n = 70",
+      "50%",
+      "35.7%",
+      "28.6%",
+      "68.8%",
+      "31.3%",
+      "n = 64"
+     ]
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": false,
+    "abstractAvailable": true,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "sample size not extractable: do not quote an N",
+     "no effect size found in the available text: do not describe the size of the finding",
+     "no confidence interval found: do not present the estimate as precise"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
+  },
+  "GDC-RR-e54167b7f7": {
+   "title": "Beyond Interviews: WhatsApp Voice Diaries as a Reflexive Qualitative Method Among Mothers of Children With Learning Disabilities in Swat, Pakistan",
+   "doi": "10.1111/cfs.70324",
+   "pmid": null,
+   "url": "https://doi.org/10.1111/cfs.70324",
+   "journal": "Child &amp; Family Social Work",
+   "published": "2026-12-22",
+   "authors": "Wasif Khan, Umar Daraz, Ahmad M. Alghraibeh, Taimoor Tabasum, Zhang Shiyong",
+   "abstract": "ABSTRACT This study examined WhatsApp voice diaries as a reflexive qualitative method among mothers of children with learning disabilities in Swat District, Pakistan. Guided by interpretivist and constructivist perspectives, with feminist and phenomenological sensitivities, the study explored participation, emotional narration, agency, researcher participant relationships, and ethical challenges. A qualitative narrative inquiry design incorporated elements of reflexive digital ethnography. Twenty mothers contributed WhatsApp voice diaries over 9 weeks, supplemented by follow‐up reflexive interviews and researcher field notes. Data were analysed using Braun and Clarke's reflexive thematic analysis. Five themes addressed perceived safety and flexibility, emotional narration, control over storytelling, digital intimacy, and ethical tensions. Participants described choosing recording times, negotiating disclosure, and expressing experiences through words, tone, pauses, and silence. These opportunities remained shaped by household privacy, caregiving responsibilities, and researcher responsiveness. Emotional closeness coexisted with vulnerability, while identifiable voices raised confidentiality concerns. The findings suggest that voice diaries can support flexible caregiver participation without guaranteeing safety, unrestricted agency, or superiority over interviews.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "08",
+    "13",
+    "19",
+    "20"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-20",
+    "until": "2026-12-23"
+   },
+   "studyId": "GDC-RR-e54167b7f7",
+   "version": 1,
+   "firstFound": "2026-12-23T09:27:10.137Z",
+   "lastChecked": "2026-12-23T09:27:10.137Z",
+   "changeReason": "discovery run, streams 08,13,19,20",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-203bc5eb3d": {
+   "title": "Visual Communication Campaign for the Prevention of Sexual Harassment Against Women in Semarang City",
+   "doi": "10.31937/ultimart.v19i2.4554",
+   "pmid": null,
+   "url": "https://doi.org/10.31937/ultimart.v19i2.4554",
+   "journal": "Ultimart: Jurnal Komunikasi Visual",
+   "published": "2026-12-23",
+   "authors": "Eka Aditya, Daniar Wikan Setyanto",
+   "abstract": "Sexual violence against women is a major problem involving various aspects, such as social, cultural, legal, and human rights. This problem not only harms victims physically but also causes psychological trauma. Therefore, it is important for governments and individuals to pay more attention to efforts to create a safe environment, especially for women and children. Education through Public Service Announcements (PSAs) is one way to reduce sexual violence and educate the public. This research is important because it can demonstrate the benefits of education about sexual violence and support for government programs, as well as improve students' knowledge and skills in research and social campaigns. This research uses a qualitative descriptive methodology. The design method used is the Robin Landa method, a method that uses five steps: orientation, analysis, concept, design, and implementation. This research produced public service announcements in the form of social media posters and various merchandise to educate about the important role of adults in creating a safe environment. The conclusion of this study is that preventing sexual violence is a shared responsibility that must begin early through sex education in families, schools, and communities so that children understand body boundaries, privacy, and how to protect themselves. This theme is planned to be explored again through comic-based media research. This action was taken to provide learning media that not only provides information, but is also visually appealing to young people in Semarang City.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "05",
+    "07",
+    "12",
+    "13",
+    "16",
+    "21",
+    "22"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "VERIFIED",
+   "relevanceScore": 5,
+   "relevanceBand": "ADJACENT",
+   "relevanceParts": {
+    "core": [
+     "+5 \\bsocial media\\b"
+    ],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-20",
+    "until": "2026-12-23"
+   },
+   "studyId": "GDC-RR-203bc5eb3d",
+   "version": 2,
+   "firstFound": "2026-12-23T09:27:10.156Z",
+   "lastChecked": "2026-12-23T09:27:10.971Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-203bc5eb3d",
+    "checkedAt": "2026-12-23T09:27:10.749Z",
+    "doi": "10.31937/ultimart.v19i2.4554",
+    "doiResolves": true,
+    "canonicalTitle": "Visual Communication Campaign for the Prevention of Sexual Harassment Against Women in Semarang City",
+    "indexedDate": "2026-12-23",
+    "crossrefOnlineDate": "2026-12-23",
+    "datesAgree": true,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "Ultimart: Jurnal Komunikasi Visual",
+    "sampleSize": null,
+    "ageRange": null,
+    "country": null,
+    "design": "qualitative",
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": false,
+     "hasEffectSize": false,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": []
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": true,
+    "abstractHedges": false,
+    "abstractAvailable": true,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "sample size not extractable: do not quote an N",
+     "no effect size found in the available text: do not describe the size of the finding",
+     "no confidence interval found: do not present the estimate as precise",
+     "the abstract itself uses causal language without hedging. Check the design supports it before repeating any of that wording."
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
+  },
+  "GDC-RR-424fb53119": {
+   "title": "Generative artificial intelligence use and perceived professional readiness among Saudi youth in the Riyadh region: the roles of digital skills and AI literacy",
+   "doi": "10.3389/fpsyg.2026.1977169",
+   "pmid": null,
+   "url": "https://doi.org/10.3389/fpsyg.2026.1977169",
+   "journal": "Frontiers in Psychology",
+   "published": "2026-12-23",
+   "authors": "Suad Dukhaykh",
+   "abstract": "Introduction The rapid integration of generative artificial intelligence (GenAI) raises important questions about its relevance to professional readiness. Drawing on Human Capital Theory and Social Cognitive Theory, this study examines the association between GenAI use and perceived professional readiness, considering digital skills as a mediator and artificial intelligence (AI) literacy as a moderator. Methods Cross-sectional data were collected from 593 Saudi university students, recent graduates, and early-career professionals and analyzed using confirmatory factor analysis and observed-variable path analysis. Results GenAI use was positively associated with digital skills but negatively associated with perceived professional readiness after accounting for other predictors at the mean level of AI literacy. Digital skills exhibited a positive indirect association, indicating a competitive mediation pattern, while AI literacy attenuated the negative direct association. Discussion These findings advance a competency-centered perspective on AI-enabled workforce preparation by distinguishing technological engagement from transferable digital competencies and AI-specific capabilities. Practical implications emphasize competency-based education, targeted AI literacy interventions, and independent performance assessments.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [
+    "King Saud University"
+   ],
+   "citedBy": 0,
+   "streams": [
+    "05",
+    "08",
+    "11",
+    "18",
+    "19",
+    "22"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-20",
+    "until": "2026-12-23"
+   },
+   "studyId": "GDC-RR-424fb53119",
+   "version": 1,
+   "firstFound": "2026-12-23T09:27:10.189Z",
+   "lastChecked": "2026-12-23T09:27:10.189Z",
+   "changeReason": "discovery run, streams 05,08,11,18,19,22",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-1e5c1cc0c3": {
+   "title": "Persistent Impact of Adverse Childhood Experiences on School Readiness in U.S. Preschoolers Despite Intervenable Factors.",
+   "doi": "10.1016/j.acap.2026.103779",
+   "pmid": "43223447",
+   "pmcid": null,
+   "url": "https://doi.org/10.1016/j.acap.2026.103779",
+   "journal": "Academic pediatrics",
+   "published": "2026-12-21",
+   "authors": "Zhao P, Amanullah S, Gjelsvik A.",
+   "abstract": "<h4>Objectives</h4>To assess the negative relationship between the cumulative adverse childhood experiences (ACEs) and school readiness (SR) in children aged 3 to 5 years using an updated measure of SR, and to examine whether intervenable factors (IFs) mitigate this relationship.<h4>Methods</h4>We analyzed data from 22,473 preschoolers in the 2022-2023 nationally representative, cross-sectional, caregiver-response National Survey of Children's Health (NSCH). Multivariable ordinal logistic regression analysis assessed the association between cumulative number of ACEs and age-appropriate SR (categorized as \"on track,\" \"emerging,\" \"need support\"). Modifying effects of four IFs: family literacy activities, screen time, sleep duration, and bedtime routine were assessed. All analyses accounted for complex survey design and weighting.<h4>Results</h4>29.9% of 22,473 preschool children experienced 1+ ACEs, and 65.0% were \"on track\" for SR while 8.3% \"needed support\". Adjusted analysis showed the odds of SR reduces significantly as the number of ACEs increases when compared to those with no ACEs: 1 ACE AOR 1.74 (95% CI [1.48, 2.03]); 4+ ACEs AOR 3.44 (95% CI [2.39, 4.96]). A significant negative dose-response between ACE number and SR was found (AOR = 1.34, p<0.001). None of the four IFs consistently mitigated this relationship across all ACE levels.<h4>Conclusion</h4>This study demonstrates the consistent negative effect of ACEs on SR in preschool children despite IFs, using an updated SR measure that emphasizes motor development. Findings underscore the need for dynamic strategies to prevent and support families affected by ACEs.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Journal Article",
+   "grants": [],
+   "citedBy": 0,
+   "openAccess": false,
+   "streams": [
+    "04",
+    "08",
+    "18",
+    "19",
+    "21"
+   ],
+   "foundBy": [
+    "europepmc"
+   ],
+   "status": "HOLD",
+   "relevanceScore": 9,
+   "relevanceBand": "CORE",
+   "relevanceParts": {
+    "core": [
+     "+5 \\bscreen time\\b",
+     "+2 \\bsleep\\b"
+    ],
+    "method": [
+     "+2 \\bnationally representative\\b"
+    ],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-20",
+    "until": "2026-12-23"
+   },
+   "studyId": "GDC-RR-1e5c1cc0c3",
+   "version": 5,
+   "firstFound": "2026-12-23T09:27:10.227Z",
+   "lastChecked": "2026-12-23T09:30:20.860Z",
+   "changeReason": "REVIEW: PASS",
+   "changedBy": "radar:pipeline",
+   "dossier": {
+    "studyId": "GDC-RR-1e5c1cc0c3",
+    "checkedAt": "2026-12-23T09:27:10.412Z",
+    "doi": "10.1016/j.acap.2026.103779",
+    "doiResolves": true,
+    "canonicalTitle": "Persistent Impact of Adverse Childhood Experiences on School Readiness in U.S. Preschoolers Despite Intervenable Factors.",
+    "indexedDate": "2026-12-21",
+    "crossrefOnlineDate": "2026-12",
+    "datesAgree": true,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "Academic pediatrics",
+    "sampleSize": null,
+    "ageRange": "3 to 5",
+    "country": null,
+    "design": "cross-sectional",
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": true,
+     "hasPValue": true,
+     "hasEffectSize": false,
+     "hasAbsoluteRisk": true,
+     "quotedNumbers": [
+      "29.9%",
+      "65.0%",
+      "8.3%",
+      "95%"
+     ]
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": true,
+    "abstractAvailable": true,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "sample size not extractable: do not quote an N",
+     "no effect size found in the available text: do not describe the size of the finding"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "CLAUDE REVIEWED",
+   "gate": {
+    "verdict": "PASS",
+    "stage": "REVIEW",
+    "reasons": [],
+    "at": "2026-12-23T09:30:20.852Z"
+   },
+   "claudeReview": {
+    "reviewedAt": "2026-12-23T09:30:20Z",
+    "reviewedBy": "Claude Code, scheduled morning run, 23 December 2026",
+    "proposedTitle": null,
+    "proposedAngle": null,
+    "recommendedPlatforms": [],
+    "verifiedStatistics": [],
+    "productImplications": {
+     "digitalPathwayOS": "No change.",
+     "schoolLesson": "No change.",
+     "parentTool": "No change.",
+     "digi": "No change.",
+     "historyChecker": "No change."
+    },
+    "studyId": "GDC-RR-1e5c1cc0c3",
+    "verdict": "HOLD",
+    "editorialPriority": "LOW",
+    "reviewBasis": "The abstract only, as held by Europe PMC and the register (Academic Pediatrics, doi.org/10.1016/j.acap.2026.103779, first published 21 December 2026). The publisher page (Elsevier, via linkinghub) returned a redirect stub of under 3 KB and there is no open access copy, so methods, tables and the screen time result were not read. Nothing from it is cleared.",
+    "claims": [
+     {
+      "claim": "In 22,473 preschoolers (3 to 5) from the 2022 to 2023 National Survey of Children's Health, 29.9 percent had one or more adverse childhood experiences, and 65.0 percent were on track for school readiness.",
+      "status": "QUALIFIED",
+      "basis": "Abstract only, as stated. Caregiver reported, cross sectional, weighted survey."
+     },
+     {
+      "claim": "Odds of lower school readiness rose with the number of ACEs (1 ACE AOR 1.74, 95% CI 1.48 to 2.03; 4 or more AOR 3.44, 95% CI 2.39 to 4.96).",
+      "status": "QUALIFIED",
+      "basis": "Abstract only. The tables, the covariates and the ordinal model were not read."
+     },
+     {
+      "claim": "None of four intervenable factors (family literacy activities, screen time, sleep duration, bedtime routine) consistently mitigated the link.",
+      "status": "UNSUPPORTED",
+      "basis": "Abstract only. The screen time modifier result is the only part that touches us, and it was not read. The abstract's wording \"consistent negative effect\" is causal language for a cross sectional survey."
+     }
+    ],
+    "notQuotable": [
+     "That ACEs reduce school readiness: the design is cross sectional and caregiver reported",
+     "That screen time or bedtime routines do or do not protect children from ACEs: the screen time result was not read",
+     "Any of the figures until the full text is read"
+    ],
+    "urgency": "None. Held until the full text can be read.",
+    "evidenceConfidence": "LOW. Abstract only. Even if read in full, the main finding is about adversity, which is not what we teach, and the part about screen time is one of four modifiers.",
+    "limitations": [
+     "Abstract only, so no check of methods, tables or the screen time result.",
+     "Cross sectional and caregiver reported, so no order of events and no cause.",
+     "US national survey. Not UK children.",
+     "Screen time here is one of four modifiers and is not the study's focus."
+    ],
+    "contradictoryEvidence": [
+     "Not read. The abstract reports that the modifiers did not consistently mitigate the link, which is itself a null on screen time and on bedtime routine, and cuts against any \"routines protect\" line."
+    ],
+    "whatThisDoesNotProve": [
+     "That screens or routines do not matter for children who have had adversity.",
+     "That ACEs cause lower school readiness.",
+     "Anything about UK children."
+    ],
+    "mediaMisrepresentation": "Coverage was not searched in this run. The likely misreading is \"routines and limits do not help children with adverse experiences\", which the abstract does not establish.",
+    "gdcBeliefs": [
+     "Evidence or silence. We cannot clear a figure we have not read.",
+     "Connection is the protection. A finding about adversity should be handled with the greatest care and never used to blame parents."
+    ],
+    "recommendedAudience": "Nobody yet.",
+    "unresolvedQuestions": [
+     "What does the full text say about the screen time modifier, and how was screen time measured?"
+    ],
+    "verification": {
+     "originalSource": "The abstract was read through Europe PMC. The publisher page could not be read in this run, so the original source was not fully checked.",
+     "publicationDate": "First published 21 December 2026 according to Europe PMC. Not confirmed on the publisher page.",
+     "statisticsAndDenominators": "22,473 preschoolers, 29.9 percent with one or more ACEs, 65.0 percent on track and 8.3 percent needing support, as the abstract states. Subgroup sizes and the weighting were not read.",
+     "sampleAndPopulation": "US children aged 3 to 5 in the 2022 to 2023 National Survey of Children's Health, nationally representative and caregiver reported. Not UK.",
+     "researchDesign": "Cross sectional survey with multivariable ordinal logistic regression and complex survey weighting, per the abstract. The model details were not read.",
+     "correlationOrCausation": "Association only. The abstract uses \"negative effect\", which the design cannot support, so copy must say \"was associated with\".",
+     "counterEvidence": "The abstract itself reports that no modifier consistently softened the link. No outside search was run in this run.",
+     "strongestObjection": "A careful sceptic would say a caregiver reported survey cannot separate adversity from the family circumstances that come with it, and that a school readiness measure weighted to motor development is a narrow outcome.",
+     "practicalImplications": "None, and none can be written until the full text is read. A line that implied routines do not help would be unsafe.",
+     "claimsNotToMake": "Do not say ACEs cause poor school readiness, that screen time or bedtime routines do or do not help, or that this applies to UK children. Do not quote a figure beyond the abstract."
+    },
+    "storedAt": "scripts/radar/reviews/GDC-RR-1e5c1cc0c3.json"
+   },
+   "editorialPriority": "LOW"
   }
  },
  "keys": {
@@ -37901,6 +38863,39 @@
   "title:parental use of social media as a source of information on children s speech": "GDC-RR-fda9551846",
   "doi:10.1017/s0029665126106983": "GDC-RR-0056f379e9",
   "url:doi.org/10.1017/s0029665126106983": "GDC-RR-0056f379e9",
-  "title:digital persuasion the role of apps and influencer marketing in shaping young people s": "GDC-RR-0056f379e9"
+  "title:digital persuasion the role of apps and influencer marketing in shaping young people s": "GDC-RR-0056f379e9",
+  "doi:10.1108/apjml-03-2026-0623": "GDC-RR-608eae1b14",
+  "url:doi.org/10.1108/apjml-03-2026-0623": "GDC-RR-608eae1b14",
+  "title:what makes mothers sacrifice for their children from the perspective of tourism affordances": "GDC-RR-608eae1b14",
+  "doi:10.61688/ajpbs.v7i2.583": "GDC-RR-6cce37957a",
+  "url:doi.org/10.61688/ajpbs.v7i2.583": "GDC-RR-6cce37957a",
+  "title:impact of digital literacy and tvet competencies on business competitiveness among young entrepreneurs the": "GDC-RR-6cce37957a",
+  "doi:10.3389/fpsyg.2026.1894435": "GDC-RR-2aba04a4eb",
+  "url:doi.org/10.3389/fpsyg.2026.1894435": "GDC-RR-2aba04a4eb",
+  "title:the moderating role of body type stress in the association between psychosocial stress and": "GDC-RR-2aba04a4eb",
+  "doi:10.1108/jpbm-03-2026-6855": "GDC-RR-8fc57697a3",
+  "url:doi.org/10.1108/jpbm-03-2026-6855": "GDC-RR-8fc57697a3",
+  "title:my mom makes incredible cookies when and why entrepreneurs children serve as effective brand": "GDC-RR-8fc57697a3",
+  "url:doi.org/10.1097/psy.0000000000001558": "GDC-RR-59cd3f9057",
+  "doi:10.1016/j.cogpsych.2026.101867": "GDC-RR-a89a94ae12",
+  "pmid:43217880": "GDC-RR-a89a94ae12",
+  "url:doi.org/10.1016/j.cogpsych.2026.101867": "GDC-RR-a89a94ae12",
+  "title:children and adults who attend to sources are better at discerning the truth of": "GDC-RR-a89a94ae12",
+  "doi:10.3389/fauot.2026.2048856": "GDC-RR-225d9c1e63",
+  "url:doi.org/10.3389/fauot.2026.2048856": "GDC-RR-225d9c1e63",
+  "title:the development and expert content validation of a pediatric qatari arabic speech audiometry tool": "GDC-RR-225d9c1e63",
+  "doi:10.1111/cfs.70324": "GDC-RR-e54167b7f7",
+  "url:doi.org/10.1111/cfs.70324": "GDC-RR-e54167b7f7",
+  "title:beyond interviews whatsapp voice diaries as a reflexive qualitative method among mothers of children": "GDC-RR-e54167b7f7",
+  "doi:10.31937/ultimart.v19i2.4554": "GDC-RR-203bc5eb3d",
+  "url:doi.org/10.31937/ultimart.v19i2.4554": "GDC-RR-203bc5eb3d",
+  "title:visual communication campaign for the prevention of sexual harassment against women in semarang city": "GDC-RR-203bc5eb3d",
+  "doi:10.3389/fpsyg.2026.1977169": "GDC-RR-424fb53119",
+  "url:doi.org/10.3389/fpsyg.2026.1977169": "GDC-RR-424fb53119",
+  "title:generative artificial intelligence use and perceived professional readiness among saudi youth in the riyadh": "GDC-RR-424fb53119",
+  "doi:10.1016/j.acap.2026.103779": "GDC-RR-1e5c1cc0c3",
+  "pmid:43223447": "GDC-RR-1e5c1cc0c3",
+  "url:doi.org/10.1016/j.acap.2026.103779": "GDC-RR-1e5c1cc0c3",
+  "title:persistent impact of adverse childhood experiences on school readiness in u s preschoolers despite": "GDC-RR-1e5c1cc0c3"
  }
 }
