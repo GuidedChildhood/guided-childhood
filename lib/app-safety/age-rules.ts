@@ -1,4 +1,4 @@
-import { AGE_16_LINE } from '@gc/shared/social-media-law'
+import { AGE_16_LINE, BANNED_PLATFORMS, fullBanActive } from '@gc/shared/social-media-law'
 import type { AppEntry } from './types'
 
 // WHAT THE APP ITSELF DOES AT EACH AGE.
@@ -339,6 +339,9 @@ export function nextAgeRule(slug: string, age: number): { rule: AgeRule; years: 
 export function nextChangeLine(app: Pick<AppEntry, 'slug' | 'name'>, age: number): string | null {
   const next = nextAgeRule(app.slug, age)
   if (!next) return null
+  // Once social media starts at 16, "At 13 TikTok allows an account" is no longer
+  // something coming up for a child in the UK.
+  if (fullBanActive && next.rule.from < 16 && BANNED_PLATFORMS.includes(app.name)) return null
   const when = next.years === 1 ? 'next birthday' : `in ${next.years} years`
   return `Coming up ${when}: ${next.rule.does}`
 }

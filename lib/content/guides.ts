@@ -706,7 +706,7 @@ export const GUIDES: Guide[] = [
       items: [
         { age: 'Ages 9 to 10', body: 'The ask is about belonging. No accounts yet, and plenty of watching together: let them show you what their friends share, and talk about who made it and why.' },
         { age: 'Ages 11 to 12', body: 'The phone arrives and group chats begin. This is practice for the feed: what to do when something unkind is posted, when to leave a chat, when to come to you.' },
-        { age: 'Age 13 and over', body: `${fullBanActive ? '' : 'Thirteen is the age the apps set today. '}${AGE_16_LINE} Whatever the date, the skills are the same, and they are learned with you alongside.` },
+        { age: 'Age 13 and over', body: `${fullBanActive ? '' : 'Thirteen is the age the apps set today. '}${AGE_16_LINE} Whatever the age, the skills are the same, and they are learned with you alongside.` },
       ],
     },
     avoid: {

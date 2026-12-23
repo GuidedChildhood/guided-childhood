@@ -139,7 +139,7 @@ export const PHONE_NOTES: Record<PhoneAge, PhoneNote> = {
     answer: 'At 13, most children are ready for a smartphone with guidelines you agreed together, and the years to 16 are for practice: group chats, games and how a feed chooses what to show.',
     description: 'At 13 most children are ready for a smartphone with agreed guidelines. What to practise in the years to 16, what to agree, and what still waits.',
     hubLabel: 'A smartphone with agreed family guidelines',
-    readyFor: 'Thirteen is the age most big apps set today, which means a child can sign up, not that every child is ready to. A smartphone with guidelines you agreed together suits most thirteen year olds. Add things one at a time rather than all at once, so you can both see how each one sits in their week.',
+    readyFor: `Thirteen is the age ${fullBanActive ? 'most messaging apps set' : 'most big apps set today'}, which means a child can sign up, not that every child is ready to. A smartphone with guidelines you agreed together suits most thirteen year olds. Add things one at a time rather than all at once, so you can both see how each one sits in their week.`,
     waits: 'On our pathway, social media waits for 16, whatever age an app sets. Some features wait longer by the apps\' own rules too: TikTok sets 16 for direct messages, and Character AI sets 16 in the UK. Check the app\'s page for thirteen year olds together.',
     apps: ['instagram', 'snapchat', 'tiktok', 'discord'],
     agreement: 'Rewrite the agreement together for the teenage years: fewer rules, more of them set by your child, and a date each term to look at it again.',

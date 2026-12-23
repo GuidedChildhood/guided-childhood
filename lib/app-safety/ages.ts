@@ -1,3 +1,4 @@
+import { fullBanActive } from '@gc/shared/social-media-law'
 import { bandForYears } from '@/lib/children/age'
 import { getStageFromAgeBand } from '@/lib/content/stages'
 
@@ -68,7 +69,9 @@ export const AGE_NOTES: Record<Age, AgeNote> = {
   },
   13: {
     years: 'Year 8 or Year 9',
-    changes: 'Thirteen is the minimum age most big apps set today, but a birthday is not a readiness test. Teen accounts and their default protections are designed for exactly this age, if the date of birth entered is real.',
+    changes: fullBanActive
+      ? 'Thirteen is the minimum age most messaging apps set, but a birthday is not a readiness test.'
+      : 'Thirteen is the minimum age most big apps set today, but a birthday is not a readiness test. Teen accounts and their default protections are designed for exactly this age, if the date of birth entered is real.',
     thisMonth: 'Check that any account they already have uses their real date of birth, so the teen protections are on, and go through the settings side by side.',
   },
   14: {
