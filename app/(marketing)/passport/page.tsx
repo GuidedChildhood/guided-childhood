@@ -78,7 +78,7 @@ export default function PassportPage() {
             As the UK lowers the voting age to 16, a teenager can meet their first vote and their first social media in the same year. Two of the biggest things they will ever do, arriving together, with no run up. That is the cliff edge.
           </p>
           <p style={{ ...BODY, color: 'var(--ink-soft)', margin: 0 }}>
-            The passport builds the ramp. Practice, a step at a time, through the school years, so by 16 your child already knows the ground under their feet. Preparing, not postponing.
+            The passport builds the ramp. Practice, a step at a time, through the school years, so 16 comes after years of practice together. Preparing, not postponing.
           </p>
         </div>
 

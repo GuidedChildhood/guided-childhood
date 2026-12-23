@@ -21,6 +21,15 @@ export const SOCIAL_MEDIA_LAW: SocialMediaLaw = normaliseSocialMediaLaw(process.
 export const banIsActive = SOCIAL_MEDIA_LAW !== 'none'
 export const fullBanActive = SOCIAL_MEDIA_LAW === 'full_ban_u16'
 
+/**
+ * The age 16 change in one sentence for a parent, for any page. A plan until the
+ * flag flips, then a fact, so no page is left saying "once Parliament approves"
+ * after 26 May 2027.
+ */
+export const AGE_16_LINE = fullBanActive
+  ? 'In the UK, social media now starts at 16.'
+  : 'The government plans to move the age for social media to 16 from 26 May 2027, once Parliament approves.'
+
 // Config-driven platform list. Edit here when Regulations finalise the UK list.
 // Current status (7 December 2026): the platforms the government expects to be in
 // scope. Ofcom publishes the list of large services by 7 May 2027; edit here then.

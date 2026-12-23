@@ -1,3 +1,4 @@
+import { AGE_16_LINE, fullBanActive } from '@gc/shared/social-media-law'
 import { DEVICE_ISSUES, type DeviceIssue } from './device-issues'
 
 // THE GUIDES: one public page per question a parent actually types.
@@ -379,7 +380,7 @@ export const GUIDES: Guide[] = [
       q: 'What should I do before buying a first phone?',
       items: [
         { title: 'Write the plan a year early', body: 'Year 5 is the time, while it is still a plan and nobody is asking daily. Put it on one sheet and both sign it.' },
-        { title: 'Decide which phone does the job', body: 'A basic phone covers the journey and the calls. A smartphone can be set up to start the same way, with downloads needing your approval and the screen time settings on from the first day.' },
+        { title: 'Decide which phone does the job', body: 'A basic phone covers the journey and the calls. A smartphone for secondary school can be set up to start the same way, with downloads needing your approval and the screen time settings on from the first day.' },
         { title: 'Set it up before they see it', body: 'Do the settings the night before, with the box closed. Changing them later, with your child watching, feels like something being taken away.' },
         { title: 'Agree what gets added, and when', body: 'Start with calls, texts and maps. Name what comes next and what you want to see first, so each new app is a step they reached and you are not deciding from scratch every time they ask.' },
         { title: 'Say the promise', body: 'Telling you about something bad never costs them the phone. Say it before the first day, and say it again.' },
@@ -705,7 +706,7 @@ export const GUIDES: Guide[] = [
       items: [
         { age: 'Ages 9 to 10', body: 'The ask is about belonging. No accounts yet, and plenty of watching together: let them show you what their friends share, and talk about who made it and why.' },
         { age: 'Ages 11 to 12', body: 'The phone arrives and group chats begin. This is practice for the feed: what to do when something unkind is posted, when to leave a chat, when to come to you.' },
-        { age: 'Age 13 and over', body: 'Thirteen is the age the apps set today, and the government plans to move it to 16 on 26 May 2027, once Parliament approves. Whatever the date, the skills are the same, and they are learned with you alongside.' },
+        { age: 'Age 13 and over', body: `${fullBanActive ? '' : 'Thirteen is the age the apps set today. '}${AGE_16_LINE} Whatever the date, the skills are the same, and they are learned with you alongside.` },
       ],
     },
     avoid: {

@@ -54,9 +54,9 @@ more than the contents of three and four.
 These are roughly what shows before "see more". Paste them above whatever is there.
 
 ```
-Most parents are fighting about screens every night with no plan for what comes next.
+Many parents are fighting about screens at night with no plan for what comes next.
 I built Guided Childhood to give them one: ten minutes a day, parent and child together, from the first tablet to the first phone, and on to social media at 16.
-The rules say when. We help with how. Start with the stage check: three questions, no sign up, first link in Featured.
+For social media, the rules will say when. We help with how. Start with the stage check: three questions, no sign up, first link in Featured.
 ```
 
 ## The banner
@@ -69,6 +69,8 @@ there. It points at Featured, so set Featured first.
 
 Button names are from LinkedIn's own help pages, read 23 December 2026.
 
+0. **Keep a copy.** Paste your current headline, About, button address and website
+   into a note first.
 1. **Stop the announcements.** Me, Settings & Privacy, Visibility, Share profile
    updates, Off. (help a529062)
 2. **Featured.** On the profile, scroll to Featured, press the Edit icon. Add the
@@ -76,7 +78,8 @@ Button names are from LinkedIn's own help pages, read 23 December 2026.
    put it first and the newsletter second. (a550399) Removing an item cannot be
    undone, so reorder rather than remove.
 3. **Headline.** Edit icon in the top box, replace the headline, Save. (a547248)
-4. **About.** Edit icon beside About, paste the three lines on top, Save. (a553140)
+4. **About.** Edit icon beside About, paste the three lines on top, delete any older
+   version of them, including "ready for a phone", Save. (a553140)
 5. **The button.** Same Edit icon in the top box, scroll to Custom button, Edit
    custom button, choose Visit my website, paste the button address, Done.
    (a1484520) **Edit it, never press Remove.** LinkedIn's page says it can be
@@ -87,5 +90,5 @@ Button names are from LinkedIn's own help pages, read 23 December 2026.
    one above, Save. Up to three are allowed. (a548010)
 7. **Banner.** Camera or Edit icon on the cover, Change photo, upload the file,
    Apply. (a568217)
-8. **Check it on the phone, signed out or as a visitor.** Tap the button and the
-   first Featured link. Both should open question one of the stage check.
+8. **Ask a friend to check it, signed in to their own LinkedIn.** They tap the button
+   and the first Featured link. Both should open question one of the stage check.

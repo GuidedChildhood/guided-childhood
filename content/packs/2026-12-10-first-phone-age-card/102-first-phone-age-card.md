@@ -17,7 +17,7 @@ Everyone wants to know the right age for a first phone. So I put every number I 
 
 The apps have their own. WhatsApp says 13. TikTok says 13 for an account, 16 for direct messages and 18 for going live.
 
-The government has one. It plans to move social media to 16 from 26 May 2027, once Parliament approves. For smartphones it will only consult on advice: not at primary school age.
+The government has one. It plans to move social media to 16 from 26 May 2027, once Parliament approves. On smartphones, it says it will consult on advice that primary age children should not have one.
 
 Other families have one too. Ofcom found 56 percent of ten year olds have their own mobile phone, and 83 percent of eleven year olds, according to their parents. The jump is the move to secondary school.
 

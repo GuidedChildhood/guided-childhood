@@ -27,6 +27,7 @@ import { CONTACT, hasAddress, hasCompany } from '@/lib/content/contact'
 // pass fixed robots, the sitemap and the metadataBase and missed the home page,
 // which is the page all of it points at.
 import { SITE_URL } from '@/lib/config/site'
+import { AGE_16_LINE, fullBanActive } from '@gc/shared/social-media-law'
 import { pageMetadata } from '@/lib/seo/meta'
 import { GUIDES } from '@/lib/content/guides'
 import { HOME_APPS } from '@/lib/app-safety/home-apps'
@@ -96,7 +97,7 @@ const HOME_STAGES = [
   },
   {
     num: '02', name: 'Builder', ks: 'KS2, Year 3 to 5', ages: 'Ages 8 to 10',
-    device: 'Restricted phone',
+    device: 'Calls and texts',
     tags: ['After school TV', 'Gaming time', 'Boredom'],
     quote: '"The moment he walks in from school it is TV or gaming. I cannot break the cycle."',
     want: 'An after school rhythm they know by heart, with screens in it and the fight taken out.',
@@ -104,7 +105,7 @@ const HOME_STAGES = [
   },
   {
     num: '03', name: 'Explorer', ks: 'KS2 and KS3, Year 6 to 8', ages: 'Ages 11 to 12',
-    device: 'Guided smartphone',
+    device: 'Basic phone first',
     tags: ['Mood after screens', 'Sleep rules', 'Workarounds'],
     quote: '"Her mood drops every time she puts her phone down. I am worried."',
     want: 'A child who can tell you how their phone makes them feel, and wants to.',
@@ -165,7 +166,7 @@ const FAQS = [
   { q: 'How do I deal with screen time arguments every day?',
     a: 'Screen time arguments happen when limits are inconsistent or when structure is missing. Guided Childhood gives you the exact scripts for the most common daily battles including after school TV demands, bedtime phone fights, and gaming meltdowns. One consistent routine takes most of the daily negotiation out of it, and you rate the worry each day and watch your own number move.' },
   { q: 'When should children be allowed on social media?',
-    a: 'Most big apps say 13 today. The government plans to move the age for social media to 16 from 26 May 2027, once Parliament approves. Research by Dr Amy Orben at Cambridge identifies ages 11 to 13 as the highest sensitivity window, particularly for girls. Guided Childhood uses the years before 16 as practice: how a feed chooses what to show, what comparison does, group chats, and telling you when something feels wrong.' },
+    a: `${fullBanActive ? '' : 'Most big apps say 13 today. '}${AGE_16_LINE} Research by Dr Amy Orben at Cambridge identifies ages 11 to 13 as the highest sensitivity window, particularly for girls. Guided Childhood uses the years before 16 as practice: how a feed chooses what to show, what comparison does, group chats, and telling you when something feels wrong.` },
   { q: 'Is screen time really harmful for children?',
     a: 'The research is more nuanced than most headlines suggest. Professor Candice Odgers at UC Irvine and Professor Andrew Przybylski at Oxford both find that the effects depend heavily on context, vulnerability, and structure. Screen time is not uniformly harmful. Too much, too early, without structure, for already vulnerable children is where risk concentrates.' },
   { q: 'What is Guided Childhood and how does it work?',

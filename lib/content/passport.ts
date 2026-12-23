@@ -17,6 +17,8 @@
 // card and the marketing evidence page, so the story never drifts. No dashes
 // in any copy, ever.
 
+import { fullBanActive } from '@gc/shared/social-media-law'
+
 export interface EvidencePoint {
   // The one line a parent remembers.
   headline: string
@@ -46,7 +48,7 @@ export const PASSPORT_EVIDENCE: EvidencePoint[] = [
   {
     headline: 'A wall is not a plan',
     detail:
-      'Four months into Australia’s ban, only about one in four 14 and 15 year olds were sticking to it. Two months later it was about one in twenty. Workarounds leave a child alone with whatever they meet next. Guidance travels with them, a ban does not.',
+      'Four months into Australia’s ban, only about one in four 14 and 15 year olds were sticking to it. Two months later it was about six in a hundred. Workarounds leave a child alone with whatever they meet next. Guidance travels with them, a ban does not.',
     source: 'Bursztyn, Duckworth, Sunstein and colleagues, NBER Working Paper 35162, 2026, revised',
   },
   {
@@ -111,7 +113,7 @@ export const PHONE_LADDER: PhoneRung[] = [
     ages: 'Ages 13 to 15',
     device: 'A smartphone with agreed guidelines',
     detail:
-      'The heavy training years, the run up to 16. Group chats, games and how a feed chooses what to show, one step at a time and each one talked through. Social media itself waits for 16, the age the UK plans to move to from May 2027.',
+      `The heavy training years, the run up to 16. Group chats, games and how a feed chooses what to show, one step at a time and each one talked through. Social media itself waits for 16${fullBanActive ? '.' : ', the age the UK plans to move to from May 2027.'}`,
   },
   {
     ages: '16',
