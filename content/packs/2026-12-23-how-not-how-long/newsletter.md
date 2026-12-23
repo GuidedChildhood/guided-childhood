@@ -1,6 +1,6 @@
 # Newsletter · Sunday 27 December 2026 · Substack (and the LinkedIn newsletter)
 
-**Status: DRAFT waiting on Justin's yes.** Justin publishes it on Substack
+**Status: APPROVED by Justin on 23 December.** Justin publishes it on Substack
 himself. Every figure is in `sources.md`, verified 23 December.
 
 **Subject line options**

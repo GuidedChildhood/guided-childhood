@@ -13,7 +13,13 @@ Two posts for Justin's personal LinkedIn, each its own document titled CLAUDE RE
 
 Both days were free on Justin's LinkedIn in the 23 December read (the only LinkedIn booking nearby is 086 on Tue 5 Jan). Do not move, edit or delete any existing booking.
 
-## Waiting for Justin, do not book
+## Update, 23 December: Justin approved the rest ("yes approve all")
+
+- 139 NOT POSTED YET Steps not a cliff: book Fri 5 Feb 08:00, automatic publishing on.
+- F3 and F4: copy approved, cards not built, so still not bookable.
+- The newsletter: approved, Justin posts it on Substack.
+
+## Earlier: waiting for Justin
 
 - Reserve 139, India's step by step draft: no free slot before the recovery test ends on 3 February. Offered for 5 February or the company page.
 - F3 and F4, the family Instagram and Facebook posts: copy only, cards not built.

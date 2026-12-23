@@ -70,7 +70,7 @@ What's the most honest answer you've ever had to that question?
 Sunday newsletter: https://justiniphillips.substack.com/?utm_source=linkedin&utm_medium=post&utm_campaign=138
 **Proof path:** the parent and child conversation, connection over control (THE-STORY.md section 3, commitment 2). No product claim.
 
-## Reserve 139 · no slot · text · waits for Justin
+## GDC 139 · Fri 5 Feb 08:00 · text · APPROVED by Justin 23 Dec
 
 India's child rights body has proposed something different from a single age.
 
@@ -83,13 +83,13 @@ It's a draft, open for comment until 20 January, and nobody knows yet how it wou
 But it's the first big country I've seen write down steps rather than a cliff edge. The UK has chosen one date. A family can still choose steps.
 
 **First comment:** Reuters, 19 December 2026 [link in sources.md].
-**Why reserve:** no free slot on Justin's profile before the recovery test ends on 3 February. Offer it for 5 February, or for the company page.
+**Slot:** approved 23 December ("yes approve all") for Fri 5 Feb 08:00, the day after the recovery test ends.
 
 ---
 
 ## Family account, Instagram and Facebook (family voice, "we")
 
-Copy only. The cards are not built, so these carry no markers. The Sunday
+Copy APPROVED by Justin 23 December ("yes approve all"). The cards are not built, so these carry no markers. The Sunday
 batch builds the cards in the house style and then they can be booked.
 
 ### F3 · Why did you open it? · Instagram

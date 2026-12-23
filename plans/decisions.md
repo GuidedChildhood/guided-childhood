@@ -506,5 +506,5 @@ the reading on 15 January. `plans/linkedin-recovery/18-sign-ups-from-reach.md`.
 
 ## 23 December 2026: the Wednesday news sweep, the first under the standing approval
 
-- 137 (primary age phone guidance) and 138 (why teenagers open the app) cleared under the 21 December standing approval and went to Drive with the markers for 3 and 4 January. Reserve 139, two family posts and the 27 December newsletter wait for Justin. Pack: content/packs/2026-12-23-how-not-how-long/.
+- 137 (primary age phone guidance) and 138 (why teenagers open the app) cleared under the 21 December standing approval and went to Drive with the markers for 3 and 4 January. Justin approved the rest the same morning ("yes approve all"): 139 for Fri 5 Feb with the markers, F3 and F4 copy (cards not built, no markers), the 27 December newsletter for him to post. Pack: content/packs/2026-12-23-how-not-how-long/.
 - The verifier traced the guides' "56 percent at ten" Ofcom figure only to Reuters; flagged for a check before the next guide update.
