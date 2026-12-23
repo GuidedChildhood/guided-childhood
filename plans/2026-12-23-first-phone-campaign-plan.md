@@ -31,4 +31,19 @@ smartphones at primary age. It is not a law, and it is never merged with the und
 
 ## Results
 
-To be filled in when the research is back.
+23 December 2026. Six researchers, one source checker (59 claims: 41 right, 16
+corrected, 2 dropped) and one critical reader who read everything twice.
+
+- **Views without cartoon characters:** plain text first phone posts on LinkedIn
+  come first, one line on paper second, Justin to camera with one usable thing
+  as the test. Generic phone set up shorts stop.
+- **Places:** schools with 9 to 13s first, local family magazines second. Not big
+  Facebook groups or Reddit. `content/packs/2026-12-23-first-phone-campaign/where-families-are.md`.
+- **In Drive for ChatGPT:** nine LinkedIn posts, 9 February to 1 March, after the
+  test. Three paper briefs for slots inside the short form test.
+- **For Justin to publish:** three newsletters, `newsletters.html` in the pack.
+  They want 3, 10 and 17 January, which the running order already gives to other
+  issues. He chooses.
+- **On the site:** the app pages now link to the phone pages, which had no Google
+  impressions against 48,697 for the app pages.
+- **Withdrawn:** posts 148 and 150.

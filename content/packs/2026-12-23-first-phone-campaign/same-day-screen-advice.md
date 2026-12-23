@@ -24,9 +24,11 @@ If your child already has one: [it says "EXACT QUOTE" / it doesn't say.]
 
 How sure are they? The report calls its own evidence "[EXACT QUOTE]". [One plain line on what that means.]
 
-[One thing it does well. One thing it leaves to you. Only after reading all of it.]
+[One thing it does well. One thing it leaves to you. Where it disagrees with us, if it does. Only after reading all of it.]
 
-Your house probably doesn't match it tonight. That's true of most houses. Pick one line of it to try this week, and tell your child why.
+[If the consultation on primary age smartphones is open: it closes on DATE. If yours already has one, ask the government what a family should do then.]
+
+You don't have to do all of it. Pick one line that fits your house, try it this week, and tell your child why.
 
 First comment: [GOV.UK LINK]. Where your child is now, in three questions, no sign up: https://www.guidedchildhood.com/starter-pack?utm_source=linkedin&utm_medium=post&utm_campaign=140
 
@@ -67,7 +69,7 @@ It's advice. [CONFIRM as above.]
 
 **Where we agree, and where we don't.** [Written on the day. If it disagrees with something on our site, say so here and correct the site first.]
 
-**Tonight.** Ask your child: "Is there anything on your screen this week that made you feel a bit rubbish afterwards?" Then listen, and leave the advice for another day.
+**Tonight.** Ask your child: "Is there anything on your screen this week that made you feel a bit rubbish afterwards?" Then listen. If it's something that frightens you, stay calm, thank them for telling you, and get help the same day. Childline is 0800 1111.
 
 ---
 
@@ -76,6 +78,6 @@ It's advice. [CONFIRM as above.]
 1. Open the parent page, the expert report and the explainer. Quote only from those.
 2. Search each for: smartphone, phone, basic, primary, 11, hour, bedroom, meal, SEND, England.
 3. Has the consultation on primary age smartphones opened too? If so, add its link and closing date.
-4. Check our own site the same day. First: `lib/age-questions/screen-time.ts` line 79 says no UK guidance sets a number after five.
+4. Check our own site the same day. First: `lib/age-questions/screen-time.ts` says no UK guidance sets a number after five, at line 79 and again in `NO_NUMBER`. Search the whole file.
 5. Never "in line with government guidance". Say what it says, and what we think, separately.
 6. Citation check, voice review, then Justin.
