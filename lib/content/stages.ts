@@ -70,7 +70,7 @@ export const STAGES: Stage[] = [
       why: 'Children at this stage cannot regulate device use themselves. The rule is not a punishment, it is the structure that makes screen time safe. Consistent boundaries now build the self control they will need at 13.',
       theirReason: 'Tonight it is [their favourite thing with you, like the park or a story].',
     },
-    action: 'Set up a charging station in the kitchen or hallway tonight. Devices do not sleep in bedrooms in this house.',
+    action: 'Set up a charging station in the kitchen or hallway tonight. Devices do not sleep in bedrooms in this house, and screens rest for the last hour before bed.',
     yourPhone: 'When the timer ends their screen time, put your own phone away too. The rule is for the house, not just for them.',
     warningSigns: [
       'Tantrums or real distress when a device is taken away',
@@ -79,7 +79,7 @@ export const STAGES: Stage[] = [
     ],
     digiContext: 'Stage 1 parent. Child aged 4 to 7. Focus on first device rules, family norms, routine building. Never recommend unsupervised screen time. Bedroom rule applies from day one.',
     challengeActions: {
-      screens_takeover: 'Set a visual timer (sand timer or Alexa) and agree together when screens stop. Screen time ends because the timer says so, not because you are the bad guy.',
+      screens_takeover: 'Set a visual timer (a sand timer or the kitchen timer) and agree together when screens stop. Screen time ends because the timer says so, not because you are the bad guy.',
       mood_changes: 'Try ten minutes of wind down between screens and the next activity. At this age, mood is often about the transition, not the screen itself.',
       gaming: 'Play with them for 10 minutes. Understand the game before you set any limits on it.',
       online_safety: 'At this age, online safety means one thing: same room, same screen. No unsupervised time.',

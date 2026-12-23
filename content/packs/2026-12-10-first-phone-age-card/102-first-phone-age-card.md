@@ -1,6 +1,6 @@
 # GDC 102: The right age for a first phone, every number on one card
 
-STATUS: APPROVED by Justin, 10 December 2026 ("approve 102"). Slot: Wed 23 Dec 12:30. Claimed 10 December 2026.
+STATUS: ON HOLD, 23 December 2026. Approved by Justin on 10 December, but it called the age 16 change "the law" and Parliament has not approved it yet. The words below are corrected; the PDF, the image and the motion still carry the old slide 3 and must be rendered again before it is booked. It missed its 23 December slot. Offer it from 5 February, after the 30 day test, because 131, 137 and 113 already cover the first phone. Claimed 10 December 2026.
 The reference card from the reach diagnosis (change 10, Donnelly's format in our
 lane): one card that answers the question parents ask most, every row sourced.
 
@@ -17,7 +17,7 @@ Everyone wants to know the right age for a first phone. So I put every number I 
 
 The apps have their own. WhatsApp says 13. TikTok says 13 for an account, 16 for direct messages and 18 for going live.
 
-The law has one. From 26 May 2027, in scope social media in the UK starts at 16.
+The government has one. It plans to move social media to 16 from 26 May 2027, once Parliament approves. On smartphones, it says it will consult on advice that primary age children should not have one.
 
 Other families have one too. Ofcom found 56 percent of ten year olds have their own mobile phone, and 83 percent of eleven year olds, according to their parents. The jump is the move to secondary school.
 
@@ -44,7 +44,7 @@ One page for each age from 8 to 14, with what children of that age are usually r
 
 Everyone asks the right age for a first phone. Here is every number we could find on one card.
 
-WhatsApp says 13. TikTok says 13, then 16 for messages and 18 for going live. The UK says 16 for social media from May 2027. And most children have a phone by the end of Year 6.
+WhatsApp says 13. TikTok says 13, then 16 for messages and 18 for going live. The UK plans 16 for social media from May 2027. And most children have a phone by the end of Year 6.
 
 None of those numbers knows your child. What tells you more is what they can already do, like coming to you when a message feels wrong.
 
@@ -54,7 +54,7 @@ Save it for the night the question comes up. One page for each age, 8 to 14, is 
 
 Everyone asks the right age for a first phone. So we put every number we could find on one card.
 
-The apps each set their own: WhatsApp says 13, TikTok says 13 for an account, 16 for direct messages and 18 for going live. The UK law says 16 for social media from 26 May 2027. And Ofcom found most children have their own phone by eleven, according to their parents, with the big jump at the move to secondary school.
+The apps each set their own: WhatsApp says 13, TikTok says 13 for an account, 16 for direct messages and 18 for going live. The UK plans 16 for social media from 26 May 2027, once Parliament approves. And Ofcom found most children have their own phone by eleven, according to their parents, with the big jump at the move to secondary school.
 
 None of those numbers is about your child. What tells you more is what they can already do. Would they come to you if a message made them uneasy? Do they know who can contact them?
 

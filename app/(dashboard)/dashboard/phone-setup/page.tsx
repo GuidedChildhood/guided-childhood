@@ -4,7 +4,8 @@ import { createClient } from '@/lib/supabase/server'
 import { sessionUser } from '@/lib/supabase/session'
 import { PHONE_LADDER } from '@/lib/content/passport'
 
-// The first smartphone, our way. Not a brick phone, but a locked down phone
+// The first phone, our way: a simple one first if it is needed, and when a
+// smartphone comes, a locked down one
 // released bit by bit, so the device becomes a tutor and a habit builder long
 // before the stakes of social media. The science on when, our belief on how,
 // the phone ladder, the per operating system setup, and the good first apps.
@@ -42,10 +43,10 @@ export default async function PhoneSetupPage() {
 
       <p className="eyebrow" style={{ marginBottom: '4px' }}>The first phone</p>
       <h1 style={{ fontSize: 'clamp(1.8rem, 6vw, 2.4rem)', fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.05, marginBottom: '10px' }}>
-        Not a brick phone. A phone you release, bit by bit.
+        A simple phone first. Then a smartphone, bit by bit.
       </h1>
       <p style={{ color: 'var(--ink-soft)', fontSize: 'var(--text-md)', lineHeight: 1.6, marginBottom: '18px' }}>
-        The danger is the open, unmanaged phone, not the phone itself. Set up well, with safe settings and a small allowance, a phone teaches a child to stop, to ask, and to use good apps, and it can be a genuine tutor long before social media is anywhere near.
+        The open, unmanaged phone is the worry, more than the phone itself. Set up well, with safe settings and a small allowance, a phone gives a child practice at stopping, asking and using good apps, long before social media is anywhere near.
       </p>
 
       {/* Our belief, stated plainly */}
@@ -54,7 +55,7 @@ export default async function PhoneSetupPage() {
           Our belief
         </div>
         <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.6, margin: 0 }}>
-          We do not push the brick phone. We start a real phone locked right down, hand back a little time and one more app as trust grows, and use the early apps to build good habits. Done this way, used correctly, a phone is one of the best educators a child has. When to start is about the child, not a birthday, but the conversation usually begins around 9 to 10, with independence, not apps, as the reason.
+          Before secondary school we build on shared family screens, and a phone that calls and texts covers the walk home. When a smartphone does come, usually around secondary, we start it locked right down, hand back a little time and one more app as trust grows, and use the early apps to build good habits. If your child already has one, start from the phone they have. When to start depends on your child as well as their age.
         </p>
       </div>
 
@@ -73,7 +74,7 @@ export default async function PhoneSetupPage() {
       </div>
 
       {/* The setup, per operating system */}
-      <SectionLabel eyebrow="The setup" title="Lock it down, then release it" note="Start near brick, then hand back time and apps one step at a time. Choose the phone you have." />
+      <SectionLabel eyebrow="The setup" title="Lock it down, then release it" note="Start with calls and texts, then hand back time and apps one step at a time. Choose the phone you have." />
       <div style={{ display: 'flex', flexDirection: 'column', gap: '14px', marginBottom: '30px' }}>
         {guides.map(g => <PhoneCard key={g.os_key} g={g} />)}
       </div>
@@ -131,7 +132,7 @@ function PhoneCard({ g }: { g: PhoneGuide }) {
           The full setup, lock down then release
         </summary>
         <div style={{ marginTop: '12px' }}>
-          <StepList label="Start near brick" steps={g.lockdown} tint="var(--stage-1)" />
+          <StepList label="Start with calls and texts" steps={g.lockdown} tint="var(--stage-1)" />
           <div style={{ height: '14px' }} />
           <StepList label="Then release, one step at a time" steps={g.release} tint="var(--tint-sage)" />
 

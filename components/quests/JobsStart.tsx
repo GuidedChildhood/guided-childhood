@@ -56,11 +56,14 @@ const SORRY: React.CSSProperties = { ...TEXT, fontSize: 'var(--text-base)', font
 /** The first word, with its capital: a phone keyboard does not always give one. */
 const firstName = (s: string) => { const w = s.trim().split(/\s+/)[0] ?? ''; return w.charAt(0).toUpperCase() + w.slice(1) }
 
-export default function JobsStart({ userId, childId, ownPhone, home }: {
+export default function JobsStart({ userId, childId, ownPhone, ownApp, home }: {
   userId: string
   childId: string
-  /** Eight and over: old enough for their own side of the app. */
+  /** Eleven and over: the age most children have a phone. Below it the chart
+   *  leads (23 December 2026), so we never nudge a primary age child to a phone. */
   ownPhone: boolean
+  /** Eight to ten: the chart leads, and a family tablet is the second choice. */
+  ownApp: boolean
   /** Where today is, for this child. */
   home: string
 }) {
@@ -199,10 +202,12 @@ export default function JobsStart({ userId, childId, ownPhone, home }: {
       {step === 'phone' && (
         <>
           <span aria-hidden style={{ display: 'inline-flex', marginBottom: 10 }}><HappyIcon name="jobs" size={64} /></span>
-          <h1 style={H1}>Put the jobs on {kid}&rsquo;s phone</h1>
+          <h1 style={H1}>{ownPhone ? <>Put the jobs on {kid}&rsquo;s phone</> : 'Put the jobs on a family tablet'}</h1>
           <p style={TEXT}>{kid} ticks a job, you say yes, the star lands. No download and no account.</p>
           <ol style={{ listStyle: 'none', margin: '0 0 22px', padding: 0, display: 'flex', flexDirection: 'column', gap: 10 }}>
-            {['Point their camera at the code', 'Add it to their home screen', 'Turn on alerts there, so your yes reaches them'].map((t, i) => (
+            {(ownPhone
+              ? ['Point their camera at the code', 'Add it to their home screen', 'Turn on alerts there, so your yes reaches them']
+              : ['Point the tablet camera at the code', 'Add it to the home screen', 'Keep it in a room you share']).map((t, i) => (
               <li key={t} style={{ display: 'flex', gap: 12, alignItems: 'center', background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-tile)', padding: '12px 14px', fontSize: 'var(--text-base)', fontWeight: 700, color: 'var(--ink)', lineHeight: 1.4 }}>
                 <span aria-hidden style={{ flexShrink: 0, width: 28, height: 28, borderRadius: '50%', background: 'var(--terracotta)', display: 'grid', placeItems: 'center', fontFamily: 'var(--font-display)', fontWeight: 900 }}>{i + 1}</span>
                 {t}
@@ -216,7 +221,9 @@ export default function JobsStart({ userId, childId, ownPhone, home }: {
               style={{ ...BUTTON, ...(shown ? { background: 'var(--white)', border: 'var(--edge)', boxShadow: 'var(--lift)' } : {}) }} />
           </div>
           {shown && <button type="button" style={{ ...BUTTON, marginTop: 14 }} onClick={() => setStep('alerts')}>Next</button>}
-          {!shown && <button type="button" style={QUIET} onClick={noPhone} disabled={busy}>{kid} does not have a phone</button>}
+          {!shown && (ownPhone
+            ? <button type="button" style={QUIET} onClick={noPhone} disabled={busy}>{kid} does not have a phone</button>
+            : <button type="button" style={QUIET} onClick={() => setStep('paper')}>Use the fridge chart</button>)}
           {!shown && <button type="button" style={{ ...QUIET, marginTop: 0 }} onClick={() => setStep('alerts')}>I will do this later</button>}
         </>
       )}
@@ -228,6 +235,7 @@ export default function JobsStart({ userId, childId, ownPhone, home }: {
           <p style={TEXT}>{kid} ticks the paper and you tap the stars in here. The chart is always in Jobs if you want to print it another day.</p>
           <a href={home} style={BUTTON}>Back to today</a>
           <a href="/dashboard/quests/after-school/print" style={QUIET}>Print the chart now</a>
+          {ownApp && !ownPhone && <button type="button" style={{ ...QUIET, marginTop: 0 }} onClick={() => setStep('phone')}>Use a family tablet instead</button>}
         </>
       )}
 

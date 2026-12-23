@@ -27,6 +27,7 @@ import { CONTACT, hasAddress, hasCompany } from '@/lib/content/contact'
 // pass fixed robots, the sitemap and the metadataBase and missed the home page,
 // which is the page all of it points at.
 import { SITE_URL } from '@/lib/config/site'
+import { AGE_16_LINE, fullBanActive } from '@gc/shared/social-media-law'
 import { pageMetadata } from '@/lib/seo/meta'
 import { GUIDES } from '@/lib/content/guides'
 import { HOME_APPS } from '@/lib/app-safety/home-apps'
@@ -96,7 +97,7 @@ const HOME_STAGES = [
   },
   {
     num: '02', name: 'Builder', ks: 'KS2, Year 3 to 5', ages: 'Ages 8 to 10',
-    device: 'Restricted phone',
+    device: 'Calls and texts',
     tags: ['After school TV', 'Gaming time', 'Boredom'],
     quote: '"The moment he walks in from school it is TV or gaming. I cannot break the cycle."',
     want: 'An after school rhythm they know by heart, with screens in it and the fight taken out.',
@@ -104,7 +105,7 @@ const HOME_STAGES = [
   },
   {
     num: '03', name: 'Explorer', ks: 'KS2 and KS3, Year 6 to 8', ages: 'Ages 11 to 12',
-    device: 'Guided smartphone',
+    device: 'Basic phone first',
     tags: ['Mood after screens', 'Sleep rules', 'Workarounds'],
     quote: '"Her mood drops every time she puts her phone down. I am worried."',
     want: 'A child who can tell you how their phone makes them feel, and wants to.',
@@ -113,7 +114,7 @@ const HOME_STAGES = [
   },
   {
     num: '04', name: 'Shaper', ks: 'KS3 and KS4, Year 9 to 10', ages: 'Ages 13 to 15',
-    device: 'Monitored social',
+    device: 'Smartphone, rules agreed',
     tags: ['VPNs', 'Unknown accounts', 'Reputation'],
     quote: '"He has accounts I do not know about. What do I do?"',
     want: 'To be the first person they call when something online goes wrong.',
@@ -161,11 +162,11 @@ const INSIDE = [
 // so what Google is told always matches what a visitor can read.
 const FAQS = [
   { q: 'At what age should my child get their first phone?',
-    a: "There is no single right age. Guided Childhood uses a five stage pathway from ages 4 to 16. The right time depends on your child's stage of development, your family structure, and what boundaries you have in place. Stage 2 (ages 8 to 10) is typically when children get a restricted first device. Stage 3 (ages 11 to 12) is when smartphones become more common. How you get there matters more than the date." },
+    a: "There is no single right age. Guided Childhood uses a five stage pathway from ages 4 to 16. The right time depends on your child's stage of development, your family structure, and what boundaries you have in place. Most UK children have one by 11, the year they start secondary school. Before that, shared family screens are where the habits form, and a basic phone for calls does the job if you need one. After it, social media still waits until 16, so there are five years to practise. How you use them matters more than the date." },
   { q: 'How do I deal with screen time arguments every day?',
     a: 'Screen time arguments happen when limits are inconsistent or when structure is missing. Guided Childhood gives you the exact scripts for the most common daily battles including after school TV demands, bedtime phone fights, and gaming meltdowns. One consistent routine takes most of the daily negotiation out of it, and you rate the worry each day and watch your own number move.' },
   { q: 'When should children be allowed on social media?',
-    a: 'The UK minimum age for most platforms is 13. Research by Dr Amy Orben at Cambridge identifies ages 11 to 13 as the highest sensitivity window, particularly for girls. Guided Childhood Stage 3 covers exactly this: the conversation to have before access, what to watch for during access, and the boundaries that protect without destroying trust.' },
+    a: `${fullBanActive ? '' : 'Most big apps say 13 today. '}${AGE_16_LINE} Research by Dr Amy Orben at Cambridge identifies ages 11 to 13 as the highest sensitivity window, particularly for girls. Guided Childhood uses the years before 16 as practice: how a feed chooses what to show, what comparison does, group chats, and telling you when something feels wrong.` },
   { q: 'Is screen time really harmful for children?',
     a: 'The research is more nuanced than most headlines suggest. Professor Candice Odgers at UC Irvine and Professor Andrew Przybylski at Oxford both find that the effects depend heavily on context, vulnerability, and structure. Screen time is not uniformly harmful. Too much, too early, without structure, for already vulnerable children is where risk concentrates.' },
   { q: 'What is Guided Childhood and how does it work?',

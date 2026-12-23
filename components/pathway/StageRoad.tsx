@@ -279,9 +279,9 @@ export function MiniRoad({ currentStage, showDigi = true }: { currentStage: numb
 // The concept chips each stage teaches, folded in from the old stage cards.
 const STAGE_CONCEPTS: Record<number, string[]> = {
   1: ['Shared screen', 'Co viewing', 'No solo device', 'No feeds'],
-  2: ['Restricted phone', 'Family contacts', 'Privacy basics', 'Algorithms'],
-  3: ['Guided smartphone', 'No social media', 'Comparison', 'Orben research'],
-  4: ['Monitored social', 'Reputation', 'Filter bubbles', 'Readiness'],
+  2: ['Calls and texts', 'Family contacts', 'Privacy basics', 'Algorithms'],
+  3: ['Basic phone first', 'No social media', 'Comparison', 'Orben research'],
+  4: ['Practising feeds', 'Reputation', 'Filter bubbles', 'Readiness'],
   5: ['Trust based', 'Full access', 'AI literacy', 'Vibe coding'],
 }
 

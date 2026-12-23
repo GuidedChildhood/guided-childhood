@@ -7,6 +7,7 @@ import ShareQrButton from '@/components/quests/ShareQrButton'
 import HappyIcon from '@/components/kid/HappyIcon'
 import { getStarBanks } from '@/lib/quests/bank'
 import { questDueToday } from '@/lib/quests/due'
+import { phoneAgeBand } from '@/lib/handover/settled'
 
 // The screen timer, on its own page.
 //
@@ -41,12 +42,12 @@ export default async function TimerPage() {
   // is_primary is not unique and maybeSingle ERRORS on more than one row: four
   // of five children on the live account carried the flag. See lib/setup/flags.
   const { data: kids } = await supabase
-    .from('children').select('id, name, is_primary, created_at')
+    .from('children').select('id, name, age_band, is_primary, created_at')
     .eq('parent_id', user.id)
     .order('is_primary', { ascending: false })
     .order('created_at', { ascending: true })
     .limit(1)
-  const child = (kids ?? [])[0] as { id: string; name: string | null } | undefined
+  const child = (kids ?? [])[0] as { id: string; name: string | null; age_band: string | null } | undefined
 
   // Only offer it when there is nothing to offer yet. A family already handed
   // over does not need a second invitation on a page about the timer.
@@ -131,7 +132,9 @@ export default async function TimerPage() {
         </section>
       )}
 
-      {child && !alreadyLinked && (
+      {/* From eleven only, like every other place we bring up a child's own
+          phone (lib/handover/settled.ts). A younger family finds the code in Jobs. */}
+      {child && !alreadyLinked && phoneAgeBand(child.age_band) && (
         <div style={{
           background: 'var(--terracotta-lt)', border: 'var(--edge)', boxShadow: 'var(--lift)',
           borderRadius: 'var(--radius-btn)', padding: '14px 16px', marginBottom: 18,

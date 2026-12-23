@@ -503,3 +503,27 @@ So no booked post changes and the January test keeps its rules. What is added is
 on Justin's profile: a tagged button, and the stage check first in Featured.
 Question one and the result page changed today, so neither is touched again before
 the reading on 15 January. `plans/linkedin-recovery/18-sign-ups-from-reach.md`.
+
+## 23 December 2026: the Wednesday news sweep, the first under the standing approval
+
+- 137 (primary age phone guidance) and 138 (why teenagers open the app) cleared under the 21 December standing approval and went to Drive with the markers for 3 and 4 January. Justin approved the rest the same morning ("yes approve all"): 139 for Fri 5 Feb with the markers, F3 and F4 copy (cards not built, no markers), the 27 December newsletter for him to post. Pack: content/packs/2026-12-23-how-not-how-long/.
+- The verifier traced the guides' "56 percent at ten" Ofcom figure only to Reuters; flagged for a check before the next guide update.
+## 23 December 2026, we lead with the first phone, and no pivot
+
+Social media moves to 16 on 26 May 2027. On smartphones the government will only
+consult on advice against them at primary age (gov.uk, 17 December). So we lead
+with parents of 8 to 12s before the first phone, and the nightly fight stays the
+reason to open the app. DiGi, Muse, THE-STORY and config/content-engine.json
+(`position`) all say it. Jobs leads with the fridge chart below 11. Nothing new is
+built until ten real families have used it for a week: only four sign ups so far
+are real. Plan: plans/2026-12-23-first-phone-shift-plan.md.
+
+## 23 December 2026, our stages wait for the same ages the advice will
+
+A second pass after the first phone shift. The app argued for a locked down
+smartphone at 9 to 10 and the Passport introduced social media at 13 to 15. Both now
+say what our ladder and the 2027 plan say: calls and texts at primary if needed,
+smartphone around secondary, social media at 16, practice in between. We never say
+"in line with government guidance", because it is not written. GDC 102 is on hold:
+it said "the law". LinkedIn heads towards everyday family moments in plain text,
+with no booking or test rule changed. `plans/2026-12-23-in-line-with-the-advice.md`.
