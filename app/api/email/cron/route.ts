@@ -331,7 +331,7 @@ async function handler(req: NextRequest) {
   for (const profile of (profiles ?? []) as ProfileRow[]) {
     if (!profile.email || profile.email_opt_out) continue
     const days = daysSince(profile.created_at)
-    const name = profile.full_name?.split(' ')[0] ?? 'there'
+    const name = parentFirstName(profile.full_name, profile.email) ?? 'there'
     // The welcome asks a stricter question than the rest: not "what is in the
     // name column" but "do we actually KNOW their name". A starter pack signup
     // has the email address sitting in that column (see lib/email/parent-name),

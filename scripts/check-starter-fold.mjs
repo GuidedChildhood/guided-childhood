@@ -50,7 +50,7 @@ if (!urgent) {
   } else {
     ok.push('the urgent safeguarding block is open and never folded')
   }
-  const heading = reveal.indexOf('What we do about it')
+  const heading = reveal.indexOf('>What we do about it<')
   if (heading > -1 && reveal.indexOf(urgent[0]) > heading) {
     fails.push('The urgent safeguarding block has moved below the section heading. A parent who typed something frightening reads it first.')
   } else {

@@ -175,23 +175,11 @@ export default async function UpgradePage(
               : `${trialDaysLeft(profile)} free days left. The starter set is open until then, and a membership opens everything.`}
           </span>
         </div>
-      ) : (
-        <div style={{
-          display: 'flex', alignItems: 'center', gap: '10px',
-          background: 'var(--cream)', border: 'var(--edge)', boxShadow: 'var(--lift)',
-          borderRadius: 'var(--radius-btn)', padding: '13px 16px', marginBottom: '22px',
-        }}>
-          <span aria-hidden="true" style={{ fontSize: 'var(--text-lg)', lineHeight: 1 }}>🔒</span>
-          <span style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', fontWeight: 600, lineHeight: 1.4 }}>
-            Your free days are up. Everything you have done is saved and comes straight back.
-          </span>
-        </div>
-      )}
+      ) : null}
 
-      <div style={{ textAlign: 'center', marginBottom: '40px' }}>
-        <p className="eyebrow" style={{ marginBottom: '8px', color: 'var(--terracotta)' }}>Guided Childhood</p>
-        <h1 style={{ fontSize: 'clamp(1.9rem, 6vw, 2.6rem)', fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.08, marginBottom: '12px' }}>
-          Unlock the full pathway
+      <div style={{ marginBottom: '28px' }}>
+        <h1 style={{ fontSize: 'min(clamp(1.9rem, 6vw, 2.6rem), 13vw)', fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.08, marginBottom: '12px' }}>
+          {inTrial(profile) ? 'Keep everything open' : 'Your free days are up'}
         </h1>
         {wantedSheet && (
           <p style={{
@@ -199,7 +187,7 @@ export default async function UpgradePage(
             borderRadius: 'var(--radius-tile)', padding: '10px 16px', margin: '0 0 14px',
             fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.5, fontWeight: 600,
           }}>
-            🖨️ {wantedSheet} is a member sheet. Unlock below and it prints straight away.
+            {wantedSheet} is a member sheet. Unlock below and it prints straight away.
           </p>
         )}
         {/* Named, and only when there is a name for it. A generic "you need to
@@ -210,12 +198,21 @@ export default async function UpgradePage(
             borderRadius: 'var(--radius-tile)', padding: '10px 16px', margin: '0 0 14px',
             fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.5, fontWeight: 600,
           }}>
-            {wantedPage} is part of the membership. Unlock below and you land straight back on it.
+            You were opening {wantedPage.charAt(0).toLowerCase() + wantedPage.slice(1)}. Join and you go straight back there.
           </p>
         )}
-        <p style={{ color: 'var(--ink-muted)', fontSize: 'var(--text-lg)', maxWidth: '440px', margin: '0 auto' }}>
-          A plan for your child from four to sixteen, the words for every hard moment, and DiGi checking back in with you. All five stages, unlimited DiGi and over 300 scripts.
+        <p style={{ color: 'var(--ink)', fontSize: 'var(--text-md)', lineHeight: 1.5, margin: 0 }}>
+          {inTrial(profile)
+            ? 'Every stage from 4 to 16, unlimited DiGi and over 300 scripts. One membership covers all your children.'
+            : 'Nothing is lost. Your worries, check ins and jobs are saved, and they open again the moment you join.'}
         </p>
+        {/* WHY THERE IS A PRICE (Justin, 22 December 2026: "paywall after 4
+            days with reason why"). The data line is the privacy page's own. */}
+        {!inTrial(profile) && (
+          <p data-why-pay style={{ color: 'var(--ink)', fontSize: 'var(--text-md)', lineHeight: 1.5, margin: '12px 0 0' }}>
+            <strong>Why it costs.</strong>{' '}Memberships pay for DiGi, the scripts and your child’s own app. We do not sell your data, ever. One membership covers all your children.
+          </p>
+        )}
       </div>
 
       {/* What this family keeps, from their own rows, before any feature
@@ -234,15 +231,6 @@ export default async function UpgradePage(
           (WhatAChatbotCannot). */}
       <ChatbotCompare />
 
-      {/* One subscription, every child: the family framing the best family
-          apps lead with. */}
-      <div style={{ background: 'var(--tint-sage)', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-tile)', padding: '14px 18px', marginBottom: '24px', textAlign: 'center' }}>
-        <span style={{ fontFamily: 'var(--font-body)', fontSize: 'var(--text-md)', fontWeight: 600, color: 'var(--ink)' }}>
-          One subscription covers every child, at every stage from 4 to 16.
-        </span>
-      </div>
-
-
       {/* Pricing */}
       <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', marginBottom: '24px' }}>
 
@@ -260,18 +248,17 @@ export default async function UpgradePage(
             <div style={{
               position: 'absolute', top: 0, right: 0,
               background: 'var(--terracotta)', color: 'var(--ink)',
-              fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700,
-              letterSpacing: '0.1em', textTransform: 'uppercase',
+              fontFamily: 'var(--font-display)', fontSize: 'var(--text-sm)', fontWeight: 800,
               padding: '6px 16px', borderRadius: '0 22px 0 14px',
             }}>
               {founderRemaining} of {FOUNDER_CAP} left
             </div>
 
-            <p className="eyebrow" style={{ color: 'var(--terracotta)', marginBottom: '10px' }}>Founder rate</p>
+            <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', color: 'var(--terracotta)', margin: '0 0 8px', paddingRight: '40%' }}>Founder rate</h2>
             <div style={{ marginBottom: '18px' }}>
               <span style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '2.6rem', color: '#fff', letterSpacing: '-0.03em' }}>£7.99</span>
-              <span style={{ color: 'rgba(255,255,255,0.55)', fontSize: 'var(--text-md)' }}> / month</span>
-              <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', color: 'var(--terracotta)', marginTop: '4px' }}>
+              <span style={{ color: 'rgba(255,255,255,0.8)', fontSize: 'var(--text-md)' }}> / month</span>
+              <div style={{ fontSize: 'var(--text-base)', fontWeight: 700, color: 'var(--terracotta)', marginTop: '4px' }}>
                 Locked for life, never increases
               </div>
             </div>
@@ -331,20 +318,14 @@ export default async function UpgradePage(
           same job the trial timeline does on the best paywalls, in our
           money back model. */}
       <div style={{ background: '#fff', border: 'var(--edge)', borderRadius: 'var(--radius-card)', padding: '20px 22px', marginBottom: '32px', boxShadow: 'var(--lift)' }}>
-        <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginBottom: '14px' }}>
-          No risk, here is exactly how it works
-        </div>
+        <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', color: 'var(--ink)', lineHeight: 1.2, margin: '0 0 14px' }}>What happens when you join</h2>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
           {[
-            { icon: '🔓', t: 'Today', d: 'Full access to everything the moment you join. Every stage, unlimited DiGi, every script.' },
-            { icon: '✋', t: 'Any time', d: 'Cancel in a tap from Settings. No calls, no forms, no guilt.' },
-            { icon: '↩', t: 'First 30 days', d: 'Not for you? Email us and we refund every penny, no questions asked.' },
+            { t: 'Today', d: 'Full access to everything the moment you join. Every stage, unlimited DiGi, every script.' },
+            { t: 'Any time', d: 'Cancel in a tap from Settings. No calls, no forms, no guilt.' },
+            { t: 'First 30 days', d: 'Not for you? Email us and we refund every penny, no questions asked.' },
           ].map((s, i) => (
             <div key={i} style={{ display: 'flex', gap: '12px', alignItems: 'flex-start' }}>
-              <span style={{
-                width: '30px', height: '30px', borderRadius: '9px', flexShrink: 0,
-                background: 'var(--tint-sage)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 'var(--text-md)',
-              }}>{s.icon}</span>
               <span>
                 <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)' }}>{s.t}</span>
                 <span style={{ display: 'block', fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.5, marginTop: '1px' }}>{s.d}</span>
@@ -356,7 +337,7 @@ export default async function UpgradePage(
 
       {/* FAQ */}
       <div style={{ borderTop: 'var(--edge)', paddingTop: '32px' }}>
-        <h2 style={{ fontSize: 'var(--text-lg)', marginBottom: '20px', textAlign: 'center' }}>Common questions</h2>
+        <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', marginBottom: '16px' }}>Common questions</h2>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
           {[
             {
@@ -382,7 +363,7 @@ export default async function UpgradePage(
           ].map((faq, i) => (
             <div key={i} style={{ background: 'var(--cream)', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-tile)', padding: '18px 20px' }}>
               <div style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 'var(--text-md)', marginBottom: '8px' }}>{faq.q}</div>
-              <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink-muted)', lineHeight: 1.6 }}>{faq.a}</p>
+              <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.6 }}>{faq.a}</p>
             </div>
           ))}
         </div>
@@ -397,8 +378,8 @@ export default async function UpgradePage(
       </div>
 
       <div style={{ textAlign: 'center', marginTop: '32px' }}>
-        <Link href="/dashboard" style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', textDecoration: 'none' }}>
-          Back to dashboard
+        <Link href="/dashboard" style={{ display: 'inline-flex', alignItems: 'center', minHeight: 44, fontSize: 'var(--text-base)', fontWeight: 700, color: 'var(--ink-soft)', textDecoration: 'underline', textUnderlineOffset: 3 }}>
+          Back to Home
         </Link>
       </div>
     </div>

@@ -1,3 +1,4 @@
+import { parentFirstName } from '@/lib/email/parent-name'
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
 import { listStarLessons, getStarLesson } from '@/lib/quests/star-lesson-catalogue'
@@ -117,7 +118,7 @@ export async function POST(req: NextRequest) {
 
   const friendKey = characterKeyFor(lesson.character_cast) ?? 'digi'
   const friend = CHARACTERS[friendKey]?.name ?? 'DiGi'
-  const parentName = String((profile as { full_name?: string | null } | null)?.full_name ?? '').trim().split(/\s+/)[0] || 'Your grown up'
+  const parentName = parentFirstName((profile as { full_name?: string | null } | null)?.full_name, user.email) ?? 'Your grown up'
 
   // A heavy lesson the child started alone, still inside its heads up
   // (lib/lessons/heavy): the parent sending or nudging it is the parent

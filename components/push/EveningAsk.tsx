@@ -5,13 +5,12 @@ import Link from 'next/link'
 import { enablePush, isApplePhoneOrTablet, pushSupport } from '@/lib/push/enable'
 import { getDeviceId } from '@/lib/push/device-id'
 
-// ONE QUESTION, STRAIGHT AFTER THE PLAN CHOICE (22 December 2026).
+// ONE QUESTION, STRAIGHT AFTER THE FIRST WORDS (22 December 2026).
 //
-// The day one score is only worth something if there is a day two, and nothing
-// in the first minutes asked for the alert that brings a parent back to give
-// it: the card sat low on Home and the install banner waited for a second
-// visit. So it is asked once, here, when they have just seen what it is for
-// and the payment question is already behind them.
+// A new parent has just been given something to say tonight, and the first
+// check in is how it went. Nothing in the first minutes asked for the message
+// that brings them back to say so: the card sat low on Home and the install
+// banner waited for a second visit. So it is asked once, here.
 //
 // An iPhone cannot show alerts until the app is on the home screen, so there
 // the two steps come first and nothing pretends otherwise.
@@ -34,7 +33,30 @@ const QUIET: React.CSSProperties = {
   fontSize: 'var(--text-base)', color: 'var(--ink-soft)', textDecoration: 'underline', textUnderlineOffset: '3px',
 }
 
-export default function EveningAsk({ userId, start }: { userId: string; /** Fixture only. */ start?: View }) {
+type Words = { yes: string; ask: string; askText: string; iphoneText: string; on: string; onText: string; noText: string }
+
+const EVENING: Words = {
+  yes: 'Yes, remind me',
+  ask: 'Shall I ask how tonight went?',
+  askText: 'One message this evening, one tap to answer.',
+  iphoneText: 'On an iPhone that is what lets me ask how tonight went.',
+  on: 'Done. I will ask in the evening.',
+  onText: 'Never late at night, and you can turn it off in your phone settings whenever you like.',
+  noText: 'This browser cannot show reminders, so open us on your phone this evening and tap how it went.',
+}
+
+/** The jobs first visit asks the same question for its own reason. */
+export const JOBS_ALERTS: Words = {
+  yes: 'Yes, tell me',
+  ask: 'Shall I tell you when a job is done?',
+  askText: 'They tick it, you get a message, and one tap from you gives them the star.',
+  iphoneText: 'On an iPhone that is what lets me tell you when a job is done.',
+  on: 'Done. I will tell you.',
+  onText: 'You can turn it off in your phone settings whenever you like.',
+  noText: 'This browser cannot show alerts. Anything they tick waits for you in Jobs.',
+}
+
+export default function EveningAsk({ userId, start, words = EVENING, href = '/dashboard' }: { userId: string; /** Fixture only. */ start?: View; words?: Words; href?: string }) {
   const [view, setView] = useState<View>(start ?? 'checking')
   const [busy, setBusy] = useState(false)
   const [message, setMessage] = useState<string | null>(null)
@@ -70,17 +92,17 @@ export default function EveningAsk({ userId, start }: { userId: string; /** Fixt
       <img src="/digi-squad/DiGi-star-3d.png" alt="" width={64} height={64} style={{ display: 'block', marginBottom: 14 }} />
       {view === 'ask' && (
         <>
-          <h1 style={H1}>Shall I ask how tonight went?</h1>
-          <p style={TEXT}>One message in the evening. One tap, and you will see day one next to today.</p>
-          <button type="button" style={{ ...BUTTON, opacity: busy ? 0.6 : 1 }} onClick={yes} disabled={busy}>{busy ? 'Turning on' : 'Yes, remind me'}</button>
+          <h1 style={H1}>{words.ask}</h1>
+          <p style={TEXT}>{words.askText}</p>
+          <button type="button" style={{ ...BUTTON, opacity: busy ? 0.6 : 1 }} onClick={yes} disabled={busy}>{busy ? 'Turning on' : words.yes}</button>
           {message && <p role="alert" style={{ ...TEXT, fontSize: 'var(--text-base)', color: 'var(--ink)', fontWeight: 700, margin: '16px 0 0' }}>{message}</p>}
-          <Link href="/dashboard" style={QUIET}>{message ? 'Carry on without it' : 'Not now'}</Link>
+          <Link href={href} style={QUIET}>{message ? 'Carry on without it' : 'Not now'}</Link>
         </>
       )}
       {view === 'iphone' && (
         <>
           <h1 style={H1}>Put us on your home screen</h1>
-          <p style={TEXT}>On an iPhone that is what lets me ask how tonight went.</p>
+          <p style={TEXT}>{words.iphoneText}</p>
           <ol style={{ listStyle: 'none', margin: '0 0 22px', padding: 0, display: 'flex', flexDirection: 'column', gap: 10 }}>
             {['Tap the Share button in your browser', 'Choose Add to Home Screen, then Add', 'Open us from the new icon and turn on reminders'].map((t, i) => (
               <li key={t} style={{ display: 'flex', gap: 12, alignItems: 'center', background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-tile)', padding: '12px 14px', fontSize: 'var(--text-base)', fontWeight: 700, color: 'var(--ink)', lineHeight: 1.4 }}>
@@ -89,21 +111,21 @@ export default function EveningAsk({ userId, start }: { userId: string; /** Fixt
               </li>
             ))}
           </ol>
-          <Link href="/dashboard" style={BUTTON}>Carry on</Link>
+          <Link href={href} style={BUTTON}>Carry on</Link>
         </>
       )}
       {view === 'on' && (
         <>
-          <h1 style={H1}>Done. I will ask in the evening.</h1>
-          <p style={TEXT}>Never late at night, and you can turn it off in your phone settings whenever you like.</p>
-          <Link href="/dashboard" style={BUTTON}>See today</Link>
+          <h1 style={H1}>{words.on}</h1>
+          <p style={TEXT}>{words.onText}</p>
+          <Link href={href} style={BUTTON}>See today</Link>
         </>
       )}
       {view === 'no' && (
         <>
           <h1 style={H1}>You are all set.</h1>
-          <p style={TEXT}>This browser cannot show reminders, so open us on your phone tomorrow evening and tap how it went.</p>
-          <Link href="/dashboard" style={BUTTON}>See today</Link>
+          <p style={TEXT}>{words.noText}</p>
+          <Link href={href} style={BUTTON}>See today</Link>
         </>
       )}
     </div>

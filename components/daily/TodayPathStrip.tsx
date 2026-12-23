@@ -1,5 +1,6 @@
 'use client'
 
+import { londonNow } from '@/lib/time/london'
 import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { gsap } from 'gsap'
@@ -21,7 +22,9 @@ const TOP_OFFSET = 72
 // follows the clock: the same step reads differently at breakfast and at
 // bedtime, so the path always feels like it belongs to this moment.
 export function nextHint(key: TodayLoopTask['key']): string {
-  const hour = new Date().getHours()
+  // UK time on both sides. The server's own clock is an hour behind a UK phone
+  // all summer, so the two drew different words around noon and five.
+  const hour = londonNow().hour
   const daypart = hour < 12 ? 'morning' : hour < 17 ? 'afternoon' : 'evening'
   const hints: Record<TodayLoopTask['key'], Record<string, string>> = {
     // Setup stays on the road until every step is green, so its hint has to

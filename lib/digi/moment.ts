@@ -10,6 +10,7 @@ import { getWeekParentReport } from '@/lib/balance/week-report'
 import { FIXED_LINKS } from '@/lib/digi/word'
 import { sendPush } from '@/lib/push/send'
 import { findAppAlert } from '@/lib/apps-in-use/load'
+import { cardHolds, holdsSince } from './holding'
 
 // The moment reader: DiGi deciding whether to step in today.
 //
@@ -222,9 +223,10 @@ export async function readMoment(
     if (quietToday) return { ok: false, reason: 'looked today already' }
     const verdict = stepInAllowed(spoken.map(r => r.created_at), now)
     if (!verdict.ok) return { ok: false, reason: verdict.reason }
-    const { count: pending } = await client.from('digi_prompts').select('id', { count: 'exact', head: true })
-      .eq('user_id', userId).eq('status', 'pending').neq('kind', 'insight')
-    if ((pending ?? 0) > 0) return { ok: false, reason: 'pending' }
+    // A card still waiting holds DiGi back, for a week (lib/digi/holding.ts).
+    const { data: waiting } = await client.from('digi_prompts').select('created_at, source')
+      .eq('user_id', userId).eq('status', 'pending').neq('kind', 'insight').gte('created_at', holdsSince(now)).limit(50)
+    if (((waiting ?? []) as { created_at: string; source: string | null }[]).some(c => cardHolds(c, now))) return { ok: false, reason: 'pending' }
   }
 
   const { data: kidsRaw } = await client.from('children')

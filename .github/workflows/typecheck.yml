@@ -42,5 +42,8 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci --no-audit --no-fund
+      # The real morning reader, which needs the packages the guards job skips:
+      # an old card must not silence DiGi, and the weekly cap must still hold.
+      - run: npm run step-in-gate-test
       - run: npx next typegen
       - run: npx tsc --noEmit -p tsconfig.json

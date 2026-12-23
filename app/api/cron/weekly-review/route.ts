@@ -1,3 +1,4 @@
+import { parentFirstName } from '@/lib/email/parent-name'
 import { withHeartbeat } from '@/lib/ops/heartbeat'
 import { NextResponse } from 'next/server'
 import { createAdminClient } from '@/lib/supabase/admin'
@@ -123,7 +124,7 @@ async function handler(request: Request) {
             const key = `digi-review-${review.week_start}`
             const { error: logErr } = await admin.from('email_log').insert({ user_id: userId, email_key: key })
             if (!logErr) {
-              const parentName = (prof.full_name as string | null)?.split(' ')[0] ?? 'there'
+              const parentName = parentFirstName(prof.full_name as string | null, prof.email as string) ?? 'there'
               const childLabel = review.stats.children.filter(Boolean).join(' and ') || 'your child'
 
               // WHAT MOVED. The one thing this email has never carried, and the

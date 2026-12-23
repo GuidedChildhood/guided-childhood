@@ -75,9 +75,9 @@ export async function POST(request: Request) {
   // path from throwing on the ambiguity rather than resolving it wrongly.
   const byId = hasId
   const { data: concern } = byId
-    ? await supabase.from('concerns').select('id, status, label, child_id')
+    ? await supabase.from('concerns').select('id, status, label, child_id, last_checked_at')
         .eq('user_id', user.id).eq('id', concernId).maybeSingle()
-    : await supabase.from('concerns').select('id, status, label, child_id')
+    : await supabase.from('concerns').select('id, status, label, child_id, last_checked_at')
         .eq('user_id', user.id).eq('slug', slug)
         .order('created_at', { ascending: true }).limit(1).maybeSingle()
 
@@ -94,7 +94,7 @@ export async function POST(request: Request) {
   } else {
     const { data: lastEvent } = await supabase
       .from('concern_events')
-      .select('score')
+      .select('score, created_at')
       .eq('concern_id', concern.id)
       .not('score', 'is', null)
       .order('created_at', { ascending: false })
@@ -102,6 +102,13 @@ export async function POST(request: Request) {
       .maybeSingle()
     const last = lastEvent?.score as number | null | undefined
     const s = score as number
+    // The same face twice in ten minutes is one tap sent twice: once as the
+    // parent left the page and once by the page they landed on.
+    const fresh = (at: unknown) => typeof at === 'string' && Date.now() - new Date(at).getTime() < 10 * 60_000
+    // Both halves of the first save have to have landed, or this one finishes it.
+    if (last === s && fresh(lastEvent?.created_at) && fresh(concern.last_checked_at)) {
+      return NextResponse.json({ saved: true, status: concern.status, repeat: true })
+    }
     // ── COMPARED BY BAND, NOT BY RAW NUMBER (12 August 2026) ────────────────
     //
     // The card now asks for one of five bands rather than a number out of ten,

@@ -3,6 +3,7 @@ import { redirect } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
 import { sessionUser } from '@/lib/supabase/session'
 import BackTo from '@/components/nav/BackTo'
+import JobsStart from '@/components/quests/JobsStart'
 import QuestBoard from '@/components/quests/QuestBoard'
 import NoPhoneButton from '@/components/quests/NoPhoneButton'
 import ShareQrButton from '@/components/quests/ShareQrButton'
@@ -101,6 +102,16 @@ export default async function QuestsPage({ searchParams }: { searchParams: Promi
       supabase.from('kid_links').select('child_id').eq('user_id', user.id),
       supabase.from('family_quests').select('stars, schedule, schedule_days, child_id').eq('user_id', user.id).eq('active', true),
     ])
+    // The first visit is its own short walk (components/quests/JobsStart.tsx).
+    // Only for a child nobody has named yet, with no app of their own, in a
+    // family where nothing has ever been ticked: never in front of real work.
+    const first = (kids ?? [])[0]
+    if (first && first.is_primary && (!first.name || first.name === 'Your child') && !(links ?? []).some(l => l.child_id === first.id)) {
+      const { count, error } = await supabase.from('quest_ticks').select('id', { count: 'exact', head: true }).eq('user_id', user.id)
+      if (!error && count === 0) {
+        return <JobsStart userId={user.id} childId={first.id} ownPhone={!!first.age_band && first.age_band !== '4-7'} home={`/dashboard?child=${first.id}#today`} />
+      }
+    }
     // Both signatures, not the row. A draft agreement is written as clauses
     // are chosen, so a row exists long before anybody has agreed anything, and
     // reading the row as the deed is the same fault that put a green tick on

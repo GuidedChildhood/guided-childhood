@@ -58,7 +58,8 @@
      bar's height. The bar was the one declaring otherwise. */
   height: calc(72px + env(safe-area-inset-bottom, 0px));
   padding-bottom: env(safe-area-inset-bottom, 0px);
-  background: rgba(255,255,255,.98);
+  /* Solid. At 98 percent, large text showed through it (22 December 2026). */
+  background: var(--white);
   /* The happy news finish: an ink edge on top, the way the child's bar wears one. */
   border-top: var(--edge);
   display: flex;
@@ -1265,10 +1266,6 @@ body.gc-input-focused .rightnow-fab { display: none; }
    8 Aug). The welcome component removes the attribute the moment it is on
    screen, and the script carries its own timeout so a stalled hydration can
    never hold the cover forever. */
-html[data-gc-hold='parent'] body::before {
-  content: ''; position: fixed; inset: 0; z-index: 2147483000;
-  background: var(--cream);
-}
 html[data-gc-hold='kid'] body::before {
   content: ''; position: fixed; inset: 0; z-index: 2147483000;
   /* The paper page, the child's default since 14 September 2026 (lib/kid/theme.ts).

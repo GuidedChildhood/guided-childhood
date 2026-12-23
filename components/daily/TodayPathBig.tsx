@@ -179,13 +179,14 @@ export default function TodayPathBig({ tasks, dailyMinutes = 10, childName, stre
     ? lead.done || checkInDone
     : investedMinutes >= minutes || (steps.length > 0 && doneCount === steps.length)
   const pathDone = steps.length > 0 && doneCount === steps.length
-  // The strong nudge (the bubble over the stone up next, the Go callout
-  // before 17 October) eases off once the ONE tick has landed, exactly as it
-  // always did: the bubble stops bouncing and says Extra. That is the half of the old
-  // behaviour that was right: a parent who has done their tick should not be
-  // pushed, they should be invited. What changed is only what we CALL that
-  // state, which used to be "done".
-  const pressure = !streakDone && !allDone
+  // ── THE NEXT STEP ALWAYS FLASHES (22 December 2026) ───────────────────────
+  //
+  // Justin: "when things are done on the pathway it needs to return to a
+  // flashing next task similar to Duolingo." The bubble used to stop moving and
+  // read Extra once the day's one tick had landed, so a parent coming back from
+  // a finished step met a still screen with nothing saying where to go. The
+  // next stone pulses until the road is walked. The day still counts at the one
+  // tick; the line under the banner says so, and the words stay an invitation.
   // Hang the Friend off a row that leans LEFT, so a coin at the right edge can
   // never touch a node that has already meandered that way.
   //
@@ -334,7 +335,7 @@ export default function TodayPathBig({ tasks, dailyMinutes = 10, childName, stre
       if (raw) seen = JSON.parse(raw)
     } catch { /* fresh start */ }
     const newly = seen.date === today ? doneKeys.filter(k => !seen.keys.includes(k)) : []
-    localStorage.setItem('gc_todaypath_seen', JSON.stringify({ date: today, keys: doneKeys }))
+    try { localStorage.setItem('gc_todaypath_seen', JSON.stringify({ date: today, keys: doneKeys })) } catch { /* no memory, no harm */ }
     if (newly.length === 0) return
 
     const last = newly[newly.length - 1]
@@ -353,6 +354,35 @@ export default function TodayPathBig({ tasks, dailyMinutes = 10, childName, stre
     return () => clearTimeout(clear)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
+
+  // ── AND THE SCREEN GOES TO IT (22 December 2026) ──────────────────────────
+  //
+  // A parent back from a finished step lands at the top of Home, with the next
+  // stone somewhere below the fold. When the next step has moved on since the
+  // last look today, the page glides to it once. Never on a first look, never
+  // when it is already on screen, and a jump for anyone who asked for less
+  // motion. The moment's delay lets the finished stone turn green first.
+  const currentKey = allDone ? null : tasks[currentIndex]?.key ?? null
+  useEffect(() => {
+    if (!currentKey) return
+    const day = new Date().toDateString()
+    const mark = `gc_todaypath_next:${childId ?? 'home'}`
+    let before: string | null = null
+    try {
+      before = localStorage.getItem(mark)
+      localStorage.setItem(mark, `${day}|${currentKey}`)
+    } catch { return }
+    if (!before?.startsWith(`${day}|`) || before === `${day}|${currentKey}`) return
+    const t = setTimeout(() => {
+      const el = pathRef.current?.querySelector(`[data-node-key="${currentKey}"]`)
+      if (!el) return
+      const { top, bottom } = el.getBoundingClientRect()
+      if (top > 120 && bottom < window.innerHeight - 170) return
+      const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+      el.scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: 'center' })
+    }, 900)
+    return () => clearTimeout(t)
+  }, [currentKey, childId])
 
   // A finished day folds to one line.
   //
@@ -510,7 +540,8 @@ export default function TodayPathBig({ tasks, dailyMinutes = 10, childName, stre
             {pathDone ? 'Today, done' : 'Today'}
           </span>
           <span style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, color: 'var(--ink)' }}>
-            {investedMinutes} of {minutes} min
+            {/* Not on day one: nothing has taken any minutes yet. */}
+            {lead?.key === 'checkin' && lead.note ? '' : `${investedMinutes} of ${minutes} min`}
           </span>
         </div>
         <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', color: 'var(--ink)', letterSpacing: '-0.015em', lineHeight: 1.15, margin: '0 0 4px' }}>
@@ -529,7 +560,10 @@ export default function TodayPathBig({ tasks, dailyMinutes = 10, childName, stre
             : streakDone
               ? `Today counts. You are readier for ${kid} than yesterday.`
               : lead
-                ? `One tick makes today count: ${lead.label.toLowerCase()}.`
+                ? lead.key === 'checkin' && lead.note
+                  // Day one: the tick is this evening's, so the line says when.
+                  ? 'Try the words tonight, then tell us how it went.'
+                  : `One tick makes today count: ${lead.label.toLowerCase().replace(/\?$/, '')}.`
                 : 'Understand one moment, and walk away with the exact words for it.'}
         </p>
 
@@ -590,7 +624,7 @@ export default function TodayPathBig({ tasks, dailyMinutes = 10, childName, stre
               {/* The seam between the day's one thing and the extras. One
                   quiet line, so the road reads as a small promise followed by
                   an open invitation rather than one long list of homework. */}
-              {tasks.findIndex(t => t.lead) >= 0 && i === tasks.findIndex(t => t.lead) + 1 && (
+              {tasks.findIndex(t => t.lead) >= 0 && i === tasks.findIndex(t => t.lead) + 1 && task.key !== 'done' && (
                 // Duolingo's section break: a hairline either side of a few
                 // quiet words (mobbin.com/flows/08dc9b37-c078-458f-98ae-9c71fe8fd85f).
                 // It replaced a bordered pill, which was one more box on a
@@ -725,20 +759,20 @@ export default function TodayPathBig({ tasks, dailyMinutes = 10, childName, stre
                       the button. It IS the button: the whole stone is the
                       link. */}
                   {isCurrent && (
-                    <span className={pressure ? 'todaypathbig-throb' : undefined} style={{
+                    <span className="todaypathbig-throb" style={{
                       position: 'relative', marginBottom: 6,
                       // Butter, the one thing to tap, and the only butter on
-                      // the road. White once the day counts: an invitation.
-                      background: pressure ? 'var(--terracotta)' : 'var(--white)', border: 'var(--edge)', borderRadius: 12,
+                      // the road.
+                      background: 'var(--terracotta)', border: 'var(--edge)', borderRadius: 12,
                       boxShadow: '0 3px 0 var(--ink)', padding: '6px 14px',
                       fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-sm)',
                       letterSpacing: '0.06em', textTransform: 'uppercase', color: 'var(--ink)',
                       whiteSpace: 'nowrap',
                     }}>
-                      {!pressure ? 'Extra' : doneCount === 0 ? 'Start' : 'Go'}
+                      {doneCount === 0 ? 'Start' : 'Next'}
                       <span aria-hidden style={{
                         position: 'absolute', left: '50%', bottom: -8, width: 12, height: 12,
-                        transform: 'translateX(-50%) rotate(45deg)', background: pressure ? 'var(--terracotta)' : 'var(--white)',
+                        transform: 'translateX(-50%) rotate(45deg)', background: 'var(--terracotta)',
                         borderRight: 'var(--edge)', borderBottom: 'var(--edge)',
                       }} />
                     </span>
@@ -749,11 +783,14 @@ export default function TodayPathBig({ tasks, dailyMinutes = 10, childName, stre
                         the day, and two counters for one number is one too
                         many. */}
                     {isCurrent && (
-                      <span aria-hidden style={{ position: 'absolute', inset: -11, borderRadius: '50%', border: '7px solid var(--border)' }} />
+                      <>
+                        <span aria-hidden className="todaypathbig-pulse-ring" style={{ position: 'absolute', inset: -9, borderRadius: '50%', background: 'var(--terracotta)' }} />
+                        <span aria-hidden style={{ position: 'absolute', inset: -11, borderRadius: '50%', border: '7px solid var(--terracotta)' }} />
+                      </>
                     )}
                     <div
                       style={{
-                        width: '100%', height: '100%', borderRadius: '50%',
+                        position: 'relative', width: '100%', height: '100%', borderRadius: '50%',
                         display: 'flex', alignItems: 'center', justifyContent: 'center',
                         // Three looks, the Duolingo set in our crayon: done is
                         // green with its own darker ledge, the step up next
@@ -818,7 +855,9 @@ export default function TodayPathBig({ tasks, dailyMinutes = 10, childName, stre
                 {/* The celebration bubble, when a win just landed */}
                 {isCurrent && celebrating && (
                   <span style={{
-                    position: 'absolute', top: -12, left: '50%',
+                    // Above the bubble that says where to go next, never over it.
+                    // Grows upwards when it wraps, and never wider than its lean allows.
+                    position: 'absolute', bottom: 'calc(100% + 8px)', left: '50%', width: 'max-content',
                     transform: `translateX(calc(-50% + ${x}px))`,
                     background: CRAYON.green, color: 'var(--ink)',
                     fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-sm)',
@@ -826,10 +865,10 @@ export default function TodayPathBig({ tasks, dailyMinutes = 10, childName, stre
                     // Wraps, and never wider than the phone. It was nowrap, and at
                     // Larger Text a centred chip that will not wrap runs off both
                     // sides at once.
-                    maxWidth: 'calc(100vw - 32px)', textAlign: 'center', lineHeight: 1.25,
+                    maxWidth: `calc(100% - ${2 * Math.abs(x)}px)`, textAlign: 'center', lineHeight: 1.25,
                     border: 'var(--edge)', boxShadow: 'var(--lift)', zIndex: 3,
                   }}>
-                    {celebrating} done, lovely 🎉
+                    Done, lovely
                   </span>
                 )}
               </div>

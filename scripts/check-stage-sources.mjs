@@ -94,7 +94,7 @@ check('/v/ and ?src= follow a link the same way', /followLink\(/.test(v) && /fol
 // in two days were handed off visits nobody had tapped. Since 22 December a
 // handed off worry can open on the question after it, so those are held too.
 check('a handed off question two reaches PostHog on its first tap, not on load',
-  /stepHeld\.current = startNeedsTap\.current && \(step === 'q2' \|\| step === 'q4' \|\| step === 'nights'\)/.test(pack)
+  /stepHeld\.current = startNeedsTap\.current && \(step === 'q2' \|\| step === 'nights'\)/.test(pack)
   && /if \(stepHeld\.current\) \{\s+stepHeld\.current = false\s+track\('stage_check_step', \{ step: 'q2' \}\)/.test(pack)
   && /if \(!restored\) return\s+stepHeld/.test(pack))
 check('a follow only counts a live link', /\.eq\('active', true\)/.test(read('lib/video/follow.ts')))

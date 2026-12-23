@@ -79,11 +79,6 @@ export function Tick({ children }: { children: React.ReactNode }) {
   )
 }
 
-const EYEBROW: React.CSSProperties = {
-  fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700,
-  letterSpacing: '0.14em', textTransform: 'uppercase', marginBottom: '8px',
-}
-
 // Both doors' buttons live in components/access/door-button.ts now, so the free
 // one cannot drift away from this one again. See the note in that file.
 
@@ -128,20 +123,14 @@ export default function TwoDoors({
     <div style={{ minHeight: '100dvh', background: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '32px 20px' }}>
       <div style={{ maxWidth: 880, width: '100%' }}>
 
-        {/* The eyebrow tells the truth in both states. Leaving it on
-            "Founding members" over a card that says the places have gone is a
-            small lie, and this screen is asking for a card. */}
-        <p style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.18em', textTransform: 'uppercase', color: 'var(--ink-light)', marginBottom: '12px' }}>
-          {soldOut ? `Founder places · all ${cap} claimed` : `Founding members · ${cap} places`}
-        </p>
         <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(1.7rem, 4.5vw, 2.5rem)', fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.1, color: 'var(--ink)', marginBottom: '10px' }}>
           Two ways in. Pick one.
         </h1>
         {/* WHERE THEY ARE, in one line. Setup is behind them and this is the
             last thing, which is worth saying: a screen asking about money with
             no end in sight reads as the start of a process. */}
-        <p style={{ fontSize: 'var(--text-lg)', color: 'var(--ink-soft)', lineHeight: 1.6, marginBottom: '26px' }}>
-          Everything you just set up is saved. This is the last step, and either one takes you straight in.
+        <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.5, marginBottom: '22px' }}>
+          Everything is saved. Either one takes you straight in.
         </p>
 
         {/* THE ASK NAMES WHAT IS THEIRS (review board, 16 October 2026).
@@ -168,47 +157,24 @@ export default function TwoDoors({
         <div style={CARD}>
           {!soldOut ? (
             <>
-              {/* THE BADGE, from Paramount+ MOST POPULAR and Peacock BEST
-                  VALUE. It is the one thing that tells a parent which card is
-                  the offer without the two cards having to look different. */}
-              <div style={{
-                display: 'inline-block', alignSelf: 'flex-start',
-                background: 'var(--terracotta)', color: 'var(--ink)',
-                fontFamily: 'var(--font-mono)', fontWeight: 700, fontSize: 'var(--text-xs)',
-                letterSpacing: '0.1em', textTransform: 'uppercase',
-                borderRadius: 'var(--radius-pill)', padding: '5px 12px', marginBottom: '12px',
-              }}>
-                Best value
-              </div>
-
               {/* THE PRICE IS THE BIGGEST THING ON THE CARD. Every reference
                   does this and ours did the opposite: £7.99 was buried in the
                   middle of a sentence, so the card read as a paragraph rather
                   than an offer. */}
               <p style={CARD_TITLE}>£7.99<span style={{ fontSize: 'var(--text-md)', fontWeight: 700 }}> a month</span></p>
-              <p style={CARD_SUB}>Founder rate, held for life</p>
+              <p style={CARD_SUB}>Founder rate, held for as long as you stay</p>
 
-              <Tick>Locked at £7.99 for as long as you stay</Tick>
-              <Tick>One of only {cap} founder places</Tick>
-              <Tick>Free for {freeDays} {dayWord}, then it starts</Tick>
+              {/* THE SCARCITY IS TRUE, which is the only reason it is here.
+                  Fifty places, enforced in the checkout route against a live
+                  Stripe count, and only a card can hold one. Said once (22
+                  December 2026): the card had the rate, the places and the free
+                  days twice each. */}
+              <Tick>{remaining} of {cap} founder places left</Tick>
+              <Tick>Everything in the app opens when it starts</Tick>
 
               <p style={{ ...CHARGE_NOTE, marginTop: '12px' }}>
                 £7.99 a month starts after your {freeDays} free {dayWord}. Cancel any time before and pay nothing.
               </p>
-
-              {/* THE SCARCITY IS TRUE, which is the only reason it is here.
-                  Fifty places, enforced in the checkout route against a live
-                  Stripe count, and only a card can hold one. */}
-              <div style={{
-                display: 'inline-flex', alignItems: 'center', gap: '8px',
-                border: 'var(--edge)',
-                borderRadius: 'var(--radius-pill)', padding: '7px 16px', marginBottom: '24px',
-              }}>
-                <div style={{ width: 7, height: 7, borderRadius: '50%', background: 'var(--terracotta)', flexShrink: 0 }} />
-                <span style={{ fontFamily: 'var(--font-mono)', fontWeight: 700, fontSize: 'var(--text-sm)', color: 'var(--ink)' }}>
-                  {remaining} of {cap} places left
-                </span>
-              </div>
 
               <form action="/api/stripe/checkout" method="POST" style={{ marginTop: 'auto' }}>
                 <input type="hidden" name="tier" value="founder" />
@@ -224,9 +190,6 @@ export default function TwoDoors({
                   standard price now. Pretending the places are open when they
                   are not is the one thing that would make the counter
                   worthless everywhere else it appears. */}
-              <div style={{ ...EYEBROW, color: 'var(--terracotta-dark)' }}>
-                Path one · Join now
-              </div>
               <p style={CARD_TITLE}>£12.99<span style={{ fontSize: 'var(--text-md)', fontWeight: 700 }}> a month</span></p>
               <p style={CARD_SUB}>Standard rate, or £99 a year</p>
               <Tick>All {cap} founder places have been claimed</Tick>
@@ -261,7 +224,7 @@ export default function TwoDoors({
             October 2026: neither door said what a free chatbot cannot do, and
             that is the comparison a parent is making with the card in hand. */}
         <div style={{ marginTop: '18px' }}>
-          <WhatAChatbotCannot />
+          <WhatAChatbotCannot brief />
         </div>
 
         {/* SAID ONCE, UNDERNEATH BOTH, because it is the one thing that does
@@ -269,8 +232,8 @@ export default function TwoDoors({
             4 days inside the platform with DiGi on a daily limit and a starter
             set of scripts." Repeating it inside each card would read as two
             different offers being compared on a feature. */}
-        <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-muted)', lineHeight: 1.6, textAlign: 'center', margin: '18px 4px 0' }}>
-          Either way the {trialDays} days are the same: the platform, DiGi with a daily limit, and a starter set of scripts. Cancelling during them costs nothing, and it is one tap in Settings.
+        <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.6, margin: '18px 4px 0' }}>
+          The {trialDays} days are the same either way. Cancelling is one tap in Settings.
         </p>
         {/* ── THE SAME PROMISE THE REST OF THE PLATFORM MAKES ────────────────
             Justin, 17 August 2026: "make the text consistent with platform on
@@ -288,7 +251,7 @@ export default function TwoDoors({
             there meets the same sentence here. "If you feel you are not getting
             the value" is Justin's own framing and it is the honest one: it is
             not conditional on proving anything. */}
-        <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-muted)', lineHeight: 1.6, textAlign: 'center', margin: '10px 4px 0' }}>
+        <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.6, margin: '10px 4px 0' }}>
           Cancel any time. There is a 30 day money back guarantee on all paid plans, so if you feel you are not getting the value, you get your money back.
         </p>
       </div>

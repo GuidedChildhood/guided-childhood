@@ -8,92 +8,63 @@ import Image from 'next/image'
 // the fourth block, under an eleven item parts list, in the same look as
 // everything round it. This makes it the argument at the price.
 //
-// The shape is the Brilliant and Insight Timer paywalls on Mobbin: two columns,
-// the paid one lifted and tinted, a tick or a cross per row, so the difference
-// reads in one glance. Ours in butter and ink.
+// TWO CARDS, NOT A TABLE (22 December 2026). It was seven rows by three
+// columns, and on Justin's own iPhone at Larger Text the two headings printed
+// over each other and every label broke into four lines. "This page needs to be
+// better designed." Now: what a free chatbot gives, then what is only here. It
+// holds at any text size because nothing sits beside anything.
 //
-// FAIR IN BOTH DIRECTIONS. The first row gives the chatbot its tick, because
-// general advice really is free now and a parent knows it. A table that pretends
-// otherwise is the first line they stop believing. Every other row has the same
+// FAIR IN BOTH DIRECTIONS. The chatbot gets its tick first, because
+// general advice really is free now and a parent knows it. A page that pretends
+// otherwise is the first line they stop believing. Every line of ours has the same
 // proof path as WhatAChatbotCannot (read its header before changing a line), plus
 // the programme row: the five stages and the daily ten minutes are the pathway
 // itself (lib/stages, the daily session).
 
-type Row = { label: string; chatbot: boolean }
-
-const ROWS: Row[] = [
-  { label: 'Good general advice', chatbot: true },
-  { label: 'Remembers your family and what worked', chatbot: false },
-  { label: 'Checks back in to see how it went', chatbot: false },
-  { label: 'Your child gets their own app', chatbot: false },
-  { label: 'A plan for every age to sixteen', chatbot: false },
-  { label: 'Shows the worry moving, week by week', chatbot: false },
-  { label: 'Scripts from the research, ready to print', chatbot: false },
+const ONLY_HERE = [
+  'Remembers your family and what worked',
+  'Checks back in to see how it went',
+  'Gives your child their own app',
+  'Has a plan for every age to sixteen',
+  'Shows whether the worry is getting better',
+  'Has scripts from the research, ready to print',
 ]
 
-function Mark({ yes, label }: { yes: boolean; label: string }) {
-  return yes ? (
-    <span role="img" aria-label={`${label}: yes`} style={{
-      width: 28, height: 28, borderRadius: 14, display: 'inline-grid', placeItems: 'center',
-      background: 'var(--butter)', border: '1.5px solid var(--butter-dark)', color: 'var(--ink)',
-      fontWeight: 900, fontSize: 15, lineHeight: 1,
-    }}>✓</span>
-  ) : (
-    <span role="img" aria-label={`${label}: no`} style={{
-      width: 28, height: 28, borderRadius: 14, display: 'inline-grid', placeItems: 'center',
-      background: 'var(--cream)', border: '1.5px solid var(--border)', color: 'var(--ink-muted)',
-      fontWeight: 800, fontSize: 14, lineHeight: 1,
-    }}>✕</span>
+function Line({ children, strong = false }: { children: React.ReactNode; strong?: boolean }) {
+  return (
+    <li style={{ display: 'grid', gridTemplateColumns: '1.35rem minmax(0, 1fr)', gap: 10, alignItems: 'start' }}>
+      <svg aria-hidden viewBox="0 0 24 24" style={{ width: '1.35rem', height: '1.35rem', marginTop: '0.12em' }} fill="none" stroke={strong ? 'var(--ink)' : 'var(--ink-soft)'} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M5 12.5l4.5 4.5L19 7" />
+      </svg>
+      <span style={{ fontSize: 'var(--text-md)', fontWeight: strong ? 700 : 500, color: 'var(--ink)', lineHeight: 1.4 }}>{children}</span>
+    </li>
   )
 }
 
-// Fixed at 86px, but never more than a quarter of the table, so the columns give
-// way at the largest text size instead of pushing the page off the screen.
-const COL = 'min(86px, 26%)'
+const HEAD: React.CSSProperties = {
+  fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', color: 'var(--ink)', lineHeight: 1.2, margin: 0,
+}
+const LIST: React.CSSProperties = { listStyle: 'none', margin: '12px 0 0', padding: 0, display: 'grid', gap: 11 }
 
 export default function ChatbotCompare() {
   return (
-    <section aria-label="A free chatbot compared with Guided Childhood" style={{
-      background: 'var(--white)', border: 'var(--edge)', boxShadow: 'var(--lift)',
-      borderRadius: 'var(--radius-card)', padding: '20px 18px 8px', marginBottom: '24px',
-    }}>
-      <p className="eyebrow" style={{ color: 'var(--terracotta-dark)', marginBottom: '6px' }}>
-        Why not just ask a chatbot?
-      </p>
+    <section aria-label="A free chatbot compared with Guided Childhood" style={{ marginBottom: 32 }}>
       <h2 style={{
-        fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)',
-        color: 'var(--ink)', lineHeight: 1.15, letterSpacing: '-0.01em', margin: '0 0 6px',
+        fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-2xl)',
+        color: 'var(--ink)', lineHeight: 1.12, letterSpacing: '-0.02em', margin: '0 0 16px', textWrap: 'balance',
       }}>
         Advice is free now. The rest is not.
       </h2>
-      <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.55, margin: '0 0 16px' }}>
-        A chatbot waits for your next question. This is built around one family, your child takes part, and it checks back in.
-      </p>
-
-      <div role="table" style={{ position: 'relative' }}>
-        {/* The lifted column behind our ticks, as the paid column on the best
-            paywalls is: one tinted card running the full height of the table. */}
-        <div aria-hidden style={{
-          position: 'absolute', top: 0, bottom: 8, right: 0, width: COL,
-          background: 'var(--butter-lt)', border: '1.5px solid var(--butter)', borderRadius: 'var(--radius-tile)',
-        }} />
-        <div role="row" style={{ display: 'grid', gridTemplateColumns: `minmax(0, 1fr) ${COL} ${COL}`, alignItems: 'end', position: 'relative', paddingBottom: 8 }}>
-          <span role="columnheader" style={{ position: 'absolute', width: 1, height: 1, overflow: 'hidden', clip: 'rect(0 0 0 0)' }}>What you get</span>
-          <span role="columnheader" style={{ gridColumn: 2, textAlign: 'center', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.02em', textTransform: 'uppercase', color: 'var(--ink-muted)', lineHeight: 1.3, overflowWrap: 'break-word' }}>
-            A free chatbot
-          </span>
-          <span role="columnheader" style={{ gridColumn: 3, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 4, paddingTop: 10, fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.02em', textTransform: 'uppercase', color: 'var(--ink)', lineHeight: 1.3, textAlign: 'center', overflowWrap: 'break-word', minWidth: 0 }}>
-            <Image src="/digi-squad/DiGi-star-3d.png" alt="" width={26} height={26} />
-            Guided Childhood
-          </span>
+      <div style={{ background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-card)', padding: '18px 20px', marginBottom: 12 }}>
+        <h3 style={HEAD}>A free chatbot</h3>
+        <ul style={LIST}><Line>Good general advice, when you ask</Line></ul>
+      </div>
+      <div style={{ background: 'var(--butter-lt)', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-card)', padding: '20px' }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+          <Image src="/digi-squad/DiGi-star-3d.png" alt="" width={36} height={36} style={{ flexShrink: 0 }} />
+          <h3 style={HEAD}>Guided Childhood does that, and</h3>
         </div>
-        {ROWS.map(r => (
-          <div role="row" key={r.label} style={{ display: 'grid', gridTemplateColumns: `minmax(0, 1fr) ${COL} ${COL}`, alignItems: 'center', position: 'relative', borderTop: '1px solid var(--border)', padding: '12px 0' }}>
-            <span role="cell" style={{ fontSize: 'var(--text-base)', color: 'var(--ink)', fontWeight: 600, lineHeight: 1.4, paddingRight: 10, overflowWrap: 'anywhere', minWidth: 0 }}>{r.label}</span>
-            <span role="cell" style={{ textAlign: 'center' }}><Mark yes={r.chatbot} label="A free chatbot" /></span>
-            <span role="cell" style={{ textAlign: 'center' }}><Mark yes label="Guided Childhood" /></span>
-          </div>
-        ))}
+        <ul style={LIST}>{ONLY_HERE.map(l => <Line key={l} strong>{l}</Line>)}</ul>
       </div>
     </section>
   )

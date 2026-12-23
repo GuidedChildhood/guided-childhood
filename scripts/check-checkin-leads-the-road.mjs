@@ -44,7 +44,7 @@ if (loop) {
   if (!/const checkInIdx = tasks\.findIndex\(t => t\.key === 'checkin'\)/.test(loop)) {
     fail.push(`${LOOP}: nothing looks for the check in rung to put it first, so on a lesson, DiGi or passport day it sits below whatever the rotation chose and a parent opens the app to something other than the habit.`)
   }
-  if (!/tasks\.splice\(front, 0, checkIn\)/.test(loop)) {
+  if (!/tasks\.unshift\(checkIn\)/.test(loop)) {
     fail.push(`${LOOP}: the check in rung is no longer moved to the front of the road.`)
   }
   // AFTER the lead placement, or the lead walks in front of it again.
@@ -84,9 +84,13 @@ if (loop) {
     fail.push(`${LOOP}: the check in is no longer the lead's fallback, so on a connect day nothing leads with it and the one tick lands on a moment instead.`)
   }
 
-  // ── 3. SETUP KEEPS THE VERY FRONT ─────────────────────────────────────────
-  if (!/const front = tasks\[0\]\?\.key === 'setup' \? 1 : 0/.test(loop)) {
-    fail.push(`${LOOP}: the check in can now be placed above setup. A family who has not finished setting up has nothing to check in on, which is the rule from 17 August, and this is what keeps it.`)
+  // ── 3. SET UP IS SECOND, NEVER FIRST ──────────────────────────────────────
+  //
+  // Justin, 22 December 2026: "check in then into rest of pathway, Duolingo
+  // part." Until then set up kept the very front (17 August). The order itself
+  // is run in scripts/first-days-road.test.mjs.
+  if (!/else tasks\.unshift\(checkIn\)/.test(loop) || !/if \(setupIdx > 1\)/.test(loop)) {
+    fail.push(`${LOOP}: the check in no longer goes to the front with set up second.`)
   }
 
   // ── 4. THE DAY'S DONE STILL FINDS THE LEAD BY FLAG ────────────────────────

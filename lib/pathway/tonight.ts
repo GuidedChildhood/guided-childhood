@@ -11,6 +11,7 @@
 // Pure in the first half so a fixture and a test can run it; the reader in
 // the second half does the three small reads it needs.
 
+import { WORRY_SCRIPTS } from '@/lib/email/worry-script'
 import type { SupabaseClient } from '@supabase/supabase-js'
 import { getTimeSettings } from '@/lib/quests/time-tiers'
 import { DEVICE_ISSUES } from '@/lib/content/device-issues'
@@ -21,8 +22,14 @@ export type TonightPlan = {
   key: 'bedtime' | 'timer' | 'words' | 'morning' | 'gaming' | 'phone'
   /** The rung's label on the road. */
   label: string
-  /** One plain sentence saying what is on tonight. */
-  line: string
+  /** The worry it is for, in the family's own words. */
+  worry?: string | null
+  /** The action, as the page's heading. */
+  title: string
+  /** Why it helps, in a sentence or two. */
+  why: string
+  /** How to do it tonight, in the order it happens. */
+  how: string[]
   /** Where the mechanism lives, for the parent who wants to change it. */
   href: string
   /** The words for the button that goes there. */
@@ -82,13 +89,25 @@ export function tonightFor(input: {
   if (!slug) return null
   const scriptHref = input.wordsHref ?? input.scriptHref
   const bed = clockLabel(bedtimeStartMin)
-  const before = blocksScreensJob ? ` ${blocksScreensJob} comes before screens.` : ''
+  const Kid = kid.charAt(0).toUpperCase() + kid.slice(1)
+  const jobFirst = blocksScreensJob ? [`${blocksScreensJob} gets done first.`] : []
 
+  // ── WHY AND HOW, ON EVERY STEP (22 December 2026) ─────────────────────────
+  //
+  // Justin, on Tonight: "What does on tonight mean here? Need to clear why and
+  // how." Each step was one dense sentence with a button reading "It is on
+  // tonight", which named neither the thing to do nor the reason to do it.
   if (slug === 'phones-and-messaging' && !input.hasOwnPhone) {
     return {
       key: 'phone',
       label: 'The first phone',
-      line: `If ${kid} asks about a phone tonight, the answer is a plan, never a flat no. Ask where they think a phone should charge at night and why. Whatever they say, you have started planning it together.`,
+      title: 'Start the phone plan',
+      why: 'A flat no ends the talk. A plan gives them something to work towards.',
+      how: [
+        'Ask where they think a phone should sleep at night, and why.',
+        'Hear the whole answer before you say anything.',
+        'Tell them you will write the plan together.',
+      ],
       href: scriptHref,
       hrefLabel: 'Read the words',
       more: [
@@ -104,9 +123,13 @@ export function tonightFor(input: {
       return {
         key: 'bedtime',
         label: 'Phones to bed',
-        line: bed
-          ? `Screens rest from ${bed} tonight, and ${kid}'s device charges outside the bedroom. If they ask after that, it comes to you, never a flat no.`
-          : `Set ${kid}'s bedtime window once and the timer keeps it every night. Tonight the device charges outside the bedroom.`,
+        title: 'Screens sleep outside the bedroom',
+        why: 'With the screen in another room, there is nothing to reach for in the night and nothing for you to police.',
+        how: [
+          bed ? `Screens finish at ${bed}.` : 'Set the bedtime window below, once. The timer keeps it every night.',
+          `${Kid}'s device goes on charge outside the bedroom.`,
+          'If they ask for longer, hear why and agree a plan for another night.',
+        ],
         href: timerHref,
         hrefLabel: bed ? 'Change the window' : 'Set the window',
       }
@@ -114,9 +137,14 @@ export function tonightFor(input: {
       return {
         key: 'timer',
         label: 'The timer',
-        line: deviceTrust === 'ask' || !deviceTrust
-          ? `Every screen goes through the timer tonight, and ${kid} asks you first. The stars decide how long, the timer decides when it ends.${before}`
-          : `Every screen goes through the timer tonight, and it winds up at our guide for ${kid}'s age.${before}`,
+        title: 'Let the timer call time',
+        why: 'When the timer ends it, you are not the one ending it. There is less to argue with.',
+        how: [
+          ...jobFirst,
+          deviceTrust === 'ask' || !deviceTrust ? `${Kid} asks you before the screen goes on.` : 'Agree how long before the screen goes on.',
+          'Start the timer together, so you both see it.',
+          'When it ends, the screen goes off.',
+        ],
         href: timerHref,
         hrefLabel: 'Open the timer',
       }
@@ -124,7 +152,13 @@ export function tonightFor(input: {
       return {
         key: 'words',
         label: "Tonight's words",
-        line: `After screens tonight: notice the mood, name it without a verdict, and use the words. Track the pattern, not the moment.`,
+        title: 'Notice the mood after screens',
+        why: 'One bad evening tells you little. A pattern tells you what to change.',
+        how: [
+          'Read the words now, so they are ready.',
+          'Watch the first few minutes after the screen goes off.',
+          'Say what you see, kindly, and leave it there.',
+        ],
         href: scriptHref,
         hrefLabel: 'Read the words',
       }
@@ -132,7 +166,13 @@ export function tonightFor(input: {
       return {
         key: 'morning',
         label: 'Tomorrow morning',
-        line: `Set tomorrow up tonight: dressed and breakfast first, then the screen. Said once at bedtime, so the morning has no decision to argue about.`,
+        title: 'Agree tomorrow morning tonight',
+        why: 'Mornings turn into a row when the rule is decided on the spot. Agree it tonight and there is nothing left to argue about.',
+        how: [
+          'At bedtime, say it once: dressed, breakfast, then the screen.',
+          'In the morning, point back to what you agreed.',
+          'When both are done, the screen goes on.',
+        ],
         href: scriptHref,
         hrefLabel: 'Read the words',
       }
@@ -140,7 +180,14 @@ export function tonightFor(input: {
       return {
         key: 'gaming',
         label: 'The end of the game',
-        line: `Agree the stop before the game starts tonight: end of the round, then the controller goes down. The timer says when, so you do not have to.${before}`,
+        title: 'Agree the stop before they play',
+        why: 'Being stopped mid round feels unfair. Agreeing the end first gives them a way to finish.',
+        how: [
+          ...jobFirst,
+          'Before they start, agree it: the end of the round, then the controller goes down.',
+          'Set the timer, so it calls time and you do not have to.',
+          'When it goes, let that round end.',
+        ],
         href: timerHref,
         hrefLabel: 'Open the timer',
       }
@@ -148,7 +195,13 @@ export function tonightFor(input: {
       return {
         key: 'words',
         label: "Tonight's words",
-        line: `One conversation tonight, with the words ready before it starts. Ten seconds to read, and it works when you hold it warmly.`,
+        title: 'Have one short talk',
+        why: 'Said calmly beforehand it is a talk. Said in the moment it is a row.',
+        how: [
+          'Read the words. It takes a minute.',
+          'Pick a calm moment, with no screen on.',
+          'Say them once, then listen.',
+        ],
         href: scriptHref,
         hrefLabel: 'Read the words',
       }
@@ -174,7 +227,9 @@ export function worryScriptTitles(slug: string, ageBand?: string | null): string
   const issues = DEVICE_ISSUES.filter(i => i.proof.concernSlug === slug)
   const fits = (i: (typeof issues)[number]) => !!ageBand && (i.bands as string[]).includes(ageBand)
   const ordered = [...issues.filter(fits), ...issues.filter(i => !fits(i))]
-  return [...new Set(ordered.flatMap(i => i.proof.scripts))]
+  // Then the emails' own list, which names scripts for all twelve tiles. Six of
+  // them have no device issue and opened a whole shelf (22 December 2026).
+  return [...new Set([...ordered.flatMap(i => i.proof.scripts), ...(WORRY_SCRIPTS[slug] ?? [])])]
 }
 
 /**
@@ -192,11 +247,11 @@ export async function readTopConcern(
   supabase: Client,
   userId: string,
   childId: string,
-): Promise<{ id: string; slug: string } | null> {
-  const { data } = await supabase.from('concerns').select('id, slug, status, times_flagged')
+): Promise<{ id: string; slug: string; label: string | null } | null> {
+  const { data } = await supabase.from('concerns').select('id, slug, label, status, times_flagged')
     .eq('user_id', userId).eq('child_id', childId).in('status', ['open', 'improving']).limit(50)
-  const top = pickTopConcern((data ?? []) as { id: string; slug: string; status: string; times_flagged: number | null }[])
-  return top ? { id: top.id, slug: top.slug } : null
+  const top = pickTopConcern((data ?? []) as { id: string; slug: string; label: string | null; status: string; times_flagged: number | null }[])
+  return top ? { id: top.id, slug: top.slug, label: top.label?.trim() || null } : null
 }
 
 /**
@@ -245,7 +300,7 @@ export async function readTonight(
       if (shelf) wordsHref = withChild(`/dashboard/scripts/category/${shelf}`)
     }
   }
-  return tonightFor({
+  const plan = tonightFor({
     slug: top?.slug ?? null,
     childName: kidName,
     bedtimeStartMin: settings.get(child.id)?.bedtimeStartMin ?? null,
@@ -256,4 +311,5 @@ export async function readTonight(
     hasOwnPhone,
     wordsHref,
   })
+  return plan && { ...plan, worry: top?.label ?? null }
 }

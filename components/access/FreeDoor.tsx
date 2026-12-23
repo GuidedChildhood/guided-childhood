@@ -65,25 +65,11 @@ export default function FreeDoor({
       // below the other.
       display: 'flex', flexDirection: 'column',
     }}>
-      {/* No eyebrow. The founder card's badge sits in this row, and carrying
-          BOTH an eyebrow and a badge spacer here pushed this card's price a
-          line below the other one, which is the first thing the eye checks when
-          two prices sit side by side. The card says "no card" in its price and
-          its subtitle already. */}
-      {/* THE SAME SHAPE AS THE FOUNDER CARD, imported rather than repeated.
-          Justin: "text seems different font in each." It was never two fonts,
-          it was --text-md in --ink-soft here against --text-lg in --ink there,
-          which reads as two designs. Both cards take their scale from
-          TwoDoors now, so the pair cannot drift again.
-          The badge slot is deliberately empty: this card is not the offer, and
-          an empty space where the other card has a badge is what makes the
-          two line up rather than one starting higher than the other. */}
-      <div style={{ height: 25, marginBottom: '12px' }} aria-hidden />
-
+      {/* The same shape and scale as the founder card, imported from TwoDoors,
+          so the pair cannot drift. Neither wears a badge or an eyebrow. */}
       <p style={CARD_TITLE}>£0<span style={{ fontSize: 'var(--text-md)', fontWeight: 700 }}> for {days} {days === 1 ? 'day' : 'days'}</span></p>
       <p style={CARD_SUB}>No card, nothing taken</p>
 
-      <Tick>Nothing to enter and nothing charged</Tick>
       <Tick>The same {trialDays} days: the starter scripts, three DiGi questions a day, the check in and the child's app</Tick>
       {/* The price after the free days is not said inside the Play app. */}
       <span data-pay><Tick>£12.99 a month or £99 a year after, if you stay</Tick></span>
