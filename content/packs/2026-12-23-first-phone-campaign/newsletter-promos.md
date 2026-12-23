@@ -1,10 +1,22 @@
 # Small posts that point to the three newsletters
 
-The LinkedIn edition of each newsletter does the LinkedIn job, so there is no separate LinkedIn post: 6 January to 4 February belongs to the thirty day test. Instagram's January days belong to the short video test, so Instagram gets a story, not a feed post. Facebook has free days.
+The LinkedIn edition of each newsletter does the LinkedIn job, so there is no separate LinkedIn post: 6 January to 4 February belongs to the thirty day test. Instagram's January days belong to the short video test, so Instagram gets a story, not a feed post. Facebook is part of that test too, from 5 January, so only 27 December and 3 January get a Facebook post. ChatGPT books those two. The 10 and 17 January Facebook words are kept here for after 3 February, and nobody posts them during the test.
+
+## 27 December, "Why did you open it?"
+
+**Facebook, Sunday 27 December, 18:00, text only**
+
+"How long have you been on that?" is the question we all reach for. This week's letter tries a different one: why did you open it?
+
+A new study asked 664 high school students what they used social media for, and how it left them feeling. Making something or sharing their own news went with feeling better. Keeping tabs on what their friends were doing went with feeling worse. It can't say the app caused the feeling.
+
+The letter has a question to try at home, and what three more new studies found.
+
+First comment: This week's letter: https://justiniphillips.substack.com/?utm_source=facebook&utm_medium=post&utm_campaign=2026-12-27
 
 ## Newsletter 1, 3 January, "I already said yes. Is it too late?"
 
-**Facebook, Sunday 3 January, 18:00, text only**
+**Facebook, Sunday 3 January, 12:30, text only** (a Reel is already booked for 19:30)
 
 If your child got a phone this Christmas and you're already wishing you'd set it up differently, this week's letter is for you.
 
@@ -12,7 +24,7 @@ It isn't too late. In one UK survey of 1,000 parents, far more said they'd set t
 
 The letter has one thing to change first, the words to say, and what to do if somebody else bought it.
 
-First comment: the Substack link.
+First comment: This week's letter: https://justiniphillips.substack.com/?utm_source=facebook&utm_medium=post&utm_campaign=2027-01-03
 
 **Instagram story:** "I already said yes. Is it too late?" on paper, with the link sticker to the letter.
 
@@ -20,7 +32,7 @@ First comment: the Substack link.
 
 ## Newsletter 2, 10 January, "What happened in the schools that waited together"
 
-**Facebook, Sunday 10 January, 18:00, text only**
+**Facebook, held until after 3 February, text only**
 
 In 329 English primary schools, at least a fifth of families signed a pledge to wait before buying a smartphone. A new paper looks at what happened next.
 
@@ -34,7 +46,7 @@ First comment: the Substack link.
 
 ## Newsletter 3, 17 January, "Three phone stories, one tired parent"
 
-**Facebook, Sunday 17 January, 18:00, text only**
+**Facebook, held until after 3 February, text only**
 
 Phones at primary. Phones at school. Social media at 16. They get muddled together in almost every headline.
 

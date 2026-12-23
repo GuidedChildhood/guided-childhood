@@ -1,7 +1,6 @@
 # Newsletter · Sunday 27 December 2026 · Substack (and the LinkedIn newsletter)
 
-**Status: APPROVED by Justin 23 December.** He publishes it by hand on Sunday 27 December. Every figure is in sources.md.
-himself. Every figure is in `sources.md`, verified 23 December.
+**Status: APPROVED by Justin 23 December.** He publishes it by hand on Sunday 27 December. Every figure is in `sources.md`, verified 23 December.
 
 **Subject line options**
 1. Why did you open it?
