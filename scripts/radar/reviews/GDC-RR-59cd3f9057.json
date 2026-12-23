@@ -1,0 +1,71 @@
+{
+  "reviewedAt": "2026-12-22T09:30:15Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 22 December 2026",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-59cd3f9057",
+  "verdict": "REJECT",
+  "editorialPriority": "LOW",
+  "verifiedStatistics": [],
+  "reviewBasis": "The stored PubMed abstract was read in this run and the record was checked against its Crossref entry (DOI 10.1097/psy.0000000000001558, online 21 December 2026, Biopsychosocial Science and Medicine). The PubMed page itself would not load from this session, so only the abstract was read. It is a trial protocol and reports no results.",
+  "claims": [
+    {
+      "claim": "The paper describes a planned four arm randomised trial of a commercial digital mindfulness platform with parents alone, teenagers aged 13 to 17 alone, parent and teenager together, and a waitlist control, over 8 weeks.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Methods. A plan, not a finding."
+    },
+    {
+      "claim": "The authors hypothesise that doing mindfulness together will help the parent and child pair more than either alone.",
+      "status": "REQUIRES SOURCE",
+      "basis": "Abstract, Discussion. A hypothesis the trial has not yet tested."
+    }
+  ],
+  "limitations": [
+    "Protocol only: no participants analysed and no outcome reported.",
+    "Abstract only, the PubMed page did not load.",
+    "Teenagers aged 13 to 17, a commercial app, nothing about screens or phone readiness."
+  ],
+  "contradictoryEvidence": [
+    "None needed. There is no result to contradict."
+  ],
+  "whatThisDoesNotProve": [
+    "That digital mindfulness reduces stress in parents or children.",
+    "That doing it together works better than doing it alone.",
+    "Anything about our product."
+  ],
+  "mediaMisrepresentation": "Not searched. A protocol cannot support a headline about an effect.",
+  "gdcBeliefs": [
+    "Evidence or silence: a plan for a study is not evidence, so we stay quiet until results exist."
+  ],
+  "evidenceConfidence": "HIGH that the abstract describes a planned trial. NONE as a GDC story.",
+  "urgency": "None. Revisit only if the results are published.",
+  "recommendedAudience": "Nobody for now.",
+  "unresolvedQuestions": [
+    "Will results be published, and do they report the pair condition separately?"
+  ],
+  "verification": {
+    "originalSource": "Stored PubMed abstract read in this run and the Crossref record for DOI 10.1097/psy.0000000000001558. The PubMed page did not load, so the full protocol was not read.",
+    "publicationDate": "Online 21 December 2026 according to Crossref, which matches the stored record.",
+    "statisticsAndDenominators": "No sample size is stated in the abstract and there are no results, so there is no figure to quote.",
+    "sampleAndPopulation": "Planned: parents and teenagers aged 13 to 17 in a commercial digital mindfulness platform. Nobody has yet been analysed.",
+    "researchDesign": "Protocol for a four arm randomised controlled trial with a waitlist control and an 8 week period.",
+    "correlationOrCausation": "No result of either kind exists yet. The design could support a causal reading later, but this paper does not.",
+    "counterEvidence": "No outside search was run, because there is no claim of an effect to test.",
+    "strongestObjection": "A careful sceptic would say a protocol is a promise, and many trials report smaller effects than their authors hoped for.",
+    "practicalImplications": "None for a parent of a child aged 4 to 16 today, and none for our lessons or product.",
+    "claimsNotToMake": "Do not say mindfulness apps help parents or children, that doing it together is better, or that research shows any effect."
+  },
+  "notQuotable": [
+    "Any effect of the mindfulness platform",
+    "The hypothesis about parent and child practising together"
+  ],
+  "storedAt": "scripts/radar/reviews/GDC-RR-59cd3f9057.json"
+}
