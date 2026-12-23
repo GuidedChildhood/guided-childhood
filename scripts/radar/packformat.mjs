@@ -335,6 +335,7 @@ export function stage2Brief({ links = {} } = {}) {
   line('  WHAT WE LEAD WITH (config/content-engine.json, position):')
   line(`  - ${SETTINGS.position.lead}`)
   line(`  - ${SETTINGS.position.tonight}`)
+  line(`  - ${SETTINGS.position.gap}`)
   line(`  - The line: ${SETTINGS.position.line}`)
   for (const l of SETTINGS.position.say) line(`  - ${l}`)
   line(`  - Never write: ${SETTINGS.position.never.join('; ')}.`)

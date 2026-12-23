@@ -62,6 +62,10 @@ unhelped moment in family life, and we lead there.
 
 - **Lead with the first phone**, for parents of 8 to 12s: not yet, and how to
   get them ready. The nightly screen fight is why they open the app tonight.
+- **Then own the five years after it** (Justin, 23 December 2026): most have a
+  phone by 11 and social media waits until 16. The years between are the
+  practice: group chats, games, what a feed does, telling someone. They are the
+  Explorer and Shaper stages, and why a family stays once the phone arrives.
 - **The rules say when. We help with how.** Never "the ban is coming".
 - **Most of what we solve needs no phone**: tablet, console, TV, bedtime. Say
   screens, not phones, for under 11s, and show the fridge chart before the code.
