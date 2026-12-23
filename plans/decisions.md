@@ -503,3 +503,13 @@ So no booked post changes and the January test keeps its rules. What is added is
 on Justin's profile: a tagged button, and the stage check first in Featured.
 Question one and the result page changed today, so neither is touched again before
 the reading on 15 January. `plans/linkedin-recovery/18-sign-ups-from-reach.md`.
+
+## 23 December 2026, we lead with the first phone, and no pivot
+
+Social media moves to 16 on 26 May 2027. On smartphones the government will only
+consult on advice against them at primary age (gov.uk, 17 December). So we lead
+with parents of 8 to 12s before the first phone, and the nightly fight stays the
+reason to open the app. DiGi, Muse, THE-STORY and config/content-engine.json
+(`position`) all say it. Jobs leads with the fridge chart below 11. Nothing new is
+built until ten real families have used it for a week: only four sign ups so far
+are real. Plan: plans/2026-12-23-first-phone-shift-plan.md.
