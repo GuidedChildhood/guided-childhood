@@ -488,3 +488,5 @@ Justin asked for doubled posts to move to a free day. The 23 December pair had a
 newsletter post moves from 3 to 4 January and AI gap C from 4 January to 5 February. His personal Facebook gets three
 posts he puts up himself (`personal-facebook.md` in the first phone pack). Metricool can't post to a personal profile
 or a group, and he writes anything that goes into a group.
+## 24 December 2026: the 30 Jan star chart film (PR 2147)
+The film the plan called the Friday chart is built as the star chart (cuts/chart-sat.json, /v/chart). It never says Friday, because the sheet itself closes the week on Sunday night and starts fresh on Monday. No research on screen, so no source check was needed.
