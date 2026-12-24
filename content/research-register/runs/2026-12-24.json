@@ -109,13 +109,25 @@
    "verdict": "SKIPPED",
    "by": "claude",
    "reasons": [
-    "no pack waiting"
+    "no pack was waiting at 13:20 London: Stage 2 holds only superseded drafts of GDC-062, 063, 089 and 107, nothing new since 17 December"
    ],
    "detail": null,
-   "at": "2026-12-24T09:30:33.486Z",
-   "commit": "ddfb1583",
+   "at": "2026-12-24T13:23:30.348Z",
+   "commit": "32272b76",
+   "attempts": 2
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "ChatGPT wrote nothing new today: no CANDIDATES document in the inbox at 09:23 and no new pack in Stage 2, so nothing new reaches Metricool. Morning stages ran, start here is current. Yesterday's 14:30 ChatGPT step cannot be seen from here."
+   ],
+   "detail": null,
+   "at": "2026-12-24T13:23:31.541Z",
+   "commit": "32272b76",
    "attempts": 1
   }
  ],
- "updatedAt": "2026-12-24T09:30:33.518Z"
+ "updatedAt": "2026-12-24T13:23:31.581Z"
 }
