@@ -481,3 +481,6 @@ chat one, then the three first phone letters on 3, 10 and 17 January. The rest m
 Later the same day ("give everything to chat to auto upload"): the three 26 December film posts now publish
 automatically, the messaging line is in GDC 136, and ChatGPT holds one booking list for every cleared post.
 Substack and LinkedIn newsletters stay by hand, because Metricool can't post them.
+
+## 24 December 2026: the 30 Jan star chart film (PR 2147)
+The film the plan called the Friday chart is built as the star chart (cuts/chart-sat.json, /v/chart). It never says Friday, because the sheet itself closes the week on Sunday night and starts fresh on Monday. No research on screen, so no source check was needed.
