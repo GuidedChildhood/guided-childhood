@@ -1,0 +1,78 @@
+{
+  "reviewedAt": "2026-12-22T09:30:15Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 22 December 2026",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-1c8a22699d",
+  "verdict": "REJECT",
+  "editorialPriority": "LOW",
+  "verifiedStatistics": [
+    "76 sources in the literature corpus: 4 primary religious texts, 20 on Islamic educational philosophy, Islamic studies and digital religion, 26 empirical studies and reviews, 26 theoretical or methodological works"
+  ],
+  "reviewBasis": "The Frontiers full text was read in this run for its first 100,000 of about 133,000 characters (publication date, design, corpus, stated limits, what it claims about children). The final part, the later discussion, was not read. Crossref record agrees on the date, 22 December 2026.",
+  "claims": [
+    {
+      "claim": "The paper is a conceptual analysis using theory synthesis and reports no original data.",
+      "status": "VERIFIED",
+      "basis": "Full text, Methods and abstract."
+    },
+    {
+      "claim": "It proposes five untested sites of ethical displacement and five propositions, and a curricular practice with proposed learning outcomes none of which has been measured.",
+      "status": "VERIFIED",
+      "basis": "Full text and abstract: the authors say the framework has not been tested."
+    },
+    {
+      "claim": "It cites research that average associations between social media use and adolescent wellbeing are small and vary between individuals.",
+      "status": "REQUIRES SOURCE",
+      "basis": "Reported in the full text as a citation of other work (including Orben and Przybylski, 2019). We did not open those sources in this run, so it is not ours to quote."
+    }
+  ],
+  "limitations": [
+    "Conceptual, no data, no sample, no measured child outcome.",
+    "Framework is specific to Islamic education and its authors say the evidence base is mostly Western or Israeli samples.",
+    "Last third of the full text was not read."
+  ],
+  "contradictoryEvidence": [
+    "The authors themselves note that restrictive parental mediation is linked to fewer opportunities and skills as well as lower risk, which is consistent with our position but is their citation of others, not a finding."
+  ],
+  "whatThisDoesNotProve": [
+    "That any teaching approach improves moral formation or wellbeing.",
+    "That protective measures fail.",
+    "Anything about our product or our parents."
+  ],
+  "mediaMisrepresentation": "Not searched. A framework paper cannot support a headline about what works for children.",
+  "gdcBeliefs": [
+    "Evidence or silence: a theory with no test is not a claim we can stand behind, and it is written for a faith specific education setting that is not our audience."
+  ],
+  "evidenceConfidence": "HIGH that the paper is conceptual and untested. NONE as a GDC story.",
+  "urgency": "None.",
+  "recommendedAudience": "Nobody.",
+  "unresolvedQuestions": [
+    "Does the authors later research agenda produce tested results we could use?"
+  ],
+  "verification": {
+    "originalSource": "Frontiers full text read in this run, first 100,000 of about 133,000 characters, plus the stored Crossref abstract.",
+    "publicationDate": "Published 22 December 2026 on the Frontiers page, which matches Crossref and the stored record.",
+    "statisticsAndDenominators": "The only number is the size of the literature corpus, 76 sources. There are no rates, samples or denominators about children.",
+    "sampleAndPopulation": "No participants. The paper synthesises literature on adolescents and social media and on Islamic education.",
+    "researchDesign": "Conceptual analysis by theory synthesis, stated by the authors to report no original data.",
+    "correlationOrCausation": "No causal or associational finding of its own. Cited associations are other peoples work and described as small.",
+    "counterEvidence": "The paper itself cites small average associations and individual variation, and that restriction has costs as well as benefits. No outside search was run.",
+    "strongestObjection": "A careful sceptic would say a framework built from a literature review and written to be tested later is an argument, not evidence.",
+    "practicalImplications": "None we can act on. It neither supports nor disturbs our lessons, and it is not written for our parent.",
+    "claimsNotToMake": "Do not say research shows a way of teaching that protects children, that protection does not work, or quote any proposition from the paper as a finding."
+  },
+  "notQuotable": [
+    "The five sites of ethical displacement",
+    "Any claim about what formation or protection achieves"
+  ],
+  "storedAt": "scripts/radar/reviews/GDC-RR-1c8a22699d.json"
+}
