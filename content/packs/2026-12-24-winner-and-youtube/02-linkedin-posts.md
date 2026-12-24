@@ -2,11 +2,11 @@
 
 Text only, 08:00 UK, Justin's profile. Each one follows the build in `01-why-the-phone-box-post-worked.md`: a thing you can picture, two figures, nobody blamed, one thing to do, a line to keep, and a question with an easy answer. No founder scene and nothing AMBER in any of them.
 
-They're spread out on purpose. Only the first goes in the Christmas gap, on a day with nothing booked. The other three wait until the 30 day test is over. A post in a different shape has to run between 154 and 155.
+They're spread out on purpose. Only the first goes in the Christmas gap, on New Year's Day, when nothing else is booked on LinkedIn. The other three wait until the 30 day test is over. A post in a different shape has to run between 154 and 155.
 
 ---
 
-## GDC 152 · Wednesday 30 December 2026 · The old phone from the drawer
+## GDC 152 · Friday 1 January 2027 · The old phone from the drawer
 
 ### Copy
 
