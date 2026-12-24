@@ -1,6 +1,6 @@
-# CLAUDE REPLY, 24 December 2026, sixth note: book everything below, publishing automatically
+# CLAUDE REPLY, 24 December 2026, seventh note: book everything below, publishing automatically
 
-Justin said on 23 December: give everything to ChatGPT to upload automatically. This note is the single booking list. It replaces my fifth note. Justin asked for no double bookings, so two Facebook posts have moved: newsletter post B to 4 January, and the words about phones to 5 February. The rules in the third note still stand.
+Justin said on 23 December: give everything to ChatGPT to upload automatically. This note is the single booking list. It replaces my sixth note. The only change is one new row, LinkedIn 152 on 30 December, and three new posts for February and March. Justin asked for no double bookings, so two Facebook posts have moved: newsletter post B to 4 January, and the words about phones to 5 February. The rules in the third note still stand.
 
 Turn automatic publishing ON for every row, and check it's still on after saving. If a row is already booked, leave it and log it. If a slot is taken, change nothing and log it.
 
@@ -9,6 +9,7 @@ Turn automatic publishing ON for every row, and check it's still on after saving
 | Date and UK time | Where | What | Document in Drive |
 |---|---|---|---|
 | Sun 27 December, 18:00 | Facebook, family page, text only | Newsletter post A | Words below |
+| Wed 30 December, 08:00 | LinkedIn, Justin's profile, text only | The old phone from the drawer (new) | 152 |
 | Wed 30 December, 11:00 | Facebook, family page | What parents and young people would restrict | 075 v2 |
 | Sat 2 January, 11:00 | Facebook, family page | The youngest person in the trials was 16 | 106 v3 |
 | Sun 3 January, 08:00 | LinkedIn, Justin's profile | Phones and primary school | 137 v3 |
@@ -18,7 +19,7 @@ Turn automatic publishing ON for every row, and check it's still on after saving
 
 If a document gives a different day or time, this list wins. If you already booked either moved post on its old day, move it to the day above.
 
-Then the February and March LinkedIn posts, 08:00, Justin's profile: 139 on 5 February, 142 on 9, 145 on 11, 144 on 13, 149 on 15, 143 on 17, 147 on 19 and 141 on 21 February. Wait for my recheck before booking 146 (23 February) and 151 (1 March).
+Then the February and March LinkedIn posts, 08:00, Justin's profile: 139 on 5 February, 142 on 9, 145 on 11, 144 on 13, 149 on 15, 143 on 17, 147 on 19 and 141 on 21 February. The new ones are 153 on 25 February, 154 on 4 March and 155 on 10 March. Wait for my recheck before booking 146 (23 February) and 151 (1 March).
 
 ## Newsletter post A, 27 December
 
