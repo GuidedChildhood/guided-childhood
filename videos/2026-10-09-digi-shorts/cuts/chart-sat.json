@@ -1,0 +1,467 @@
+{
+ "name": "chart-sat",
+ "ground": "white",
+ "music": {
+  "file": "music-ren-style-66.mp3",
+  "mediaStart": 0,
+  "lane": [
+   [
+    0,
+    0.5
+   ],
+   [
+    56.0,
+    0.5
+   ],
+   [
+    57.0,
+    0
+   ]
+  ]
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "dur": 5.4,
+   "fadeIn": 0,
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "The problem",
+     "y": 440,
+     "t0": 0,
+     "instant": true
+    },
+    {
+     "kind": "pill",
+     "text": "Every night, the same fight about screen time.",
+     "y": 560,
+     "t0": 0,
+     "instant": true,
+     "size": 84
+    },
+    {
+     "kind": "marker",
+     "text": "Aged 9",
+     "y": 1120,
+     "t0": 0.8
+    },
+    {
+     "kind": "eyebrow",
+     "text": "An example family. Real app screens.",
+     "y": 1300,
+     "t0": 1.4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-tap",
+     "at": 0.3,
+     "vol": 0.16
+    }
+   ]
+  },
+  {
+   "id": "jobs",
+   "dur": 5.8,
+   "src": "captures/chart/jobs.png",
+   "srcH": 1000,
+   "cropTop": 50,
+   "clipH": 195,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.5,
+     "fx": 195,
+     "fy": 72.5,
+     "py": 720
+    },
+    {
+     "t": 0.4,
+     "S": 2.66,
+     "fx": 195,
+     "fy": 72.5,
+     "py": 720,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "The jobs are on *their* *screen*.",
+     "y": 1180,
+     "t0": 0.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "underline",
+     "x": 17,
+     "y": 99,
+     "w": 186,
+     "h": 3,
+     "t0": 1.5
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "job",
+   "dur": 5.4,
+   "src": "captures/chart/jobs.png",
+   "srcH": 1000,
+   "cropTop": 700,
+   "clipH": 832,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.5,
+     "fx": 195,
+     "fy": 66.0,
+     "py": 700
+    },
+    {
+     "t": 0.4,
+     "S": 2.66,
+     "fx": 195,
+     "fy": 66.0,
+     "py": 700,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Every job is *worth* *stars*.",
+     "y": 1150,
+     "t0": 0.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "underline",
+     "x": 89,
+     "y": 811,
+     "w": 115,
+     "h": 3,
+     "t0": 1.4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "paper",
+   "dur": 6.0,
+   "src": "captures/chart/chart.png",
+   "srcH": 2800,
+   "cropTop": 180,
+   "clipH": 362,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.5,
+     "fx": 195,
+     "fy": 91.0,
+     "py": 720
+    },
+    {
+     "t": 0.4,
+     "S": 2.66,
+     "fx": 195,
+     "fy": 91.0,
+     "py": 720,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Or run the week *on* *paper*.",
+     "y": 1200,
+     "t0": 0.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "underline",
+     "x": 101,
+     "y": 222,
+     "w": 131,
+     "h": 3,
+     "t0": 1.5
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "grid",
+   "dur": 5.8,
+   "src": "captures/chart/chart.png",
+   "srcH": 2800,
+   "cropTop": 798,
+   "clipH": 962,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 4.4,
+     "fx": 136,
+     "fy": 82.0,
+     "py": 760
+    },
+    {
+     "t": 0.4,
+     "S": 4.69,
+     "fx": 136,
+     "fy": 82.0,
+     "py": 760,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Five jobs a day, *on* *the* *fridge*.",
+     "y": 1330,
+     "t0": 0.6
+    }
+   ],
+   "inScreen": [],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "rate",
+   "dur": 5.6,
+   "src": "captures/chart/chart.png",
+   "srcH": 2800,
+   "cropTop": 1708,
+   "clipH": 1885,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.5,
+     "fx": 195,
+     "fy": 88.5,
+     "py": 720
+    },
+    {
+     "t": 0.4,
+     "S": 2.66,
+     "fx": 195,
+     "fy": 88.5,
+     "py": 720,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "One star buys *5* *minutes*.",
+     "y": 1200,
+     "t0": 0.6
+    }
+   ],
+   "inScreen": [],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "swap",
+   "dur": 5.0,
+   "overlays": [
+    {
+     "kind": "swap",
+     "top": "And at the end of the week",
+     "size": 72,
+     "lines": [
+      "count the stars",
+      "a grown up types them in",
+      "they land in the bank"
+     ],
+     "y": 760,
+     "t0": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.24
+    }
+   ]
+  },
+  {
+   "id": "timer",
+   "dur": 6.6,
+   "src": "captures/chart/chart.png",
+   "srcH": 2800,
+   "cropTop": 2400,
+   "clipH": 2618,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.5,
+     "fx": 195,
+     "fy": 109.0,
+     "py": 740
+    },
+    {
+     "t": 0.4,
+     "S": 2.66,
+     "fx": 195,
+     "fy": 109.0,
+     "py": 740,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "You start the timer. *From* *your* *phone*.",
+     "y": 1260,
+     "t0": 0.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "underline",
+     "x": 90,
+     "y": 2584,
+     "w": 213,
+     "h": 3,
+     "t0": 1.8
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "less",
+   "dur": 6.4,
+   "src": "captures/chart/chart.png",
+   "srcH": 2800,
+   "cropTop": 2610,
+   "clipH": 2712,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.5,
+     "fx": 195,
+     "fy": 51.0,
+     "py": 700
+    },
+    {
+     "t": 0.4,
+     "S": 2.66,
+     "fx": 195,
+     "fy": 51.0,
+     "py": 700,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Use less, *get* *more*.",
+     "y": 1100,
+     "t0": 0.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "underline",
+     "x": 90,
+     "y": 2699,
+     "w": 224,
+     "h": 3,
+     "t0": 1.8
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "dur": 5.0,
+   "overlays": [
+    {
+     "kind": "digi",
+     "x": 405,
+     "y": 120,
+     "size": 270,
+     "t0": 0
+    },
+    {
+     "kind": "end",
+     "y": 420,
+     "eyebrow": "Screen time a fight?",
+     "line": "What stage is your child?",
+     "sub": "Three questions, no sign up. See what to do tonight.",
+     "button": "Find my child's stage",
+     "url": "guidedchildhood.com/v/chart",
+     "slate": "An example family. Real app screens.",
+     "t0": 0.3,
+     "pressAt": 2.6,
+     "tagline": "One plan for screens, phones and AI."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.25,
+     "vol": 0.35
+    },
+    {
+     "name": "sfx-tap",
+     "at": 2.9,
+     "vol": 0.4
+    }
+   ]
+  }
+ ]
+}
