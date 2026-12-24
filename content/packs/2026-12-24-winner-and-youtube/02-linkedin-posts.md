@@ -36,7 +36,9 @@ EE and Censuswide, 1,002 UK parents of 1 to 18s, 8 to 11 December 2026, read at 
 
 ---
 
-## GDC 153 · Thursday 25 February 2027 · Whose phone is on the table
+## GDC 153 · ON HOLD, was Thursday 25 February 2027 · Whose phone is on the table
+
+Held on 24 December. The survey has only been read in press reports and we could not find the original. Don't book it until we have, or until a survey we can read replaces it.
 
 ### Copy
 
