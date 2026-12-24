@@ -54,6 +54,8 @@ travel.
 >
 > Social media sits at roughly 3%.
 >
+> [These four shares have no source. Never reuse them: Part 9, rule 0.]
+>
 > If you want to understand why the response to the children's mental health crisis keeps missing the mark, that ratio is the answer. The 3% problem is receiving the vast majority of parliamentary time and policy energy. The 32% problem is chronically underfunded and almost invisible.
 >
 > This is The Wrong Villain series continued.
@@ -444,9 +446,18 @@ the stat appears anywhere:
 Verified against the indexed primary: 46 studies, pooled beta = .061, below the
 authors' preset r = .10 threshold for evidentiary value. Three rules:
 
-1. DROP two flourishes from the old copy until someone reads the full PDF: "79 effect
-   sizes" and "pre registered on the Open Science Framework". Neither is pinned to the
-   text yet. "46 studies" and the beta are safe.
+0. **NEVER REUSE THE 32, 24, 14 AND 3 PERCENT SHARES** (poverty, adverse childhood
+   experiences, parental mental health, social media), here, in the card or in the
+   carousel template. Checked 23 December 2026: no source gives them, no matching
+   British Journal of Psychiatry 2025 paper was found, and the Avon figures that do
+   exist differ (PMC7051040). Attributable fractions overlap and cannot be ranked
+   against a beta. The glasses line belongs to wellbeing and all digital technology
+   (Orben and Przybylski 2019), so never set it beside 0.061. "Statistically
+   indistinguishable from noise" is wrong too: the interval, .047 to .075, excludes
+   zero. Say "below the level the authors say can be told apart from methodological
+   noise". The post keeps its reach lesson, never its ratio.
+1. "79 effect sizes" and "pre registered" are now confirmed against the authors'
+   accepted manuscript (Edge Hill repository, 23 December 2026). It is a 2025 paper.
 2. Know the counterattack, and aim it right: Rausch and Haidt's SSRN 5224958 (April 2025)
    critiques Ferguson's 2024 Psychology of Popular Media meta analysis of social media
    REDUCTION EXPERIMENTS (27 experiments, d = 0.088), not this 2025 correlational meta

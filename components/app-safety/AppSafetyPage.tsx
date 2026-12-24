@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { PHONE_HUB_PATH, isPhoneAge, phonePath, phoneTitle } from '@/lib/age-questions/paths'
 import { checkHref, walkHref } from '@/lib/app-safety/handoff'
 import { platformByKey } from '@/lib/setup-with-me/walk'
 import { WORRIES_FOR_CATEGORY, scriptsForAppPage } from '@/lib/app-safety/page-help'
@@ -402,6 +403,11 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
           {similar.map(s => (
             <li key={s.slug}><Link href={age ? ageHref(s.slug, age) : appPath(s.slug)} style={ROW}>Is {s.name} safe{age ? ` for ${aAge(age)}` : ' for children'}?</Link></li>
           ))}
+          {/* The first phone pages had no Google impressions at all by 20 December
+              2026, while the app pages had 48,697, so the app pages lead to them. */}
+          <li>{isPhoneAge(age)
+            ? <Link href={phonePath(age)} data-track="app-page-phone-age" style={ROW}>{phoneTitle(age)}</Link>
+            : <Link href={PHONE_HUB_PATH} data-track="app-page-phone-hub" style={ROW}>Should my child have a phone?</Link>}</li>
           <li><Link href={HUB_PATH} style={ROW}>Every app in the guide</Link></li>
           <li><Link href={AGE_TABLE_PATH} style={ROW}>Every app&apos;s minimum age in one table</Link></li>
         </ul>

@@ -10,7 +10,7 @@ TWO CORRECTIONS TO YOUR 16 DECEMBER BASELINE
 2. TikTok is a Business account and was reconnected in Metricool on 17 December. Reach, watch time, For You share and saves now arrive. The full watched rate comes back in an odd scale; please write it as given and do not convert it.
 
 THE TEST WINDOW
-Shakedown from Friday 18 December to Sunday 4 January: book as normal under section 5. Main test from Monday 5 January to Tuesday 3 February 2027.
+Shakedown from Friday 18 December to Monday 4 January: book as normal under section 5. Main test from Tuesday 5 January to Wednesday 3 February 2027.
 
 DURING THE MAIN TEST
 1. Every experiment piece's document names its arm (for example E1 pair 2 arm B), its network and its date. Book it on that date. If that date is taken, use the next free day on that network and move its pair partner by the same number of days.

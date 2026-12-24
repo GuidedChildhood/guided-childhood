@@ -357,7 +357,7 @@ rules.
   setup pieces from 07 (new iPhone, a Switch, a Robux gift card) as walkthroughs.
   Log them and read them, but do not count them in the main test: the season
   will flatter them, and the week also tests the plumbing.
-* **Main test, Monday 5 January to Tuesday 3 February 2027.** The LinkedIn
+* **Main test, Tuesday 5 January to Wednesday 3 February 2027.** The LinkedIn
   review recommended 5 January for the same reason: the holidays distort any
   read. If Justin wants to start on 29 December, read the first week separately.
 * **Cadence.** At most one post a day per network. No engine fill outside the
