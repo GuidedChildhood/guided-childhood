@@ -1,0 +1,85 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-24",
+ "startedAt": "2026-12-24T09:23:54.875Z",
+ "stages": [
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": null,
+   "at": "2026-12-24T09:23:54.875Z",
+   "commit": "98becf32",
+   "attempts": 1
+  },
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "documents": 0,
+    "note": "the inbox held no new document"
+   },
+   "at": "2026-12-24T09:23:54.906Z",
+   "commit": "98becf32",
+   "attempts": 1
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 15,
+    "total": 434
+   },
+   "at": "2026-12-24T09:27:00.422Z",
+   "commit": "98becf32",
+   "attempts": 1
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 4,
+    "confirmed": 4,
+    "unconfirmed": []
+   },
+   "at": "2026-12-24T09:27:01.401Z",
+   "commit": "98becf32",
+   "attempts": 1
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "3 reviewed (1 HOLD, 2 REJECT), none cleared, 81 wait for tomorrow; no inbox candidates, no CORE records"
+   ],
+   "detail": null,
+   "at": "2026-12-24T09:28:52.593Z",
+   "commit": "98becf32",
+   "attempts": 2
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [],
+    "alreadyCurrent": [],
+    "duplicateCheck": {},
+    "queue": []
+   },
+   "at": "2026-12-24T09:28:52.733Z",
+   "commit": "98becf32",
+   "attempts": 1
+  }
+ ],
+ "updatedAt": "2026-12-24T09:28:52.764Z"
+}

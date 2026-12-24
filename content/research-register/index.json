@@ -29508,7 +29508,7 @@
    "foundBy": [
     "europepmc"
    ],
-   "status": "VERIFIED",
+   "status": "REJECTED",
    "relevanceScore": 8,
    "relevanceBand": "ADJACENT",
    "relevanceParts": {
@@ -29527,11 +29527,11 @@
     "until": "2026-12-16"
    },
    "studyId": "GDC-RR-897e3851fa",
-   "version": 4,
+   "version": 7,
    "firstFound": "2026-12-14T09:32:22.555Z",
-   "lastChecked": "2026-12-16T09:32:21.530Z",
-   "changeReason": "discovery run, streams 03,08,12,15,19,22",
-   "changedBy": "radar:discover",
+   "lastChecked": "2026-12-24T09:28:50.237Z",
+   "changeReason": "REVIEW: PASS",
+   "changedBy": "radar:pipeline",
    "dossier": {
     "studyId": "GDC-RR-897e3851fa",
     "checkedAt": "2026-12-14T09:32:24.200Z",
@@ -29588,7 +29588,90 @@
     "citedBy": 0,
     "automaticVerdict": "RECORD CONFIRMED"
    },
-   "claudeStatus": "PENDING"
+   "claudeStatus": "CLAUDE REVIEWED",
+   "gate": {
+    "verdict": "PASS",
+    "stage": "REVIEW",
+    "reasons": [],
+    "at": "2026-12-24T09:28:50.229Z"
+   },
+   "claudeReview": {
+    "reviewedAt": "2026-12-24T09:28:50Z",
+    "reviewedBy": "Claude Code, scheduled morning run, 24 December 2026",
+    "proposedTitle": null,
+    "proposedAngle": null,
+    "recommendedPlatforms": [],
+    "productImplications": {
+     "digitalPathwayOS": "No change.",
+     "schoolLesson": "No change.",
+     "parentTool": "No change.",
+     "digi": "No change.",
+     "historyChecker": "No change."
+    },
+    "studyId": "GDC-RR-897e3851fa",
+    "editorialPriority": "LOW",
+    "urgency": "None.",
+    "recommendedAudience": "Nobody.",
+    "verdict": "REJECT",
+    "verifiedStatistics": [
+     "1,940 publications indexed from 1974 to 2024",
+     "North America and Europe account for approximately 90 percent of publications"
+    ],
+    "reviewBasis": "The stored abstract was read and matches the Crossref date of 13 December 2026. The study is a count of publications, so the abstract states its whole design and result. The full text was not read because nothing in a bibliometric map could carry a parent facing claim.",
+    "claims": [
+     {
+      "claim": "The analysis covers 1,940 publications indexed in MEDLINE, Scopus and Web of Science from 1974 to 2024.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Methods."
+     },
+     {
+      "claim": "Research output is concentrated in high income regions, about 90 percent from North America and Europe.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results. It describes where research is published, not what happens to children."
+     },
+     {
+      "claim": "Research on bullying has shifted toward cyberbullying and mental health outcomes.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results. A description of research topics, not of children."
+     }
+    ],
+    "limitations": [
+     "A bibliometric map of publications, no child, no outcome, no intervention.",
+     "The authors warn the findings should not be read as definitive evidence of research silos.",
+     "Indexed papers only, three databases."
+    ],
+    "contradictoryEvidence": [
+     "The authors themselves say the home and school divide in the literature should not be read as definitive."
+    ],
+    "whatThisDoesNotProve": [
+     "Anything about how common bullying is or what reduces it.",
+     "That cyberbullying is rising.",
+     "Anything about our product."
+    ],
+    "mediaMisrepresentation": "Not searched. A headline about bullying research shifting online could be read as bullying shifting online, which this does not show.",
+    "gdcBeliefs": [
+     "Evidence or silence: a map of what researchers publish tells a parent nothing about their child."
+    ],
+    "evidenceConfidence": "HIGH that the paper counts publications. NONE as a GDC story.",
+    "unresolvedQuestions": [],
+    "verification": {
+     "originalSource": "The stored abstract of the Trauma, Violence and Abuse article, matched against the Crossref record. The full text was not read.",
+     "publicationDate": "Published online 13 December 2026, matching Crossref and the stored record.",
+     "statisticsAndDenominators": "1,940 publications from 1974 to 2024 and about 90 percent from North America and Europe. These are counts of papers, not of children.",
+     "sampleAndPopulation": "No participants. The unit is a published paper in MEDLINE, Scopus or Web of Science.",
+     "researchDesign": "Bibliometric study with topic modelling, using R based tools and network visualisation, as the abstract states.",
+     "correlationOrCausation": "None. It describes the research literature and makes no claim about children or any cause.",
+     "counterEvidence": "The authors caution against reading the home and school divide as definitive. No outside search was run.",
+     "strongestObjection": "A careful sceptic would say a count of papers is evidence about researchers, not about children, and so cannot be evidence for anything we teach.",
+     "practicalImplications": "None. It does not touch a lesson, a script or the parent tool.",
+     "claimsNotToMake": "Do not say bullying has moved online, that it is more common, or that research has found anything about what protects children."
+    },
+    "notQuotable": [
+     "Any statement about bullying prevalence or direction"
+    ],
+    "storedAt": "scripts/radar/reviews/GDC-RR-897e3851fa.json"
+   },
+   "editorialPriority": "LOW"
   },
   "GDC-RR-29accf2d4b": {
    "title": "Systematic review: Lethal means restriction as a suicide prevention strategy for high-risk children and adolescents.",
@@ -36025,7 +36108,7 @@
    "foundBy": [
     "crossref"
    ],
-   "status": "VERIFIED",
+   "status": "REJECTED",
    "relevanceScore": 8,
    "relevanceBand": "ADJACENT",
    "relevanceParts": {
@@ -36043,11 +36126,11 @@
     "until": "2026-12-22"
    },
    "studyId": "GDC-RR-88df3cefb7",
-   "version": 2,
+   "version": 5,
    "firstFound": "2026-12-22T09:27:52.170Z",
-   "lastChecked": "2026-12-22T09:27:53.142Z",
-   "changeReason": "automatic dossier: RECORD CONFIRMED",
-   "changedBy": "radar:dossier",
+   "lastChecked": "2026-12-24T09:28:50.347Z",
+   "changeReason": "REVIEW: PASS",
+   "changedBy": "radar:pipeline",
    "dossier": {
     "studyId": "GDC-RR-88df3cefb7",
     "checkedAt": "2026-12-22T09:27:52.914Z",
@@ -36101,7 +36184,98 @@
     "citedBy": 0,
     "automaticVerdict": "RECORD CONFIRMED"
    },
-   "claudeStatus": "PENDING"
+   "claudeStatus": "CLAUDE REVIEWED",
+   "gate": {
+    "verdict": "PASS",
+    "stage": "REVIEW",
+    "reasons": [],
+    "at": "2026-12-24T09:28:50.341Z"
+   },
+   "claudeReview": {
+    "reviewedAt": "2026-12-24T09:28:50Z",
+    "reviewedBy": "Claude Code, scheduled morning run, 24 December 2026",
+    "proposedTitle": null,
+    "proposedAngle": null,
+    "recommendedPlatforms": [],
+    "productImplications": {
+     "digitalPathwayOS": "No change.",
+     "schoolLesson": "No change.",
+     "parentTool": "No change.",
+     "digi": "No change.",
+     "historyChecker": "No change."
+    },
+    "studyId": "GDC-RR-88df3cefb7",
+    "editorialPriority": "LOW",
+    "urgency": "None.",
+    "recommendedAudience": "Nobody.",
+    "verdict": "REJECT",
+    "verifiedStatistics": [
+     "352 pupils in Grades 4 and 5 from two public primary schools, 176 exposed and 176 unexposed, in one eastern Chinese city, 2022 to 2023",
+     "Backward digit span, Hedges g 0.29 (95 percent CI 0.07 to 0.51)",
+     "Total daily screen time 15.1 minutes higher in the exposed group (95 percent CI 5.8 to 24.4)",
+     "Maths scores g 0.20 (95 percent CI minus 0.02 to 0.42), not significant"
+    ],
+    "reviewBasis": "The Frontiers full text was read in this run for its first 100,000 of about 169,000 characters, covering design, groups, results and the authors stated limitations. The later discussion was not read. The publication date, 22 December 2026, matches Crossref and the stored record.",
+    "claims": [
+     {
+      "claim": "A retrospective cohort of 352 Grade 4 and 5 pupils from two schools compared 176 who used an AI personalised learning platform at least 24 times with 176 who had no account.",
+      "status": "VERIFIED",
+      "basis": "Full text, Methods."
+     },
+     {
+      "claim": "Exposed pupils scored somewhat higher on backward digit span (g 0.29, 0.07 to 0.51), and the worst case imputation gave 0.21.",
+      "status": "VERIFIED",
+      "basis": "Full text, Results. The abstract gives the interval as 0.01 to 0.43 while the table is reported as minus 0.01, so the source disagrees with itself."
+     },
+     {
+      "claim": "Exposed pupils had about 15 minutes more screen time a day and no clear link with maths scores.",
+      "status": "VERIFIED",
+      "basis": "Full text, Results, 15.1 minutes (5.8 to 24.4) and g 0.20 (minus 0.02 to 0.42)."
+     }
+    ],
+    "limitations": [
+     "Retrospective, school chosen exposure, so only association and residual confounding is likely, as the authors say.",
+     "Two schools in one Chinese city, not a UK sample.",
+     "The authors say it was underpowered for small effects, the analysis was not preregistered and the scales were not revalidated.",
+     "The source reports a confidence interval that crosses zero in one place and not in another.",
+     "The platform use logs capture time, not attention or learning."
+    ],
+    "contradictoryEvidence": [
+     "The authors report no link with academic performance and a borderline result after worst case imputation, with a modest E value of 1.92."
+    ],
+    "whatThisDoesNotProve": [
+     "That AI learning platforms improve thinking or wellbeing.",
+     "That they harm it.",
+     "Anything about UK pupils, homework help from a chatbot, or our product."
+    ],
+    "mediaMisrepresentation": "Not searched. A positive headline about AI and memory would overreach, and so would a screen time warning from a non significant fatigue difference.",
+    "gdcBeliefs": [
+     "Evidence or silence: a small, inconsistent, school chosen comparison is not a finding we can stand behind.",
+     "It would flatter the idea that guided AI use helps, so it gets more scrutiny, and it fails it."
+    ],
+    "evidenceConfidence": "HIGH that the design is weak and the source is internally inconsistent. NONE as a GDC story.",
+    "unresolvedQuestions": [
+     "Does a larger, preregistered study of a similar platform report the same pattern?"
+    ],
+    "verification": {
+     "originalSource": "The Frontiers in Public Health full text, first 100,000 of about 169,000 characters, read in this run, plus the stored Crossref abstract.",
+     "publicationDate": "Published 22 December 2026 on the Frontiers page, matching Crossref and the stored record.",
+     "statisticsAndDenominators": "352 pupils, 176 per group, 12 natural classes, after 144 of 496 records were excluded. Effects are Hedges g between 0.20 and 0.31 and screen time 15.1 minutes more a day. Visual fatigue 11.4 percent against 6.3 percent, risk ratio 1.72 (0.89 to 3.32), not significant.",
+     "sampleAndPopulation": "Pupils in Grades 4 and 5 in two public primary schools in an eastern Chinese city, 2022 to 2023. Not UK, and the schools chose which classes got the platform.",
+     "researchDesign": "Retrospective cohort from school records and platform logs, inverse probability weighting, linear mixed models, Benjamini Hochberg correction and an E value.",
+     "correlationOrCausation": "Association only. The authors say not to make any deterministic inference about causality, and exposure was not assigned by the researchers.",
+     "counterEvidence": "The authors own worst case analysis was borderline and the maths result was null. No outside search was run.",
+     "strongestObjection": "A careful sceptic would say two schools, class level selection, underpowered tests and a source that contradicts its own interval make every number here too fragile to repeat to a parent.",
+     "practicalImplications": "None we should act on. It does not test a chatbot used for homework, and it neither supports nor disturbs our AI lessons.",
+     "claimsNotToMake": "Do not say AI platforms improve memory or anxiety, that they raise screen time or eye strain, or give any effect size to parents."
+    },
+    "notQuotable": [
+     "Every figure in the paper",
+     "The headline sounding result on digit span"
+    ],
+    "storedAt": "scripts/radar/reviews/GDC-RR-88df3cefb7.json"
+   },
+   "editorialPriority": "LOW"
   },
   "GDC-RR-59cd3f9057": {
    "title": "Digital Meditation Training for Stress Reduction with Parent-Child Dyads: Protocol for a Four-Arm Randomized Controlled Trial.",
@@ -36145,13 +36319,13 @@
     "uk": []
    },
    "windowSearched": {
-    "since": "2026-12-20",
-    "until": "2026-12-23"
+    "since": "2026-12-21",
+    "until": "2026-12-24"
    },
    "studyId": "GDC-RR-59cd3f9057",
-   "version": 6,
+   "version": 7,
    "firstFound": "2026-12-22T09:27:52.196Z",
-   "lastChecked": "2026-12-23T09:27:10.083Z",
+   "lastChecked": "2026-12-24T09:27:00.236Z",
    "changeReason": "discovery run, streams 01,03,05,08,15,19,22,23",
    "changedBy": "radar:discover",
    "dossier": {
@@ -36343,25 +36517,25 @@
    "title": "Reducing screen time in 3- to 4-year-old children through pediatric primary care: Protocol for a cluster-randomized controlled trial.",
    "doi": "10.1371/journal.pone.0363557",
    "pmid": "43222366",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43222366/",
+   "url": "https://doi.org/10.1371/journal.pone.0363557",
    "journal": "PloS one",
    "published": "2026-12-21",
-   "authors": "Schemmer J, Schwarz S, Beckmann C, Ahmetovic M, Streit B, Maurer T, Hubmann M, Bürg K, Monks S, Traute M, Binder P, Stentzel U, Schade S, van den Berg N, Ettl J, Bauer I, Martin D",
+   "authors": "Schemmer J, Schwarz S, Beckmann C, Ahmetovic M, Streit B, Maurer T, Hubmann M, Bürg K, Monks S, Traute M, Binder P, Stentzel U, Schade S, van den Berg N, Ettl J, Bauer I, Martin D.",
    "abstract": "<h4>Background</h4>Studies show that excessive screen time can have negative effects on child development. The German media guideline provides pediatricians and parents with important recommendations to raise awareness about age-appropriate screen media use. The aim of this study is to evaluate the effectiveness of an intervention being implemented as part of an early regular health examination.<h4>Methods</h4>Pediatric practices are cluster-randomized 1:1 into an intervention group and a control group. The estimated number of parent-child dyads to be recruited is 14,320 (7,160 IG; 7,160 KG). The baseline assessment takes place in a mobile app. Based on the child's screen time reported in the survey, participants in the intervention group are assigned to two subgroups: Parent-child dyads with < 60 minutes/day (normal findings) receive a 1-minute sticker-based education from the pediatrician as part of their regular health examination at the age of three. Parent-child dyads with ≥ 60 minutes/day (excessive screen time) receive approximately 15 minutes of intense media coaching in addition to the signal sticker. The control group receives standard care. After three, six, and nine months, participants answer a question about their child's screen time. The follow-up survey takes place twelve months after the baseline survey. Primary outcome: Screen time after twelve months among children who had excessive screen time prior the intervention. Secondary Outcomes: Screen time and screen media usage, use of AI systems, child development, parental internet use, family activity patterns, walkability of parks and playgrounds, demographics, screen-related diagnoses based on the International Statistical Classification of Diseases and Related Health Problems, 10th Revision, and health care costs. The study consists of an evaluation of effectiveness, a process evaluation, and a health economic evaluation.<h4>Discussion</h4>The study evaluates the effect of sticker-based parent education, both on its own and in combination with media coaching provided by pediatricians during a regular health examination at the age of three. In addition, the diagnoses and costs covered by statutory health insurance that are associated with high screen time are identified.<h4>Trial registration</h4>German Clinical Trials Register DRKS00038600. Registered on 22 December 2025. https://drks.de/search/en/trial/DRKS00038600.",
    "isPreprint": false,
    "peerReviewed": true,
-   "pubTypes": "Journal Article; Clinical Trial Protocol; Research Support, Non-U.S. Gov't",
+   "pubTypes": "Clinical Trial Protocol; Research Support, Non-U.S. Gov't; research-article; Journal Article",
    "grants": [],
    "streams": [
-    "22",
     "01",
     "08",
     "09",
-    "19"
+    "19",
+    "22"
    ],
    "foundBy": [
-    "pubmed",
-    "europepmc"
+    "europepmc",
+    "pubmed"
    ],
    "status": "VERIFIED",
    "relevanceScore": 5,
@@ -36379,14 +36553,14 @@
     "uk": []
    },
    "windowSearched": {
-    "since": "2026-12-20",
-    "until": "2026-12-23"
+    "since": "2026-12-21",
+    "until": "2026-12-24"
    },
    "studyId": "GDC-RR-db49a56709",
-   "version": 3,
+   "version": 4,
    "firstFound": "2026-12-22T09:27:52.258Z",
-   "lastChecked": "2026-12-23T09:27:10.172Z",
-   "changeReason": "discovery run, streams 22,01,08,09,19",
+   "lastChecked": "2026-12-24T09:27:00.206Z",
+   "changeReason": "discovery run, streams 01,08,09,19,22",
    "changedBy": "radar:discover",
    "dossier": {
     "studyId": "GDC-RR-db49a56709",
@@ -36445,7 +36619,10 @@
     "citedBy": 0,
     "automaticVerdict": "RECORD CONFIRMED"
    },
-   "claudeStatus": "PENDING"
+   "claudeStatus": "PENDING",
+   "pmcid": "PMC13893111",
+   "citedBy": 0,
+   "openAccess": true
   },
   "GDC-RR-fda9551846": {
    "title": "Parental use of social media as a source of information on children’s speech, language, and communication development",
@@ -36819,15 +36996,15 @@
     ]
    },
    "windowSearched": {
-    "since": "2026-12-20",
-    "until": "2026-12-23"
+    "since": "2026-12-21",
+    "until": "2026-12-24"
    },
    "studyId": "GDC-RR-8fc57697a3",
-   "version": 2,
+   "version": 3,
    "firstFound": "2026-12-23T09:27:10.067Z",
-   "lastChecked": "2026-12-23T09:27:10.738Z",
-   "changeReason": "automatic dossier: RECORD CONFIRMED",
-   "changedBy": "radar:dossier",
+   "lastChecked": "2026-12-24T09:27:00.330Z",
+   "changeReason": "discovery run, streams 08,19",
+   "changedBy": "radar:discover",
    "dossier": {
     "studyId": "GDC-RR-8fc57697a3",
     "checkedAt": "2026-12-23T09:27:10.481Z",
@@ -37424,6 +37601,1001 @@
     "storedAt": "scripts/radar/reviews/GDC-RR-1e5c1cc0c3.json"
    },
    "editorialPriority": "LOW"
+  },
+  "GDC-RR-e4109f1240": {
+   "title": "Influence of Screen Time on Physical Activity Among School Going Children: A Comprehensive Review",
+   "doi": "10.38124/ijisrt/26dec885",
+   "pmid": null,
+   "url": "https://doi.org/10.38124/ijisrt/26dec885",
+   "journal": "International Journal of Innovative Science and Research Technology",
+   "published": "2026-12-24",
+   "authors": "Pranjal Gogoi, Binitama Basumatary",
+   "abstract": "Background: Screen viewing time (ST) has become a basic and pervasive component of daily life for children. Prolonged screen use reduces the time available for physical movement and can negatively impact several health aspects. This comprehensive review intends to systematically synthesise current evidence regarding the effect of digital screen time on physical activity (PA) and their related health harms among school going children and growing adolescents.  Methodology: A systematic search was done across PubMed, Scopus, Web of Science, Cochrane Library and Google Scholar. The review was limited to studies published between 2019 &amp; 2025 focusing on school-going children to capture recent digital habits.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "07"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [
+     "+5 \\bscreen time\\b"
+    ],
+    "method": [],
+    "penalty": [
+     "-5 \\bpolitical participation|democrac"
+    ],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-21",
+    "until": "2026-12-24"
+   },
+   "studyId": "GDC-RR-e4109f1240",
+   "version": 1,
+   "firstFound": "2026-12-24T09:27:00.146Z",
+   "lastChecked": "2026-12-24T09:27:00.146Z",
+   "changeReason": "discovery run, streams 07",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-8f6341de53": {
+   "title": "Edukasi Pencegahan Bullying dan Cyberbullying melalui Penguatan Literasi Etika Digital pada Masyarakat Desa Keraitan",
+   "doi": "10.71382/mayara.jurn.peng.masy..v4i3.523",
+   "pmid": null,
+   "url": "https://doi.org/10.71382/mayara.jurn.peng.masy..v4i3.523",
+   "journal": "MAYARA: Jurnal Pengabdian Masyarakat",
+   "published": "2026-12-24",
+   "authors": "Anggra Prima, Reva Aninisa, Muthmainnah Muthmainnah, Titin Arifka",
+   "abstract": "This community service program aimed to provide education on bullying and cyberbullying prevention, strengthen digital ethics literacy through the Think Before You Click principle, and encourage family and community involvement in child protection. The activity was conducted on December 3, 2026, at the Keraitan Village Office, Bengalon District, East Kutai Regency. The implementation employed an educational and participatory approach through lectures, presentations, discussions, question-and-answer sessions, and case-based discussions. Approximately 50 participants attended, including parents, children, adolescents, village officials, Family Welfare Movement cadres, and other community members. The results indicate that the community service team delivered educational materials on the forms, impacts, and prevention of bullying and cyberbullying. The materials also introduced five principles of Think Before You Click: truthfulness of information, usefulness, inspiration, necessity of sharing, and kindness in communication. Discussions and question-and-answer sessions provided opportunities for participants to engage with issues related to bullying and responsible social media use. The activity provided practical information and a shared educational space for the community, although changes in participants' knowledge and behavior were not measured using specific evaluation instruments. This program offers a digital ethics education approach based on collaboration between higher education institutions and village communities. The involvement of diverse community groups provides an important foundation for developing sustainable bullying prevention and child protection initiatives.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "08",
+    "12",
+    "19",
+    "22"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "VERIFIED",
+   "relevanceScore": 4,
+   "relevanceBand": "ADJACENT",
+   "relevanceParts": {
+    "core": [
+     "+5 \\bsocial media\\b",
+     "+4 \\bcyberbully|online harassment\\b"
+    ],
+    "method": [],
+    "penalty": [
+     "-5 \\bpolitical participation|democrac"
+    ],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-21",
+    "until": "2026-12-24"
+   },
+   "studyId": "GDC-RR-8f6341de53",
+   "version": 2,
+   "firstFound": "2026-12-24T09:27:00.167Z",
+   "lastChecked": "2026-12-24T09:27:01.393Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-8f6341de53",
+    "checkedAt": "2026-12-24T09:27:01.153Z",
+    "doi": "10.71382/mayara.jurn.peng.masy..v4i3.523",
+    "doiResolves": true,
+    "canonicalTitle": "Edukasi Pencegahan Bullying dan Cyberbullying melalui Penguatan Literasi Etika Digital pada Masyarakat Desa Keraitan",
+    "indexedDate": "2026-12-24",
+    "crossrefOnlineDate": "2026-12-24",
+    "datesAgree": true,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "MAYARA: Jurnal Pengabdian Masyarakat",
+    "sampleSize": null,
+    "ageRange": "not stated, described as adolescents",
+    "country": null,
+    "design": null,
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": false,
+     "hasEffectSize": false,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": []
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": true,
+    "abstractAvailable": true,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "sample size not extractable: do not quote an N",
+     "no effect size found in the available text: do not describe the size of the finding",
+     "no confidence interval found: do not present the estimate as precise"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
+  },
+  "GDC-RR-7ce888c302": {
+   "title": "PERCEPTIONS AND PATTERNS OF GENERATIVE AI USE AMONG YOUNG PEOPLE IN CHINA, RUSSIA, AND INDIA: EVIDENCE FROM A SMALL-SAMPLE SURVEY AND INTERVIEWS",
+   "doi": "10.61784/tsshr3291",
+   "pmid": null,
+   "url": "https://doi.org/10.61784/tsshr3291",
+   "journal": "Trends in Social Sciences and Humanities Research",
+   "published": "2026-12-24",
+   "authors": "LiFu Xu",
+   "abstract": "Since the introduction of ChatGPT in 2022, generative artificial intelligence (AI) has rapidly become integrated into many aspects of everyday life and work. However, relatively few empirical studies have examined cross-national similarities and differences in young people's perceptions and patterns of AI use. Drawing on 161 valid survey responses and in-depth interviews with eight individuals, this study compares young people in China, Russia, and India. The findings indicate that DeepSeek is the most commonly used AI tool among Chinese and Russian respondents, whereas ChatGPT is the preferred tool among Indian respondents. Indian respondents report the highest frequency of AI use, followed by their Chinese and Russian counterparts. Across the three national samples, AI is primarily regarded as a tool for efficient information processing and, secondarily, as a tool for innovation and learning. Respondents in all three countries express concerns about the accuracy of AI-generated information, although Chinese respondents are less concerned about privacy protection than their Russian and Indian counterparts. Chinese respondents place the greatest emphasis on proactive individual adaptation to AI-related disruption, followed by Russian and Indian respondents. Expectations regarding the government's regulatory and guiding role are also highest among Chinese respondents, followed by Russian and Indian respondents. Across all three samples, China and the United States are perceived as global leaders in AI.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "08",
+    "11",
+    "13",
+    "23"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-21",
+    "until": "2026-12-24"
+   },
+   "studyId": "GDC-RR-7ce888c302",
+   "version": 1,
+   "firstFound": "2026-12-24T09:27:00.185Z",
+   "lastChecked": "2026-12-24T09:27:00.185Z",
+   "changeReason": "discovery run, streams 08,11,13,23",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-d08eed5668": {
+   "title": "Anxiety-Related Complaints in Adolescents With Atopic Dermatitis During the COVID-19 Pandemic: A Descriptive Cross-Sectional Report.",
+   "doi": "10.7759/cureus.121520",
+   "pmid": "43225833",
+   "pmcid": "PMC13893067",
+   "url": "https://doi.org/10.7759/cureus.121520",
+   "journal": "Cureus",
+   "published": "2026-12-21",
+   "authors": "Alves MR.",
+   "abstract": "<h4>Background</h4>Atopic dermatitis may affect adolescents' psychological well-being. This study aimed to describe anxiety and depressive symptom screening findings from a cross-sectional outpatient project conducted during the COVID-19 pandemic and assess inconsistencies between its archived reports.<h4>Methods</h4>During revision, participant-level records and the administered questionnaires were reviewed to verify eligibility, response completeness, coding, and score calculations. Archived reports were compared for consistency. Three age-ineligible records were excluded from 23, leaving 20 participants with complete responses to both instruments. Screening classifications used the 41-item Screen for Child Anxiety Related Emotional Disorders (SCARED; score ≥25) and the 20-item Children's Depression Inventory (CDI; operational threshold ≥17). Counts, percentages, and Wilson 95% confidence intervals (CIs) were calculated; exact binomial intervals were examined as a sensitivity analysis.<h4>Results</h4>The 20 eligible participants were aged 11-19 years (mean age, 15.2 years). Thirteen participants (65.0%) had SCARED scores ≥25 (Wilson 95% CI, 43.3-81.9%), and four (20.0%) met the operational CDI threshold of ≥17 (Wilson 95% CI, 8.1-41.6%). The preliminary and final reports contained 37 identical SCARED item percentage entries despite describing different sample sizes. These historical percentages were not used to calculate the revised screening results.<h4>Conclusions</h4>Review of individual records permitted descriptive screening estimates for 20 eligible adolescents. The small nonprobability sample, wide CIs, and measurement limitations, particularly uncertainty about the applicability of the CDI threshold to the administered form and age range, limit interpretation. These findings remain exploratory and do not establish psychiatric diagnoses, temporal changes, or a causal effect of the pandemic.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "research-article; Journal Article",
+   "grants": [],
+   "citedBy": 0,
+   "openAccess": true,
+   "streams": [
+    "03",
+    "08"
+   ],
+   "foundBy": [
+    "europepmc"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": -4,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [
+     "-4 \\bprimary care|clinician|physician"
+    ],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-21",
+    "until": "2026-12-24"
+   },
+   "studyId": "GDC-RR-d08eed5668",
+   "version": 1,
+   "firstFound": "2026-12-24T09:27:00.222Z",
+   "lastChecked": "2026-12-24T09:27:00.222Z",
+   "changeReason": "discovery run, streams 03,08",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-cd4e79b3fe": {
+   "title": "Social media use, eating behaviours and disordered eating: a meta-review.",
+   "doi": "10.1080/17437199.2026.2782002",
+   "pmid": "43229669",
+   "pmcid": null,
+   "url": "https://doi.org/10.1080/17437199.2026.2782002",
+   "journal": "Health psychology review",
+   "published": "2026-12-22",
+   "authors": "Fantino M, Labonté K, Katz A, Paquet C, Nielsen DE.",
+   "abstract": "Social media has become a dominant part of daily life, and its influence on eating behaviours and disorders has drawn increasing research attention. Yet, a comprehensive synthesis of this evidence is lacking. This meta-review synthesises findings from systematic reviews and meta-analyses examining associations between social media use and eating behaviours or disordered eating. A systematic search and screening process following PRISMA guidelines identified eligible reviews and meta-analyses on social media and eating behaviours and disorders across six databases. These were analyzed in terms of methodological quality using the AMSTAR-2 tool, overlap between primary studies, and strength and direction of associations for different combinations of social media exposure and eating-related outcomes. Nineteen reviews encompassing 119 unique studies and 165 associations were included, mainly involving children and young adults (8-35 years). Evidence revealed a predominantly unfavourable pattern, with social media use more consistently associated with disordered eating and unhealthy eating behaviours, particularly for problematic use and exposure to appearance- or food-related content. Studies reported indirect effects through psychosocial mechanisms such as social comparison, body dissatisfaction, and internalisation of appearance ideals. Findings for healthy eating were mixed, with favourable effects mainly from informational or peer-driven content.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Review; Journal Article",
+   "grants": [],
+   "citedBy": 0,
+   "openAccess": false,
+   "streams": [
+    "02",
+    "03",
+    "05",
+    "08",
+    "14"
+   ],
+   "foundBy": [
+    "europepmc"
+   ],
+   "status": "HOLD",
+   "relevanceScore": 15,
+   "relevanceBand": "ADJACENT",
+   "relevanceParts": {
+    "core": [
+     "+5 \\bsocial media\\b",
+     "+3 \\bbody image|social comparison\\b"
+    ],
+    "method": [
+     "+4 \\bmeta-?analy",
+     "+3 \\bsystematic review|umbrella revie"
+    ],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-21",
+    "until": "2026-12-24"
+   },
+   "studyId": "GDC-RR-cd4e79b3fe",
+   "version": 5,
+   "firstFound": "2026-12-24T09:27:00.249Z",
+   "lastChecked": "2026-12-24T09:28:50.139Z",
+   "changeReason": "REVIEW: PASS",
+   "changedBy": "radar:pipeline",
+   "dossier": {
+    "studyId": "GDC-RR-cd4e79b3fe",
+    "checkedAt": "2026-12-24T09:27:00.589Z",
+    "doi": "10.1080/17437199.2026.2782002",
+    "doiResolves": true,
+    "canonicalTitle": "Social media use, eating behaviours and disordered eating: a meta-review.",
+    "indexedDate": "2026-12-22",
+    "crossrefOnlineDate": "2026-12-22",
+    "datesAgree": true,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "Health psychology review",
+    "sampleSize": null,
+    "ageRange": "8 to 35",
+    "country": null,
+    "design": "meta-analysis",
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": false,
+     "hasEffectSize": true,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": []
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [
+     "Fonds de recherche du Québec – Société et culture",
+     "Institut sur la nutrition et les aliments fonctionnels",
+     "Canada Research Chairs"
+    ],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": true,
+    "abstractAvailable": true,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "sample size not extractable: do not quote an N",
+     "no confidence interval found: do not present the estimate as precise"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "CLAUDE REVIEWED",
+   "gate": {
+    "verdict": "PASS",
+    "stage": "REVIEW",
+    "reasons": [],
+    "at": "2026-12-24T09:28:50.132Z"
+   },
+   "claudeReview": {
+    "reviewedAt": "2026-12-24T09:28:50Z",
+    "reviewedBy": "Claude Code, scheduled morning run, 24 December 2026",
+    "proposedTitle": null,
+    "proposedAngle": null,
+    "recommendedPlatforms": [],
+    "productImplications": {
+     "digitalPathwayOS": "No change.",
+     "schoolLesson": "No change.",
+     "parentTool": "No change.",
+     "digi": "No change.",
+     "historyChecker": "No change."
+    },
+    "studyId": "GDC-RR-cd4e79b3fe",
+    "editorialPriority": "LOW",
+    "urgency": "None.",
+    "recommendedAudience": "Nobody.",
+    "verdict": "HOLD",
+    "verifiedStatistics": [
+     "Nineteen reviews encompassing 119 unique studies and 165 associations, mainly children and young adults aged 8 to 35"
+    ],
+    "reviewBasis": "The abstract in the stored record was read and the DOI resolves to the Taylor and Francis page, which refused this session (HTTP 403). The Crossref date, 22 December 2026, agrees with the stored record. Every figure comes from the abstract only and no methods, quality ratings or tables were read.",
+    "claims": [
+     {
+      "claim": "The meta-review included 19 reviews and meta-analyses covering 119 unique studies and 165 associations, mainly of people aged 8 to 35.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results, as stored from the publisher record."
+     },
+     {
+      "claim": "Social media use was more consistently associated with disordered eating and unhealthy eating behaviours, particularly problematic use and appearance or food related content.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results. Direction of the pattern only, no effect size was read."
+     },
+     {
+      "claim": "The overall quality of the included reviews (AMSTAR-2) and the size of any association.",
+      "status": "REQUIRES SOURCE",
+      "basis": "The abstract names the tool and gives no rating or effect size, and the full text was not reachable."
+     }
+    ],
+    "limitations": [
+     "Abstract only: methods, AMSTAR-2 ratings, overlap and effect sizes were not read.",
+     "Ages 8 to 35 are pooled, so nothing here is specific to a primary or early secondary child.",
+     "A review of reviews of mostly observational studies, so associations only.",
+     "The authors say findings for healthy eating were mixed."
+    ],
+    "contradictoryEvidence": [
+     "The abstract itself says findings for healthy eating were mixed, with favourable effects from informational or peer driven content. No outside search was run."
+    ],
+    "whatThisDoesNotProve": [
+     "That social media causes disordered eating.",
+     "That any figure applies to UK children under 16.",
+     "Anything about our lessons or product."
+    ],
+    "mediaMisrepresentation": "Not searched. The likely misreading is a headline saying social media causes eating disorders, which an association review cannot support.",
+    "gdcBeliefs": [
+     "Evidence or silence: we have the abstract and not the paper, so the honest answer is to wait.",
+     "Never blame a parent: a post on eating and social media risks sounding like blame without a practical step."
+    ],
+    "evidenceConfidence": "MEDIUM that the abstract says what is stored. LOW as a story we could post today.",
+    "unresolvedQuestions": [
+     "Can an open access copy or the full text be read, and what are the quality ratings and effect sizes?",
+     "Is there an age split that reaches children under 16?"
+    ],
+    "verification": {
+     "originalSource": "The stored abstract of the Health Psychology Review article. The publisher page refused this session with HTTP 403, so the full text was not read.",
+     "publicationDate": "Published online 22 December 2026, matching Crossref and the stored record.",
+     "statisticsAndDenominators": "Nineteen reviews, 119 unique studies and 165 associations. No participant totals, rates or effect sizes were available in the abstract.",
+     "sampleAndPopulation": "Children and young adults aged 8 to 35 across the primary studies, countries not stated in the abstract. It is not a UK sample and the age band is wide.",
+     "researchDesign": "Meta-review of systematic reviews and meta-analyses following PRISMA, with AMSTAR-2 quality appraisal and an overlap check, as the abstract states.",
+     "correlationOrCausation": "Association only. The abstract reports patterns of association and indirect pathways through social comparison and body dissatisfaction, and does not claim cause.",
+     "counterEvidence": "The abstract notes mixed findings for healthy eating. No outside search for counter evidence was run in this run.",
+     "strongestObjection": "A careful sceptic would say a pooled review of mostly cross sectional studies across ages 8 to 35 cannot tell a parent whether their child is at risk, and that the review quality is unread.",
+     "practicalImplications": "None we should act on yet. If the full text is read, it could support our existing line about looking at what a child sees and how they feel, not minutes.",
+     "claimsNotToMake": "Do not say social media causes disordered eating, give any risk figure, imply it applies to under 11s, or quote anything beyond the counts in the abstract."
+    },
+    "notQuotable": [
+     "Any effect size or risk figure",
+     "Any claim about review quality"
+    ],
+    "storedAt": "scripts/radar/reviews/GDC-RR-cd4e79b3fe.json"
+   },
+   "editorialPriority": "LOW"
+  },
+  "GDC-RR-8d13b56d54": {
+   "title": "Trauma-informed care in midwifery practices: a scoping review protocol.",
+   "doi": "10.1136/bmjopen-2026-126831",
+   "pmid": "43228409",
+   "pmcid": "PMC13895363",
+   "url": "https://doi.org/10.1136/bmjopen-2026-126831",
+   "journal": "BMJ open",
+   "published": "2026-12-21",
+   "authors": "Wu D, Liu Y, Yu X, Huang C, He J, Zhang X.",
+   "abstract": "<h4>Introduction</h4>Trauma exposure before or during the childbearing period may affect pregnancy, childbirth, postpartum recovery, parent-infant relationships and engagement with maternity services. Trauma-informed care is increasingly promoted in maternity policy and professional guidance, yet its definition, core components, implementation strategies and outcomes in midwifery practice remain unclear. This scoping review aims to systematically map existing evidence on the conceptualisation, implementation and reported outcomes of trauma-informed care in midwifery practice across the maternity continuum, including practice components, implementation strategies, barriers and facilitators.<h4>Methods and analysis</h4>This scoping review will be conducted in accordance with Joanna Briggs Institute methodology and reported using the Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews. Systematic searches will be conducted from 31 December 2026 to 28 February 2027, and the following bibliographic databases will be searched from database inception to 31 December 2026: PubMed, Embase, CINAHL, Scopus, Web of Science Core Collection and the Cochrane Library. Targeted grey-literature searches will include relevant international and national organisations, professional bodies and guideline repositories. Reference lists of included sources and relevant reviews will be screened, and forward citation searching will be undertaken. Eligible sources will include empirical studies, reviews, implementation and quality-improvement reports, educational studies, guidelines, policy documents, professional statements and toolkits addressing trauma-informed, trauma-sensitive, trauma-responsive, trauma-aware or trauma-and-violence-informed approaches relevant to midwifery practice. Two reviewers will independently screen titles, abstracts and full texts, with disagreements resolved by discussion or a third reviewer. Data will be charted using a piloted extraction form and synthesised descriptively and narratively according to population, concept, context, care stage, practice components, implementation strategies, outcomes, barriers, facilitators and evidence gaps.<h4>Ethics and dissemination</h4>Ethical approval is not required because this review will use publicly available literature and documents. Findings will be disseminated through peer-reviewed publication and conference presentation.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "research-article; Journal Article",
+   "grants": [],
+   "citedBy": 0,
+   "openAccess": true,
+   "streams": [
+    "02",
+    "19",
+    "21",
+    "23"
+   ],
+   "foundBy": [
+    "europepmc"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 7,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [
+     "+4 \\bmeta-?analy",
+     "+3 \\bsystematic review|umbrella revie"
+    ],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-21",
+    "until": "2026-12-24"
+   },
+   "studyId": "GDC-RR-8d13b56d54",
+   "version": 1,
+   "firstFound": "2026-12-24T09:27:00.264Z",
+   "lastChecked": "2026-12-24T09:27:00.264Z",
+   "changeReason": "discovery run, streams 02,19,21,23",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-b26f3cd43d": {
+   "title": "Mapping evidence of child trauma-informed interventions for teachers in primary school settings: A scoping review protocol.",
+   "doi": "10.1371/journal.pone.0364681",
+   "pmid": "43227173",
+   "pmcid": "PMC13895663",
+   "url": "https://doi.org/10.1371/journal.pone.0364681",
+   "journal": "PloS one",
+   "published": "2026-12-22",
+   "authors": "Munyadziwa M, Makhado L.",
+   "abstract": "<h4>Objective</h4>This scoping review aims to explore both published and unpublished studies focusing on childhood trauma-informed interventions for primary school teachers in South African primary schools. By analysing existing research, it seeks to map and describe the available evidence on childhood trauma-informed interventions for primary school teachers in South Africa.<h4>Introduction</h4>Across South Africa, children's exposure to violence, lack of care, or unstable homes affects their learning, behaviour, and emotional development. Teachers often play a central role in supporting the affected learners, only a few teachers receive formal childhood trauma-informed training. Cognisance of the evidence on interventions designed for primary school teachers is key to developing culturally and contextually appropriate implementation strategies in primary schools. These results could inform education policies, improve teacher training programs, and guide the implementation of trauma-informed practices in South African primary schools.<h4>Inclusion criteria</h4>The review will focus on South African primary school teachers who have participated in trauma-informed interventions. Research studying the efficacy of interventions to modify learner outcomes, classroom procedures, or the teacher expertise will be included. Reports from government agencies, research institutes, and other grey literature using systematic and transparent methods, such as policy reports, organisational reports, dissertations, and conference proceedings with sufficient methodological details, will be considered. The researchers will exclude studies conducted outside of classrooms, those that omit primary school teachers, and those that do not provide empirical evidence of intervention results.<h4>Materials and methods</h4>PubMed, Scopus, Web of Science, ERIC, PsycINFO, SABINET, and Google Scholar will all be thoroughly searched for relevant studies. To determine eligibility, two reviewers will independently screen titles, abstracts, and full texts. A standard Excel form that captures research characteristics, intervention details, and results will be created using the extracted data. Tables, charts, and narrative synthesis will be used to summarize the results. With reporting directed by PRISMA-ScR, the review will adhere to Arksey and O'Malley's methodological methodology, which has been improved by guidance from the Joanna Briggs Institute (JBI).",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "research-article; Journal Article",
+   "grants": [],
+   "citedBy": 0,
+   "openAccess": true,
+   "streams": [
+    "02",
+    "08",
+    "19",
+    "21",
+    "22",
+    "23"
+   ],
+   "foundBy": [
+    "europepmc"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": -3,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [
+     "-3 \\bteacher training|lesson plan sof"
+    ],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-21",
+    "until": "2026-12-24"
+   },
+   "studyId": "GDC-RR-b26f3cd43d",
+   "version": 1,
+   "firstFound": "2026-12-24T09:27:00.278Z",
+   "lastChecked": "2026-12-24T09:27:00.278Z",
+   "changeReason": "discovery run, streams 02,08,19,21,22,23",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-04d3b0d54c": {
+   "title": "Child sexual exploitation and abuse in digital environments: Structure, evolution and gaps of an expanding research field. A multilingual bibliometric analysis using open-access databases (2000-2026).",
+   "doi": "10.1016/j.chiabu.2026.108471",
+   "pmid": "43233722",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43233722/",
+   "journal": "Child abuse & neglect",
+   "published": "2026-12-23",
+   "authors": "Guardo Rua D",
+   "abstract": "",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Journal Article",
+   "grants": [],
+   "streams": [
+    "16"
+   ],
+   "foundBy": [
+    "pubmed"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-21",
+    "until": "2026-12-24"
+   },
+   "studyId": "GDC-RR-04d3b0d54c",
+   "version": 1,
+   "firstFound": "2026-12-24T09:27:00.290Z",
+   "lastChecked": "2026-12-24T09:27:00.290Z",
+   "changeReason": "discovery run, streams 16",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-35e3195a26": {
+   "title": "Da orientação curricular à sala de aula: as dificuldades da mediação pedagógica docente na cultura digital dos anos iniciais do ensino fundamental",
+   "doi": "10.69849/7z1kgn03",
+   "pmid": null,
+   "url": "https://doi.org/10.69849/7z1kgn03",
+   "journal": "Revista ft",
+   "published": "2026-12-23",
+   "authors": "Maria Rosilene de Oliveira Amorim",
+   "abstract": "This article addresses the theme: “From Curricular Guidance to the Classroom: Challenges in Pedagogical Mediation within the Digital Culture of the Early Years of Elementary Education.” The choice of this topic is justified by the understanding that such challenges are not merely theoretical, but represent a practical necessity; only by addressing them can curricular policies be effectively implemented to benefit children’s learning. The general objective was to analyze the challenges experienced by teachers during this mediation process, with a specific focus on understanding how curricular frameworks guide the integration of digital culture at this stage of schooling. The study draws upon the work of authors such as Bates (2017), Sacristán (2017), Valente (2014), and Perrenoud (2000), as well as the National Common Curricular Base (BNCC, 2018). The methodology employed was bibliographic research. Based on the literature reviewed, it is concluded that these theorists offer a distinct perspective on the central theme.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "06",
+    "08",
+    "19",
+    "23"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-21",
+    "until": "2026-12-24"
+   },
+   "studyId": "GDC-RR-35e3195a26",
+   "version": 1,
+   "firstFound": "2026-12-24T09:27:00.304Z",
+   "lastChecked": "2026-12-24T09:27:00.304Z",
+   "changeReason": "discovery run, streams 06,08,19,23",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-67c908ff18": {
+   "title": "Associations between child and maternal factors and lifestyle patterns in preschool children: cross-sectional findings of the Barwon Infant Study",
+   "doi": "10.1017/s0007114526109994",
+   "pmid": "43230460",
+   "url": "https://doi.org/10.1017/s0007114526109994",
+   "journal": "British Journal of Nutrition",
+   "published": "2026-12-23",
+   "authors": "Saeed Ghobadi, Kylie D Hesketh, Gavin Abbott, Berit L Heitmann, David Burgner, Toby Mansell, Martin O’Hely, Richard Saffery, Miaobing Zheng",
+   "abstract": "Abstract This study aimed to identify lifestyle patterns in preschool-aged children to examine associations with child and maternal factors. We analysed cross-sectional data of 4-year-old children (n= 662) from the Australian Barwon Infant Study. Latent profile analysis (LPA) and principal component analysis (PCA) were used to identify lifestyle pattern profiles or components, respectively, based on parent-reported diet, physical activity, screen time, and sleep. Multivariable logistic and linear regressions were used to examine associations between child and maternal factors and identify lifestyle patterns. LPA identified three lifestyle profiles, whereas PCA identified two lifestyle components. Children whose mothers were university educated were less likely to be in the ‘Unhealthy’ profile (RRR 0.45, 95%CI: 0.22 to 0.92) compared to the ‘Mixed’ profile and had lower scores for the “discretionary consumption, low water, high screen time” component (β −0.39, 95%CI: −0.61 to −0.17). Maternal BMI &gt;30 versus &lt;25 kg/m 2 was associated with a higher relative risk of children being classified in the ‘Unhealthy’ profile (RRR 3.55, 95%CI: 1.70 to 7.41) compared to the ‘Mixed’ profile and had higher scores on the “discretionary consumption, low water, high screen time” component (β 0.43, 95%CI: 0.20 to 0.67). No evidence of associations was found between child age, child BMI, number of siblings and lifestyle patterns. Both LPA and PCA identified distinct healthy and unhealthy lifestyle patterns. These findings highlight maternal education and obesity as potential determinants of children’s lifestyle patterns and may inform targeted interventions. Further research is needed to explore determinants across all four behavioural domains.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "04",
+    "07",
+    "08",
+    "19",
+    "22"
+   ],
+   "foundBy": [
+    "crossref",
+    "europepmc"
+   ],
+   "status": "VERIFIED",
+   "relevanceScore": 7,
+   "relevanceBand": "ADJACENT",
+   "relevanceParts": {
+    "core": [
+     "+5 \\bscreen time\\b",
+     "+2 \\bsleep\\b"
+    ],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-21",
+    "until": "2026-12-24"
+   },
+   "studyId": "GDC-RR-67c908ff18",
+   "version": 2,
+   "firstFound": "2026-12-24T09:27:00.317Z",
+   "lastChecked": "2026-12-24T09:27:00.894Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-67c908ff18",
+    "checkedAt": "2026-12-24T09:27:00.727Z",
+    "doi": "10.1017/s0007114526109994",
+    "doiResolves": true,
+    "canonicalTitle": "Associations between child and maternal factors and lifestyle patterns in preschool children: cross-sectional findings of the Barwon Infant Study",
+    "indexedDate": "2026-12-23",
+    "crossrefOnlineDate": "2026-12-23",
+    "datesAgree": true,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "British Journal of Nutrition",
+    "sampleSize": null,
+    "ageRange": "not stated, described as preschool",
+    "country": null,
+    "design": "cross-sectional",
+    "followUp": null,
+    "exposureStated": "parent-reported",
+    "statistics": {
+     "hasConfidenceInterval": true,
+     "hasPValue": false,
+     "hasEffectSize": true,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": [
+      "n= 662",
+      "95%"
+     ]
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": true,
+    "abstractAvailable": true,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "sample size not extractable: do not quote an N"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
+  },
+  "GDC-RR-d2e34f5f3c": {
+   "title": "A Scoping Review of 44 Years of Child Maltreatment Research in China: Trends, Challenges, and Future Directions",
+   "doi": "10.1177/15248380261512786",
+   "pmid": null,
+   "url": "https://doi.org/10.1177/15248380261512786",
+   "journal": "Trauma, Violence, &amp; Abuse",
+   "published": "2026-12-23",
+   "authors": "Hongwei Zhang, Yong Jiang, Ruohui Zhao, Rebecca J. Macy, Christopher J. Wretman, Spenser R. Radtke, John Devaney",
+   "abstract": "Child maltreatment has been prevalent in different cultural contexts throughout history, including in China, where it remains an increasingly pressing issue. While the volume of research on child maltreatment, whether physical, emotional, or sexual abuse or neglect, that has been published in Chinese scholarly journals and the Chinese language has continued to grow, the content and quality of that research have not yet been extensively reviewed, despite increases in reported maltreatment cases in China. A 44-year search of the literature on child maltreatment, covering the period from 1983 to March 2026 and indexed in the China National Knowledge Infrastructure (CNKI), Chinese Science and Technology Journal Database (CQVIP), and Wanfang Data (Wanfang), the three online mega-databases of academic libraries in China, retrieved 1,483 articles from CNKI, 1,372 from CQVIP, and 1,338 from Wanfang. After removing duplicate articles across the three databases, a specific search narrowed the results to 504 articles of quantitative studies published over this period, each with varying purposes, methodologies, and reported details. The purpose of this scoping review was to provide a comprehensive overview of the inputs (i.e., authors’ affiliations, funding sources, geographic settings, and instruments) and outputs concerned with child maltreatment research in China (i.e., authors, journals, classifications, pages, topics, keywords, definitions, theoretical approaches, samples, and methods) along with the outcomes (i.e., citations, downloads, prevalence rates, and correlates of child maltreatment). Moreover, this scoping review intends to both identify existing research gaps in the Chinese-language research literature on child maltreatment and suggest future research directions.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "02",
+    "06",
+    "08",
+    "16"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-21",
+    "until": "2026-12-24"
+   },
+   "studyId": "GDC-RR-d2e34f5f3c",
+   "version": 1,
+   "firstFound": "2026-12-24T09:27:00.346Z",
+   "lastChecked": "2026-12-24T09:27:00.346Z",
+   "changeReason": "discovery run, streams 02,06,08,16",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-d7e39a5e00": {
+   "title": "Technology-Enhanced Intervention for Suicide and Self-Harm Risk Prevention: Protocol for a Randomized Trial.",
+   "doi": "10.2196/102806",
+   "pmid": "43227446",
+   "pmcid": "PMC13895775",
+   "url": "https://doi.org/10.2196/102806",
+   "journal": "JMIR research protocols",
+   "published": "2026-12-22",
+   "authors": "Asarnow JR, Meza JI, Gibbons RD, Cursio JF, Martinez JL, Alvarez AA, Welborn A, Craske MG, Wolitzky-Taylor K.",
+   "abstract": "<h4>Background</h4>Suicide is the second leading cause of death among college-age young adults in the United States, and self-harm is associated with significant morbidity and mortality, underscoring the need for optimal intervention strategies for reducing suicide and self-harm risk in college students.<h4>Objective</h4>This study aimed to describe the protocol for a randomized controlled trial aimed at evaluating a technology-enhanced intervention for suicide and self-harm prevention in community college students from an underresourced area. The trial is part of a larger trial evaluating a stratified stepped care intervention for reducing depression and anxiety in community college students, a population with elevated risk for suicide and self-harm behavior.<h4>Methods</h4>This trial examines the acceptability, feasibility, safety, and benefits of augmenting a stratified stepped care intervention (STAND [Screening and Treatment for Anxiety and Depression]; S.T.A.N.D. ALACRITY Center Signature Project; Trial Number NCT05591937; P50MH126337 [US NIH Grant/Contract]) that includes usual risk management (URM) with a technology-enhanced intervention aimed at reducing suicide and self-harm risk. Students with elevated depression and/or anxiety will be randomized to either STAND with URM or STAND+URM augmented with a technology-enhanced intervention. The technology-enhanced intervention includes 3 components: development of a safety/coping plan, a digital intervention that supports safety/coping plan use, and caring contact messages. Assessments will be conducted at baseline, with outcomes monitored over 40 weeks of follow-up. Project analyses will examine (1) the hypothesis that the level of suicide risk- and secondarily, depression and anxiety-will be lower among students randomized to receive the technology-enhanced intervention and (2) feasibility outcomes, specifically engagement and satisfaction with the technology-enhanced intervention and assessment response rates.<h4>Results</h4>The Advanced Laboratories for Accelerating the Reach and Impact of Treatments for Youth and Adults with Mental Illness (ALACRITY) Center was funded in May 2022. Data collection began for the STAND trial on August 26, 2022, while data collection for the TE-SPI (technology-enhanced suicide/self-harm risk prevention and reduction intervention) augmentation trial began on July 9, 2025, with a plan to complete both trial implementation and data collection on December 30, 2026. At the time of manuscript submission (May 28, 2026), 118 students had completed enrollment in the TE-SPI augmentation trial: 64 in the STAND+URM and 54 in the TE-SPI+STAND+URM. Data analysis has not yet begun, and study results are expected to be published by January 2028.<h4>Conclusions</h4>The trial will have a public health impact by clarifying the feasibility, acceptability, safety, and benefits of adding a technology-enhanced intervention designed to reduce suicide/self-harm risk to URM and a stratified stepped care intervention for reducing anxiety and depression among community college students. Results will inform efforts to refine the TE-SPI intervention and will clarify whether to progress to a larger confirmatory trial.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "research-article; Randomized Controlled Trial; Journal Article",
+   "grants": [
+    "NIMH NIH HHS P50 MH126337"
+   ],
+   "citedBy": 0,
+   "openAccess": true,
+   "streams": [
+    "01",
+    "03",
+    "08",
+    "09",
+    "11",
+    "15",
+    "22"
+   ],
+   "foundBy": [
+    "europepmc"
+   ],
+   "status": "VERIFIED",
+   "relevanceScore": 7,
+   "relevanceBand": "ADJACENT",
+   "relevanceParts": {
+    "core": [
+     "+3 \\bself-?harm|suicid"
+    ],
+    "method": [
+     "+4 \\brandomis(ed|ation)|randomiz(ed|a"
+    ],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-21",
+    "until": "2026-12-24"
+   },
+   "studyId": "GDC-RR-d7e39a5e00",
+   "version": 2,
+   "firstFound": "2026-12-24T09:27:00.359Z",
+   "lastChecked": "2026-12-24T09:27:01.145Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-d7e39a5e00",
+    "checkedAt": "2026-12-24T09:27:00.903Z",
+    "doi": "10.2196/102806",
+    "doiResolves": true,
+    "canonicalTitle": "Technology-Enhanced Intervention for Suicide and Self-Harm Risk Prevention: Protocol for a Randomized Trial.",
+    "indexedDate": "2026-12-22",
+    "crossrefOnlineDate": "2026-12-22",
+    "datesAgree": true,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "JMIR research protocols",
+    "sampleSize": 118,
+    "ageRange": null,
+    "country": "United States, US",
+    "design": "randomised controlled trial",
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": false,
+     "hasEffectSize": true,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": []
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [
+     "NIMH NIH HHS P50 MH126337"
+    ],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": true,
+    "abstractAvailable": true,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "no confidence interval found: do not present the estimate as precise"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
+  },
+  "GDC-RR-cf4dbec7f6": {
+   "title": "When Trauma Meets the Digital Self: Online Sexual Deception as Coping or Pathology.",
+   "doi": "10.1177/08862605261517270",
+   "pmid": "43230821",
+   "pmcid": null,
+   "url": "https://doi.org/10.1177/08862605261517270",
+   "journal": "Journal of interpersonal violence",
+   "published": "2026-12-23",
+   "authors": "Allen AR, Tracy SK, Ruiz C.",
+   "abstract": "Online deception can reflect multiple psychological processes, including trauma-related coping and antagonistic-exploitative personality traits. The present study examined these pathways in 118 adults recruited from Reddit and undergraduate courses. Participants completed measures of childhood adversity, posttraumatic stress disorder (PTSD) symptoms, dissociation, avoidant coping, online intimacy, online deception, and psychopathy-related traits. An observed-variable path analysis evaluated how these constructs were associated within an integrated model. Childhood trauma was associated with greater PTSD symptom severity, which was subsequently associated with dissociation, avoidant coping, antagonism, and disinhibition. Avoidant coping was associated with greater online intimacy; however, the broader trauma-coping pathway did not extend significantly to online deception. In contrast, antagonism demonstrated the strongest unique association with online deception, and emotional stability showed a smaller positive association. A significant serial indirect association was also observed from childhood trauma through PTSD symptoms and antagonism to online deception. Overall, trauma-related symptoms were more closely associated with coping and online relational engagement, whereas antagonistic interpersonal traits showed a stronger association with deceptive online behavior.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Journal Article",
+   "grants": [],
+   "citedBy": 0,
+   "openAccess": false,
+   "streams": [
+    "05",
+    "08",
+    "16",
+    "21"
+   ],
+   "foundBy": [
+    "europepmc"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-21",
+    "until": "2026-12-24"
+   },
+   "studyId": "GDC-RR-cf4dbec7f6",
+   "version": 1,
+   "firstFound": "2026-12-24T09:27:00.372Z",
+   "lastChecked": "2026-12-24T09:27:00.372Z",
+   "changeReason": "discovery run, streams 05,08,16,21",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-75e40e96a7": {
+   "title": "A Digital Community-Based Depression Intervention (Mom-Net) for Mothers With Young Children: Protocol for a Randomized Controlled Hybrid Type 2 Trial.",
+   "doi": "10.2196/114528",
+   "pmid": "43231511",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43231511/",
+   "journal": "JMIR research protocols",
+   "published": "2026-12-23",
+   "authors": "Feil EG, Baggett KM, Davis B, Seeley JR, Guinness KE, Bastin M, Leve C, Shivar A, Saddi L",
+   "abstract": "",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Journal Article; Randomized Controlled Trial",
+   "grants": [],
+   "streams": [
+    "03",
+    "22"
+   ],
+   "foundBy": [
+    "pubmed"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 4,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [
+     "+4 \\brandomis(ed|ation)|randomiz(ed|a"
+    ],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-21",
+    "until": "2026-12-24"
+   },
+   "studyId": "GDC-RR-75e40e96a7",
+   "version": 1,
+   "firstFound": "2026-12-24T09:27:00.387Z",
+   "lastChecked": "2026-12-24T09:27:00.387Z",
+   "changeReason": "discovery run, streams 03,22",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-21d44af4fc": {
+   "title": "The Relationship of Self-Efficacy and Digital Competence with Daycare Educational Service Quality Through Job Satisfaction",
+   "doi": "10.51601/ijersc.v7i6.1184",
+   "pmid": null,
+   "url": "https://doi.org/10.51601/ijersc.v7i6.1184",
+   "journal": "International Journal of Educational Research &amp; Social Sciences",
+   "published": "2026-12-24",
+   "authors": "Yulismar Yulismar, Saiful Anwar, Siti Zubaidah",
+   "abstract": "The quality of daycare services depends not only on facilities but also on the confidence and abilities of teachers, who deliver the service directly. This study examines the mediating role of job satisfaction in the relationship between teachers’ self-efficacy and digital competence and the quality of early childhood education services in daycare centers in Depok City. A preliminary survey rated service quality as very good (81.00%), yet the empathy dimension scored lowest (78.06%), while earlier studies mostly tested relationships partially and rarely treated job satisfaction as a mediator. The study aims to test the direct effects of self-efficacy and digital competence on job satisfaction and service quality, the effect of job satisfaction on service quality, and the mediating role of job satisfaction. A quantitative approach with a cross-sectional explanatory survey design was applied to 154 teachers from 36 daycare institutions selected through proportional cluster sampling. Data were collected with a five-point Likert-scale questionnaire and analyzed using PLS-SEM. The results show that self-efficacy (β = 0.147) and digital competence (β = 0.612) positively and significantly affect job satisfaction. Self-efficacy (β = 0.498), digital competence (β = 0.242), and job satisfaction (β = 0.195) also positively and significantly affect service quality. Job satisfaction partially mediates the effect of digital competence (β = 0.119; p = 0.027) but does not mediate the effect of self-efficacy (β = 0.029; p = 0.091). The model explains 49.6% of the variance in job satisfaction and 63.5% in service quality. Synthesis of the findings indicates that self-efficacy works mainly directly on the quality of practice, whereas digital competence also operates through teachers’ work experience. It is concluded that daycare service quality can be improved by strengthening teachers’ professional confidence and digital competence, accompanied by better work experience",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "08"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-21",
+    "until": "2026-12-24"
+   },
+   "studyId": "GDC-RR-21d44af4fc",
+   "version": 1,
+   "firstFound": "2026-12-24T09:27:00.400Z",
+   "lastChecked": "2026-12-24T09:27:00.400Z",
+   "changeReason": "discovery run, streams 08",
+   "changedBy": "radar:discover"
   }
  },
  "keys": {
@@ -38896,6 +40068,66 @@
   "doi:10.1016/j.acap.2026.103779": "GDC-RR-1e5c1cc0c3",
   "pmid:43223447": "GDC-RR-1e5c1cc0c3",
   "url:doi.org/10.1016/j.acap.2026.103779": "GDC-RR-1e5c1cc0c3",
-  "title:persistent impact of adverse childhood experiences on school readiness in u s preschoolers despite": "GDC-RR-1e5c1cc0c3"
+  "title:persistent impact of adverse childhood experiences on school readiness in u s preschoolers despite": "GDC-RR-1e5c1cc0c3",
+  "doi:10.38124/ijisrt/26dec885": "GDC-RR-e4109f1240",
+  "url:doi.org/10.38124/ijisrt/26dec885": "GDC-RR-e4109f1240",
+  "title:influence of screen time on physical activity among school going children a comprehensive review": "GDC-RR-e4109f1240",
+  "doi:10.71382/mayara.jurn.peng.masy..v4i3.523": "GDC-RR-8f6341de53",
+  "url:doi.org/10.71382/mayara.jurn.peng.masy..v4i3.523": "GDC-RR-8f6341de53",
+  "title:edukasi pencegahan bullying dan cyberbullying melalui penguatan literasi etika digital pada masyarakat desa keraitan": "GDC-RR-8f6341de53",
+  "doi:10.61784/tsshr3291": "GDC-RR-7ce888c302",
+  "url:doi.org/10.61784/tsshr3291": "GDC-RR-7ce888c302",
+  "title:perceptions and patterns of generative ai use among young people in china russia and": "GDC-RR-7ce888c302",
+  "pmcid:PMC13893111": "GDC-RR-db49a56709",
+  "url:doi.org/10.1371/journal.pone.0363557": "GDC-RR-db49a56709",
+  "doi:10.7759/cureus.121520": "GDC-RR-d08eed5668",
+  "pmid:43225833": "GDC-RR-d08eed5668",
+  "pmcid:PMC13893067": "GDC-RR-d08eed5668",
+  "url:doi.org/10.7759/cureus.121520": "GDC-RR-d08eed5668",
+  "title:anxiety related complaints in adolescents with atopic dermatitis during the covid 19 pandemic a": "GDC-RR-d08eed5668",
+  "doi:10.1080/17437199.2026.2782002": "GDC-RR-cd4e79b3fe",
+  "pmid:43229669": "GDC-RR-cd4e79b3fe",
+  "url:doi.org/10.1080/17437199.2026.2782002": "GDC-RR-cd4e79b3fe",
+  "title:social media use eating behaviours and disordered eating a meta review": "GDC-RR-cd4e79b3fe",
+  "doi:10.1136/bmjopen-2026-126831": "GDC-RR-8d13b56d54",
+  "pmid:43228409": "GDC-RR-8d13b56d54",
+  "pmcid:PMC13895363": "GDC-RR-8d13b56d54",
+  "url:doi.org/10.1136/bmjopen-2026-126831": "GDC-RR-8d13b56d54",
+  "title:trauma informed care in midwifery practices a scoping review protocol": "GDC-RR-8d13b56d54",
+  "doi:10.1371/journal.pone.0364681": "GDC-RR-b26f3cd43d",
+  "pmid:43227173": "GDC-RR-b26f3cd43d",
+  "pmcid:PMC13895663": "GDC-RR-b26f3cd43d",
+  "url:doi.org/10.1371/journal.pone.0364681": "GDC-RR-b26f3cd43d",
+  "title:mapping evidence of child trauma informed interventions for teachers in primary school settings a": "GDC-RR-b26f3cd43d",
+  "doi:10.1016/j.chiabu.2026.108471": "GDC-RR-04d3b0d54c",
+  "pmid:43233722": "GDC-RR-04d3b0d54c",
+  "url:pubmed.ncbi.nlm.nih.gov/43233722": "GDC-RR-04d3b0d54c",
+  "title:child sexual exploitation and abuse in digital environments structure evolution and gaps of an": "GDC-RR-04d3b0d54c",
+  "doi:10.69849/7z1kgn03": "GDC-RR-35e3195a26",
+  "url:doi.org/10.69849/7z1kgn03": "GDC-RR-35e3195a26",
+  "title:da orienta o curricular sala de aula as dificuldades da media o pedag gica": "GDC-RR-35e3195a26",
+  "doi:10.1017/s0007114526109994": "GDC-RR-67c908ff18",
+  "pmid:43230460": "GDC-RR-67c908ff18",
+  "url:doi.org/10.1017/s0007114526109994": "GDC-RR-67c908ff18",
+  "title:associations between child and maternal factors and lifestyle patterns in preschool children cross sectional": "GDC-RR-67c908ff18",
+  "doi:10.1177/15248380261512786": "GDC-RR-d2e34f5f3c",
+  "url:doi.org/10.1177/15248380261512786": "GDC-RR-d2e34f5f3c",
+  "title:a scoping review of 44 years of child maltreatment research in china trends challenges": "GDC-RR-d2e34f5f3c",
+  "doi:10.2196/102806": "GDC-RR-d7e39a5e00",
+  "pmid:43227446": "GDC-RR-d7e39a5e00",
+  "pmcid:PMC13895775": "GDC-RR-d7e39a5e00",
+  "url:doi.org/10.2196/102806": "GDC-RR-d7e39a5e00",
+  "title:technology enhanced intervention for suicide and self harm risk prevention protocol for a randomized": "GDC-RR-d7e39a5e00",
+  "doi:10.1177/08862605261517270": "GDC-RR-cf4dbec7f6",
+  "pmid:43230821": "GDC-RR-cf4dbec7f6",
+  "url:doi.org/10.1177/08862605261517270": "GDC-RR-cf4dbec7f6",
+  "title:when trauma meets the digital self online sexual deception as coping or pathology": "GDC-RR-cf4dbec7f6",
+  "doi:10.2196/114528": "GDC-RR-75e40e96a7",
+  "pmid:43231511": "GDC-RR-75e40e96a7",
+  "url:pubmed.ncbi.nlm.nih.gov/43231511": "GDC-RR-75e40e96a7",
+  "title:a digital community based depression intervention mom net for mothers with young children protocol": "GDC-RR-75e40e96a7",
+  "doi:10.51601/ijersc.v7i6.1184": "GDC-RR-21d44af4fc",
+  "url:doi.org/10.51601/ijersc.v7i6.1184": "GDC-RR-21d44af4fc",
+  "title:the relationship of self efficacy and digital competence with daycare educational service quality through": "GDC-RR-21d44af4fc"
  }
 }
