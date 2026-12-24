@@ -17,7 +17,7 @@ verifier has passed it.
 | 9 Jan | What age for a first phone (the most asked worry in the 14 Dec report): building 17 Dec, cuts/phone-sat.json, /v/phone | /should-my-child-have-a-phone, lib/age-questions/phone.ts, the stage check |
 | 16 Jan | Is my child allowed this app? Age limits for Snapchat, TikTok, WhatsApp, YouTube (fourth most asked) | /app-age-limits, lib/app-safety/age-table.ts: building 19 Dec, cuts/apps-sat.json, /v/apps |
 | 23 Jan | Balance, online and offline, opened on "How much screen time is normal?" (eighth most asked): built 21 Dec, cuts/balance-sat.json, 50.0s, /v/balance | the parent balance report (components/balance/BalanceReport.tsx, /ref-balance) |
-| 30 Jan | The Friday chart: quests, jobs and earned time | the kid jobs board, the week |
+| 30 Jan | The Friday chart: quests, jobs and earned time: building 24 Dec, cuts/chart-sat.json, /v/chart | the kid jobs board, the week |
 | 6 Feb | After you shout: the guilt guide | /guides/i-shouted-at-my-child |
 | 13 Feb | DiGi's guard rails: an AI adviser built on the evidence and our philosophy | digi/01-philosophy.md, the live rails |
 
