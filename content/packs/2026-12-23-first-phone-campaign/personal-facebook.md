@@ -32,7 +32,7 @@ First comment: https://www.guidedchildhood.com/starter-pack?utm_source=facebook&
 
 Do you know anyone on a PTA, or who puts the school newsletter together?
 
-I'd like to write a free half page for schools to use. It would have three questions to ask before a first phone, and what the government's December announcement on social media does and doesn't say. Year 5 and Year 6 parents are the ones I have in mind.
+I've written a free half page for schools to use. It has three questions to ask before a first phone, and what the government did and didn't say in December about phones and social media. Year 5 and Year 6 parents are the ones I have in mind.
 
 I run Guided Childhood, which is a paid service, so I'm saying that up front. The half page is free and the school can change it.
 
@@ -44,5 +44,5 @@ No link on this one. The ask is a message.
 
 - Links opened on 24 December 2026.
 - Personal details come from `content/brand-story/founder-context.md`: the simple answers about screens didn't last at home, and he finds the camera uncomfortable. No child is named.
-- The half page isn't written yet, so post 3 says "I'd like to write".
+- The half page was written on 24 December, so post 3 now says "I've written". It is in `content/packs/2026-12-24-school-half-page/`.
 - Family groups: Justin writes those himself and Claude checks them.

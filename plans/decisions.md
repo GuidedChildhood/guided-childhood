@@ -498,3 +498,11 @@ The film the plan called the Friday chart is built as the star chart (cuts/chart
 - YouTube: full setup films of three to seven minutes on a real phone, first iPhone first. New ages 4 to 7 character Shorts and advice Shorts stop there. Links in Shorts can't be clicked, so only a full film can send a parent to the stage check.
 - WhatsApp for under 13s waits until the account is seen on a UK phone.
 - Pack: `content/packs/2026-12-24-winner-and-youtube/`. PR 2148.
+
+## 24 December 2026, the school half page and the Safer Internet Day email
+
+Justin said yes to both. The half page (three questions before a first phone, and what the government did and didn't
+say in December) is a Word file a school can change, plus a PDF. The email offers How algorithms work, free until
+12 February. He sends it himself, one school at a time, from 11 January, and never to the list imported on
+4 December. Redo the government box when the January screen advice lands. Files, dates and checks:
+`content/packs/2026-12-24-school-half-page/`.
