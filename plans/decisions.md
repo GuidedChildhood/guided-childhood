@@ -482,5 +482,19 @@ Later the same day ("give everything to chat to auto upload"): the three 26 Dece
 automatically, the messaging line is in GDC 136, and ChatGPT holds one booking list for every cleared post.
 Substack and LinkedIn newsletters stay by hand, because Metricool can't post them.
 
+## 24 December 2026, no double bookings, and Justin's personal Facebook
+
+Justin asked for doubled posts to move to a free day. The 23 December pair had already published. On Facebook the
+newsletter post moves from 3 to 4 January and AI gap C from 4 January to 5 February. His personal Facebook gets three
+posts he puts up himself (`personal-facebook.md` in the first phone pack). Metricool can't post to a personal profile
+or a group, and he writes anything that goes into a group.
 ## 24 December 2026: the 30 Jan star chart film (PR 2147)
 The film the plan called the Friday chart is built as the star chart (cuts/chart-sat.json, /v/chart). It never says Friday, because the sheet itself closes the week on Sunday night and starts fresh on Monday. No research on screen, so no source check was needed.
+
+## 24 December 2026, copying the phone shaped box post, and what YouTube is for
+
+- GDC 131 reached 22,253 in four days on 13 likes. It built slowly, so no post is judged before day three. The build (an object, two figures, nobody blamed, one action, a question with two answers) is tested in 152 to 155. Never two running. The 30 day test is untouched.
+- It brought 17 visits, 5 finished stage checks and no accounts. Reach is not sign ups, and no sales line goes in the posts.
+- YouTube: full setup films of three to seven minutes on a real phone, first iPhone first. New ages 4 to 7 character Shorts and advice Shorts stop there. Links in Shorts can't be clicked, so only a full film can send a parent to the stage check.
+- WhatsApp for under 13s waits until the account is seen on a UK phone.
+- Pack: `content/packs/2026-12-24-winner-and-youtube/`. PR 2148.

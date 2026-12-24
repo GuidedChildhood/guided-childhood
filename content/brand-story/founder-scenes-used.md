@@ -34,6 +34,7 @@ run again.
 | The dance video and Saturday football, second use, "my youngest" | amber, approved 7 Nov to run again | Draft, personal Instagram: `founder-journey/09-the-dance-video.md` | 7 Nov 2026 |
 | The morning walks and learning to build with AI | green | Draft, personal Instagram: `founder-journey/10-building-it-myself.md` | 7 Nov 2026 |
 | Setting up the controls on his own children's apps was harder than he expected, after years of reading the research | green | Draft, not yet posted: LinkedIn L1, `content/packs/2026-11-24-app-safety-week/posts.md` | 23 Nov 2026 |
+| He isn't comfortable on camera (one line, no scene) | green | Draft, not yet posted: personal Facebook post 2, `content/packs/2026-12-23-first-phone-campaign/personal-facebook.md` | 24 Dec 2026 |
 
 ## The other store of scenes, which this ledger cannot see
 
