@@ -51,6 +51,8 @@ export interface AnswerReview {
   suggestions: AnswerSuggestion[]
   metrics: Record<string, unknown>
   model: string | null
+  /** Why no model wrote it. Only set when model is null, never saved. */
+  failure?: string | null
 }
 
 const PROMPT = `You are reviewing the quality of DiGi's answers over the last month. DiGi is the AI guide inside Guided Childhood, a UK digital parenting platform whose philosophy is a calibrated pathway from 4 to 16: educate, never ban, never allow or deny, structure and relationship over blanket limits.
@@ -149,6 +151,7 @@ export async function runAnswerReview(period?: string): Promise<AnswerReview> {
   ].join('\n')
 
   const models = [DIGI_MODEL, ...DIGI_MODEL_FALLBACKS.filter(m => m !== DIGI_MODEL)]
+  let failure: string | null = null
   for (const model of models) {
     try {
       const msg = await anthropic.messages.create({
@@ -165,7 +168,10 @@ export async function runAnswerReview(period?: string): Promise<AnswerReview> {
         metrics,
         model,
       }
-    } catch { /* try the next model */ }
+    } catch (err) {
+      // Kept so the cron can say why, then on to the next model.
+      failure = err instanceof Error ? err.message : String(err)
+    }
   }
 
   // Same principle as the management review: the numbers are the durable part
@@ -176,6 +182,7 @@ export async function runAnswerReview(period?: string): Promise<AnswerReview> {
     suggestions: [],
     metrics,
     model: null,
+    failure,
   }
 }
 

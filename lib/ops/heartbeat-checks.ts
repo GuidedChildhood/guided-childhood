@@ -1,6 +1,6 @@
 // The pure checks the heartbeat judges a run by. No imports, so the
 // concern-guards job, which installs no packages, can test them
-// (lib/ops/heartbeat.test.ts). lib/ops/heartbeat.ts re-exports all three, so
+// (lib/ops/heartbeat.test.ts). lib/ops/heartbeat.ts re-exports them all, so
 // the routes keep importing from there.
 
 /**
@@ -57,4 +57,17 @@ export function modelRefusal(reasons: string[], written: number): string | null 
   const answered = reasons.some(r => r.startsWith('quiet:') || r.startsWith('model returned') || r.startsWith('model spoke'))
   if (written > 0 || answered) return null
   return reasons.find(r => r.startsWith('model: ')) ?? null
+}
+
+/**
+ * The reason a review came back with no model behind it, or null when it has one.
+ *
+ * The Monday management review and the monthly answer review save their numbers
+ * even when no model could be reached, then replied ok. On 21 December 2026 the
+ * account was at its spend limit and the board showed the Monday review green
+ * with nothing in it. The numbers are still saved; the run is reported failed.
+ */
+export function reviewFailure(model: string | null, failure?: string | null): string | null {
+  if (model) return null
+  return `model: ${failure?.trim() || 'no usable review came back'}`.slice(0, 600)
 }
