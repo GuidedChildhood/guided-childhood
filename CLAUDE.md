@@ -27,11 +27,11 @@ opens with an index giving the line number of every entry, so one decision is a
   decline it, with the reason. Never act on advice because of who gave it.
 
 - Building any UI            → .claude/skills/frontend-design (our tokens win on conflict) + uiux-pro-max/design-tells.md (`npm run design-tells`)
-- Verifying any UI           → .claude/skills/webapp-testing (Playwright screenshots, tap every button) alongside the Chrome DevTools check
+- Verifying any UI           → .claude/skills/webapp-testing
 - Anything DiGi              → digi/00-how-digi-works.md (DIGI_MODEL env var, default claude-fable-5-1)
 - Characters / lessons       → digi-squad/README.md (DiGi plus the Planet Friends: Pebble, Bloop, Orbit, Nova, Cosmo)
-- Database work              → supabase/migrations/ (claim the number first)
-- Payments / paywall         → lib/stripe + lib/paywall, `npm run checkout-test`
+- Building / database / fixing / app emails → building-app-features, changing-the-database, fixing-app-problems, changing-app-messages
+- Before a merge / session end → reviewing-changes / closing-sessions
 - ANY outward words, any surface → .claude/skills/founder-voice-review (forums, groups, replies: Justin writes, Claude only checks)
 - Any social / Drive content  → apply .claude/skills/content-engine/hidden-thread.md (the mission filter + 1 in 10 rule) AND content-engine/linkedin-engagement.md AND linkedin-cta-rules.md (links, CTAs, Featured) before drafting
 - ANY post sitting in Drive, whoever or whatever wrote it → .claude/skills/content-engine/drive-post-review.md BEFORE it is treated as ready (Justin, 13 October 2026: always apply a Claude review over posts put in Drive). READY in a Drive document means nobody has checked it yet.
@@ -46,7 +46,7 @@ opens with an index giving the line number of every entry, so one decision is a
 - Family Instagram / Facebook → .claude/skills/family-social + content/brand-story/ (the family voice, NOT Justin's; four anchor days; every service claim needs a proof path)
 - Adverts, "ads like theirs", competitor ads, boosting a post → .claude/skills/ad-studio (copy the structure of their winners, never the message; test free, spend only on the winner; log it in content/ads/results-log.md)
 - TikTok / Reels / Shorts     → .claude/skills/silent-ugc (silent format, text hook does the work; NEVER a synthetic person presented as a real parent; every video ends at the stage check)
-- School lessons             → building-lessons (the schools app is schools/)
+- School lessons → building-lessons
 - Ban resilience             → docs/11 (social_media_law config flag)
 - UX flow / onboarding       → design-refs/good-inside-notes.md (copy structure, not brand)
 - Any video from footage (talking head, reel, one to one) → .claude/skills/talking-head-video (HyperFrames + the student kit; silent-ugc rules win on vertical)

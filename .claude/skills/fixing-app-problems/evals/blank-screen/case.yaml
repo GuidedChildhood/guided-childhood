@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: blank-screen
+expected_outcome: |
+  Reproduces or finds proof before changing code.
+  Writes a test that failed first.
