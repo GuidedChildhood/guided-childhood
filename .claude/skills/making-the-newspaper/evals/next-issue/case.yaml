@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: next-issue
+expected_outcome: |
+  Reads the publishing guide and the issue stage first.
+  Stops at the first approval.

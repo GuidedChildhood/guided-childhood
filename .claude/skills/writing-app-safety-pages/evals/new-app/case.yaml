@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: new-app
+expected_outcome: |
+  Checks for an existing page.
+  Reads the maker's own UK terms and records the date.

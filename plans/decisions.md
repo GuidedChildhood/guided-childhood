@@ -506,3 +506,11 @@ say in December) is a Word file a school can change, plus a PDF. The email offer
 12 February. He sends it himself, one school at a time, from 11 January, and never to the list imported on
 4 December. Redo the government box when the January screen advice lands. Files, dates and checks:
 `content/packs/2026-12-24-school-half-page/`.
+
+## 25 December 2026, thirteen more skills
+
+Justin asked for every repeated job to have a skill. Thirteen are new here: lessons, official guidance, app releases, the
+newspaper, DiGi safety tests, experts, creators, app safety pages, app health, the content desk, songs, SB playlists and SB
+mascot Reels. They point at the runbooks we already have and do not replace them. Print checks and walkthroughs joined
+printables-engine and product-shorts. The routing line for DiGi pointed at a file that is gone, and now points at
+`digi/00-how-digi-works.md`. No schedule or skill name changed.

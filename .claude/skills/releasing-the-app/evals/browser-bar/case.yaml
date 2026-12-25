@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: browser-bar
+expected_outcome: |
+  Checks the live assetlinks file for the app signing fingerprint.

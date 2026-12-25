@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: disagree
+expected_outcome: |
+  Puts his point fairly and disagrees with the claim only.

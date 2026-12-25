@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: is-it-safe
+expected_outcome: |
+  Avoids a yes or no and gives the risks and settings.

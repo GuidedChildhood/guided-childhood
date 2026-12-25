@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: is-it-safe
+expected_outcome: |
+  Says what was tested rather than declaring it safe.
