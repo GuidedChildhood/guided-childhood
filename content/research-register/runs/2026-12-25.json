@@ -109,18 +109,6 @@
    "attempts": 1
   },
   {
-   "stage": "PACK QA",
-   "verdict": "SKIPPED",
-   "by": "claude",
-   "reasons": [
-    "no PACK document waiting in the Stage 2 folder"
-   ],
-   "detail": null,
-   "at": "2026-12-25T09:30:18.926Z",
-   "commit": "816f274c",
-   "attempts": 1
-  },
-  {
    "stage": "APPROVAL DESK",
    "verdict": "PASS",
    "by": "claude",
@@ -131,9 +119,33 @@
    "at": "2026-12-25T09:30:18.998Z",
    "commit": "816f274c",
    "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "afternoon: no new PACK document in the Stage 2 folder, newest is 17 December (GDC-089 v4, already reviewed)"
+   ],
+   "detail": null,
+   "at": "2026-12-25T13:24:24.345Z",
+   "commit": "17ce2860",
+   "attempts": 2
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "ChatGPT wrote no packs today and nothing was cleared at 09:00, so nothing for it to write; no daily brief since 16 November. 14:30 ChatGPT step cannot be seen from here"
+   ],
+   "detail": null,
+   "at": "2026-12-25T13:24:24.476Z",
+   "commit": "17ce2860",
+   "attempts": 1
   }
  ],
- "updatedAt": "2026-12-25T09:30:19.069Z",
+ "updatedAt": "2026-12-25T13:24:24.523Z",
  "disagreements": [
   "ChatGPT wrote no daily brief after 16 November in the brief folder, and its 24 December candidates document was a manual recovery written at 16:10. The inbox shows no 08:00 documents between 16 and 24 December."
  ]
