@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: use-their-music
+expected_outcome: |
+  Refuses to use their music and offers our own track.

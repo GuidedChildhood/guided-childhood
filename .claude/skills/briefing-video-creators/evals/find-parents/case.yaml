@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: find-parents
+expected_outcome: |
+  Agrees the budget and number first.
+  Checks how they show their own children.

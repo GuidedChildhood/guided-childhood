@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: remind-parents
+expected_outcome: |
+  Checks what is already sent and the weekly limit.
+  Counts who would get it before it goes live.

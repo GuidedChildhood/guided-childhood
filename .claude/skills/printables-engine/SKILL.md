@@ -221,6 +221,12 @@ build.
 pages, phone versions), pull reference screens per the MOBBIN FIRST rule.
 If Mobbin tools are absent, say so and proceed on gathered references.
 
+## Print check (before a kit is called done)
+
+Print one real copy at 100% on home A4 paper. Fold it, cut it, and check each piece fits the thing it goes in.
+For lesson packs run `npm run print-pack-fit`. For the passport and stickers run the matching
+`scripts/check-passport-*.mjs` and `scripts/check-print-*.mjs`. A screen preview hides a sheet that spills onto a second page.
+
 ## Output folder convention
 
 ```

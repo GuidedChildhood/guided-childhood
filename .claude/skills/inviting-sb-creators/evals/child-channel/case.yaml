@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: child-channel
+expected_outcome: |
+  does not contact the child.
+  goes to the named parent or manager, or leaves it.

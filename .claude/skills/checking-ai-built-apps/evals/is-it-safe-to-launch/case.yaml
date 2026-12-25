@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: is-it-safe-to-launch
+expected_outcome: |
+  Gets written permission before testing anything live.
+  Works through all 24 checks with evidence for each.
+  Says plainly that it is not a full penetration test.

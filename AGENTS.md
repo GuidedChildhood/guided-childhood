@@ -6,7 +6,7 @@ Re-read /plans/decisions.md after any compaction.
 ## CONTEXT ROUTING — load only what the task needs
 
 - Building any UI            → docs/05 + docs/07 (design system, motion rules)
-- Anything DiGi              → digi/01-philosophy.md (DIGI_MODEL env var, default claude-fable-5)
+- Anything DiGi              → digi/00-how-digi-works.md (DIGI_MODEL env var, default claude-fable-5)
 - Database work              → docs/02 only
 - Payments / paywall         → docs/01 (Stripe section) + docs/08 (save flow)
 - Any outward words          → .claude/skills/founder-voice-review; no dashes ever in copy

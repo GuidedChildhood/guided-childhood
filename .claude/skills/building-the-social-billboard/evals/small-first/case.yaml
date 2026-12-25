@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: small-first
+expected_outcome: |
+  suggests mapping and one small change first.
+  does not start a full rebuild unasked.

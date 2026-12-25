@@ -109,6 +109,12 @@ channels, free step, hook, script, a caption per channel, the proof block.
 - £0 paid for the first 30 days, then at most £100, and only on a post that has already moved stage checks.
 - Post Short films around 19:30, after the fight. That is a working assumption until two weeks of the platform's own numbers exist.
 
+## Walkthroughs for partners and platforms
+
+The twenty post walkthrough campaign, its scripts and how to rebuild each film are in
+`content/campaigns/platform-walkthrough/README.md`. Start there before scripting a new tour.
+A partner's version changes the opening and the proof, never the product claims.
+
 ## Never
 
 - An invented screen, a regenerated character, or a synthetic person presented as a parent.

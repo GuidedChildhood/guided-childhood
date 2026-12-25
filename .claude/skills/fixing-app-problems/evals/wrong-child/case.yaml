@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: wrong-child
+expected_outcome: |
+  Treats it as urgent and tells Justin first.

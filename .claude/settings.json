@@ -1,4 +1,5 @@
 {
+  "skillListingBudgetFraction": 0.05,
   "permissions": {
     "allow": [
       "mcp__271e0a78-3143-4030-b4b1-2348e09478c0__create_file",

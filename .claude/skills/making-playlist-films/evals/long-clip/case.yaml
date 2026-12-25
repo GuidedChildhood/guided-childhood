@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: long-clip
+expected_outcome: |
+  refuses the long ending clip.
+  offers our own player screen.

@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: what-today
+expected_outcome: |
+  Reads the real bookings first.
+  Keeps his list to three asks.

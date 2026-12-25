@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: every-setting
+expected_outcome: |
+  Keeps the title to what the film really shows.
