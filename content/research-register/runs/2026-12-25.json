@@ -1,0 +1,101 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-25",
+ "startedAt": "2026-12-25T09:23:03.191Z",
+ "stages": [
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": null,
+   "at": "2026-12-25T09:23:03.191Z",
+   "commit": "2ed36916",
+   "attempts": 1
+  },
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "documents": 1,
+    "batches": [
+     {
+      "file": "17ovg5vIZteEFdP-RWiH-0WesmmoBnCmf-kc5qaxarqI__candidates",
+      "verdict": "PASS",
+      "batchId": "2026-12-24-chatgpt-recovery",
+      "alreadyIngested": false,
+      "results": [
+       {
+        "candidateId": "C-2026-12-24-01",
+        "outcome": "INGESTED",
+        "researchId": "GDC-RR-811be6ce39",
+        "reasons": []
+       }
+      ]
+     }
+    ],
+    "postingPackRead": true
+   },
+   "at": "2026-12-25T09:23:03.394Z",
+   "commit": "2ed36916",
+   "attempts": 1
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 17,
+    "total": 452
+   },
+   "at": "2026-12-25T09:26:03.104Z",
+   "commit": "2ed36916",
+   "attempts": 1
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 6,
+    "confirmed": 6,
+    "unconfirmed": []
+   },
+   "at": "2026-12-25T09:26:04.687Z",
+   "commit": "2ed36916",
+   "attempts": 1
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "3 reviewed, all HOLD or REJECT: GDC-RR-811be6ce39 HOLD (inbox, AI parental controls preprint), GDC-RR-2ed95b5d78 REJECT (tool generated authorless review), GDC-RR-4bf2ca63bf HOLD (citation ranked document analysis). 84 verified records wait for later runs."
+   ],
+   "detail": null,
+   "at": "2026-12-25T09:28:25.778Z",
+   "commit": "2ed36916",
+   "attempts": 2
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [],
+    "alreadyCurrent": [],
+    "duplicateCheck": {},
+    "queue": []
+   },
+   "at": "2026-12-25T09:28:29.185Z",
+   "commit": "2ed36916",
+   "attempts": 2
+  }
+ ],
+ "updatedAt": "2026-12-25T09:28:29.218Z"
+}

@@ -480,6 +480,27 @@
      "warnings": []
     }
    ]
+  },
+  "1bead0ceba4b0b32a093d6419ab1bf96baf3e17ec26ce8f9503a26a76e2112a7": {
+   "batchId": "2026-12-24-chatgpt-recovery",
+   "createdBy": "chatgpt-manual-recovery",
+   "createdAt": "2026-12-24T16:10:29.587Z",
+   "readAs": "as sent",
+   "driveFileId": "17ovg5vIZteEFdP-RWiH-0WesmmoBnCmf-kc5qaxarqI",
+   "driveTitle": "17ovg5vIZteEFdP-RWiH-0WesmmoBnCmf-kc5qaxarqI__candidates",
+   "ingestedAt": "2026-12-25T09:23:03.393Z",
+   "results": [
+    {
+     "candidateId": "C-2026-12-24-01",
+     "title": "Safe, Age-Appropriate GenAI from the Perspectives of Platforms, Parents, and Children",
+     "outcome": "INGESTED",
+     "researchId": "GDC-RR-811be6ce39",
+     "band": "PERIPHERAL",
+     "score": 2,
+     "reasons": [],
+     "warnings": []
+    }
+   ]
   }
  },
  "candidates": {
@@ -771,6 +792,18 @@
    "warnings": [],
    "batchId": "2026-12-16-chatgpt-0800",
    "at": "2026-12-16T09:20:47.540Z"
+  },
+  "2026-12-24-chatgpt-recovery/C-2026-12-24-01": {
+   "candidateId": "C-2026-12-24-01",
+   "title": "Safe, Age-Appropriate GenAI from the Perspectives of Platforms, Parents, and Children",
+   "outcome": "INGESTED",
+   "researchId": "GDC-RR-811be6ce39",
+   "band": "PERIPHERAL",
+   "score": 2,
+   "reasons": [],
+   "warnings": [],
+   "batchId": "2026-12-24-chatgpt-recovery",
+   "at": "2026-12-25T09:23:03.393Z"
   }
  }
 }

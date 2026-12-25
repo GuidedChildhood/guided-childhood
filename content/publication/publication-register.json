@@ -1,7 +1,7 @@
 {
   "schema": "gdc.publication-register/1.0",
-  "generatedAt": "2026-12-24T09:28:53.104Z",
-  "sourceCommit": "98becf32573a11fbe92c06fbef1d08882013759b",
+  "generatedAt": "2026-12-25T09:28:29.597Z",
+  "sourceCommit": "2ed36916cd9e6df6398347ad1a78a0fc72b4493d",
   "scheduleObservedAt": "2026-11-12",
   "scheduleStanding": "Reported by Justin. Claude cannot read LinkedIn or Metricool.",
   "rows": [
