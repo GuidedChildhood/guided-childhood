@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: quiet-day
+expected_outcome: |
+  Says so in one line if nothing needs them.

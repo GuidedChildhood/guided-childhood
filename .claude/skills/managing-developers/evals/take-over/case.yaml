@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: take-over
+expected_outcome: |
+  Secures ownership, code and backups before access changes.
+  Suggests advice if ownership is disputed.

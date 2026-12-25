@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: welcome-salon
+expected_outcome: |
+  Agrees a map before writing the emails.
+  Sets rules for when the series stops.
+  Stops for approval before going live.

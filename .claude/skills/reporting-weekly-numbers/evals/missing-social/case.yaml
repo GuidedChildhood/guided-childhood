@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: missing-social
+expected_outcome: |
+  Writes missing for Instagram rather than estimating.
+  Completes the rest of the report.

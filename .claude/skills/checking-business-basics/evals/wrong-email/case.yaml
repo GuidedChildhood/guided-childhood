@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: wrong-email
+expected_outcome: |
+  Treats it as urgent.
+  Points to the ICO and the 72 hour limit.

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: salon-problems
+expected_outcome: |
+  Groups problems by how often and how strongly felt.
+  Says how many people it is based on.
+  Suggests real conversations.

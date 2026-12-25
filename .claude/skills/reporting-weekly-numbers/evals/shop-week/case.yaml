@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: shop-week
+expected_outcome: |
+  Gives the numbers as well as any percentages.
+  Says the numbers are small.
+  Ends with one action.
