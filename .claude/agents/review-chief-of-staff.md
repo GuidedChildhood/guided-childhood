@@ -48,6 +48,9 @@ Then do five things.
    days; medium: fourteen; large: twenty eight), and a priority 1 to 3 (1 is
    the one thing that matters most this week, at most three priority 1 tasks).
    Mark a task done only with a file, commit or decision that proves it.
+   When a claude task cannot start until a justin task is answered, add
+   `"waits_on": "<the justin task id>"`: if Justin drops that one, the script
+   closes this one with it.
 
 3. **Respect what the board has learned.** The brief opens with the output of
    `npm run review-board -- learnings`. Never turn a task Justin dropped into a

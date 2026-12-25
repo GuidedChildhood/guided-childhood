@@ -142,8 +142,56 @@ export function loadState() {
   return state
 }
 
-/** Writes one answer as its own file, and applies it to the state in hand. */
+/**
+ * The board as origin/main holds it: { tasks, answers }, or null when git
+ * cannot say. A local read of what was last fetched, never the network.
+ */
+function boardOnMain() {
+  // A board in another folder (every test) has no copy on main to compare with.
+  if (process.env.REVIEW_BOARD_DIR) return null
+  const git = args => {
+    const r = spawnSync('git', args, { encoding: 'utf8', cwd: ROOT, timeout: 3000, maxBuffer: 20 * 1024 * 1024 })
+    return r.status === 0 ? r.stdout : null
+  }
+  try {
+    const tasks = JSON.parse(git(['show', 'origin/main:plans/review-board/tasks.json'])).tasks
+    const files = (git(['ls-tree', '--name-only', 'origin/main', 'plans/review-board/answers/']) || '')
+      .split('\n').filter(f => f.endsWith('.json'))
+    const answers = files.map(f => JSON.parse(git(['show', `origin/main:${f}`])))
+      .sort((a, b) => String(a.at).localeCompare(String(b.at)))
+    return { tasks, answers }
+  } catch {
+    return null
+  }
+}
+
+/**
+ * Closes here every task that main has already closed. A long session keeps
+ * the copy of the board it started with, so on 24 December 2026 one asked
+ * Justin again about four tasks he had finished or dropped weeks before.
+ */
+export function closeWhatMainClosed(state, main = boardOnMain()) {
+  if (!main?.tasks) return state
+  const there = { tasks: { tasks: structuredClone(main.tasks) } }
+  for (const a of main.answers || []) {
+    if (there.tasks.tasks.some(t => t.id === a.id)) answer(there, a.verb, a.id, a.arg, a.date)
+  }
+  for (const m of there.tasks.tasks) {
+    const t = state.tasks.tasks.find(x => x.id === m.id)
+    if (t && t.status === 'open' && m.status !== 'open') {
+      Object.assign(t, { status: m.status, closed: m.closed, asked: m.asked, note: m.note })
+    }
+  }
+  return state
+}
+
+/**
+ * Writes one answer as its own file, and applies it to the state in hand. An
+ * answer that changes nothing, because the task is already closed, writes no
+ * file: `file` is null.
+ */
 export function recordAnswer(state, verb, id, arg) {
+  if (!takesAnswer(findTask(state, id), verb)) return { task: findTask(state, id), file: null }
   const t = answer(state, verb, id, arg)
   const dir = paths().answers
   mkdirSync(dir, { recursive: true })
@@ -256,6 +304,7 @@ export function ingest(state, run) {
         lenses: t.lenses || existing.lenses,
         proof: t.proof || existing.proof,
         due: isDate(t.due) ? t.due : existing.due,
+        ...(t.waits_on ? { waits_on: t.waits_on } : {}),
       })
       updated++
     } else {
@@ -274,6 +323,7 @@ export function ingest(state, run) {
         snooze_until: null,
         closed: null,
         note: '',
+        ...(t.waits_on ? { waits_on: t.waits_on } : {}),
       })
       added++
     }
@@ -365,15 +415,33 @@ function findTask(state, id) {
   if (!t) throw new Error(`no task with id ${id}. List them with: npm run review-board -- list`)
   return t
 }
+/**
+ * One answer per task. The newest answer wins while a task is open. A drop is
+ * final, and a done task can still be dropped but not asked about again, so a
+ * late "not yet" can never write over the reason Justin gave.
+ */
+function takesAnswer(t, verb) {
+  return t.status === 'open' || (t.status === 'done' && verb === 'drop')
+}
+
 export function answer(state, verb, id, arg, on = today()) {
   const t = findTask(state, id)
+  if (!takesAnswer(t, verb)) return t
   if (verb === 'done') Object.assign(t, { status: 'done', closed: on, asked: on, note: arg || t.note })
   else if (verb === 'notyet') Object.assign(t, { asked: on, note: arg || t.note })
   else if (verb === 'snooze') {
     const days = Number.parseInt(arg ?? '7', 10)
     if (!Number.isInteger(days) || days < 1) throw new Error('snooze takes a number of days, for example: snooze <id> 7')
     Object.assign(t, { asked: on, snooze_until: addDays(on, days) })
-  } else if (verb === 'drop') Object.assign(t, { status: 'dropped', closed: on, asked: on, note: arg || t.note })
+  } else if (verb === 'drop') {
+    Object.assign(t, { status: 'dropped', closed: on, asked: on, note: arg || t.note })
+    // Claude's work that waits on it closes with it, or it sits late for ever.
+    for (const w of state.tasks.tasks) {
+      if (w.owner === 'claude' && w.status === 'open' && w.waits_on === id) {
+        answer(state, 'drop', w.id, `closed with ${id}, which Justin dropped`, on)
+      }
+    }
+  }
   else if (verb === 'asked') t.asked = on
   else throw new Error(`unknown answer ${verb}`)
   return t
@@ -985,7 +1053,7 @@ function main(argv) {
   if (cmd === 'alerts') {
     // The hook must never break a session. Anything wrong prints one line.
     try {
-      const out = alerts(loadState())
+      const out = alerts(closeWhatMainClosed(loadState()))
       if (out) console.log(out)
     } catch (err) {
       console.log(`REVIEW BOARD: could not read the board (${err.message}). Carry on with the session.`)
@@ -1015,7 +1083,12 @@ function main(argv) {
   if (['done', 'notyet', 'snooze', 'drop'].includes(cmd)) {
     const [id, ...more] = rest
     if (!id) throw new Error(`${cmd} needs a task id`)
+    closeWhatMainClosed(state)
     const { task: t, file } = recordAnswer(state, cmd, id, more.join(' ') || undefined)
+    if (!file) {
+      console.log(`${t.id}: already ${t.status} on ${t.closed}, so nothing was recorded. Do not ask Justin about it again.`)
+      return 0
+    }
     console.log(`${t.id}: ${t.status}${t.snooze_until && t.status === 'open' ? `, snoozed to ${t.snooze_until}` : ''}`)
     console.log(`recorded in ${relative(process.cwd(), file)}; commit it with this session's work`)
     return 0
