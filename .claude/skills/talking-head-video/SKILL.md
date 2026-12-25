@@ -1,6 +1,6 @@
 ---
 name: talking-head-video
-description: Turn a phone recording of Justin (or Natalia) into a finished, captioned, branded video the same way every time, using HyperFrames and the student kit's cutting tools. Use whenever Justin says "edit this video", "I recorded this", "make this into a reel", "a video for LinkedIn", "a video to send to <a person>", "my video to Penny", "make the scripts easy to read", or hands over any footage. Three lanes: long form talking head (LinkedIn, YouTube, lesson explainers), short form for the family account and TikTok (silent, vertical, ends on the stage check), and a one to one video to a named person. Never generates a synthetic person presented as a real parent. Never publishes.
+description: Turn a phone recording of Justin (or Natalia) into a finished, captioned, branded video the same way every time, using HyperFrames and the student kit's cutting tools. Use whenever Justin says "edit this video", "I recorded this", "make this into a reel", "a video for LinkedIn", "a video to send to someone", "my video to Penny", "make the scripts easy to read", or hands over any footage. Three lanes, long form talking head (LinkedIn, YouTube, lesson explainers), short form for the family account and TikTok (silent, vertical, ends on the stage check), and a one to one video to a named person. Never generates a synthetic person presented as a real parent. Never publishes.
 ---
 
 # Talking head to finished video
