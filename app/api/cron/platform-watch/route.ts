@@ -25,7 +25,15 @@ async function handler(req: NextRequest) {
   }
   const admin = createAdminClient()
 
-  const items = await platformWatch()
+  // A refused call used to come back as an empty list, so a week nobody looked
+  // read as a week with nothing in it (21 December 2026, the spend limit).
+  let items: Awaited<ReturnType<typeof platformWatch>>
+  try {
+    items = await platformWatch()
+  } catch (err) {
+    const why = err instanceof Error ? err.message : String(err)
+    return NextResponse.json({ ok: false, error: `model: ${why}` }, { status: 502 })
+  }
   if (items.length === 0) return NextResponse.json({ ok: true, found: 0, drafted: 0 })
 
   // Never draft the same headline twice: the watch window overlaps by a day.

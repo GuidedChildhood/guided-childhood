@@ -120,20 +120,16 @@ Return ONLY a JSON array, no prose:
  * The weekly look: what the four source families published this week that
  * touches children. Uses the model's web search, the same way the research
  * updater does, because this server has no feed reader and the sources do not
- * all publish one. Best effort: no search, no items, never an error to a cron.
+ * all publish one. Throws when the model cannot be reached: a week nobody looked
+ * is not a week with nothing in it, and the cron has to be able to tell.
  */
 export async function platformWatch(): Promise<SourceItem[]> {
   const allowed = new Set(PLATFORM_SOURCES.map(s => s.name))
   const domains = PLATFORM_SOURCES.map(s => s.domain)
   const userMsg = `Today is ${new Date().toISOString().slice(0, 10)}. Look at the last ${PLATFORM_WATCH_DAYS} days across the listed sources and report what changed for children and teenagers online. Up to 6 items.`
   const tools = [{ type: 'web_search_20250305' as const, name: 'web_search' as const, max_uses: 8 }]
-  let text = ''
-  try {
-    const resp = await callModel({ max_tokens: 2500, system: WATCH_SYSTEM, messages: [{ role: 'user', content: userMsg }], tools })
-    text = resp.content.map(b => (b.type === 'text' ? b.text : '')).join('\n')
-  } catch {
-    return []
-  }
+  const resp = await callModel({ max_tokens: 2500, system: WATCH_SYSTEM, messages: [{ role: 'user', content: userMsg }], tools })
+  const text = resp.content.map(b => (b.type === 'text' ? b.text : '')).join('\n')
   return safeParseArray(text)
     .filter(i => typeof i.title === 'string' && typeof i.text === 'string' && String(i.text).trim().length > 20)
     .map(i => ({

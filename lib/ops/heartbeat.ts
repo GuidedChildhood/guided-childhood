@@ -1,9 +1,9 @@
 import { createClient, type SupabaseClient } from '@supabase/supabase-js'
-import { bodyReportsFailure, errorFrom, modelRefusal } from './heartbeat-checks'
+import { bodyReportsFailure, errorFrom, modelRefusal, reviewFailure } from './heartbeat-checks'
 
 // The pure checks live in heartbeat-checks.ts so the guard job, which installs
 // no packages, can test them without loading the Supabase client.
-export { bodyReportsFailure, errorFrom, modelRefusal }
+export { bodyReportsFailure, errorFrom, modelRefusal, reviewFailure }
 
 // The wrapper every scheduled job goes through so that "did it run?" has an
 // answer.

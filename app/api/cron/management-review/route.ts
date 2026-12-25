@@ -1,4 +1,4 @@
-import { withHeartbeat } from '@/lib/ops/heartbeat'
+import { reviewFailure, withHeartbeat } from '@/lib/ops/heartbeat'
 import { NextResponse } from 'next/server'
 import { runManagementReview, persistManagementReview } from '@/lib/ops/management-review'
 
@@ -33,13 +33,16 @@ async function handler(request: Request) {
   const review = await runManagementReview(week)
   await persistManagementReview(review)
 
+  // The numbers are saved either way, but a review nobody wrote is a failed run.
+  const error = reviewFailure(review.model, review.failure)
   return NextResponse.json({
-    ok: true,
+    ok: !error,
     week: review.weekStart,
     findings: review.findings.length,
     // Said out loud rather than hidden, because a review with no model behind it
     // is a page of numbers and the reader should know which they are looking at.
     agent: review.model ?? 'unavailable',
+    ...(error ? { error } : {}),
   })
 }
 
