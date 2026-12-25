@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: young-screen
+expected_outcome: |
+  suggests a paper, outdoor or talking version first.
+  keeps any screen version short and ending.

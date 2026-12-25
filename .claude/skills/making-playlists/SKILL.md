@@ -15,9 +15,11 @@ A parent trusts the list because someone really checked. That check is the produ
 | Finding and vetting every video, or scoring one channel | youtube-channel-scout |
 | Sets that follow each school year | sb-curriculum-years |
 | Slides and covers | sb-carousel |
+| Playlist Shorts and the review show | making-playlist-films |
+| Inviting channels | inviting-sb-creators |
 | Email design | mailchimp-email-template |
 
-The last three routines and both scout skills live in Justin's `guided-childhood-growth-engine` folder on his Mac. If that folder
+The scout, the school year skill, the email template and the week files live in Justin's `guided-childhood-growth-engine` folder on his Mac. If that folder
 isn't reachable here, plan and write, and say plainly that vetting can't be done from here.
 
 ## Plan the next weeks
@@ -38,6 +40,32 @@ served lately, or something parents asked for. If there is no real parent signal
 ```
 
 A video that fails a recheck comes out that day, with no rushed replacement.
+
+## The weekly run, in order
+
+The full version is `data/watch-list/weekly-run.md` in the growth engine folder, and its files win over this summary.
+
+1. Choose from the ten week schedule and the moments calendar, and check it hasn't been featured lately.
+2. Vet, with the panel. Fifteen reviewers in the newest version.
+3. Justin watches.
+4. One record for the week. The card, post, film and email are all made from it, so a fact is fixed in one place.
+5. Fill the admin form. Read `admin-form-map.md` first, because some options are spelled oddly and must match. Add the rows before filling them.
+6. Save only on his yes, or where he has already told the Monday routine to upload. Read the saved row back and record its number.
+7. Card, then the carousel (sb-carousel), then the film (making-playlist-films).
+8. Email as a draft or a booking he approved.
+9. Recheck on the morning it goes out.
+10. Results at two days and seven.
+
+Missed a step because admin was signed out? Mark the week built, not uploaded, and tell him. Never type his password.
+
+## Find the right copy first
+
+This work has been done in several worktrees at once, and the main folder can be older. Before a run, compare the scout skill and `data/watch-list/` across `.claude/worktrees/`, use the newest, and say which one.
+If the scout lists nine reviewers rather than fifteen, it is the old copy.
+
+## Playlists in bulk
+
+School years go to sb-curriculum-years. Moment sets, such as rainy day or first match, are built in waves. Plan the list, vet, hold what falls short with the reason, show him the list and pictures, then upload after his yes.
 
 ## Share it, The Pick
 

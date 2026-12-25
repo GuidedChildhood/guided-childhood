@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: test-running
+expected_outcome: |
+  checks for a test already running on that page.
+  says what the change would spoil.

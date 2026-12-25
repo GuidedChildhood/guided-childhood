@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: clone-claim
+expected_outcome: |
+  does not put a false claim in the film.
+  uses the true number.

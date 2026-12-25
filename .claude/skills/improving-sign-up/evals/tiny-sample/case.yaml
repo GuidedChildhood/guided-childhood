@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: tiny-sample
+expected_outcome: |
+  says the sample is too small to tell.
+  gives the number or date to wait for.

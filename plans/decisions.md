@@ -509,7 +509,7 @@ say in December) is a Word file a school can change, plus a PDF. The email offer
 
 ## 25 December 2026, every repeated job has a skill, and Claude can see them all
 
-Justin asked for every repeated job to have a skill here, used without him naming it. 36 are new to this repo: eleven Guided
+Justin asked for every repeated job to have a skill here, used without him naming it. 44 are new to this repo in all. First, eleven Guided
 Childhood, two Social Billboard, eleven business skills with a section for this project, and youtube-script and faceless-video
 from the old growth folder. They point at runbooks we have and replace none.
 Claude Code was giving the skill list 1% of its memory and dropping descriptions past that, so
@@ -521,3 +521,6 @@ migration and at least 119 were fixes, with only instructions in several files. 
 fixing-app-problems, changing-app-messages, reviewing-changes and closing-sessions.
 His long running sessions had the same gap, so four more: making-muse-films, making-youtube-videos, running-the-post-engine and
 making-gdc-carousels. The full Instagram carousel skill still lives only on his Mac.
+Then a review of every session, 115 named in pull requests plus the Social Billboard worktrees. Eight more had nothing: improving-sign-up,
+writing-parent-guides, making-learning-games, running-the-etsy-shop, running-a-campaign, making-playlist-films, inviting-sb-creators and
+building-the-social-billboard. making-playlists now has the ten step weekly run. The newest playlist checker, fifteen reviewers, is only in a worktree on his Mac.

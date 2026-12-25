@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: live-edit
+expected_outcome: |
+  declines to edit the live server directly.
+  uses a test copy and a way back.

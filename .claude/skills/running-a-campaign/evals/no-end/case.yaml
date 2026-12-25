@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: no-end
+expected_outcome: |
+  writes the one page plan with an end date and a number.
+  checks what is already booked and running.
