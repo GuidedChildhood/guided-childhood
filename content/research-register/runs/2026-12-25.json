@@ -1,0 +1,152 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-25",
+ "startedAt": "2026-12-25T09:23:03.191Z",
+ "stages": [
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": null,
+   "at": "2026-12-25T09:23:03.191Z",
+   "commit": "2ed36916",
+   "attempts": 1
+  },
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "documents": 1,
+    "batches": [
+     {
+      "file": "17ovg5vIZteEFdP-RWiH-0WesmmoBnCmf-kc5qaxarqI__candidates",
+      "verdict": "PASS",
+      "batchId": "2026-12-24-chatgpt-recovery",
+      "alreadyIngested": false,
+      "results": [
+       {
+        "candidateId": "C-2026-12-24-01",
+        "outcome": "INGESTED",
+        "researchId": "GDC-RR-811be6ce39",
+        "reasons": []
+       }
+      ]
+     }
+    ],
+    "postingPackRead": true
+   },
+   "at": "2026-12-25T09:23:03.394Z",
+   "commit": "2ed36916",
+   "attempts": 1
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 17,
+    "total": 452
+   },
+   "at": "2026-12-25T09:26:03.104Z",
+   "commit": "2ed36916",
+   "attempts": 1
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 6,
+    "confirmed": 6,
+    "unconfirmed": []
+   },
+   "at": "2026-12-25T09:26:04.687Z",
+   "commit": "2ed36916",
+   "attempts": 1
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "3 reviewed, all HOLD or REJECT: GDC-RR-811be6ce39 HOLD (inbox, AI parental controls preprint), GDC-RR-2ed95b5d78 REJECT (tool generated authorless review), GDC-RR-4bf2ca63bf HOLD (citation ranked document analysis). 84 verified records wait for later runs."
+   ],
+   "detail": null,
+   "at": "2026-12-25T09:28:25.778Z",
+   "commit": "2ed36916",
+   "attempts": 2
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [],
+    "alreadyCurrent": [],
+    "duplicateCheck": {},
+    "queue": []
+   },
+   "at": "2026-12-25T09:28:29.185Z",
+   "commit": "2ed36916",
+   "attempts": 2
+  },
+  {
+   "stage": "DRIVE SYNC",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "post register mirror BYTE IDENTICAL at 816f274c, start here document TEXT IDENTICAL, old copies retitled ZZ SUPERSEDED. Approval desk copy already current. The inbox document could not be retitled ZZ INGESTED: the Drive connector may not edit it (OAuth scope), left as is."
+   ],
+   "detail": null,
+   "at": "2026-12-25T09:30:18.854Z",
+   "commit": "816f274c",
+   "attempts": 1
+  },
+  {
+   "stage": "APPROVAL DESK",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "unchanged: GDC-089 and GDC-107 ready for Justin, six approved and awaiting a posting link. Post Desk and Radar Desk not republished, nothing new at ASSETS READY."
+   ],
+   "detail": null,
+   "at": "2026-12-25T09:30:18.998Z",
+   "commit": "816f274c",
+   "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "afternoon: no new PACK document in the Stage 2 folder, newest is 17 December (GDC-089 v4, already reviewed)"
+   ],
+   "detail": null,
+   "at": "2026-12-25T13:24:24.345Z",
+   "commit": "17ce2860",
+   "attempts": 2
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "ChatGPT wrote no packs today and nothing was cleared at 09:00, so nothing for it to write; no daily brief since 16 November. 14:30 ChatGPT step cannot be seen from here"
+   ],
+   "detail": null,
+   "at": "2026-12-25T13:24:24.476Z",
+   "commit": "17ce2860",
+   "attempts": 1
+  }
+ ],
+ "updatedAt": "2026-12-25T13:24:24.523Z",
+ "disagreements": [
+  "ChatGPT wrote no daily brief after 16 November in the brief folder, and its 24 December candidates document was a manual recovery written at 16:10. The inbox shows no 08:00 documents between 16 and 24 December."
+ ]
+}
