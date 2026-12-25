@@ -95,7 +95,46 @@
    "at": "2026-12-25T09:28:29.185Z",
    "commit": "2ed36916",
    "attempts": 2
+  },
+  {
+   "stage": "DRIVE SYNC",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "post register mirror BYTE IDENTICAL at 816f274c, start here document TEXT IDENTICAL, old copies retitled ZZ SUPERSEDED. Approval desk copy already current. The inbox document could not be retitled ZZ INGESTED: the Drive connector may not edit it (OAuth scope), left as is."
+   ],
+   "detail": null,
+   "at": "2026-12-25T09:30:18.854Z",
+   "commit": "816f274c",
+   "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "no PACK document waiting in the Stage 2 folder"
+   ],
+   "detail": null,
+   "at": "2026-12-25T09:30:18.926Z",
+   "commit": "816f274c",
+   "attempts": 1
+  },
+  {
+   "stage": "APPROVAL DESK",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "unchanged: GDC-089 and GDC-107 ready for Justin, six approved and awaiting a posting link. Post Desk and Radar Desk not republished, nothing new at ASSETS READY."
+   ],
+   "detail": null,
+   "at": "2026-12-25T09:30:18.998Z",
+   "commit": "816f274c",
+   "attempts": 1
   }
  ],
- "updatedAt": "2026-12-25T09:28:29.218Z"
+ "updatedAt": "2026-12-25T09:30:19.069Z",
+ "disagreements": [
+  "ChatGPT wrote no daily brief after 16 November in the brief folder, and its 24 December candidates document was a manual recovery written at 16:10. The inbox shows no 08:00 documents between 16 and 24 December."
+ ]
 }
