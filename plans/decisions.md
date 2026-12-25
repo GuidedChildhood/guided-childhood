@@ -509,7 +509,7 @@ say in December) is a Word file a school can change, plus a PDF. The email offer
 
 ## 25 December 2026, every repeated job has a skill, and Claude can see them all
 
-Justin asked for every repeated job to have a skill here, used without him naming it. 32 are new to this repo: eleven Guided
+Justin asked for every repeated job to have a skill here, used without him naming it. 36 are new to this repo: eleven Guided
 Childhood, two Social Billboard, eleven business skills with a section for this project, and youtube-script and faceless-video
 from the old growth folder. They point at runbooks we have and replace none.
 Claude Code was giving the skill list 1% of its memory and dropping descriptions past that, so
@@ -519,3 +519,5 @@ Agency only skills stay out, because they would compete with ours. PR 2154.
 The same day Justin asked whether what he uses to build the app were real skills. Mostly not: 301 pull requests claimed a
 migration and at least 119 were fixes, with only instructions in several files. Six now exist: building-app-features, changing-the-database,
 fixing-app-problems, changing-app-messages, reviewing-changes and closing-sessions.
+His long running sessions had the same gap, so four more: making-muse-films, making-youtube-videos, running-the-post-engine and
+making-gdc-carousels. The full Instagram carousel skill still lives only on his Mac.

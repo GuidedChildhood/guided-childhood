@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: next-youtube
+expected_outcome: |
+  Reads the latest decision and picks the kind first.
+  Offers a setup film before a Short.
