@@ -511,6 +511,81 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "report": "plans/review-board/runs/2026-12-25.md",
+      "did": [
+        "Pushed the started file to GitHub before any lens ran",
+        "Read the real numbers through the database connector: two finished days, the first since 28 September, both on the day the parent joined",
+        "Read stage check visits in PostHog with bots left out: 122 people, 16 reached a result, 2 made an account",
+        "Read about 100 merges on main since 18 December",
+        "Closed 4 tasks: the day done fault, the bots in the stage check count, the checkout test and the screen time by age pages",
+        "Checked by hand that the upgrade page can charge a parent during the free days, against our own terms",
+        "Ran all eleven lenses: value above AI rose to 9, marketing to 7, search to 5, and business running to 6",
+        "The skeptic let the 9 stand and corrected its wording. The competitor lens came back at 7 and the board held it at 8, because our product had not changed"
+      ],
+      "lessons": [
+        "Before the board calls a finished day a sign of life, it should check how long after sign up it was written, because a day made by joining proves the save works and not that a family came back.",
+        "Set fewer Claude tasks for the same day and bundle those that touch the same screen, because sixteen fell due on 25 December and most were not built.",
+        "When a lens calls checkout proven, it should follow every page that leads to payment, because the upgrade page could charge a parent during the free days while the board was looking at the founder route."
+      ],
+      "one_thing": "Fix the upgrade page so a parent who picks a plan during the free days is not charged until those days end, as our terms promise.",
+      "roundup": "The big one is fixed. A check in on a lesson day never counted as a day. Now it does. Bots are out of the stage check count too, and sign up now gives a parent the words before it asks for anything.\n\nBe careful with the good news. Two families finished a day this week, but both did it on the day they joined, one of them 14 seconds in. That shows the save works. It doesn't show anyone comes back. Three new accounts added children. Nobody has paid.\n\nThe one thing that matters most is a fault on the upgrade page. A parent who picks a plan there during the free days can be charged straight away, and our terms say they won't be. Nobody has paid, so we know of nobody harmed. A normal session needs to fix it, because the Friday board isn't allowed to change payments.\n\nThe ban workarounds page also has two figures we can't back up. Claude takes them off unless the source is found.\n\nWhat's stuck is the small stuff. Most of the board's tasks due today weren't built, and the walkthrough hasn't saved a report since 12 November. So the list has been merged where jobs overlap.\n\nFrom you, two things, and neither is for today:\n\n1. Paste the new LinkedIn profile words before it freezes on 6 January, with the stage check first in Featured. Most of our LinkedIn visits don't come from links under posts.\n2. Send the Parent Zone email once people are back at work.\n\nHappy Christmas.",
+      "scores": {
+        "marketing": 7,
+        "keeps-coming-back": 8,
+        "ux-expert": 7,
+        "value-above-ai": 9,
+        "search": 5,
+        "simplicity-flow": 7,
+        "will-pay": 8,
+        "competitor-watch": 8,
+        "right-audience": 8,
+        "ai-tools-watch": 7,
+        "solves-problem": 8,
+        "business-running": 6
+      },
+      "headlines": {
+        "marketing": "The content mostly points at the stage check and the first phone push is well aimed, but the weekly number still cannot say which post or place brought a parent.",
+        "keeps-coming-back": "The daily pull is built for parent and child and a check in now counts as a day, but nobody has yet shown they come back, and the child's evening reminder never sends in summer.",
+        "ux-expert": "The new first run screens are calm with one clear step at a time, but small gold text on white is still too faint to read comfortably, including the error line on the account step.",
+        "value-above-ai": "A new parent gets ready words, is asked how it went, and can see day one against now once they have tapped on two different days, which no free chatbot does, but no real family has yet been shown to feel it.",
+        "search": "The pages are sound and the bots are now out of the stage check count, but Google shows few of the pages, hardly anyone links to us and we still cannot count the checks that start from a search.",
+        "simplicity-flow": "A new parent now meets the path first, but Home still offers the same places two or three times and one monthly card sends you somewhere that cannot finish it.",
+        "will-pay": "The ask names what a family keeps and what a free chatbot cannot do, but no family has paid, and a parent who joins from the upgrade page during the free days is charged straight away without being told.",
+        "competitor-watch": "A quiet fortnight for new releases, but Kairoo is not a waitlist as we thought: it is live and free in the UK with jobs before screens and a child who signs the deal.",
+        "right-audience": "The front doors now talk to the right parent about tonight's fight and the first phone, but a few older pages still talk in our words, and we have not yet shown we can reach that parent in any number.",
+        "ai-tools-watch": "DiGi's main model is recent and caching is in place, but some parent answers have too little room to finish, the small model is still the old one and the backups fell a step behind on 21 December.",
+        "solves-problem": "A parent can now go from the fight to tonight's words to a tracked score to a second look, but the first Sunday email still does not say where they started and one help button still opens a shelf of scripts.",
+        "business-running": "The two faults that mattered most were fixed this week, but most of the board's other tasks due today were not built and nobody has yet come back for a second day."
+      },
+      "top_gap": {
+        "marketing": "Before the profile freezes on 6 January, paste the final LinkedIn headline, About and Featured words so the tagged stage check link is the first thing in Featured, which is the one change most likely to bring more parents this month.",
+        "keeps-coming-back": "Move the five a day reminder cron from 18:30 UTC to 17:55 UTC, so it lands before the 19:00 child quiet hours in British Summer Time instead of being silently dropped from late March to late October, count a send only when pushToChild says it sent, and add a guard that no child reminder cron falls in quiet hours in either season.",
+        "ux-expert": "Add one readable dark gold text token (at least 4.5 to 1 on white and cream), use it first for text on /starter-pack, the moment sheet and setup (starting with the account step error line, which should be ink), and extend the muted contrast guard to fail on the current dark gold as text on light grounds.",
+        "value-above-ai": "Stop the Sunday email dropping worries with only one score and print a Where you started line with the face, the date and when we look next.",
+        "search": "Search to stage check: remember on landing that a visit came from a search engine or AI assistant, and count those stage check starts under their own search channel (with the small migration it needs), so the Friday pulse shows the number. This replaces last week's idea of tagging our own links, which would also label visitors from LinkedIn or a typed address as search.",
+        "simplicity-flow": "On Home, remove the Scripts, Ask DiGi and Passport circles from HomeShortcuts and the Passport and Ask DiGi rows from HomeRows, because the tab bar already holds them, and keep Moments, More, Quests and the weekly round up.",
+        "will-pay": "On the upgrade page, send a marker with all three plan buttons so the checkout route keeps any free days or founding test days still owed, print the date of the first charge above the buttons, say charged today once the free days are over, and add a test for each case.",
+        "competitor-watch": "Widen the open task competitor-log-tap-ginko: correct the Kairoo entry (live since September, free on both stores, child app, jobs before screens, coins, saved time jar), add Ask Family Link, Ginko (mark its price unchecked today) and OtherPhone (Mumsnet and Nothing handset, listed at 249 pounds in a sale dated to 30 November, full price 279), and correct the TAP price.",
+        "right-audience": "Rewrite the home FAQ answer to What is Guided Childhood and how does it work so it opens with your child's age and tonight's worry, then gives one line on the pathway, with the feature list moved out of the opening (task home-page-in-parents-words, still open).",
+        "ai-tools-watch": "Give the parent answers on the deep model room to think and write: raise the token cap or set low effort in the weekly review (700), weekly plan (600), custom rescue (350) and child note (300), check the other short caps on that model, and log when the cap stops an answer so a parent does not silently get the stock template.",
+        "solves-problem": "In the weekly review cron and weeklyReviewEmail, stop dropping worries with only one score and print a Where you started line with the face word, the date and that we will look again.",
+        "business-running": "Rewrite THE STORY section 12 against main today, because it still says no day has been finished since 28 September and lists tasks that are done or dropped."
+      },
+      "skeptic": {},
+      "fix_outcomes": [
+        {
+          "id": "stage-check-source-not-direct",
+          "moved": {
+            "marketing": 1,
+            "search": 1,
+            "right-audience": 0,
+            "business-running": 1
+          }
+        }
+      ]
     }
   ]
 }
