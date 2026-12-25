@@ -1,6 +1,6 @@
 # Small posts that point to the three newsletters
 
-The LinkedIn edition of each newsletter does the LinkedIn job, so there is no separate LinkedIn post: 6 January to 4 February belongs to the thirty day test. Instagram's January days belong to the short video test, so Instagram gets a story, not a feed post. Facebook is part of that test too, from 5 January, so only 27 December and 3 January get a Facebook post. ChatGPT books those two. The 10 and 17 January Facebook words are kept here for after 3 February, and nobody posts them during the test.
+The LinkedIn edition of each newsletter does the LinkedIn job, so there is no separate LinkedIn post: 6 January to 4 February belongs to the thirty day test. Instagram's January days belong to the short video test, so Instagram gets a story, not a feed post. Facebook is part of that test too, from 5 January, so only 27 December and 4 January get a Facebook post. ChatGPT books those two. The 10 and 17 January Facebook words are kept here for after 3 February, and nobody posts them during the test.
 
 ## 27 December, "Why did you open it?"
 
@@ -16,7 +16,7 @@ First comment: This week's letter: https://justiniphillips.substack.com/?utm_sou
 
 ## Newsletter 1, 3 January, "I already said yes. Is it too late?"
 
-**Facebook, Sunday 3 January, 12:30, text only** (a Reel is already booked for 19:30)
+**Facebook, Monday 4 January, 11:00, text only** (Sunday 3 January already has a Reel)
 
 If your child got a phone this Christmas and you're already wishing you'd set it up differently, this week's letter is for you.
 

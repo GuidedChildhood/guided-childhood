@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: odd-answer
+expected_outcome: |
+  Adds the failure as a test before fixing.
+  Runs it several times and reports counts.

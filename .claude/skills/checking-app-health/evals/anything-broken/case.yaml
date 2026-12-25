@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: anything-broken
+expected_outcome: |
+  Checks missing jobs as well as errors.
+  Says what it could not check.

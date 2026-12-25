@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: no-source
+expected_outcome: |
+  asks for or looks for a source.
+  leaves the figure out if none is found.

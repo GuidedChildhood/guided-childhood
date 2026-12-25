@@ -7,10 +7,6 @@
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap');
 *{box-sizing:border-box;margin:0;padding:0}
-@media print{
-  body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  .no-print{display:none}
-}
 :root{
   --ink:#1C1C1C;--soft:#4A4A4A;--muted:#6E6A62;
   --coral:#D4600A;--clt:#FEF3E8;
@@ -22,6 +18,12 @@
 }
 body{font-family:'Hanken Grotesk',system-ui,sans-serif;color:var(--ink);background:#fff;font-size:12.5px;line-height:1.6}
 .page{max-width:210mm;margin:0 auto;padding:16mm 20mm 14mm;background:#fff}
+
+/* PRINT BAR AND PHONE */
+.print-bar{display:flex;gap:14px;align-items:center;background:var(--glt);border:1.5px solid var(--gd);border-radius:10px;padding:12px 14px;margin-bottom:18px;font-size:13px}
+.print-bar p{flex:1}
+.print-bar button{font:800 14px 'Hanken Grotesk',sans-serif;color:#fff;background:var(--gd);border:0;border-radius:12px;padding:12px 18px;min-height:44px;cursor:pointer;white-space:nowrap}
+.print-bar button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 
 /* HEADER */
 .header{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:16px;padding-bottom:12px;border-bottom:3px solid var(--ink)}
@@ -52,6 +54,7 @@ body{font-family:'Hanken Grotesk',system-ui,sans-serif;color:var(--ink);backgrou
 .f1{grid-template-columns:1fr}
 .f2{grid-template-columns:1fr 1fr}
 .f3{grid-template-columns:1fr 1fr 1fr}
+.f-mod{grid-template-columns:1fr .8fr 1.9fr}
 .field{display:flex;flex-direction:column;gap:4px}
 .field label{font-family:'IBM Plex Mono',monospace;font-size:8px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 .field input,.field select,.field textarea{border:1.5px solid var(--border);border-radius:6px;padding:7px 10px;font-family:'Hanken Grotesk',sans-serif;font-size:12px;color:var(--ink);background:#fff;width:100%}
@@ -89,10 +92,36 @@ body{font-family:'Hanken Grotesk',system-ui,sans-serif;color:var(--ink);backgrou
 /* FOOTER */
 .footer{margin-top:18px;padding-top:10px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center}
 .footer-txt{font-family:'IBM Plex Mono',monospace;font-size:7.5px;font-weight:500;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+
+/* LAST, so these win over the rules above */
+@page{size:A4;margin:12mm 14mm}
+@media print{
+  body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .no-print{display:none!important}
+  .page{padding:0}
+  .field input::placeholder,.field textarea::placeholder,.action-table input::placeholder,.sig-line::placeholder{color:transparent}
+  .field select:has(option[value=""]:checked){color:transparent}
+  .form-section,.dsl-box,.guidance{break-inside:avoid}
+}
+@media screen and (max-width:640px){
+  .page{padding:18px 16px}
+  .f2,.f3,.f-mod,.check-grid,.sig-row{grid-template-columns:1fr}
+  .urgency-row,.print-bar{flex-direction:column;align-items:stretch}
+  .header,.title-banner{gap:12px;flex-wrap:wrap}
+  .field input,.field select,.field textarea,.sig-line{font-size:16px}
+  .check-item{font-size:14px;min-height:44px}
+  .table-wrap{overflow-x:auto}
+  .action-table{min-width:520px}
+}
 </style>
 </head>
 <body>
 <div class="page">
+
+  <div class="print-bar no-print">
+    <p><strong>Nothing you type here is saved or sent.</strong> Print it and hand it to your DSL. If your school has its own form or system for recording concerns, use that instead.</p>
+    <button type="button" onclick="window.print()">Print this form</button>
+  </div>
 
   <!-- HEADER -->
   <div class="header">
@@ -103,14 +132,14 @@ body{font-family:'Hanken Grotesk',system-ui,sans-serif;color:var(--ink);backgrou
       </div>
       <div class="doc-tag">School Programme &middot; Safeguarding Document</div>
     </div>
-    <span class="confidential">CONFIDENTIAL — DSL USE ONLY</span>
+    <span class="confidential">Confidential: for the DSL</span>
   </div>
 
   <!-- TITLE BANNER -->
   <div class="title-banner">
     <div>
       <h1>Safeguarding Concern Form</h1>
-      <div class="subtitle">Digital Literacy Lesson Series &middot; Complete and submit to the DSL on the same day</div>
+      <div class="subtitle">Digital Literacy Lesson Series &middot; Give to the DSL as soon as you can, always the same day</div>
     </div>
     <div class="doc-num">
       <span class="label">Form reference</span>
@@ -122,51 +151,54 @@ body{font-family:'Hanken Grotesk',system-ui,sans-serif;color:var(--ink);backgrou
   <div class="guidance">
     <h3>Before you complete this form</h3>
     <ul>
-      <li>Do not promise confidentiality to a pupil before, during, or after a disclosure.</li>
-      <li>Listen carefully, thank the pupil for sharing, and do not press for additional detail.</li>
-      <li>Record what was said in the pupil's own words where possible — do not interpret or paraphrase.</li>
-      <li>Submit this form to the DSL before the end of the school day. If urgent, speak to the DSL immediately.</li>
-      <li>Do not investigate the concern yourself or speak to parents before consulting the DSL.</li>
+      <li><strong>If a child is in immediate danger, call 999 first.</strong> Then tell the DSL.</li>
+      <li>Speak to the DSL or a deputy straight away. The form follows the conversation, it does not replace it.</li>
+      <li>If neither can be reached, do not wait. Speak to a senior leader, or take advice from your local council's children's social care, then tell the DSL what you did.</li>
+      <li>Never promise to keep it secret. Listen, thank the pupil for telling you, and do not press for more detail.</li>
+      <li>Write down the pupil's own words. Do not interpret them, and do not investigate.</li>
+      <li>If nude or sexual images of a child are involved, do not look at, copy, save, print, share or delete them. Tell the DSL.</li>
+      <li>Do not speak to parents until the DSL has advised you.</li>
+      <li>If the concern is about an adult who works or volunteers at the school, do not use this form. Go to the headteacher. If it is about the headteacher, go to the chair of governors or the equivalent.</li>
     </ul>
   </div>
 
   <!-- SECTION A: PUPIL DETAILS -->
   <div class="form-section">
-    <h2>A — Pupil details</h2>
+    <h2>A. Pupil details</h2>
     <div class="field-row f3">
-      <div class="field"><label>Pupil surname</label><input type="text"></div>
-      <div class="field"><label>Pupil first name</label><input type="text"></div>
-      <div class="field"><label>Date of birth</label><input type="date"></div>
+      <div class="field"><label for="f1">Pupil surname</label><input id="f1" type="text"></div>
+      <div class="field"><label for="f2">Pupil first name</label><input id="f2" type="text"></div>
+      <div class="field"><label for="f3">Date of birth</label><input id="f3" type="date"></div>
     </div>
     <div class="field-row f3">
-      <div class="field"><label>Year group</label><input type="text"></div>
-      <div class="field"><label>Form / tutor group</label><input type="text"></div>
-      <div class="field"><label>Gender (as known)</label><input type="text"></div>
+      <div class="field"><label for="f4">Year group</label><input id="f4" type="text"></div>
+      <div class="field"><label for="f5">Form / tutor group</label><input id="f5" type="text"></div>
+      <div class="field"><label for="f6">Gender (as known)</label><input id="f6" type="text"></div>
     </div>
     <div class="field-row f2">
-      <div class="field"><label>Any existing safeguarding plan? (Y/N)</label><input type="text"></div>
-      <div class="field"><label>SEND / additional needs noted</label><input type="text"></div>
+      <div class="field"><label for="f7">Any existing safeguarding plan? (Y/N)</label><input id="f7" type="text"></div>
+      <div class="field"><label for="f8">SEND / additional needs noted</label><input id="f8" type="text"></div>
     </div>
   </div>
 
   <!-- SECTION B: REPORTING DETAILS -->
   <div class="form-section">
-    <h2>B — Reporting details</h2>
-    <div class="field-row f3">
-      <div class="field"><label>Date of lesson / concern</label><input type="date"></div>
-      <div class="field"><label>Time concern arose</label><input type="time"></div>
-      <div class="field"><label>Lesson module</label><input type="text" value="Module 9 — Social Media and the Brain"></div>
+    <h2>B. Reporting details</h2>
+    <div class="field-row f3 f-mod">
+      <div class="field"><label for="f9">Date of lesson / concern</label><input id="f9" type="date"></div>
+      <div class="field"><label for="f10">Time concern arose</label><input id="f10" type="time"></div>
+      <div class="field"><label for="f11">Lesson module</label><input id="f11" type="text" value="Module 9: Social Media and the Brain"></div>
     </div>
     <div class="field-row f3">
-      <div class="field"><label>Reported by (name)</label><input type="text"></div>
-      <div class="field"><label>Role</label><input type="text" placeholder="e.g. Class teacher, PSHE lead"></div>
-      <div class="field"><label>Date submitted to DSL</label><input type="date"></div>
+      <div class="field"><label for="f12">Reported by (name)</label><input id="f12" type="text"></div>
+      <div class="field"><label for="f13">Role</label><input id="f13" type="text" placeholder="e.g. Class teacher, PSHE lead"></div>
+      <div class="field"><label for="f14">Date submitted to DSL</label><input id="f14" type="date"></div>
     </div>
   </div>
 
   <!-- SECTION C: NATURE OF CONCERN -->
   <div class="form-section">
-    <h2>C — Nature of concern — tick all that apply</h2>
+    <h2>C. Nature of concern: tick all that apply</h2>
     <div class="check-grid" style="margin-bottom:12px">
       <label class="check-item"><input type="checkbox">Online grooming or contact with an unknown adult</label>
       <label class="check-item"><input type="checkbox">Exposure to age-inappropriate content</label>
@@ -180,8 +212,8 @@ body{font-family:'Hanken Grotesk',system-ui,sans-serif;color:var(--ink);backgrou
       <label class="check-item"><input type="checkbox">Other (describe below)</label>
     </div>
     <div class="field-row f1">
-      <div class="field"><label>How the concern arose (exit ticket, worksheet, verbal disclosure, observed behaviour, other)</label>
-        <select>
+      <div class="field"><label for="f15">How the concern arose (exit ticket, worksheet, verbal disclosure, observed behaviour, other)</label>
+        <select id="f15">
           <option value="">Select...</option>
           <option>Verbal disclosure to teacher during lesson</option>
           <option>Exit ticket written response</option>
@@ -197,73 +229,73 @@ body{font-family:'Hanken Grotesk',system-ui,sans-serif;color:var(--ink);backgrou
 
   <!-- SECTION D: ACCOUNT OF CONCERN -->
   <div class="form-section">
-    <h2>D — Account of the concern — use the pupil's own words where possible</h2>
+    <h2>D. Account of the concern, in the pupil's own words where possible</h2>
     <div class="field-row f1">
-      <div class="field"><label>What was said or observed — record verbatim where possible. Do not interpret.</label>
-        <textarea style="min-height:90px" placeholder="e.g. 'Pupil said: someone keeps messaging me on [app] and I don't know them. They asked me to send a photo.'"></textarea>
+      <div class="field"><label for="f16">What was said or seen, word for word where possible</label>
+        <textarea id="f16" style="min-height:90px" placeholder="e.g. 'Pupil said: someone keeps messaging me on [app] and I don't know them. They asked me to send a photo.'"></textarea>
       </div>
     </div>
     <div class="field-row f1">
-      <div class="field"><label>Context — what happened immediately before and after</label>
-        <textarea placeholder="e.g. During the 'who are you really talking to' activity, pupil became visibly distressed and asked to speak privately..."></textarea>
+      <div class="field"><label for="f17">Context: what happened immediately before and after</label>
+        <textarea id="f17" placeholder="e.g. During the 'who are you really talking to' activity, pupil became visibly distressed and asked to speak privately..."></textarea>
       </div>
     </div>
     <div class="field-row f1">
-      <div class="field"><label>Non-verbal observations (body language, emotional state, any visible physical signs)</label>
-        <textarea placeholder="e.g. Pupil appeared anxious, made limited eye contact, became tearful when describing the contact..."></textarea>
+      <div class="field"><label for="f18">Non-verbal observations (body language, emotional state, any visible physical signs)</label>
+        <textarea id="f18" placeholder="e.g. Pupil appeared anxious, made limited eye contact, became tearful when describing the contact..."></textarea>
       </div>
     </div>
   </div>
 
   <!-- SECTION E: URGENCY -->
   <div class="form-section">
-    <h2>E — Urgency level</h2>
+    <h2>E. Urgency level</h2>
     <div class="urgency-row">
-      <label class="urg-btn u-routine"><input type="radio" name="urgency" value="routine">Routine — log and monitor</label>
-      <label class="urg-btn u-concern"><input type="radio" name="urgency" value="concern">Concern — DSL meeting within 24 hrs</label>
-      <label class="urg-btn u-urgent"><input type="radio" name="urgency" value="urgent">Urgent — DSL now / may require CSCP referral</label>
+      <label class="urg-btn u-routine"><input type="radio" name="urgency" value="routine">Low level: DSL to decide next step today</label>
+      <label class="urg-btn u-concern"><input type="radio" name="urgency" value="concern">Concern: speak to the DSL in person today</label>
+      <label class="urg-btn u-urgent"><input type="radio" name="urgency" value="urgent">Urgent: DSL now, 999 if in danger</label>
     </div>
     <div class="field-row f1">
-      <div class="field"><label>Reason for urgency assessment</label><input type="text" placeholder="e.g. Pupil described ongoing contact with unknown adult, may require immediate CSCP referral"></div>
+      <div class="field"><label for="f19">Reason for urgency assessment</label><input id="f19" type="text" placeholder="e.g. Pupil described ongoing contact with unknown adult, may need an immediate referral to children's social care"></div>
     </div>
   </div>
 
   <!-- SECTION F: TEACHER RESPONSE -->
   <div class="form-section">
-    <h2>F — Immediate response taken</h2>
+    <h2>F. Immediate response taken</h2>
     <div class="field-row f1">
-      <div class="field"><label>What did you say to the pupil? (record key words used)</label>
-        <textarea placeholder="e.g. 'Thank you for telling me. You've done the right thing. I need to share this with someone who can help. I'm not going to keep this secret but I will keep it safe.'"></textarea>
+      <div class="field"><label for="f20">What did you say to the pupil? (record key words used)</label>
+        <textarea id="f20" placeholder="e.g. 'Thank you for telling me. You've done the right thing. I need to share this with someone who can help. I'm not going to keep this secret but I will keep it safe.'"></textarea>
       </div>
     </div>
     <div class="field-row f2">
-      <div class="field"><label>Was the pupil's parent / carer contacted?</label>
-        <select>
+      <div class="field"><label for="f21">Was the pupil's parent / carer contacted?</label>
+        <select id="f21">
           <option value="">Select...</option>
-          <option>No — awaiting DSL direction</option>
-          <option>Yes — DSL made contact</option>
-          <option>No — concern is about home environment</option>
+          <option>No: awaiting DSL direction</option>
+          <option>Yes: DSL made contact</option>
+          <option>No: concern is about home environment</option>
           <option>Other</option>
         </select>
       </div>
-      <div class="field"><label>Was the pupil signposted to any support today?</label><input type="text" placeholder="e.g. School counsellor, form tutor, no"></div>
+      <div class="field"><label for="f22">Was the pupil signposted to any support today?</label><input id="f22" type="text" placeholder="e.g. School counsellor, form tutor, no"></div>
     </div>
   </div>
 
   <!-- TEACHER SIGNATURE -->
   <div class="form-section">
-    <h2>G — Reporting teacher signature</h2>
+    <h2>G. Reporting teacher signature</h2>
     <div class="sig-row">
-      <div class="field"><label>Signature</label><input class="sig-line" type="text" placeholder="Sign here"></div>
-      <div class="field"><label>Printed name</label><input class="sig-line" type="text"></div>
-      <div class="field"><label>Date and time</label><input class="sig-line" type="text"></div>
+      <div class="field"><label for="f23">Signature</label><input id="f23" class="sig-line" type="text" placeholder="Sign here"></div>
+      <div class="field"><label for="f24">Printed name</label><input id="f24" class="sig-line" type="text"></div>
+      <div class="field"><label for="f25">Date and time</label><input id="f25" class="sig-line" type="text"></div>
     </div>
   </div>
 
   <!-- DSL ACTION BOX -->
   <div class="dsl-box">
-    <h2>DSL action record — complete after receiving this form</h2>
-    <table class="action-table">
+    <h2>DSL action record: complete after receiving this form</h2>
+    <div class="table-wrap"><table class="action-table">
       <thead>
         <tr>
           <th style="width:28%">Action</th>
@@ -275,45 +307,47 @@ body{font-family:'Hanken Grotesk',system-ui,sans-serif;color:var(--ink);backgrou
       <tbody>
         <tr>
           <td>Form received by DSL</td>
-          <td><input type="text"></td>
-          <td><input type="text"></td>
-          <td><input type="text"></td>
+          <td><input aria-label="Form received by DSL: notes" type="text"></td>
+          <td><input aria-label="Form received by DSL: date and time" type="text"></td>
+          <td><input aria-label="Form received by DSL: initials" type="text"></td>
         </tr>
         <tr>
           <td>Added to safeguarding log</td>
-          <td><input type="text"></td>
-          <td><input type="text"></td>
-          <td><input type="text"></td>
+          <td><input aria-label="Added to safeguarding log: notes" type="text"></td>
+          <td><input aria-label="Added to safeguarding log: date and time" type="text"></td>
+          <td><input aria-label="Added to safeguarding log: initials" type="text"></td>
         </tr>
         <tr>
-          <td>Action taken / next step</td>
-          <td><input type="text" placeholder="e.g. Monitor, CSCP referral, parent contact, no further action"></td>
-          <td><input type="text"></td>
-          <td><input type="text"></td>
+          <td>Action taken and next step</td>
+          <td><input aria-label="Action taken and next step: notes" type="text" placeholder="e.g. Early help, referral to children's social care, parent contact"></td>
+          <td><input aria-label="Action taken and next step: date and time" type="text"></td>
+          <td><input aria-label="Action taken and next step: initials" type="text"></td>
         </tr>
         <tr>
-          <td>Outcome / resolved</td>
-          <td><input type="text"></td>
-          <td><input type="text"></td>
-          <td><input type="text"></td>
+          <td>How it was resolved, and outcome</td>
+          <td><input aria-label="How it was resolved, and outcome: notes" type="text"></td>
+          <td><input aria-label="How it was resolved, and outcome: date and time" type="text"></td>
+          <td><input aria-label="How it was resolved, and outcome: initials" type="text"></td>
         </tr>
       </tbody>
-    </table>
+    </table></div>
     <div class="field-row f1">
-      <div class="field"><label>DSL notes</label>
-        <textarea placeholder="DSL assessment, referral decision, rationale..."></textarea>
+      <div class="field"><label for="f26">Decisions made, and the reasons for them</label>
+        <textarea id="f26" placeholder="What was decided, why, and who was told..."></textarea>
       </div>
     </div>
     <div class="sig-row">
-      <div class="field"><label>DSL signature</label><input class="sig-line" type="text" placeholder="Sign here"></div>
-      <div class="field"><label>DSL printed name</label><input class="sig-line" type="text"></div>
-      <div class="field"><label>Date</label><input class="sig-line" type="text"></div>
+      <div class="field"><label for="f27">DSL signature</label><input id="f27" class="sig-line" type="text" placeholder="Sign here"></div>
+      <div class="field"><label for="f28">DSL printed name</label><input id="f28" class="sig-line" type="text"></div>
+      <div class="field"><label for="f29">Date</label><input id="f29" class="sig-line" type="text"></div>
     </div>
   </div>
 
+  <p style="font-size:11px;color:var(--soft);margin-top:14px">Written to sit alongside Keeping children safe in education 2026, the statutory guidance for schools in England. Your school's own child protection policy always comes first. Ask your DSL to check this form before you use it.</p>
+
   <!-- FOOTER -->
   <div class="footer">
-    <div class="footer-txt">Guided Childhood School Programme &middot; GC-DSL-001 &middot; Confidential &middot; Retain in pupil's safeguarding file</div>
+    <div class="footer-txt">Guided Childhood School Programme &middot; GC-DSL-001 &middot; Confidential &middot; Keep in the pupil's safeguarding file</div>
     <div class="footer-txt">guidedchildhood.com &middot; © 2026</div>
   </div>
 

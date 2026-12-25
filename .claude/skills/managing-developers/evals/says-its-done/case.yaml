@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: says-its-done
+expected_outcome: |
+  Tests each promised item and records the result.
+  Separates faults from new ideas.
+  Says what could not be checked.

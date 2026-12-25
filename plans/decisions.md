@@ -482,5 +482,45 @@ Later the same day ("give everything to chat to auto upload"): the three 26 Dece
 automatically, the messaging line is in GDC 136, and ChatGPT holds one booking list for every cleared post.
 Substack and LinkedIn newsletters stay by hand, because Metricool can't post them.
 
+## 24 December 2026, no double bookings, and Justin's personal Facebook
+
+Justin asked for doubled posts to move to a free day. The 23 December pair had already published. On Facebook the
+newsletter post moves from 3 to 4 January and AI gap C from 4 January to 5 February. His personal Facebook gets three
+posts he puts up himself (`personal-facebook.md` in the first phone pack). Metricool can't post to a personal profile
+or a group, and he writes anything that goes into a group.
 ## 24 December 2026: the 30 Jan star chart film (PR 2147)
 The film the plan called the Friday chart is built as the star chart (cuts/chart-sat.json, /v/chart). It never says Friday, because the sheet itself closes the week on Sunday night and starts fresh on Monday. No research on screen, so no source check was needed.
+
+## 24 December 2026, copying the phone shaped box post, and what YouTube is for
+
+- GDC 131 reached 22,253 in four days on 13 likes. It built slowly, so no post is judged before day three. The build (an object, two figures, nobody blamed, one action, a question with two answers) is tested in 152 to 155. Never two running. The 30 day test is untouched.
+- It brought 17 visits, 5 finished stage checks and no accounts. Reach is not sign ups, and no sales line goes in the posts.
+- YouTube: full setup films of three to seven minutes on a real phone, first iPhone first. New ages 4 to 7 character Shorts and advice Shorts stop there. Links in Shorts can't be clicked, so only a full film can send a parent to the stage check.
+- WhatsApp for under 13s waits until the account is seen on a UK phone.
+- Pack: `content/packs/2026-12-24-winner-and-youtube/`. PR 2148.
+
+## 24 December 2026, the school half page and the Safer Internet Day email
+
+Justin said yes to both. The half page (three questions before a first phone, and what the government did and didn't
+say in December) is a Word file a school can change, plus a PDF. The email offers How algorithms work, free until
+12 February. He sends it himself, one school at a time, from 11 January, and never to the list imported on
+4 December. Redo the government box when the January screen advice lands. Files, dates and checks:
+`content/packs/2026-12-24-school-half-page/`.
+
+## 25 December 2026, every repeated job has a skill, and Claude can see them all
+
+Justin asked for every repeated job to have a skill here, used without him naming it. 44 are new to this repo in all. First, eleven Guided
+Childhood, two Social Billboard, eleven business skills with a section for this project, and youtube-script and faceless-video
+from the old growth folder. They point at runbooks we have and replace none.
+Claude Code was giving the skill list 1% of its memory and dropping descriptions past that, so
+`skillListingBudgetFraction` is now 0.05. CLAUDE.md says to look for a skill first. Five routing lines pointed at docs
+that are gone (01, 02, 06, 08, 09) and one at a missing DiGi file; they now point at real places.
+Agency only skills stay out, because they would compete with ours. PR 2154.
+The same day Justin asked whether what he uses to build the app were real skills. Mostly not: 301 pull requests claimed a
+migration and at least 119 were fixes, with only instructions in several files. Six now exist: building-app-features, changing-the-database,
+fixing-app-problems, changing-app-messages, reviewing-changes and closing-sessions.
+His long running sessions had the same gap, so four more: making-muse-films, making-youtube-videos, running-the-post-engine and
+making-gdc-carousels. The full Instagram carousel skill still lives only on his Mac.
+Then a review of every session, 115 named in pull requests plus the Social Billboard worktrees. Eight more had nothing: improving-sign-up,
+writing-parent-guides, making-learning-games, running-the-etsy-shop, running-a-campaign, making-playlist-films, inviting-sb-creators and
+building-the-social-billboard. making-playlists now has the ten step weekly run. The newest playlist checker, fifteen reviewers, is only in a worktree on his Mac.

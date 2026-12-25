@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: quick-patch
+expected_outcome: |
+  Looks for the cause instead of hiding it.

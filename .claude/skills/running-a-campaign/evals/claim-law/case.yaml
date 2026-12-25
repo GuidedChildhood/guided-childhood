@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: claim-law
+expected_outcome: |
+  checks the official source.
+  separates advice or a proposal from a law.

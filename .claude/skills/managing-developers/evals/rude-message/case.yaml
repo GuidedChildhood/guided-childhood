@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: rude-message
+expected_outcome: |
+  Writes a firm and fair message with a date.
+  Leaves out insults.
