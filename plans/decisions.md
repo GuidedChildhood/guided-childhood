@@ -526,3 +526,7 @@ writing-parent-guides, making-learning-games, running-the-etsy-shop, running-a-c
 building-the-social-billboard. making-playlists now has the ten step weekly run. The newest playlist checker, fifteen reviewers, is only in a worktree on his Mac.
 - Same day, the hold becomes a revenue gate: the scheduled model jobs stay held until Stripe MRR reaches £5,000 (daily /api/cron/mrr-check, one email to Justin when first reached), then each runs at most once a month. The three parent facing jobs wait too. DiGi test runs default to about 50 replies, not 200. PR 2159.
 - Same day: the three DiGi jobs families receive (weekly review, DiGi's word, step in note) are never held and keep their schedule; only behind the scenes model jobs wait for £5,000 MRR. PR 2159.
+
+## 26 December 2026: the acted trial, AI actors in a separate engine
+
+Justin: "Let's do it as a trial and new engine not the existing one so we do not break anything." AI actors may act out a top parent worry, in `videos/2026-12-26-acted-trial` only. The 22 December rule stays everywhere else. Fixed: never an actor as a parent who used the app, "Acted scene, made with AI" on screen plus the platform label, no generated child's face, real app screens for the answer, the stage check at the end. Film 1 is the first phone worry, judged against the 9 January film on stage checks per thousand views.
