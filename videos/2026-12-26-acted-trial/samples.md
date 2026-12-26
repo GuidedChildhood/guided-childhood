@@ -5,8 +5,23 @@ real screens, the stage check. The child is a caption only. The label "Acted
 scene, made with AI" sits on screen through every acted shot. None is made yet
 and none has been through the founder voice review.
 
-The opening captions below are placeholders. Each is rewritten from `hooks.md`
-(hook types taken from expert outliers) before any storyboard.
+## Openings, written from the hook bank
+
+Each opening is the title card that sits over the acted scene. The child's line
+stays as the second caption.
+
+| Story | Opening card | Hook type | Outlier behind it |
+| --- | --- | --- | --- |
+| 1 | It's not the phone. It's where the phone sleeps. | Wrong assumption named | Knibbs, acts out, 136 |
+| 2 | He's not being rude. He's mid match. | Wrong assumption named, with a named game in the scene | Knibbs, 136; Family IT Guy, Fortnite, 160 |
+| 3 | Mum's rules. Dad's rules. | A versus B | Family IT Guy, Minecraft vs Roblox, 88 |
+| 4 | What age should a child get a phone? | Parent's question on a card | Family IT Guy, Fortnite, 160 |
+| 5 | Can a child spend real money in Roblox? | Parent's question on a card, named thing | Family IT Guy, Fortnite, 160 |
+| 6 | Don't say "put it away". Try this. | Say this instead | Knibbs, don't punish, 76 |
+| 7 (new) | The under 16 ban. What changes at home? | News peg | Family IT Guy, iOS 27, 89 |
+
+Story 7 is problem 15: the news is on, "So you're deleting it?", then the ban
+guide and the plan for the months before it.
 
 ## 1. "I was checking the time." (problem 1)
 
