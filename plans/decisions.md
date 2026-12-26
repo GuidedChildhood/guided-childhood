@@ -525,3 +525,4 @@ Then a review of every session, 115 named in pull requests plus the Social Billb
 writing-parent-guides, making-learning-games, running-the-etsy-shop, running-a-campaign, making-playlist-films, inviting-sb-creators and
 building-the-social-billboard. making-playlists now has the ten step weekly run. The newest playlist checker, fifteen reviewers, is only in a worktree on his Mac.
 - Same day, the hold becomes a revenue gate: the scheduled model jobs stay held until Stripe MRR reaches £5,000 (daily /api/cron/mrr-check, one email to Justin when first reached), then each runs at most once a month. The three parent facing jobs wait too. DiGi test runs default to about 50 replies, not 200. PR 2159.
+- Same day: the three DiGi jobs families receive (weekly review, DiGi's word, step in note) are never held and keep their schedule; only behind the scenes model jobs wait for £5,000 MRR. PR 2159.

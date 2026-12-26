@@ -49,9 +49,9 @@ Muse, the school document reader. Their spend follows use.
 - `lib/ops/ai-gate.ts`, called from `withHeartbeat`: a listed job runs only
   when the latest reading (under three days old) is unlocked, or it is named
   in AI_JOBS_ON, and then at most once in 27 days. Unreadable state holds.
-- The three parent facing jobs wait for the line too (Justin's yes did not
-  pick; holding all matches "only for clients using DiGi"). AI_JOBS_ON opens
-  any of them early.
+- The three parent facing jobs (weekly review, DiGi's word, step in note)
+  are never held and keep their normal schedule: Justin, "I don't want DiGi
+  services to parents to be affected". AI_JOBS_ON opens a held job early.
 - Test runs: digi-compare now defaults to two samples of B against C (about
   50 replies, was about 200); digi-baseline to two samples.
 

@@ -38,7 +38,7 @@ async function handler(request: Request) {
         .eq('job', MRR_JOB).eq('ok', true).eq('detail->>alerted', 'true').limit(1)
       if ((data ?? []).length === 0) {
         const pounds = (pence / 100).toLocaleString('en-GB', { maximumFractionDigits: 0 })
-        const list = Object.entries(AI_JOBS).map(([name, j]) => `<li style="margin:0 0 4px;"><b>${name}</b>: ${j.what}</li>`).join('')
+        const list = Object.entries(AI_JOBS).filter(([, j]) => !j.parentFacing).map(([name, j]) => `<li style="margin:0 0 4px;"><b>${name}</b>: ${j.what}</li>`).join('')
         const sent = await sendEmail({
           to: FOUNDER_EMAIL,
           subject: `£${pounds} a month: the held DiGi jobs start now`,

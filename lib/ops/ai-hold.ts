@@ -7,7 +7,8 @@
 // So every scheduled job below is held until /api/cron/mrr-check (daily, no
 // model call) last read MRR at or above UNLOCK_MRR_PENCE from Stripe. Once
 // unlocked, each runs at most once in MONTHLY_DAYS, whatever its schedule
-// says. A parent typing to DiGi is never affected.
+// says. A parent typing to DiGi is never affected, and nor is anything a
+// family receives (parentFacing below runs on its normal schedule).
 //
 // AI_JOBS_ON (Vercel variable, comma list of the names below, or "all") opens
 // a job before the revenue is there; the monthly cap still applies. Vercel
@@ -24,8 +25,9 @@ export const MRR_READING_FRESH_DAYS = 3
 
 export type HeldJob = {
   what: string
-  // A family receives something from it. Held all the same until the revenue
-  // is there; these are the ones to open first with AI_JOBS_ON if wanted.
+  // A family receives something from it. Never held: Justin, 26 December
+  // 2026, "I don't want DiGi services to parents to be affected". Listed so
+  // the inventory of model spend stays complete.
   parentFacing: boolean
 }
 
@@ -52,6 +54,12 @@ export const AI_JOBS: Record<string, HeldJob> = {
 export function aiJobName(job: string): string | null {
   const name = job.split('?')[0].replace(/^\/api\/cron\//, '')
   return name in AI_JOBS ? name : null
+}
+
+/** Whether the gate applies: a listed job that no family receives. */
+export function aiJobGated(job: string): boolean {
+  const name = aiJobName(job)
+  return !!name && !AI_JOBS[name].parentFacing
 }
 
 /** Whether the job is opened by hand in AI_JOBS_ON. */

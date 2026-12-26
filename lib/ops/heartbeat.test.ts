@@ -25,7 +25,7 @@ test('an ordinary quiet run is not', () => {
 
 // The hold on scheduled model calls (lib/ops/ai-hold.ts, 26 December 2026).
 test('every scheduled model job goes through the heartbeat gate, and nothing else is gated', async () => {
-  const { aiJobName, aiJobListed, AI_JOBS } = await import('./ai-hold')
+  const { aiJobName, aiJobListed, aiJobGated, AI_JOBS } = await import('./ai-hold')
   const { readFileSync } = await import('node:fs')
   for (const name of Object.keys(AI_JOBS)) {
     assert.equal(aiJobName(`/api/cron/${name}`), name)
@@ -35,6 +35,12 @@ test('every scheduled model job goes through the heartbeat gate, and nothing els
     const route = readFileSync(new URL(`../../app/api/cron/${name}/route.ts`, import.meta.url), 'utf8')
     assert.match(route, new RegExp(`withHeartbeat\\('/api/cron/${name}'`), `${name} goes through the heartbeat, where the gate lives`)
   }
+  for (const name of ['weekly-review', 'digi-word', 'digi-step-in']) {
+    assert.equal(aiJobGated(`/api/cron/${name}`), false, `${name} reaches families and is never held`)
+  }
+  assert.equal(aiJobGated('/api/cron/digi-insights'), true, 'a behind the scenes job is held')
+  const gate = readFileSync(new URL('./ai-gate.ts', import.meta.url), 'utf8')
+  assert.match(gate, /if \(!aiJobGated\(job\)\) return \{ held: false \}/, 'the gate lets family jobs straight through')
   assert.equal(aiJobName('/api/cron/digi-live-flags'), null, 'a job with no model call is never gated')
   assert.equal(aiJobName('/api/cron/mrr-check'), null, 'the revenue check itself makes no model call')
   assert.equal(aiJobName('/api/cron/digi-word?user=1'), 'digi-word', 'a query string does not change the name')

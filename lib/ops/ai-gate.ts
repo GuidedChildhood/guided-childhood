@@ -1,5 +1,5 @@
 import type { SupabaseClient } from '@supabase/supabase-js'
-import { aiJobName, aiJobListed, gateVerdict, MONTHLY_DAYS, type GateVerdict } from './ai-hold'
+import { aiJobGated, aiJobListed, gateVerdict, MONTHLY_DAYS, type GateVerdict } from './ai-hold'
 
 // The hold on scheduled model calls, the part that reads state
 // (lib/ops/ai-hold.ts holds the rules). Both facts come from cron_runs, which
@@ -11,7 +11,7 @@ import { aiJobName, aiJobListed, gateVerdict, MONTHLY_DAYS, type GateVerdict } f
 export const MRR_JOB = '/api/cron/mrr-check'
 
 export async function aiGate(job: string, admin: SupabaseClient | null, now = new Date()): Promise<GateVerdict> {
-  if (!aiJobName(job)) return { held: false }
+  if (!aiJobGated(job)) return { held: false }
   const listed = aiJobListed(job, process.env.AI_JOBS_ON)
   if (!admin) return { held: true, reason: 'could not read whether it may run' }
   try {
