@@ -3,7 +3,7 @@
 //
 // WHY THIS EXISTS (Justin, 26 December 2026). The repo is going private, where
 // GitHub's minutes are no longer free, so the guards stopped running on every
-// pull request and run once on main after a merge instead. That moves the
+// pull request and run once a night on main instead. That moves the
 // check BEFORE a merge to wherever the change was made: a Claude session's
 // container, or a laptop, where the minutes cost nothing.
 //
@@ -45,8 +45,10 @@ lesson player, the design tokens, the check in card or a page under app/dev.
   GC_DEV_SLIDES=/tmp/gc-dev-slides.json npm run helpline-guard
   GC_DEV_SLIDES=/tmp/gc-dev-slides.json npm run wall-fit-guard
 
-Or press Run workflow on the Wiring workflow in the Actions tab, which runs
-both on GitHub against whichever branch you pick.`)
+Or press Run workflow on the Wiring workflow in the Actions tab and choose
+checkin-guard or wall-fit, which runs it on GitHub against the branch you pick.
+wall-fit runs nowhere else while no school is live, so a change to a lesson
+or the player is not checked on the wall unless you do one or the other.`)
   process.exit(0)
 }
 

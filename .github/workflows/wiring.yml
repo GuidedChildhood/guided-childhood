@@ -7,41 +7,50 @@
 # every health check, because the system was up and doing the wrong thing.
 #
 # WHEN IT RUNS, AND WHY IT IS NOT EVERY PUSH ANY MORE (Justin, 26 December
-# 2026: "keep close to free until we hit the 2000"). On a public repo these
-# minutes cost nothing. On a private one GitHub gives 2,000 a month, and the
-# 30 days to 26 December used about 50,000: 1,437 runs at about 43 billed
-# minutes each, 37 of them the two browser jobs, and nine runs in ten on a
-# draft pull request. So:
+# 2026: "keep close to free until we hit the 2000", then "stay at 0"). On a
+# public repo these minutes cost nothing. On a private one GitHub gives 2,000
+# a month, and the 30 days to 26 December used about 50,000: 1,437 runs at
+# about 43 billed minutes each, 37 of them the two browser jobs, and nine runs
+# in ten on a draft pull request. So:
 #
-#   quick          every merge to main, as ONE job. It was four jobs, and
-#                  GitHub bills each job rounded up to a whole minute.
-#   checkin-guard  Mondays, and on demand from the Actions tab (Run workflow).
-#   wall-fit       The same. These two are the browser jobs.
+#   quick          once a night, as ONE job. It was four jobs, and GitHub
+#                  bills each job rounded up to a whole minute.
+#   checkin-guard  Mondays. The parent app in a real browser.
+#   wall-fit       only from the Run workflow button, while no school is live.
+#                  Back to Mondays when the first school signs: add the Monday
+#                  cron to its `if:`, as checkin-guard has it.
 #
-# Nothing here runs on a pull request now. The check BEFORE a merge is
-# `npm run guards`, which reads this file and runs the quick job's steps in
-# the session's own container, where minutes are free. A session runs it
-# before it asks for a merge (CLAUDE.md, REVIEW STANDARD), and
+# Run workflow, in the Actions tab, runs any one of the three or all of them
+# on whichever branch you pick.
+#
+# Nothing here runs on a pull request or on a merge now. The check BEFORE a
+# merge is `npm run guards`, which reads this file and runs the quick job's
+# steps in the session's own container, where minutes are free. A session runs
+# it before it asks for a merge (CLAUDE.md, REVIEW STANDARD), and
 # `npm run guards -- --slow` prints the browser commands for a change that
 # touches a lesson, the player, the tokens or a dev fixture.
 #
-# What this costs us: a broken wire can now sit on main for the few minutes
-# the quick job takes, and a slide cut off on the wall for up to a week. When
-# the minutes stop mattering, put `pull_request:` back under `on:` and delete
-# the two `if:` lines. Nothing else was removed.
+# What this costs us: a broken wire can sit on main until the next morning,
+# and a slide cut off on the wall until someone runs the check. A failed
+# nightly run is emailed by GitHub. When the minutes stop mattering, put
+# `push:` on main and `pull_request:` back under `on:` and delete the three
+# `if:` lines. Nothing else was removed.
 name: Wiring
 
 on:
-  push:
-    branches: [main]
   schedule:
-    - cron: '23 5 * * 1'   # Mondays, 05:23 UTC
+    - cron: '23 5 * * *'   # every night, 05:23 UTC: the quick job
+    - cron: '41 5 * * 1'   # Mondays, 05:41 UTC: checkin-guard
   workflow_dispatch:
+    inputs:
+      job:
+        description: 'Which job to run'
+        type: choice
+        default: quick
+        options: [quick, checkin-guard, wall-fit, all]
 
-# One run at a time on main, and at most one waiting: three merges in five
-# minutes are checked as the last of them, which holds all three.
 concurrency:
-  group: wiring-${{ github.ref }}
+  group: wiring-${{ github.ref }}-${{ github.event.schedule || inputs.job }}
   cancel-in-progress: false
 
 jobs:
@@ -49,6 +58,7 @@ jobs:
   # the source and exit non zero. `npm run guards` runs exactly these steps, so
   # keep every step a single `- run:` line.
   quick:
+    if: github.event.schedule == '23 5 * * *' || inputs.job == 'quick' || inputs.job == 'all'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -776,7 +786,7 @@ jobs:
   # props and the guard mocks the save route, so this needs no database and
   # no secrets, the same bar as the wiring check above.
   checkin-guard:
-    if: github.event_name != 'push'
+    if: github.event.schedule == '41 5 * * 1' || inputs.job == 'checkin-guard' || inputs.job == 'all'
     timeout-minutes: 45
     runs-on: ubuntu-latest
     steps:
@@ -852,7 +862,7 @@ jobs:
   # the dev route, and a list like that is easy to get one entry wrong. A guard
   # that quietly stops running is worse than a guard that is slow.
   wall-fit:
-    if: github.event_name != 'push'
+    if: inputs.job == 'wall-fit' || inputs.job == 'all'
     timeout-minutes: 45
     runs-on: ubuntu-latest
     steps:

@@ -6,17 +6,13 @@ name: IndexNow
 # means the page is found by the next crawl.
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'lib/app-safety/**'
-      - 'lib/content/guides.ts'
-      - 'app/sitemap.ts'
-      - 'app/(marketing)/**'
-      - 'schools/lib/checker/guides.ts'
-      - 'schools/app/sitemap.ts'
-  # Once a day as well: a deploy that took longer than the wait below is
-  # caught here, since the script sends anything whose lastmod is recent.
+  # ONCE A DAY, NOT AFTER EVERY MERGE (Justin, 26 December 2026, "stay at 0").
+  # The push trigger waited ten minutes for the deploy on a paid for runner, 86
+  # times in a month: about 1,000 of the 2,000 minutes a private repo is given.
+  # The daily run sends anything whose lastmod is in the last two days, so a
+  # page is never missed, it reaches Bing up to a day later. To put it back,
+  # restore `push:` on main with the paths list from the history of this file;
+  # the wait step below is still here for it.
   schedule:
     - cron: '17 6 * * *'
   workflow_dispatch:
