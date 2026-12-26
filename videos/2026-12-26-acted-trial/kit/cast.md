@@ -36,3 +36,19 @@ on a controller, a back at a desk, a closed bedroom door.
 ## Cost to make the cast
 
 Not yet quoted. Quote both sheets before making either.
+
+## Made on 26 December 2026
+
+Justin approved both faces and both sheets were made the same day (about 2.5 credits in all).
+
+| Who | Sheet in this folder | Higgsfield element | Handle |
+| --- | --- | --- | --- |
+| The mum | mum-sheet.jpg | 46b5e55f-7f1a-4700-8f66-a4666bc7f31f | char_acted-trial-mum |
+| The dad | dad-sheet.jpg | 390d45c4-79bd-4d3a-88e2-a0a7cb2b7003 | char_acted-trial-dad |
+
+Every clip is generated from the element, never from a fresh description, so the
+face and clothes stay the same from film to film.
+
+What went wrong first: the stock face prompt gives fashion models (tanned, glossy,
+hair over one eye). Ask for "an ordinary British mum" or "dad", a plain everyday
+face, no make up, a plain grey ground, and name the jumper.
