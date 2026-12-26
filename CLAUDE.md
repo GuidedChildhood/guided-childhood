@@ -83,6 +83,8 @@ open PR against the same file each weekday morning, and the weekly UX
 walkthrough judges the live product against its customer test. If the quality
 bar changes, change review.md, not the routines.
 
+`npm run guards` before asking for a merge: CI only runs them after.
+
 **The deep curriculum review runs once a term, not continuously** (Justin,
 21 September 2026). We are confident in the scheme, so a pass that proposes a
 hundred edits to lessons that are already good is churn rather than quality.

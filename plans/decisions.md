@@ -538,3 +538,7 @@ Justin: "Let's do it as a trial and new engine not the existing one so we do not
 ## 26 December 2026: YouTube blocked a Short over the Pixabay track; long Shorts move to our own music
 
 YouTube blocked "She's 10 and asks for a phone every single day" (yt-first-phone, 63.5s). Content ID claims our Pixabay track (music-leberch) as "Crossroads" by LowMile, owner We Are Era Music AB, and the notice says the film is over the length the owner allows. yt-youtube-alone is the same length on the same track, and was a YouTube draft for 28 December. Both cuts now point at music-ren-style-66. The finished files still need a fresh render on the Mac, where the screen recordings live. The track is in 59 cuts: no new film uses it, and any YouTube film over a minute is recut first.
+
+## 26 December 2026: the guards run after a merge, not on every push, while minutes cost money
+
+Justin: "keep close to free until we hit the 2000." The repo is going private (it holds school contact lists) and a private repo pays for GitHub's minutes: about 50,000 in the last 30 days, about $300 a month. So Wiring runs once on main after a merge as one job, the two browser jobs run on Mondays and on demand, Typecheck skips drafts, and `npm run guards` is the check before a merge, run by the session. This overrides "guards on every push" until revenue covers it. To undo, put `pull_request:` back in wiring.yml. Plan: plans/2026-12-26-free-checks-plan.md. PR to follow.
