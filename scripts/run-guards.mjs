@@ -1,11 +1,13 @@
 #!/usr/bin/env node
 // `npm run guards`: the quick job of .github/workflows/wiring.yml, run here.
 //
-// WHY THIS EXISTS (Justin, 26 December 2026). The repo is going private, where
-// GitHub's minutes are no longer free, so the guards stopped running on every
-// pull request and run once a night on main instead. That moves the
-// check BEFORE a merge to wherever the change was made: a Claude session's
-// container, or a laptop, where the minutes cost nothing.
+// WHY THIS EXISTS (Justin, 26 December 2026). The repo goes private at ten
+// paying customers, and a private repo pays for GitHub's minutes, so from
+// that day the guards run once a night on main and no longer on a pull
+// request. The check BEFORE a merge moves to wherever the change was made: a
+// Claude session's container, or a laptop, where the minutes cost nothing.
+// Until then CI runs them on every push as well, and this is the quick way to
+// know before you push.
 //
 // It reads the workflow rather than keeping a second list, because two lists
 // of 170 guards agree for about a week. Whatever the `quick` job runs, this
