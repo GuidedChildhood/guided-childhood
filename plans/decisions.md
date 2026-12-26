@@ -538,3 +538,8 @@ Justin: "Let's do it as a trial and new engine not the existing one so we do not
 ## 26 December 2026: YouTube blocked a Short over the Pixabay track; long Shorts move to our own music
 
 YouTube blocked "She's 10 and asks for a phone every single day" (yt-first-phone, 63.5s). Content ID claims our Pixabay track (music-leberch) as "Crossroads" by LowMile, owner We Are Era Music AB, and the notice says the film is over the length the owner allows. yt-youtube-alone is the same length on the same track, and was a YouTube draft for 28 December. Both cuts now point at music-ren-style-66. The finished files still need a fresh render on the Mac, where the screen recordings live. The track is in 59 cuts: no new film uses it, and any YouTube film over a minute is recut first.
+
+## 26 December 2026: one public name, Guided Childhood, and one sentence for it
+
+Justin: "guided childhood yes", to the name and to the 30 day AI search plan. Assistants cited us 0 times in 39 questions for four weeks; the pages pass, the brand is unknown and was described three ways under two names. The sentence now lives once in `lib/content/brand.ts` and the Organization data, the home page and /llms.txt all print it. Guided Digital Childhood stays as the company's registered name and is given to engines as another name for the same brand. The agreement and printables pages open by saying what they are, with the name in it. No new pages. Plan: `plans/week-of-2026-12-21-ai-search-30-day-plan.md`.
+

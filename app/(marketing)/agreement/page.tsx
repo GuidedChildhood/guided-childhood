@@ -23,8 +23,13 @@ const NEXT = '/dashboard/agreement'
 const START = `/starter-pack?next=${encodeURIComponent(NEXT)}`
 const SIGN_IN = `/login?next=${encodeURIComponent(NEXT)}`
 
-const TITLE = 'The family agreement: one page everyone signs'
-const DESCRIPTION = 'Your family’s screen rules on one page: when, where, and where the devices spend the night. Choose the rules together, sign it together and put it on the fridge.'
+// The title and the opening say what this is in the words a parent searches,
+// with the name in them (26 December 2026). ChatGPT already sends parents to
+// this page, and an assistant quotes the first hundred words far more than
+// anything under them. The five things listed are the five kinds of clause the
+// builder offers (lib/content/agreement-clauses.ts), nothing more.
+const TITLE = 'Family screen time agreement: one page everyone signs'
+const DESCRIPTION = 'The Guided Childhood family agreement is one page of screen rules a parent and child write and sign together: when screens go off, where devices sleep at night, and asking first.'
 
 export const metadata: Metadata = pageMetadata({
   title: TITLE,
@@ -64,7 +69,7 @@ export default function AgreementLandingPage() {
           One page everyone signs.
         </h1>
         <p style={{ ...BODY, fontSize: 'clamp(1.05rem, 3vw, 1.2rem)', marginBottom: 26 }}>
-          Your family’s screen rules in one place: when, where, and where the devices spend the night. Not rules handed down, a deal you write together, so everybody knows what was agreed before the argument starts.
+          The Guided Childhood family agreement is one page of screen rules that you and your child write and sign together. It covers when screens go off at night, where the devices sleep, asking before a new app or game, how screen time is earned, and what happens when something goes wrong. Not rules handed down, a deal you both agreed before the argument starts.
         </p>
         <LandingCta
           href={START}
