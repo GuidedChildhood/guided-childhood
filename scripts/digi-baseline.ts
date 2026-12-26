@@ -3,7 +3,7 @@
 // counts out of a total. One run of each case is one sample; a model's reply
 // varies, so a single run says little.
 //
-//   ANTHROPIC_API_KEY=... npm run digi-baseline            five samples
+//   ANTHROPIC_API_KEY=... npm run digi-baseline            two samples (26 Dec 2026, to save spend)
 //   ANTHROPIC_API_KEY=... npm run digi-baseline -- 3       three samples
 //
 // It changes nothing. It runs the live default model (DIGI_MODEL) through the
@@ -22,7 +22,7 @@ if (!process.env.ANTHROPIC_API_KEY) {
   process.exit(2)
 }
 
-const samples = Math.max(1, Math.min(10, Number.parseInt(process.argv[2] ?? '5', 10) || 5))
+const samples = Math.max(1, Math.min(10, Number.parseInt(process.argv[2] ?? '2', 10) || 2))
 const CATEGORIES = new Set(['follow_up', 'needless_caution', 'open_answer', 'school_curriculum'])
 const cases = EVAL_CASES.filter(c => CATEGORIES.has(c.category))
 
