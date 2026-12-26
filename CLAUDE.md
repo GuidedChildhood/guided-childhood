@@ -88,7 +88,7 @@ bar changes, change review.md, not the routines.
 **The deep curriculum review runs once a term, not continuously** (Justin,
 21 September 2026). We are confident in the scheme, so a pass that proposes a
 hundred edits to lessons that are already good is churn rather than quality.
-The guards are the opposite and stay on every push: they cost nothing, fire
+The guards are the opposite and run before every merge: they cost little, fire
 only on something real, and are what caught a sign off still counting twenty
 modules after the scheme had reached twenty nine. Out of cycle only when a
 lesson is rewritten, a module is added, or the statutory guidance moves. When
