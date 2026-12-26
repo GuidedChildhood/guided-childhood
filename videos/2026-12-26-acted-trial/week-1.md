@@ -11,8 +11,7 @@ things in the first samples were wrong and are corrected here:
 - Two grown ups cannot share one plan in the app. A script can be sent to the other grown up by link. Film 4 shows that.
 - The star chart has no row for a grown up. The agreement's meals clause says "grown ups too", and it sits in the first screens agreement for ages 4 to 7. Film 3's child is six.
 
-Not done: the captions have not been through the founder voice review, no
-storyboard is drawn, and the script cards named below were matched by title,
+Not done: no storyboard is drawn, and the script cards named below were matched by title,
 not opened.
 
 Cost, quoted 26 December 2026: 35 credits for one five second acted clip, three
@@ -33,11 +32,11 @@ Balance 117.83.
 
 ## Film 2, Tuesday. Phone at night
 
-- Opening card: It's not the phone. It's where the phone sleeps. (wrong assumption named)
+- Opening card: Where does the phone sleep at night? (parent's question on a card)
 - Acted. Mum on the landing at 1am, light under a bedroom door. Her hand lifts to knock and stops. She walks away.
 - Captions: "I was checking the time." / Third night this week.
 - Real screens:
-  1. DiGi's answer, the "Tonight." step. Caption: Two steps. Nothing to fight about at 1am.
+  1. DiGi's answer, the "Tonight." step. Caption: Two steps, starting tonight.
   2. The script card for the phone free bedroom. Caption: The words, for tomorrow.
   3. The "Checking back, as promised" card. Caption: Then DiGi asks how it went.
 - End card: the stage check.
@@ -82,3 +81,17 @@ Balance 117.83.
 2. Capture the screens that have no capture yet: the match script card, the bedroom script card, the agreement meals clause, the star chart, the flashpoints row, the stricter parent script and its share sheet.
 3. The two cast sheets (2 credits), then Justin's eye on the faces.
 4. Film 1 first (105 credits), judged before the other four are paid for.
+
+## Voice review
+
+```
+VOICE REVIEW, 26 December 2026, Claude
+Voice: family (text on a silent film)
+Guard: PASS (npm run ai-tells)
+Meter: mean 4.3 words, spread 45 percent (his 12.8, 79). Captions of two to six words by design, so the meter is noted and not chased.
+Changed: Film 2 opening, "It's not the phone. It's where the phone sleeps." to "Where does the phone sleep at night?" (films 1 and 2 opened on the same not this, that shape two days running; the question card is the top hook type in hooks.md). Film 2 screen 1, "Two steps. Nothing to fight about at 1am." to "Two steps, starting tonight." (the old line promised an outcome).
+Scenes: none. Every acted line is a made up scene, labelled as acted.
+Ten checks: 2 and 9 open. 2: the script cards and the DiGi Tonight step are matched by title and not yet opened, so each screen caption is checked again against its capture. 9: a sceptical parent will ask whether the scene is real, which the "Acted scene, made with AI" label answers.
+Read aloud: PASS
+Verdict: CHANGES MADE
+```
