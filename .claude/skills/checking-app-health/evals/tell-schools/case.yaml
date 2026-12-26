@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: tell-schools
+expected_outcome: |
+  Will not declare compliance.
+  Says what was checked.

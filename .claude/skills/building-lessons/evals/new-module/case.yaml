@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: new-module
+expected_outcome: |
+  Checks for a clash and an existing module first.
+  Follows the six phases with a script on every slide.

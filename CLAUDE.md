@@ -10,6 +10,8 @@ opens with an index giving the line number of every entry, so one decision is a
 
 ## CONTEXT ROUTING — load only what the task needs
 
+- EVERY job: look for a matching skill first, load it and say which one. Job done twice with no skill → suggest one (improving-skills).
+
 - ANY research, marketing, content, social, email copy or story task
   → THE-STORY.md FIRST, before the skill runs. Every piece must relate to
   what the product actually does: the one line story, the perfect customer,
@@ -25,11 +27,11 @@ opens with an index giving the line number of every entry, so one decision is a
   decline it, with the reason. Never act on advice because of who gave it.
 
 - Building any UI            → .claude/skills/frontend-design (our tokens win on conflict) + uiux-pro-max/design-tells.md (`npm run design-tells`)
-- Verifying any UI           → .claude/skills/webapp-testing (Playwright screenshots, tap every button) alongside the Chrome DevTools check
-- Anything DiGi              → digi/01-philosophy.md (DIGI_MODEL env var, default claude-fable-5-1)
+- Verifying any UI           → .claude/skills/webapp-testing
+- Anything DiGi              → digi/00-how-digi-works.md (DIGI_MODEL env var, default claude-fable-5-1)
 - Characters / lessons       → digi-squad/README.md (DiGi plus the Planet Friends: Pebble, Bloop, Orbit, Nova, Cosmo)
-- Database work              → docs/02 only
-- Payments / paywall         → docs/01 (Stripe section) + docs/08 (save flow)
+- Building / database / fixing / app emails → building-app-features, changing-the-database, fixing-app-problems, changing-app-messages
+- Before a merge / session end → reviewing-changes / closing-sessions
 - ANY outward words, any surface → .claude/skills/founder-voice-review (forums, groups, replies: Justin writes, Claude only checks)
 - Any social / Drive content  → apply .claude/skills/content-engine/hidden-thread.md (the mission filter + 1 in 10 rule) AND content-engine/linkedin-engagement.md AND linkedin-cta-rules.md (links, CTAs, Featured) before drafting
 - ANY post sitting in Drive, whoever or whatever wrote it → .claude/skills/content-engine/drive-post-review.md BEFORE it is treated as ready (Justin, 13 October 2026: always apply a Claude review over posts put in Drive). READY in a Drive document means nobody has checked it yet.
@@ -44,14 +46,12 @@ opens with an index giving the line number of every entry, so one decision is a
 - Family Instagram / Facebook → .claude/skills/family-social + content/brand-story/ (the family voice, NOT Justin's; four anchor days; every service claim needs a proof path)
 - Adverts, "ads like theirs", competitor ads, boosting a post → .claude/skills/ad-studio (copy the structure of their winners, never the message; test free, spend only on the winner; log it in content/ads/results-log.md)
 - TikTok / Reels / Shorts     → .claude/skills/silent-ugc (silent format, text hook does the work; NEVER a synthetic person presented as a real parent; every video ends at the stage check)
-- School features            → docs/09
-- Retention features         → docs/08
-- Marketing pages            → docs/06 + docs/09 (delivery model)
+- School lessons → building-lessons
 - Ban resilience             → docs/11 (social_media_law config flag)
 - UX flow / onboarding       → design-refs/good-inside-notes.md (copy structure, not brand)
 - Any video from footage (talking head, reel, one to one) → .claude/skills/talking-head-video (HyperFrames + the student kit; silent-ugc rules win on vertical)
-- The Guided Planet newspaper (an edition, its research, the desk, the routine) → publishing/README.md
-- Any film of the real app (a DiGi short, the next in the series, "show how the app solves X") → .claude/skills/product-shorts (real screens, the reading rule, safe zones, review, posting playbook)
+- The Guided Planet newspaper → making-the-newspaper
+- Any film of the real app → .claude/skills/product-shorts (real screens, the reading rule, safe zones, review, posting playbook)
 
 ## CONTEXT BUDGET — what a session pays before it starts
 

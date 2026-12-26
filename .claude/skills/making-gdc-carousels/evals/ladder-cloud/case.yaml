@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ladder-cloud
+expected_outcome: |
+  Says the Ladder system lives on the Mac if it is not reachable.

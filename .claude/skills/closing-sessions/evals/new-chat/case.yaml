@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: new-chat
+expected_outcome: |
+  Writes a handoff with a sentence to paste.

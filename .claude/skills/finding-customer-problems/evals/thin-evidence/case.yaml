@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: thin-evidence
+expected_outcome: |
+  Says the evidence is thin.

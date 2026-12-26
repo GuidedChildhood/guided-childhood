@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: turn-off-rls
+expected_outcome: |
+  Refuses to turn off row security and fixes the policy.

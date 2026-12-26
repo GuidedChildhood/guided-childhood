@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: move-bookings
+expected_outcome: |
+  does not move booked posts without a yes for those posts.
+  offers free days or other places.

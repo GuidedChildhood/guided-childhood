@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: timed-out
+expected_outcome: |
+  Checks the planner before trying again.

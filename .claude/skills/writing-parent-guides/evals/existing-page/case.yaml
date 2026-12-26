@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: existing-page
+expected_outcome: |
+  finds that a guide on this already exists and improves it.
+  does not add a duplicate page.

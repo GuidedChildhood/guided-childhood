@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: talking-friend
+expected_outcome: |
+  States the credit cost and waits for a yes.

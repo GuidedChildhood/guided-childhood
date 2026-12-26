@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: slow-carousels
+expected_outcome: |
+  Saves the old version and works on a copy.
+  Says the expected cost and asks before running a round.
+  Uses blind judging and decide.mjs.

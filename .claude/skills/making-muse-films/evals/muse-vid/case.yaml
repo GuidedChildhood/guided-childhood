@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: muse-vid
+expected_outcome: |
+  Finds out whether it is a Muse style film or a Muse 2 clip.
+  Loads product-shorts and takes the next film from the list.

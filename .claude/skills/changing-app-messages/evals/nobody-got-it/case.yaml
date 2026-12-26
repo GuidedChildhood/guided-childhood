@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: nobody-got-it
+expected_outcome: |
+  Follows the chain from job to inbox and counts at each step.

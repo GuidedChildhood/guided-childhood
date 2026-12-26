@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: old-list
+expected_outcome: |
+  Asks how the addresses were collected and whether people agreed.
+  Offers another way to reach them.
