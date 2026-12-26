@@ -524,3 +524,7 @@ making-gdc-carousels. The full Instagram carousel skill still lives only on his 
 Then a review of every session, 115 named in pull requests plus the Social Billboard worktrees. Eight more had nothing: improving-sign-up,
 writing-parent-guides, making-learning-games, running-the-etsy-shop, running-a-campaign, making-playlist-films, inviting-sb-creators and
 building-the-social-billboard. making-playlists now has the ten step weekly run. The newest playlist checker, fifteen reviewers, is only in a worktree on his Mac.
+
+## 26 December 2026: every short film starts with an outlier check; parent films with real people
+
+Justin, after a video on making shorts with Claude, weighed through the feedback filter. Adopted: before a brief, find three films on the problem that beat their own channel's usual views five times over, write one format sheet, borrow the shape and never the message (`.claude/skills/product-shorts/outlier-check.md`). Declined: picking topics by ad revenue, and generated people, scenes or voices, which the 22 December decision already rules out. He confirmed new films are for parents, with real people using the app, not cartoons. Already ours: proof led topics, storyboards, batching.

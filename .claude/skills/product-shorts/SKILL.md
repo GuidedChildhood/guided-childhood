@@ -56,6 +56,7 @@ channels, free step, hook, script, a caption per channel, the proof block.
 
 ## The checklist (every film, before anything renders)
 
+0. **The outlier check first** (`outlier-check.md` in this folder): three films on this problem that beat their own channel's usual views by five times or more, one format sheet, and the shape we borrow. Real people and filmed hands, no generated ones. No outlier found is allowed, and the brief says so.
 1. **One problem**, named in a stage check worry tile's exact words. That tile is the end card eyebrow ("Coming off screens?").
 2. **The opening is the parent's own words** from the research packs, in the chat bubble, first person. Lead with the feeling ("I feel so guilty"), never a label that blames ("bad guy" was turned down). The first frame is a complete thought: set `typedFrom` so the opening words are already there.
 3. **DiGi's reply** is written for this film's own question, inside the live rails in `lib/digi/system.ts`:
