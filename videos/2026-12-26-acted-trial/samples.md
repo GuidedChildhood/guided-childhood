@@ -5,6 +5,9 @@ real screens, the stage check. The child is a caption only. The label "Acted
 scene, made with AI" sits on screen through every acted shot. None is made yet
 and none has been through the founder voice review.
 
+Stories 2, 1, 6, 3 and 4 were chosen for week 1 and are corrected against
+the real app in `week-1.md`. Where the two differ, `week-1.md` is right.
+
 ## Openings, written from the hook bank
 
 Each opening is the title card that sits over the acted scene. The child's line
