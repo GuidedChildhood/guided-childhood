@@ -15,7 +15,7 @@ Justin can't read the code, so this is the moment that protects families. Look f
 - [ ] review.md gone through, all sections that apply
 - [ ] Tried on the preview or locally, on a phone width
 - [ ] Database changes applied already, or none
-- [ ] `npm run guards` passes on the newest commit, run here (since 26 December 2026 the guards do not run on a pull request or a merge; GitHub runs them once a night). If it touches a lesson, the player, the tokens or a dev fixture, `npm run guards -- --slow` and run what it prints: the slide check runs nowhere else while no school is live
+- [ ] `npm run guards` passes on the newest commit, run here. While the repo is public CI runs the guards on the pull request too; once it is private they run only once a night, and this is the only check before the merge. Then, if the change touches a lesson, the player, the tokens or a dev fixture, `npm run guards -- --slow` and run what it prints
 - [ ] Checks green on the newest commit, or each red one explained
 - [ ] No clash with another open pull request
 - [ ] Verdict given

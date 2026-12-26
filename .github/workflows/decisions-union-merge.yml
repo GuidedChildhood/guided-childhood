@@ -14,15 +14,18 @@
 # passed them.
 name: Decisions log merge
 
-# AFTER A MERGE TO MAIN ONLY (Justin, 26 December 2026, "stay at 0"). It also
-# ran on every push to every pull request, 170 times in a month, which a
-# private repo pays for. Main gaining a decision is what causes the conflict,
-# and that run clears every open pull request at once. What is lost: a pull
-# request opened already behind shows the false conflict until the next merge
-# to main, or until someone presses Run workflow.
+# ON PULL REQUESTS ONLY WHILE THE REPO IS PUBLIC (Justin, 26 December 2026,
+# "stay at 0"). The pull request trigger ran 170 times in a month, which a
+# private repo pays for, so once the repo is private the job skips it. Main
+# gaining a decision is what causes the conflict, and that run clears every
+# open pull request at once. What is lost then: a pull request opened already
+# behind shows the false conflict until the next merge to main, or until
+# someone presses Run workflow.
 on:
   push:
     branches: [main]
+  pull_request:
+    types: [opened, synchronize, reopened]
   workflow_dispatch:
 
 permissions:
@@ -36,7 +39,7 @@ concurrency:
 jobs:
   merge:
     # Never for a fork: its branch is not ours to push to.
-    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    if: github.event_name != 'pull_request' || (github.event.pull_request.head.repo.full_name == github.repository && !github.event.repository.private)
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:

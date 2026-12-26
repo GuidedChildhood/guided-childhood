@@ -3,6 +3,14 @@
 26 December 2026. Justin: "keep close to free until we hit the 2000 then alert
 when we hit", then "stay at 0, as schools is not live yet so no clients".
 
+## Update, the same evening: the switch is automatic
+
+Justin decided to keep the repo public until there are 10 paying customers.
+Public minutes are free, so the checks went back to every push and pull
+request for now. Each job asks `github.event.repository.private`, so the day
+the repo goes private everything below takes effect with no edit to any file.
+"What changes" below describes the private state.
+
 ## Why
 
 The repo is going private because it holds school contact lists. On a private
