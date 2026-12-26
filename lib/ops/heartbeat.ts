@@ -1,5 +1,6 @@
 import { createClient, type SupabaseClient } from '@supabase/supabase-js'
 import { bodyReportsFailure, errorFrom, modelRefusal } from './heartbeat-checks'
+import { aiJobHeld, aiJobName } from './ai-hold'
 
 // The pure checks live in heartbeat-checks.ts so the guard job, which installs
 // no packages, can test them without loading the Supabase client.
@@ -129,8 +130,15 @@ export function withHeartbeat<T extends unknown[]>(
         // A function form exists for the one route serving several schedules:
         // job reminders is three cron entries separated only by ?band=, and
         // recording them under one name would hide a single band going quiet.
-        run = await beginRun(typeof job === 'function' ? job(...args) : job)
+        const name = typeof job === 'function' ? job(...args) : job
+        run = await beginRun(name)
         opened = true
+        // The hold on scheduled model calls (lib/ops/ai-hold.ts, Justin 26
+        // December 2026): a held job answers before its handler runs, so it
+        // spends nothing, and is recorded as a run that chose not to.
+        if (aiJobHeld(name, process.env.AI_JOBS_ON)) {
+          return Response.json({ ok: true, held: true, job: aiJobName(name), reason: 'held to save model spend; add it to AI_JOBS_ON to run it' })
+        }
         return handler(...args)
       })()
 
