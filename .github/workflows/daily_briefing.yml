@@ -34,6 +34,9 @@ jobs:
         run: |
           git config user.name  "Guided Childhood Agents"
           git config user.email "agents@guidedchildhood.co.uk"
-          git add agents/outputs/latest.json agents/memory/
+          # public/agents.html reads this copy from the site. It cannot read
+          # the repo once the repo is private.
+          cp agents/outputs/latest.json public/agents-latest.json
+          git add agents/outputs/latest.json public/agents-latest.json agents/memory/
           git diff --cached --quiet || git commit -m "chore: agent run + memory update $(date -u +'%Y-%m-%d %H:%M UTC')"
           git push

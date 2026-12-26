@@ -18,8 +18,13 @@
 # same list the Vercel ignoreCommand skips.
 name: Typecheck
 
+# NOT ON A DRAFT (Justin, 26 December 2026, "keep close to free"). Nine runs
+# in ten were on a draft pull request, and on a private repo those minutes are
+# paid for. A draft cannot be merged, so this still runs before every merge:
+# once when the pull request is marked ready, and on each push after that.
 on:
   pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
     paths-ignore:
       - 'plans/**'
       - 'docs/**'
@@ -33,6 +38,7 @@ on:
 
 jobs:
   typecheck:
+    if: github.event.pull_request.draft == false
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
