@@ -542,3 +542,11 @@ YouTube blocked "She's 10 and asks for a phone every single day" (yt-first-phone
 ## 26 December 2026: the guards run once a night, not on every push, while minutes cost money
 
 Justin: "keep close to free until we hit the 2000", then "stay at 0" as schools is not live. The repo is going private (it holds school contact lists) and a private repo pays for GitHub's minutes: about 50,000 in the last 30 days against a free 2,000. So the quick guards run once a night as one job, the parent app browser check on Mondays, the school slide check only from the Run workflow button until a school signs, Typecheck skips drafts, the Bing ping is daily only, and the decisions log merge runs after a merge to main only. `npm run guards` is the check before a merge, run by the session. About 950 minutes a month. This overrides "guards on every push" until revenue covers it. Plan: plans/2026-12-26-free-checks-plan.md. PR 2166.
+
+## 26 December 2026: contact lists live in Drive, not in the repo
+
+Justin chose to keep the repo public until there are 10 paying customers, so the three files that name people came out now: the two school lists in the October pilot pack and the December local list. They are in his private Drive folder "Guided Childhood private contact lists (moved out of GitHub 26 Dec 2026)", shared with nobody, and the old paths hold a pointer. Older copies stay in the git history until the repo goes private; rewriting history was weighed and left. From here a list of people is kept in Drive and pointed to. PR to follow.
+
+## 26 December 2026: the checks switch themselves on whether the repo is private
+
+Justin: wait for 10 paying customers before going private, and run the checks on every change until then, as public minutes are free. So nothing is switched by hand: every job in wiring, typecheck, indexnow and the decisions merge asks `github.event.repository.private`. Public, they run on every push and pull request as before. Private, they fall to the lean set of PR 2166 (about 950 minutes a month) the moment the visibility changes. `npm run guards` before a merge stays either way. PR to follow.
