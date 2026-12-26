@@ -1,22 +1,31 @@
 // ── THE HOLD ON SCHEDULED MODEL CALLS ───────────────────────────────────────
 // Justin, 26 December 2026: the Anthropic monthly limit was reached, and the
-// API should "only really be used for new clients using DiGi". So every
-// scheduled job that calls the model is held unless it is switched back on,
-// and a parent typing to DiGi is never affected.
+// API should "only really be used for new clients using DiGi". Then: hold
+// them until we hit £5,000 monthly recurring revenue, alert him when that
+// happens, run them monthly after that, and keep the test runs small.
 //
-// Switch a job back on with the Vercel environment variable AI_JOBS_ON: a
-// comma list of the names below (for example "digi-word,weekly-review"), or
-// "all" to lift the hold. Vercel applies a changed variable at the next
-// deployment, so redeploy after changing it. Unset means everything here is
-// held. A held run is still recorded in cron_runs as ok, with held: true, so
-// the job boards show it ran and chose not to spend, rather than going late.
+// So every scheduled job below is held until /api/cron/mrr-check (daily, no
+// model call) last read MRR at or above UNLOCK_MRR_PENCE from Stripe. Once
+// unlocked, each runs at most once in MONTHLY_DAYS, whatever its schedule
+// says. A parent typing to DiGi is never affected.
+//
+// AI_JOBS_ON (Vercel variable, comma list of the names below, or "all") opens
+// a job before the revenue is there; the monthly cap still applies. Vercel
+// applies a changed variable at the next deployment. A held run is recorded
+// in cron_runs as ok with held: true, so the boards show it ran and chose not
+// to spend, rather than going late. Unreadable state holds: spend fails safe.
 //
 // No imports, so lib/ops/heartbeat.test.ts loads it with nothing installed.
 
+export const UNLOCK_MRR_PENCE = 5000_00
+export const MONTHLY_DAYS = 27
+// An MRR reading older than this is not trusted to unlock anything.
+export const MRR_READING_FRESH_DAYS = 3
+
 export type HeldJob = {
   what: string
-  // A family receives something from it. Held all the same; these are the
-  // first to switch back on when the spend is linked to income.
+  // A family receives something from it. Held all the same until the revenue
+  // is there; these are the ones to open first with AI_JOBS_ON if wanted.
   parentFacing: boolean
 }
 
@@ -45,10 +54,30 @@ export function aiJobName(job: string): string | null {
   return name in AI_JOBS ? name : null
 }
 
-/** Whether this cron should skip its model calls. `on` is AI_JOBS_ON. */
-export function aiJobHeld(job: string, on: string | undefined): boolean {
+/** Whether the job is opened by hand in AI_JOBS_ON. */
+export function aiJobListed(job: string, on: string | undefined): boolean {
   const name = aiJobName(job)
   if (!name) return false
   const list = (on ?? '').split(',').map(s => s.trim().toLowerCase()).filter(Boolean)
-  return !list.includes('all') && !list.includes(name)
+  return list.includes('all') || list.includes(name)
+}
+
+export type GateFacts = {
+  listed: boolean
+  // The latest MRR reading: unlocked and when it was taken. Null when none.
+  mrr: { unlocked: boolean; at: string } | null
+  // When this job last really ran (not held). Null when never or unknown.
+  lastRealRun: string | null
+  now: Date
+}
+
+export type GateVerdict = { held: false } | { held: true; reason: string }
+
+/** The decision, pure: revenue gate first, then the monthly cap. */
+export function gateVerdict(f: GateFacts): GateVerdict {
+  const days = (iso: string) => (f.now.getTime() - new Date(iso).getTime()) / 86_400_000
+  const unlocked = !!f.mrr && f.mrr.unlocked && days(f.mrr.at) <= MRR_READING_FRESH_DAYS
+  if (!f.listed && !unlocked) return { held: true, reason: `held until monthly recurring revenue reaches £${UNLOCK_MRR_PENCE / 100}` }
+  if (f.lastRealRun && days(f.lastRealRun) < MONTHLY_DAYS) return { held: true, reason: 'already ran this month' }
+  return { held: false }
 }

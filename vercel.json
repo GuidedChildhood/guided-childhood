@@ -135,6 +135,10 @@
       "schedule": "0 7 6 1,7 *"
     },
     {
+      "path": "/api/cron/mrr-check",
+      "schedule": "40 5 * * *"
+    },
+    {
       "path": "/api/cron/digi-live-flags",
       "schedule": "30 6 * * 1"
     },

@@ -24,19 +24,48 @@ test('an ordinary quiet run is not', () => {
 })
 
 // The hold on scheduled model calls (lib/ops/ai-hold.ts, 26 December 2026).
-test('every scheduled model job is held until it is switched back on, and nothing else is', async () => {
-  const { aiJobHeld, AI_JOBS } = await import('./ai-hold')
+test('every scheduled model job goes through the heartbeat gate, and nothing else is gated', async () => {
+  const { aiJobName, aiJobListed, AI_JOBS } = await import('./ai-hold')
   const { readFileSync } = await import('node:fs')
   for (const name of Object.keys(AI_JOBS)) {
-    assert.equal(aiJobHeld(`/api/cron/${name}`, undefined), true, `${name} held by default`)
-    assert.equal(aiJobHeld(`/api/cron/${name}`, `x, ${name.toUpperCase()} `), false, `${name} on when listed`)
-    assert.equal(aiJobHeld(`/api/cron/${name}`, 'all'), false, `${name} on with all`)
+    assert.equal(aiJobName(`/api/cron/${name}`), name)
+    assert.equal(aiJobListed(`/api/cron/${name}`, undefined), false, `${name} not opened by default`)
+    assert.equal(aiJobListed(`/api/cron/${name}`, `x, ${name.toUpperCase()} `), true, `${name} opened when listed`)
+    assert.equal(aiJobListed(`/api/cron/${name}`, 'all'), true)
     const route = readFileSync(new URL(`../../app/api/cron/${name}/route.ts`, import.meta.url), 'utf8')
-    assert.match(route, new RegExp(`withHeartbeat\\('/api/cron/${name}'`), `${name} goes through the heartbeat, where the hold lives`)
+    assert.match(route, new RegExp(`withHeartbeat\\('/api/cron/${name}'`), `${name} goes through the heartbeat, where the gate lives`)
   }
-  assert.equal(aiJobHeld('/api/cron/digi-live-flags', undefined), false, 'a job with no model call is never held')
-  assert.equal(aiJobHeld('/api/email/digest', undefined), false)
-  assert.equal(aiJobHeld('/api/cron/digi-word?user=1', 'digi-word'), false, 'a query string does not change the name')
+  assert.equal(aiJobName('/api/cron/digi-live-flags'), null, 'a job with no model call is never gated')
+  assert.equal(aiJobName('/api/cron/mrr-check'), null, 'the revenue check itself makes no model call')
+  assert.equal(aiJobName('/api/cron/digi-word?user=1'), 'digi-word', 'a query string does not change the name')
   const heartbeat = readFileSync(new URL('./heartbeat.ts', import.meta.url), 'utf8')
-  assert.match(heartbeat, /if \(aiJobHeld\(name, process\.env\.AI_JOBS_ON\)\)/)
+  assert.match(heartbeat, /const gate = await aiGate\(name, admin\(\)\)\s+if \(gate\.held\)/)
+})
+
+test('held until £5,000 MRR, then at most once a month; a stale or missing reading holds', async () => {
+  const { gateVerdict } = await import('./ai-hold')
+  const now = new Date('2027-03-10T07:00:00Z')
+  const day = (n: number) => new Date(now.getTime() - n * 86_400_000).toISOString()
+  const v = (f: Partial<Parameters<typeof gateVerdict>[0]>) => gateVerdict({ listed: false, mrr: null, lastRealRun: null, now, ...f }).held
+  assert.equal(v({}), true, 'no reading yet')
+  assert.equal(v({ mrr: { unlocked: false, at: day(0) } }), true, 'under the line')
+  assert.equal(v({ mrr: { unlocked: true, at: day(0) } }), false, 'over the line, never ran')
+  assert.equal(v({ mrr: { unlocked: true, at: day(5) } }), true, 'a five day old reading is not trusted')
+  assert.equal(v({ mrr: { unlocked: true, at: day(0) }, lastRealRun: day(10) }), true, 'ran ten days ago')
+  assert.equal(v({ mrr: { unlocked: true, at: day(0) }, lastRealRun: day(28) }), false, 'ran last month')
+  assert.equal(v({ listed: true }), false, 'opened by hand before the revenue')
+  assert.equal(v({ listed: true, lastRealRun: day(3) }), true, 'opened by hand still runs once a month')
+})
+
+test('MRR counts paying subscriptions in pounds, per month', async () => {
+  const { monthlyRevenue } = await import('./mrr')
+  const sub = (status: string, amount: number, interval: string, currency = 'gbp', quantity = 1) =>
+    ({ status, items: { data: [{ quantity, price: { unit_amount: amount, currency, recurring: { interval } } }] } })
+  const r = monthlyRevenue([
+    sub('active', 799, 'month'), sub('active', 9900, 'year'), sub('past_due', 1299, 'month'),
+    sub('trialing', 1299, 'month'), sub('canceled', 1299, 'month'), sub('active', 1000, 'month', 'usd'),
+  ])
+  assert.equal(r.pence, 799 + 825 + 1299, 'monthly, annual over twelve, past due counted, trial and cancelled not')
+  assert.equal(r.paying, 3)
+  assert.equal(r.otherCurrency, 1, 'another currency is left out and counted')
 })
