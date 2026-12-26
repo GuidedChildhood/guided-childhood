@@ -38,16 +38,17 @@ Read `videos/2026-12-26-acted-trial/README.md` first. Its fences are fixed:
 
 1. Watch the top three (the `watch` skill). Write one format sheet: the hook in the first two seconds, length, number of cuts, words on screen at a time, voice, music, the ending.
 2. One line: what all three do that our last film did not.
-3. Check the kit in the trial folder, and make what is missing:
+3. **The hook bank.** Add each outlier's opening to `hooks.md` in the trial folder as a hook TYPE (what it does in the first two seconds, never its words), with the film it came from and its score. Justin, 26 December 2026: hooks come from research of expert hooks, not from our own guesses.
+4. Check the kit in the trial folder, and make what is missing:
    - `kit/voice.md`: how the captions sound. Founder voice rules apply.
    - `kit/cast.md`: two recurring acted parents, each with one reference sheet on a plain grey ground, saved as a Higgsfield element so the face and clothes hold across clips. Generate every clip from the element, never from text alone (the first test gave three different women).
    - `kit/storylines.md`: five lines of ten episodes each. A line is one problem area from the parent worries report, and every episode needs a proof path before it is listed.
-4. Structure only. Never their words, claims, footage, music or look.
+5. Structure only. Never their words, claims, footage, music or look.
 
 ## Step 3. Write the stories, test small, batch the week
 
 1. **The problems.** Take them from the newest file in `content/seo/parent-worries/` and `problems/<date>.md` in the trial folder. Forums are read only: never post, reply or sign in.
-2. **Three scripts** per episode, 30 to 45 seconds, hook first, each checked against the format sheet. Shape: the worry acted (about 12 seconds), the answer on real screens (about 25), the stage check. Justin picks one.
+2. **Three scripts** per episode, 30 to 45 seconds, hook first, each checked against the format sheet. Every hook names the hook type it uses from `hooks.md` and the outlier behind it. A hook with no outlier behind it is marked a guess and is not filmed until one is found. Shape: the worry acted (about 12 seconds), the answer on real screens (about 25), the stage check. Justin picks one.
 3. **Storyboard**, panel by panel, then wait for his yes. No video before that.
 4. **Tell the cost** in credits against the balance, then wait for his yes.
 5. **Two five second tests**, then the full take. Check every frame for a logo, a child's face, a second person, lip movement that reads as speech, and a jumper that changes.

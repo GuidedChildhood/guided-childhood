@@ -5,6 +5,9 @@ real screens, the stage check. The child is a caption only. The label "Acted
 scene, made with AI" sits on screen through every acted shot. None is made yet
 and none has been through the founder voice review.
 
+The opening captions below are placeholders. Each is rewritten from `hooks.md`
+(hook types taken from expert outliers) before any storyboard.
+
 ## 1. "I was checking the time." (problem 1)
 
 - Acted, 12s. The landing at 1am. Light under a bedroom door. Mum stands outside it in her dressing gown and does not knock.
