@@ -527,6 +527,10 @@ building-the-social-billboard. making-playlists now has the ten step weekly run.
 - Same day, the hold becomes a revenue gate: the scheduled model jobs stay held until Stripe MRR reaches £5,000 (daily /api/cron/mrr-check, one email to Justin when first reached), then each runs at most once a month. The three parent facing jobs wait too. DiGi test runs default to about 50 replies, not 200. PR 2159.
 - Same day: the three DiGi jobs families receive (weekly review, DiGi's word, step in note) are never held and keep their schedule; only behind the scenes model jobs wait for £5,000 MRR. PR 2159.
 
+## 26 December 2026: the acted trial, AI actors in a separate engine
+
+Justin: "Let's do it as a trial and new engine not the existing one so we do not break anything." AI actors may act out a top parent worry, in `videos/2026-12-26-acted-trial` only. The 22 December rule stays everywhere else. Fixed: never an actor as a parent who used the app, "Acted scene, made with AI" on screen plus the platform label, no generated child's face, real app screens for the answer, the stage check at the end. Film 1 is the first phone worry, judged against the 9 January film on stage checks per thousand views.
+
 ## 26 December 2026: YouTube blocked a Short over the Pixabay track; long Shorts move to our own music
 
 YouTube blocked "She's 10 and asks for a phone every single day" (yt-first-phone, 63.5s). Content ID claims our Pixabay track (music-leberch) as "Crossroads" by LowMile, owner We Are Era Music AB, and the notice says the film is over the length the owner allows. yt-youtube-alone is the same length on the same track, and was a YouTube draft for 28 December. Both cuts now point at music-ren-style-66. The finished files still need a fresh render on the Mac, where the screen recordings live. The track is in 59 cuts: no new film uses it, and any YouTube film over a minute is recut first.
