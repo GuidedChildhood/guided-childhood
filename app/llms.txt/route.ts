@@ -1,5 +1,6 @@
 import { SITE_URL } from '@/lib/config/site'
 import { BRAND_PROFILES } from '@/lib/content/brand-profiles'
+import { BRAND_NAME, BRAND_DESCRIPTION, BRAND_NOT } from '@/lib/content/brand'
 import { GUIDES } from '@/lib/content/guides'
 import { listedTasters } from '@/lib/magnets/tasters'
 import { APPS } from '@/lib/app-safety/apps'
@@ -29,11 +30,11 @@ function link(path: string, title: string, note: string): string {
 
 export function GET() {
   const lines = [
-    '# Guided Childhood',
+    `# ${BRAND_NAME}`,
     '',
-    '> Guided Childhood helps UK parents get their children ready for each step, their first phone whenever it comes and social media at 16, ten minutes at a time, with the parent and child working on it together instead of fighting about it. For families with children aged 4 to 16.',
+    `> ${BRAND_DESCRIPTION}`,
     '',
-    'Guided Childhood is not parental control software. It does not block or monitor. It gives a parent the words for the hard conversations, a plan for their child\'s age, and a daily check in that shows whether things are getting better. The approach is evidence led and calm: connection between parent and child is treated as the strongest protection, and advice is given as a pathway for a child\'s stage rather than a yes or no.',
+    `${BRAND_NOT} ` + 'It gives a parent the words for the hard conversations, a plan for their child\'s age, and a daily check in that shows whether things are getting better. The approach is evidence led and calm: connection between parent and child is treated as the strongest protection, and advice is given as a pathway for a child\'s stage rather than a yes or no.',
     '',
     '## Products',
     '',

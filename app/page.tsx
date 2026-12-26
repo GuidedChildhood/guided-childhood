@@ -34,6 +34,7 @@ import { HOME_APPS } from '@/lib/app-safety/home-apps'
 import { appBySlug } from '@/lib/app-safety/apps'
 import { HUB_PATH, appPath } from '@/lib/app-safety/content'
 import { BRAND_PROFILES } from '@/lib/content/brand-profiles'
+import { BRAND_NAME, BRAND_DESCRIPTION } from '@/lib/content/brand'
 import SocialGlyph from '@/components/marketing/SocialGlyph'
 
 // The homepage's own viewport (homepage finish, 17 December 2026). The root
@@ -229,9 +230,9 @@ export default function HomePage() {
           {
             '@context': 'https://schema.org',
             '@type': 'WebSite',
-            name: 'Guided Childhood',
+            name: BRAND_NAME,
             url: SITE_URL,
-            description: 'A clear digital pathway from first screen to 16.',
+            description: BRAND_DESCRIPTION,
             publisher: { '@id': `${SITE_URL}/#organization` },
             // The SearchAction that sat here pointed at /search, which has
             // never existed. Removed 19 November 2026; the Organization moved
