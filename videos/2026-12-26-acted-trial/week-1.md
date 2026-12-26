@@ -24,10 +24,11 @@ Balance 117.83.
 - Acted, three clips of 4 seconds. Dad on the sofa holding a controller he has just been handed. He looks at the slammed door. He breathes out.
 - Captions over the scene: "You made me lose!" / All he said was "time's up".
 - Real screens:
-  1. Script card "They cannot stop in the middle of a match". Caption: Agree the ending before the screen goes on.
+  1. Script card "The stopping point agreed in a calm moment", the Say this step. Caption: Agree the ending before the screen goes on.
   2. Parent timer, 30 minutes chosen. Caption: One tap. Thirty minutes.
   3. Child's countdown with the stop button. Caption: He can stop it himself. Unused stars go back.
 - End card: What stage is your child? Three questions, no sign up.
+- Screens already recorded, nothing new to capture (checked 26 December 2026): `videos/2026-10-09-digi-shorts/assets/rec/script-deck.mp4`, `videos/_templates/ready-series/screens/parent-timer.png` (the child asks for 30 minutes, one Yes), `assets/rec/timer-running.mp4` (the button reads "I'm done, hand it back"). The match script itself has no recording, so the stopping point script is used, which says the caption's point in its own words.
 - Link: /v/acted-gaming
 
 ## Film 2, Tuesday. Phone at night
