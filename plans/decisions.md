@@ -197,3 +197,11 @@ Justin: wait for 10 paying customers before going private, and run the checks on
 ## 27 December 2026: the RCPCH entry stays on the schools philosophy page
 
 Justin: "Keep RCPCH entry". It stays as PR 2087 left it, in the past tense and saying the College archived that guidance in 2026 and does not currently endorse resources on screen time. It is history a school reader may still look for, told as history. It stays off the parent balance report, where only current sources are listed. Re-read both when the UK advice for ages 5 to 18 lands.
+## 27 December 2026: the "too soft" episode, six posts, no clinician named
+
+Justin asked for posts with our view on The Diary Of A CEO episode of 24 December. Weighed in `content/packs/2026-12-27-too-soft-episode/README.md`: GDC 156 to 159 and two for Facebook, each on a study we read, none quoting the episode, which nobody here has watched. The 29 July rule holds, so no clinician is named. 157 waits for Justin.
+Found on the way: our notes said praise raises motivation. For children the same 1999 review found no clear rise, so that line is corrected.
+
+## 27 December 2026: 30 cleared posts booked straight into Metricool
+
+Justin: "Yes check for duplicate." Claude booked them to 4 March and read the planner back, one of each. GDC 141 was booked while on hold and is back to a draft with publishing off. Lesson: read the document's current title in Drive on the day, not the list made earlier.
