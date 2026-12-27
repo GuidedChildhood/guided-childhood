@@ -33,8 +33,10 @@ before answering. Never pretend the literature is empty.
 This is the calibrated defence, and both camps in the academic reward wars concede the same cell.
 
 - The undermining effect is specific: it needs an EXPECTED, TANGIBLE reward for a task the child
-  already finds INTERESTING. The same meta analyses show verbal praise ENHANCES intrinsic motivation
-  (d = 0.33), unexpected rewards do nothing, and rewards for low interest tasks do not undermine,
+  already finds INTERESTING. The same meta analyses show verbal praise raises intrinsic motivation
+  across all ages (d = 0.33), but **not clearly in children** (d = 0.11, range minus 0.11 to 0.34,
+  corrected 27 December 2026 from the paper itself, so never say praise raises a child's motivation
+  on this source). Unexpected rewards do nothing, and rewards for low interest tasks do not undermine,
   because there is little intrinsic motivation to undermine. Chores are the canonical low interest
   task. Deci, Koestner and Ryan's own 1999 numbers carry every one of these boundary conditions, and
   Cameron and Pierce (1994, 96 studies) found the negative effect limited and easily avoided.

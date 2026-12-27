@@ -554,3 +554,12 @@ Justin chose to keep the repo public until there are 10 paying customers, so the
 ## 26 December 2026: the checks switch themselves on whether the repo is private
 
 Justin: wait for 10 paying customers before going private, and run the checks on every change until then, as public minutes are free. So nothing is switched by hand: every job in wiring, typecheck, indexnow and the decisions merge asks `github.event.repository.private`. Public, they run on every push and pull request as before. Private, they fall to the lean set of PR 2166 (about 950 minutes a month) the moment the visibility changes. `npm run guards` before a merge stays either way. PR 2167.
+
+## 27 December 2026: the "too soft" episode, six posts, no clinician named
+
+Justin asked for posts with our view on The Diary Of A CEO episode of 24 December. Weighed in `content/packs/2026-12-27-too-soft-episode/README.md`: GDC 156 to 159 and two for Facebook, each on a study we read, none quoting the episode, which nobody here has watched. The 29 July rule holds, so no clinician is named. 157 waits for Justin.
+Found on the way: our notes said praise raises motivation. For children the same 1999 review found no clear rise, so that line is corrected.
+
+## 27 December 2026: 30 cleared posts booked straight into Metricool
+
+Justin: "Yes check for duplicate." Claude booked them to 4 March and read the planner back, one of each. GDC 141 was booked while on hold and is back to a draft with publishing off. Lesson: read the document's current title in Drive on the day, not the list made earlier.
