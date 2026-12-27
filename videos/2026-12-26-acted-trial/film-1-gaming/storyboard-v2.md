@@ -34,3 +34,20 @@ About 34 seconds, eight acted beats, three real screens of about 2.5 seconds eac
 Four new clips at 35 credits each, 140 in all. The balance is about 10, so this
 needs a top up of at least 130. If a clip shows the boy's face or a logo it is
 made again, so 175 is the sensible figure to hold.
+
+## Built on 27 December 2026
+
+Justin topped up and the four clips were made (140 credits, no remakes). The cut is 42 seconds, not booked.
+
+| Beat | Job | Made from |
+| --- | --- | --- |
+| 4, kitchen table | 226b729e-fb88-4d5b-a2aa-85a0f260ee14 | the dad's sheet as the reference |
+| 5, the walk home | 1ab4d13e-2ba5-4d8c-90be-1ba10372059a | the dad's sheet as the reference |
+| 6, the tablet held out | 348bf6f7-dab0-4b88-8c9f-a7fe9b5aab70 | the last frame of clip one as the opening picture |
+| 7, the game starts | c77e3be5-8193-47f6-9eaa-cfb12c0abdf5 | the dad's sheet as the reference |
+
+Changes from the plan: the screens hold for 3 to 3.6 seconds, not 2.5, so the captions can be read. In beat 6 the dad nods and the Yes is shown on the real screen, with no phone in his hand. In beat 7 the camera is behind the sofa and a television is in shot, switched off.
+
+Checked on the frames: the boy is a hand in beat 6 and a hooded back in beats 5 and 7, never a face. No logo or text. Dad's mouth stays closed. His hair reads greyer from behind in beat 7.
+
+Not checked: nobody has watched it with sound. Loudness measured at about 15 LUFS.
