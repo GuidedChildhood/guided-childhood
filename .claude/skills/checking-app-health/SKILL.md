@@ -24,6 +24,7 @@ Things break quietly. A dead job writes no error, so look for what should have h
 4. Live site: home, stage check, sign in, the child view, the schools site. Look, on a phone size.
 5. Email: has each kind gone out when it should have? Count only, never read addresses.
 6. New errors since yesterday, grouped by cause.
+7. The nightly guards: the newest scheduled run of the Wiring workflow (`gh api "repos/GuidedChildhood/guided-childhood/actions/workflows/wiring.yml/runs?event=schedule&per_page=1"`). Red or missing is a finding. Once the repo is private nothing else looks at main after a merge, and GitHub may email the failure to nobody who reads it.
 
 ## Security
 

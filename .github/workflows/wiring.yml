@@ -1,4 +1,4 @@
-# The wiring check, on every push and pull request.
+# The wiring check.
 #
 # Health checks answer "is it up". This answers "is it connected", which is a
 # different question and the one that kept getting the wrong answer: a link to
@@ -6,23 +6,78 @@
 # a day that sends a child away and is never ticked. Every one of those passed
 # every health check, because the system was up and doing the wrong thing.
 #
-# No database, no secrets, no build. It reads the source and exits non zero, so
-# a broken wire cannot reach main without someone deciding to let it.
+# WHEN IT RUNS DEPENDS ON WHETHER THE REPO IS PUBLIC (Justin, 26 December 2026).
+# On a public repo GitHub's minutes cost nothing. On a private one there are
+# 2,000 a month, and the 30 days to 26 December used about 50,000: 1,437 runs
+# at about 43 billed minutes each, 37 of them the two browser jobs. Justin is
+# keeping the repo public until there are 10 paying customers, then it goes
+# private, and he wants to "stay at 0" once it does. So every job asks
+# `github.event.repository.private` and nobody has to remember to change this
+# file on the day:
+#
+#                  while PUBLIC                  once PRIVATE
+#   quick          every push and pull request   once a night
+#   checkin-guard  every push and pull request   Mondays
+#   wall-fit       every push and pull request   only from Run workflow, until
+#                                                the first school signs
+#
+# A job whose `if:` is false is skipped and bills nothing. Run workflow, in
+# the Actions tab, runs any one of the three or all of them on whichever
+# branch you pick, in either state.
+#
+# quick is ONE job. It was four, and GitHub bills each job rounded up to a
+# whole minute. `npm run guards` reads this file and runs the quick job's
+# steps in the session's own container, where minutes are always free. A
+# session runs it before it asks for a merge (CLAUDE.md, REVIEW STANDARD):
+# once the repo is private that is the only check before a merge, and
+# `npm run guards -- --slow` prints the browser commands for a change that
+# touches a lesson, the player, the tokens or a dev fixture.
+#
+# What private costs us: a broken wire can sit on main until the next morning,
+# and a slide cut off on the wall until someone runs the check. A failed
+# nightly run is emailed by GitHub, and the health sweep reads it.
 name: Wiring
 
 on:
   push:
     branches: [main]
   pull_request:
+  schedule:
+    - cron: '23 5 * * *'   # every night, 05:23 UTC: the quick job
+    - cron: '41 5 * * 1'   # Mondays, 05:41 UTC: checkin-guard
+  workflow_dispatch:
+    inputs:
+      job:
+        description: 'Which job to run'
+        type: choice
+        default: quick
+        options: [quick, checkin-guard, wall-fit, all]
+
+# A newer push to a pull request replaces the run before it. Everything else
+# queues, at most one waiting.
+concurrency:
+  group: wiring-${{ github.ref }}-${{ github.event.schedule || inputs.job || github.event_name }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
-  wiring:
+  # The quick guards. No database, no secrets, no build, no browser: they read
+  # the source and exit non zero. `npm run guards` runs exactly these steps, so
+  # keep every step a single `- run:` line.
+  quick:
+    if: >-
+      ((github.event_name == 'push' || github.event_name == 'pull_request') && !github.event.repository.private)
+      || github.event.schedule == '23 5 * * *' || inputs.job == 'quick' || inputs.job == 'all'
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+          cache: npm
+      # Most of these need no packages. The email, PDF and wording tests near
+      # the end do, and one install is cheaper than a second job.
+      - run: npm ci
       - run: node scripts/wiring-check.mjs
       # A public page missing from the sitemap is the same kind of broken wire:
       # up, and not connected to the list Google is handed. Plus the gum SEO
@@ -61,161 +116,13 @@ jobs:
       - run: node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types scripts/check-play-consumption.mjs
       - run: node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types scripts/check-muse-time-intent.mjs
 
-  # The check in guard, against the live component on the dev fixture.
-  #
-  # scripts/check-concern-dots.mjs is the only automated check of the daily
-  # check in card, and until 1 September 2026 it was wired into nothing: it
-  # had already gone stale against the shipped design twice, and a guard that
-  # only runs when someone remembers it is a comment, not a guard. The
-  # fixture at /dev/concern-scale renders the real ConcernCheckIn with static
-  # props and the guard mocks the save route, so this needs no database and
-  # no secrets, the same bar as the wiring check above.
-  checkin-guard:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-          cache: npm
-      - run: npm ci
-      # THE BROWSER INSTALL RETRIES (12 November 2026). On 11 November, from
-      # 13:51 to about 18:00 UTC, every run on main and every PR failed here
-      # and nowhere else: the runner could not resolve the Ubuntu mirrors, so
-      # apt could not fetch the browser's system fonts and no guard ran at
-      # all. Three tries twenty seconds apart ride out a short DNS blip. If
-      # the mirrors are still unreachable, the browser alone is installed and
-      # the job goes on; it prints a warning, because the slide measure was
-      # baselined with the system fonts, so read any new wall fit failure in
-      # that run with that in mind.
-      - name: Install the browser
-        run: |
-          for i in 1 2 3; do
-            npx playwright install --with-deps chromium && exit 0
-            echo "Browser install attempt $i failed, retrying in 20 seconds"
-            sleep 20
-          done
-          echo "::warning::The Ubuntu mirrors could not be reached. Installing the browser without its system fonts."
-          npx playwright install chromium
-      - name: Start the app and run the guards
-        run: |
-          # No GC_DEV_SLIDES here on purpose. The guards in this job want the
-          # dev route's own deck, and the one guard that needs real lessons
-          # moved to the wall-fit job below, which exports it before the server
-          # starts because the SERVER is the side that reads it.
-          npm run dev &
-          for i in $(seq 1 60); do
-            curl -sf -o /dev/null http://localhost:3000/dev/concern-scale && break
-            sleep 2
-          done
-          npm run checkin-guard
-          # The classroom wall's contrast, which rides here because it is the
-          # same shape of check and the app is already up. It has to RENDER:
-          # a source reading version of it was written first and was wrong
-          # three ways, because a gradient backdrop, an opacity group and a
-          # token alias are all invisible to anything that only reads the
-          # source. See the header of check-wall-contrast.mjs.
-          npm run wall-contrast-guard
-          # And once more with the teacher's chrome: the arc rail and the
-          # presenter bar carry labels only a teacher reads, and a label only
-          # a teacher reads still has to clear AA.
-          GC_WALL_QUERY='&teacher=1' npm run wall-contrast-guard
-          # Every screen survives Larger Text. The root follows the iOS
-          # Dynamic Type dial on purpose (shared/tokens.css), and 44 screens
-          # were clean at normal size and broken at the top of the dial. This
-          # renders every fixture both ways and holds the known list in
-          # scripts/larger-text-baseline.json, which only ever gets shorter.
-          npm run larger-text-guard
-
-  # DOES THE SLIDE FIT ON THE WALL? Every slide of every lesson through the real
-  # player at projector size, measuring the stage's own scroll box. A static word
-  # count provably cannot see this: council-checks measures each card against the
-  # ceiling one at a time, so four cards that each fit can still be cut in half
-  # together. See the header of check-wall-fit.mjs.
-  #
-  # ITS OWN JOB, because of what it costs. 1716 measurements through a real
-  # browser took 23m46s of a 24m checkin-guard on 21 September 2026, while the
-  # wiring and concern guards in the same run finished in 24 and 25 seconds and
-  # then sat behind it. Waiting twenty four minutes to learn that lint passed is
-  # how people stop reading CI. Split out, the fast guards report in under a
-  # minute and this one takes as long as it takes.
-  #
-  # NOT a paths filter, which was the cheaper option and the wrong one. The
-  # inputs are the lesson content, the player, the wall scale, the tokens and
-  # the dev route, and a list like that is easy to get one entry wrong. A guard
-  # that quietly stops running is worse than a guard that is slow.
-  wall-fit:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-          cache: npm
-      - run: npm ci
-      # THE BROWSER INSTALL RETRIES (12 November 2026). On 11 November, from
-      # 13:51 to about 18:00 UTC, every run on main and every PR failed here
-      # and nowhere else: the runner could not resolve the Ubuntu mirrors, so
-      # apt could not fetch the browser's system fonts and no guard ran at
-      # all. Three tries twenty seconds apart ride out a short DNS blip. If
-      # the mirrors are still unreachable, the browser alone is installed and
-      # the job goes on; it prints a warning, because the slide measure was
-      # baselined with the system fonts, so read any new wall fit failure in
-      # that run with that in mind.
-      - name: Install the browser
-        run: |
-          for i in 1 2 3; do
-            npx playwright install --with-deps chromium && exit 0
-            echo "Browser install attempt $i failed, retrying in 20 seconds"
-            sleep 20
-          done
-          echo "::warning::The Ubuntu mirrors could not be reached. Installing the browser without its system fonts."
-          npx playwright install chromium
-      - name: Start the app and measure every slide
-        run: |
-          # GC_DEV_SLIDES is read by the SERVER, in app/dev/lesson-player/page.tsx,
-          # so it is exported before `next dev` rather than set on the guard. Set
-          # on the guard alone, the server falls back to its hardcoded sample deck
-          # and all 29 lessons get measured as the same 21 demo slides, which is
-          # exactly what happened and took an evening to find. The guard writes a
-          # sentinel and refuses to measure unless it comes back in the DOM, so
-          # that failure now exits 2 naming the cause instead of passing.
-          export GC_DEV_SLIDES=/tmp/gc-dev-slides.json
-          npm run dev &
-          for i in $(seq 1 60); do
-            curl -sf -o /dev/null http://localhost:3000/dev/concern-scale && break
-            sleep 2
-          done
-
-          # The helpline guard rides on the same server and the same fixture, so
-          # it costs one boot rather than a second job. Twelve measurements, a
-          # few seconds, and it goes FIRST: if a child cannot read a helpline
-          # number off the wall, that should be at the top of the log and not
-          # twenty four minutes down it.
-          #
-          # Exit codes are collected rather than allowed to short circuit. With
-          # bash -e a red helpline guard would skip the wall fit run entirely,
-          # so one push would report one problem and the next would report the
-          # other. Both run, both are reported, the job fails if either did.
-          rc=0
-          npm run helpline-guard || rc=1
-          npm run wall-fit-guard || rc=1
-          exit $rc
-
-  # The two guards on the join between what a parent answers and what the
-  # daily check in asks about.
-  #
-  # Both existed as scripts anybody could run and nothing did run, which is a
-  # comment rather than a guard, and this join has broken silently three times
-  # (see the header of check-baseline-seed). No database, no build, no
-  # secrets: they read the source and reproduce the mapping.
-  concern-guards:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
+      # The two guards on the join between what a parent answers and what the
+      # daily check in asks about.
+      #
+      # Both existed as scripts anybody could run and nothing did run, which is a
+      # comment rather than a guard, and this join has broken silently three times
+      # (see the header of check-baseline-seed). No database, no build, no
+      # secrets: they read the source and reproduce the mapping.
       # No database, no build, no browser: it reads the source. The token guard
       # rides here because it is the same shape of check, a thing that cannot
       # fail typechecking and cannot be seen without opening a browser.
@@ -839,19 +746,10 @@ jobs:
       # fails and names the token it already is. See check-hex-ratchet.mjs.
       - run: node scripts/check-hex-ratchet.mjs
 
-  # THE LINKS IN OUR EMAILS THAT KNOW WHO THEY WERE SENT TO. The lead stop and
-  # starter links carry a sealed token, the pilot letter's licence link a
-  # random one (migration 387), and none may carry a name or an address. These
-  # import the real email module, which needs its packages, hence npm ci.
-  privacy-links:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-          cache: npm
-      - run: npm ci
+      # THE LINKS IN OUR EMAILS THAT KNOW WHO THEY WERE SENT TO. The lead stop and
+      # starter links carry a sealed token, the pilot letter's licence link a
+      # random one (migration 387), and none may carry a name or an address. These
+      # import the real email module, which needs its packages, hence npm ci.
       - run: npm run privacy-links-test
       # The Requirement checker's emailed PDF and its confirm and stop links
       # (migration 421): the PDF lists only the lines that apply, carries no
@@ -873,16 +771,9 @@ jobs:
       # source through the TypeScript parser, which needs the packages.
       - run: npm run ai-tells-site
 
-  # WHAT POSTHOG MAY SEE. lib/analytics/posthog-policy.ts is the before_send
-  # that keeps the child's pages, the codes in a URL and anything typed out of
-  # analytics. Its tests are plain node, so no npm ci.
-  analytics-policy:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
+      # WHAT POSTHOG MAY SEE. lib/analytics/posthog-policy.ts is the before_send
+      # that keeps the child's pages, the codes in a URL and anything typed out of
+      # analytics. Its tests are plain node, so no npm ci.
       - run: node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/analytics/posthog-policy.test.ts lib/analytics/ai-source.test.ts
       # The free check on the app safety pages: never a score, never a verdict,
       # and the page addresses parse to our pages and nothing else. The kept
@@ -892,3 +783,152 @@ jobs:
       # slugs about the post, never an email or a number, and the database
       # checking the same pattern. Plain node too.
       - run: node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/video/utm.test.ts
+
+  # The check in guard, against the live component on the dev fixture.
+  #
+  # scripts/check-concern-dots.mjs is the only automated check of the daily
+  # check in card, and until 1 September 2026 it was wired into nothing: it
+  # had already gone stale against the shipped design twice, and a guard that
+  # only runs when someone remembers it is a comment, not a guard. The
+  # fixture at /dev/concern-scale renders the real ConcernCheckIn with static
+  # props and the guard mocks the save route, so this needs no database and
+  # no secrets, the same bar as the wiring check above.
+  checkin-guard:
+    if: >-
+      ((github.event_name == 'push' || github.event_name == 'pull_request') && !github.event.repository.private)
+      || github.event.schedule == '41 5 * * 1' || inputs.job == 'checkin-guard' || inputs.job == 'all'
+    timeout-minutes: 45
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      # THE BROWSER INSTALL RETRIES (12 November 2026). On 11 November, from
+      # 13:51 to about 18:00 UTC, every run on main and every PR failed here
+      # and nowhere else: the runner could not resolve the Ubuntu mirrors, so
+      # apt could not fetch the browser's system fonts and no guard ran at
+      # all. Three tries twenty seconds apart ride out a short DNS blip. If
+      # the mirrors are still unreachable, the browser alone is installed and
+      # the job goes on; it prints a warning, because the slide measure was
+      # baselined with the system fonts, so read any new wall fit failure in
+      # that run with that in mind.
+      - name: Install the browser
+        run: |
+          for i in 1 2 3; do
+            npx playwright install --with-deps chromium && exit 0
+            echo "Browser install attempt $i failed, retrying in 20 seconds"
+            sleep 20
+          done
+          echo "::warning::The Ubuntu mirrors could not be reached. Installing the browser without its system fonts."
+          npx playwright install chromium
+      - name: Start the app and run the guards
+        run: |
+          # No GC_DEV_SLIDES here on purpose. The guards in this job want the
+          # dev route's own deck, and the one guard that needs real lessons
+          # moved to the wall-fit job below, which exports it before the server
+          # starts because the SERVER is the side that reads it.
+          npm run dev &
+          for i in $(seq 1 60); do
+            curl -sf -o /dev/null http://localhost:3000/dev/concern-scale && break
+            sleep 2
+          done
+          npm run checkin-guard
+          # The classroom wall's contrast, which rides here because it is the
+          # same shape of check and the app is already up. It has to RENDER:
+          # a source reading version of it was written first and was wrong
+          # three ways, because a gradient backdrop, an opacity group and a
+          # token alias are all invisible to anything that only reads the
+          # source. See the header of check-wall-contrast.mjs.
+          npm run wall-contrast-guard
+          # And once more with the teacher's chrome: the arc rail and the
+          # presenter bar carry labels only a teacher reads, and a label only
+          # a teacher reads still has to clear AA.
+          GC_WALL_QUERY='&teacher=1' npm run wall-contrast-guard
+          # Every screen survives Larger Text. The root follows the iOS
+          # Dynamic Type dial on purpose (shared/tokens.css), and 44 screens
+          # were clean at normal size and broken at the top of the dial. This
+          # renders every fixture both ways and holds the known list in
+          # scripts/larger-text-baseline.json, which only ever gets shorter.
+          npm run larger-text-guard
+
+  # DOES THE SLIDE FIT ON THE WALL? Every slide of every lesson through the real
+  # player at projector size, measuring the stage's own scroll box. A static word
+  # count provably cannot see this: council-checks measures each card against the
+  # ceiling one at a time, so four cards that each fit can still be cut in half
+  # together. See the header of check-wall-fit.mjs.
+  #
+  # ITS OWN JOB, because of what it costs. 1716 measurements through a real
+  # browser took 23m46s of a 24m checkin-guard on 21 September 2026, while the
+  # wiring and concern guards in the same run finished in 24 and 25 seconds and
+  # then sat behind it. Waiting twenty four minutes to learn that lint passed is
+  # how people stop reading CI. Split out, the fast guards report in under a
+  # minute and this one takes as long as it takes.
+  #
+  # NOT a paths filter, which was the cheaper option and the wrong one. The
+  # inputs are the lesson content, the player, the wall scale, the tokens and
+  # the dev route, and a list like that is easy to get one entry wrong. A guard
+  # that quietly stops running is worse than a guard that is slow.
+  wall-fit:
+    if: >-
+      ((github.event_name == 'push' || github.event_name == 'pull_request') && !github.event.repository.private)
+      || inputs.job == 'wall-fit' || inputs.job == 'all'
+    timeout-minutes: 45
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      # THE BROWSER INSTALL RETRIES (12 November 2026). On 11 November, from
+      # 13:51 to about 18:00 UTC, every run on main and every PR failed here
+      # and nowhere else: the runner could not resolve the Ubuntu mirrors, so
+      # apt could not fetch the browser's system fonts and no guard ran at
+      # all. Three tries twenty seconds apart ride out a short DNS blip. If
+      # the mirrors are still unreachable, the browser alone is installed and
+      # the job goes on; it prints a warning, because the slide measure was
+      # baselined with the system fonts, so read any new wall fit failure in
+      # that run with that in mind.
+      - name: Install the browser
+        run: |
+          for i in 1 2 3; do
+            npx playwright install --with-deps chromium && exit 0
+            echo "Browser install attempt $i failed, retrying in 20 seconds"
+            sleep 20
+          done
+          echo "::warning::The Ubuntu mirrors could not be reached. Installing the browser without its system fonts."
+          npx playwright install chromium
+      - name: Start the app and measure every slide
+        run: |
+          # GC_DEV_SLIDES is read by the SERVER, in app/dev/lesson-player/page.tsx,
+          # so it is exported before `next dev` rather than set on the guard. Set
+          # on the guard alone, the server falls back to its hardcoded sample deck
+          # and all 29 lessons get measured as the same 21 demo slides, which is
+          # exactly what happened and took an evening to find. The guard writes a
+          # sentinel and refuses to measure unless it comes back in the DOM, so
+          # that failure now exits 2 naming the cause instead of passing.
+          export GC_DEV_SLIDES=/tmp/gc-dev-slides.json
+          npm run dev &
+          for i in $(seq 1 60); do
+            curl -sf -o /dev/null http://localhost:3000/dev/concern-scale && break
+            sleep 2
+          done
+
+          # The helpline guard rides on the same server and the same fixture, so
+          # it costs one boot rather than a second job. Twelve measurements, a
+          # few seconds, and it goes FIRST: if a child cannot read a helpline
+          # number off the wall, that should be at the top of the log and not
+          # twenty four minutes down it.
+          #
+          # Exit codes are collected rather than allowed to short circuit. With
+          # bash -e a red helpline guard would skip the wall fit run entirely,
+          # so one push would report one problem and the next would report the
+          # other. Both run, both are reported, the job fails if either did.
+          rc=0
+          npm run helpline-guard || rc=1
+          npm run wall-fit-guard || rc=1
+          exit $rc
