@@ -1,7 +1,7 @@
 // Reads new comments on the family Instagram account (@guidedchildhood) and
 // prints them as JSON, for the comment alerts routine
-// (content/analytics/ig-comment-alerts.md). It only reads. It never replies,
-// hides or deletes anything.
+// (content/analytics/ig-comment-alerts.md). It only reads. Posting is done by
+// reply.mjs, and only after Justin says ok. Nothing here hides or deletes.
 //
 // The Meta token is never in this file or in the environment: the cloud
 // proxy adds it to every request to graph.facebook.com. Locally, set
@@ -55,6 +55,7 @@ for (const m of media.data || []) {
     if (ig.username && k.username === ig.username) continue;
     const answered = (k.replies?.data || []).some((r) => r.username === ig.username);
     out.push({
+      id: k.id,
       post: (m.caption || '').split('\n')[0].slice(0, 80),
       permalink: m.permalink,
       username: k.username,
