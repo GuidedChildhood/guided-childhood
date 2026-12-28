@@ -206,6 +206,9 @@ Found on the way: our notes said praise raises motivation. For children the same
 
 Justin: "Yes check for duplicate." Claude booked them to 4 March and read the planner back, one of each. GDC 141 was booked while on hold and is back to a draft with publishing off. Lesson: read the document's current title in Drive on the day, not the list made earlier.
 
+## 28 December 2026: the Sunday review had been stock text, not DiGi
+
+The health sweep found six of the eight newest weekly reviews were the built in template, four from before the spend limit. The cap of 700 tokens left the model no room to think and write, the fault DiGi's word already had. Now 6000, and a Sunday when DiGi wrote none of them is a failed run with its reason. Seen in passing, not changed: other calls on the same model with caps of 160 to 800, such as the Sunday plan and homework help.
 ## 28 December 2026: one search playbook, and a monthly loop that proposes changes to it
 
 Justin: "lets build a skill loop that knows every seo tactic and updates if we think good idea but not break any seo rules." `.claude/skills/seo-playbook/` holds every tactic as USE, CARE or NEVER with Google's or Bing's own page as the source. The Monday session checks its fixes against it, and on the first Monday of the month reads the official pages again and proposes changes. Nothing in the list changes without his yes, except a tactic that a source moves to NEVER. No new schedule, no site change. The first read found six points (FAQ rich results gone since May, llms.txt not needed by Google, the forty page box needs care) (changelog.md). Justin said yes to all six the same day; the search lens no longer scores llms.txt or FAQ data.

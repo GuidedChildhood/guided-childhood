@@ -1,5 +1,5 @@
 import { createAdminClient } from '@/lib/supabase/admin'
-import { firstText } from '@/lib/digi/text'
+import { readReviewReply, REVIEW_MAX_TOKENS } from '@/lib/digi/weekly-review-reply'
 import { DIGI_MODEL, DIGI_MODEL_FALLBACKS } from '@/lib/config/digi'
 import { ROUTINE_PACKS } from '@/lib/quests/routines'
 import { STAR_MINUTES } from '@/lib/quests/templates'
@@ -17,7 +17,7 @@ import Anthropic from '@anthropic-ai/sdk'
 
 const anthropic = new Anthropic({
   apiKey: process.env.ANTHROPIC_API_KEY ?? 'build-placeholder',
-  timeout: 60_000,
+  timeout: 90_000,
   maxRetries: 1,
 })
 
@@ -279,8 +279,11 @@ async function gatherOpenWorries(userId: string, ageBands: (string | null)[]): P
   }
 }
 
-async function generateReview(stats: WeekStats, reflections: string[] = [], open: OpenWorries = { labels: [], proven: '' }): Promise<Omit<WeeklyReview, 'week_start' | 'stats'>> {
-  if (!process.env.ANTHROPIC_API_KEY) return templateReview(stats)
+async function generateReview(stats: WeekStats, reflections: string[] = [], open: OpenWorries = { labels: [], proven: '' }, onTemplate: (reason: string) => void = () => {}): Promise<Omit<WeeklyReview, 'week_start' | 'stats'>> {
+  if (!process.env.ANTHROPIC_API_KEY) {
+    onTemplate('no API key')
+    return templateReview(stats)
+  }
 
   const routineList = ROUTINE_PACKS.map(p => `${p.key} (${p.name})`).join(', ')
   const reflectionBlock = reflections.length
@@ -316,30 +319,33 @@ Return ONLY compact JSON, no prose around it:
 {"summary":"2 to 3 warm sentences on how the week went, specific to these numbers","watch_for":"one gentle, optional thing worth a glance, or null if nothing","suggestion":"one short concrete thing to set up for next week","suggestion_routine":"one routine key from the list that best fits, or null"}`
 
   const models = [DIGI_MODEL, ...DIGI_MODEL_FALLBACKS.filter(m => m !== DIGI_MODEL)]
+  let failure = 'no model answered'
   for (const model of models) {
     try {
-      const msg = await anthropic.messages.create({ model, max_tokens: 700, messages: [{ role: 'user', content: prompt }] })
-      const raw = firstText(msg)
-      const json = raw.slice(raw.indexOf('{'), raw.lastIndexOf('}') + 1)
-      const parsed = JSON.parse(json) as Partial<Omit<WeeklyReview, 'week_start' | 'stats'>>
+      const msg = await anthropic.messages.create({ model, max_tokens: REVIEW_MAX_TOKENS, messages: [{ role: 'user', content: prompt }] })
+      const parsed = readReviewReply(msg)
       const validRoutine = ROUTINE_PACKS.some(p => p.key === parsed.suggestion_routine)
       return {
-        summary: (parsed.summary ?? '').trim() || templateReview(stats).summary,
+        summary: parsed.summary.trim(),
         watch_for: parsed.watch_for?.trim() || null,
         suggestion: parsed.suggestion?.trim() || null,
         suggestion_routine: validRoutine ? parsed.suggestion_routine! : null,
       }
     } catch (err) {
+      failure = err instanceof Error ? err.message : String(err)
       const modelError = err instanceof Anthropic.APIError && (err.status === 404 || err.status === 400)
       if (!modelError) break
     }
   }
+  onTemplate(failure)
   return templateReview(stats)
 }
 
 // Build (or rebuild) this week's review for one family and store it. Idempotent
 // on (user_id, week_start): a re-run refreshes the same row rather than adding.
-export async function buildWeeklyReview(userId: string, now = new Date()): Promise<WeeklyReview> {
+// `onTemplate` hears why, when the stock template stood in for the model. The
+// parent still gets a review either way; the cron needs to know it was not DiGi.
+export async function buildWeeklyReview(userId: string, now = new Date(), onTemplate?: (reason: string) => void): Promise<WeeklyReview> {
   const weekStart = mondayOf(now)
   const stats = await gatherWeek(userId, weekStart)
 
@@ -363,7 +369,7 @@ export async function buildWeeklyReview(userId: string, now = new Date()): Promi
     .slice(0, 5)
 
   const open = await gatherOpenWorries(userId, stats.ageBands)
-  const body = await generateReview(stats, reflections, open)
+  const body = await generateReview(stats, reflections, open, onTemplate)
   const review: WeeklyReview = { week_start: weekStart, stats, ...body }
 
   await admin.from('digi_weekly_reviews').upsert({
