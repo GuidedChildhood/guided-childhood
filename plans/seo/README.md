@@ -56,7 +56,10 @@ CARE means the plan line says how it stays inside the rule, and a tactic not
 on the list is a proposal first. On the first Monday of the month, and after
 any core or spam update finishes, run the update loop in that skill's
 SKILL.md. Its proposals go in part 4, one line each, and nothing changes in
-the list until Justin says yes.
+the list until Justin says yes. Adopted 28 December 2026: read the generative
+AI report in Search Console and the AI Performance report in Bing Webmaster
+Tools with the Monday numbers, once Justin confirms each shows in his account;
+and read Bing's own guidelines page on the first loop run.
 
 **Leave the crawler out of every visit count** (8 December 2026). One crawler
 from Singapore, desktop Chrome with a new viewport each time, one page per
