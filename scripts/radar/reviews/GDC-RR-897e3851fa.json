@@ -1,0 +1,75 @@
+{
+  "reviewedAt": "2026-12-24T09:28:50Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 24 December 2026",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-897e3851fa",
+  "editorialPriority": "LOW",
+  "urgency": "None.",
+  "recommendedAudience": "Nobody.",
+  "verdict": "REJECT",
+  "verifiedStatistics": [
+    "1,940 publications indexed from 1974 to 2024",
+    "North America and Europe account for approximately 90 percent of publications"
+  ],
+  "reviewBasis": "The stored abstract was read and matches the Crossref date of 13 December 2026. The study is a count of publications, so the abstract states its whole design and result. The full text was not read because nothing in a bibliometric map could carry a parent facing claim.",
+  "claims": [
+    {
+      "claim": "The analysis covers 1,940 publications indexed in MEDLINE, Scopus and Web of Science from 1974 to 2024.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Methods."
+    },
+    {
+      "claim": "Research output is concentrated in high income regions, about 90 percent from North America and Europe.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results. It describes where research is published, not what happens to children."
+    },
+    {
+      "claim": "Research on bullying has shifted toward cyberbullying and mental health outcomes.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results. A description of research topics, not of children."
+    }
+  ],
+  "limitations": [
+    "A bibliometric map of publications, no child, no outcome, no intervention.",
+    "The authors warn the findings should not be read as definitive evidence of research silos.",
+    "Indexed papers only, three databases."
+  ],
+  "contradictoryEvidence": [
+    "The authors themselves say the home and school divide in the literature should not be read as definitive."
+  ],
+  "whatThisDoesNotProve": [
+    "Anything about how common bullying is or what reduces it.",
+    "That cyberbullying is rising.",
+    "Anything about our product."
+  ],
+  "mediaMisrepresentation": "Not searched. A headline about bullying research shifting online could be read as bullying shifting online, which this does not show.",
+  "gdcBeliefs": [
+    "Evidence or silence: a map of what researchers publish tells a parent nothing about their child."
+  ],
+  "evidenceConfidence": "HIGH that the paper counts publications. NONE as a GDC story.",
+  "unresolvedQuestions": [],
+  "verification": {
+    "originalSource": "The stored abstract of the Trauma, Violence and Abuse article, matched against the Crossref record. The full text was not read.",
+    "publicationDate": "Published online 13 December 2026, matching Crossref and the stored record.",
+    "statisticsAndDenominators": "1,940 publications from 1974 to 2024 and about 90 percent from North America and Europe. These are counts of papers, not of children.",
+    "sampleAndPopulation": "No participants. The unit is a published paper in MEDLINE, Scopus or Web of Science.",
+    "researchDesign": "Bibliometric study with topic modelling, using R based tools and network visualisation, as the abstract states.",
+    "correlationOrCausation": "None. It describes the research literature and makes no claim about children or any cause.",
+    "counterEvidence": "The authors caution against reading the home and school divide as definitive. No outside search was run.",
+    "strongestObjection": "A careful sceptic would say a count of papers is evidence about researchers, not about children, and so cannot be evidence for anything we teach.",
+    "practicalImplications": "None. It does not touch a lesson, a script or the parent tool.",
+    "claimsNotToMake": "Do not say bullying has moved online, that it is more common, or that research has found anything about what protects children."
+  },
+  "notQuotable": [
+    "Any statement about bullying prevalence or direction"
+  ]
+}

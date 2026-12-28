@@ -1,0 +1,83 @@
+{
+  "reviewedAt": "2026-12-24T09:28:50Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 24 December 2026",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-88df3cefb7",
+  "editorialPriority": "LOW",
+  "urgency": "None.",
+  "recommendedAudience": "Nobody.",
+  "verdict": "REJECT",
+  "verifiedStatistics": [
+    "352 pupils in Grades 4 and 5 from two public primary schools, 176 exposed and 176 unexposed, in one eastern Chinese city, 2022 to 2023",
+    "Backward digit span, Hedges g 0.29 (95 percent CI 0.07 to 0.51)",
+    "Total daily screen time 15.1 minutes higher in the exposed group (95 percent CI 5.8 to 24.4)",
+    "Maths scores g 0.20 (95 percent CI minus 0.02 to 0.42), not significant"
+  ],
+  "reviewBasis": "The Frontiers full text was read in this run for its first 100,000 of about 169,000 characters, covering design, groups, results and the authors stated limitations. The later discussion was not read. The publication date, 22 December 2026, matches Crossref and the stored record.",
+  "claims": [
+    {
+      "claim": "A retrospective cohort of 352 Grade 4 and 5 pupils from two schools compared 176 who used an AI personalised learning platform at least 24 times with 176 who had no account.",
+      "status": "VERIFIED",
+      "basis": "Full text, Methods."
+    },
+    {
+      "claim": "Exposed pupils scored somewhat higher on backward digit span (g 0.29, 0.07 to 0.51), and the worst case imputation gave 0.21.",
+      "status": "VERIFIED",
+      "basis": "Full text, Results. The abstract gives the interval as 0.01 to 0.43 while the table is reported as minus 0.01, so the source disagrees with itself."
+    },
+    {
+      "claim": "Exposed pupils had about 15 minutes more screen time a day and no clear link with maths scores.",
+      "status": "VERIFIED",
+      "basis": "Full text, Results, 15.1 minutes (5.8 to 24.4) and g 0.20 (minus 0.02 to 0.42)."
+    }
+  ],
+  "limitations": [
+    "Retrospective, school chosen exposure, so only association and residual confounding is likely, as the authors say.",
+    "Two schools in one Chinese city, not a UK sample.",
+    "The authors say it was underpowered for small effects, the analysis was not preregistered and the scales were not revalidated.",
+    "The source reports a confidence interval that crosses zero in one place and not in another.",
+    "The platform use logs capture time, not attention or learning."
+  ],
+  "contradictoryEvidence": [
+    "The authors report no link with academic performance and a borderline result after worst case imputation, with a modest E value of 1.92."
+  ],
+  "whatThisDoesNotProve": [
+    "That AI learning platforms improve thinking or wellbeing.",
+    "That they harm it.",
+    "Anything about UK pupils, homework help from a chatbot, or our product."
+  ],
+  "mediaMisrepresentation": "Not searched. A positive headline about AI and memory would overreach, and so would a screen time warning from a non significant fatigue difference.",
+  "gdcBeliefs": [
+    "Evidence or silence: a small, inconsistent, school chosen comparison is not a finding we can stand behind.",
+    "It would flatter the idea that guided AI use helps, so it gets more scrutiny, and it fails it."
+  ],
+  "evidenceConfidence": "HIGH that the design is weak and the source is internally inconsistent. NONE as a GDC story.",
+  "unresolvedQuestions": [
+    "Does a larger, preregistered study of a similar platform report the same pattern?"
+  ],
+  "verification": {
+    "originalSource": "The Frontiers in Public Health full text, first 100,000 of about 169,000 characters, read in this run, plus the stored Crossref abstract.",
+    "publicationDate": "Published 22 December 2026 on the Frontiers page, matching Crossref and the stored record.",
+    "statisticsAndDenominators": "352 pupils, 176 per group, 12 natural classes, after 144 of 496 records were excluded. Effects are Hedges g between 0.20 and 0.31 and screen time 15.1 minutes more a day. Visual fatigue 11.4 percent against 6.3 percent, risk ratio 1.72 (0.89 to 3.32), not significant.",
+    "sampleAndPopulation": "Pupils in Grades 4 and 5 in two public primary schools in an eastern Chinese city, 2022 to 2023. Not UK, and the schools chose which classes got the platform.",
+    "researchDesign": "Retrospective cohort from school records and platform logs, inverse probability weighting, linear mixed models, Benjamini Hochberg correction and an E value.",
+    "correlationOrCausation": "Association only. The authors say not to make any deterministic inference about causality, and exposure was not assigned by the researchers.",
+    "counterEvidence": "The authors own worst case analysis was borderline and the maths result was null. No outside search was run.",
+    "strongestObjection": "A careful sceptic would say two schools, class level selection, underpowered tests and a source that contradicts its own interval make every number here too fragile to repeat to a parent.",
+    "practicalImplications": "None we should act on. It does not test a chatbot used for homework, and it neither supports nor disturbs our AI lessons.",
+    "claimsNotToMake": "Do not say AI platforms improve memory or anxiety, that they raise screen time or eye strain, or give any effect size to parents."
+  },
+  "notQuotable": [
+    "Every figure in the paper",
+    "The headline sounding result on digit span"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-23",
+ "startedAt": "2026-12-23T09:23:18.494Z",
+ "stages": [
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": null,
+   "at": "2026-12-23T09:23:18.494Z",
+   "commit": "8cc5117c",
+   "attempts": 1
+  },
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "documents": 0,
+    "note": "the inbox held no new document"
+   },
+   "at": "2026-12-23T09:23:18.530Z",
+   "commit": "8cc5117c",
+   "attempts": 1
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 10,
+    "total": 419
+   },
+   "at": "2026-12-23T09:27:10.256Z",
+   "commit": "8cc5117c",
+   "attempts": 1
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 4,
+    "confirmed": 4,
+    "unconfirmed": []
+   },
+   "at": "2026-12-23T09:27:11.235Z",
+   "commit": "8cc5117c",
+   "attempts": 1
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "3 reviewed, 0 cleared. cf676bfd18 REJECT (position paper, no data, full text read), 29464bc814 REJECT (120 children, one school, crude odds ratio, full text read), 1e5c1cc0c3 HOLD (US ACEs survey, abstract only, publisher text unreachable). None came through the inbox: ChatGPT left no CANDIDATES document today. 80 wait for tomorrow"
+   ],
+   "detail": null,
+   "at": "2026-12-23T09:30:23.563Z",
+   "commit": "8cc5117c",
+   "attempts": 2
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [],
+    "alreadyCurrent": [],
+    "duplicateCheck": {},
+    "queue": []
+   },
+   "at": "2026-12-23T09:30:23.774Z",
+   "commit": "8cc5117c",
+   "attempts": 1
+  },
+  {
+   "stage": "DRIVE SYNC",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "sync state CURRENT, all copies BYTE IDENTICAL, no story cleared today so nothing new to copy. Inbox held no new CANDIDATES (latest 16 Dec), no daily brief in the briefing folder since 16 Nov, no CHATGPT FEEDBACK document. Docs from the 09:21 sweep (137, 138 CLAUDE REVIEWED) are finished and left alone"
+   ],
+   "detail": null,
+   "at": "2026-12-23T09:30:34.167Z",
+   "commit": "8cc5117c",
+   "attempts": 1
+  },
+  {
+   "stage": "APPROVAL DESK",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "unchanged: GDC-089 and GDC-107 ready for Justin, six approved and waiting for links"
+   ],
+   "detail": null,
+   "at": "2026-12-23T09:30:34.354Z",
+   "commit": "8cc5117c",
+   "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "afternoon run: Stage 2 folder holds no PACK awaiting QA; ChatGPT's 11:00 write status says zero new packs"
+   ],
+   "detail": null,
+   "at": "2026-12-23T13:23:24.870Z",
+   "commit": "4383ad85",
+   "attempts": 2
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "ChatGPT 11:00 wrote zero new packs (handoff 49h old, WHAT TO WRITE empty); 14:30 step not visible from here"
+   ],
+   "detail": null,
+   "at": "2026-12-23T13:23:24.994Z",
+   "commit": "4383ad85",
+   "attempts": 1
+  }
+ ],
+ "updatedAt": "2026-12-23T13:23:25.032Z"
+}

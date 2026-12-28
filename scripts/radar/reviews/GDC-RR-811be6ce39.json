@@ -1,0 +1,91 @@
+{
+  "reviewedAt": "2026-12-25T09:27:00Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 25 December 2026",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change. The paper is about parental controls on other AI tools, not about DiGi.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-811be6ce39",
+  "verdict": "HOLD",
+  "editorialPriority": "LOW",
+  "verifiedStatistics": [
+    "24 GenAI tools analysed by app walkthrough, which the authors split as 21 child specific tools plus 3 platform level parental control systems",
+    "281 US parents analysed in the survey, recruited through Prolific, from 299 completions with 18 excluded for inconsistent answers",
+    "21 children aged 6 to 11 in one co-operative inquiry session at KidsTeam UW in July 2026"
+  ],
+  "reviewBasis": "The arXiv abstract page and the HTML version of the manuscript were read in this run. The HTML text ran to about 194,000 characters and only the first 100,000 were read, so the limitations section (6.2) was not read. The abstract page does not state acceptance at CHI 2027, so the candidate's publisher line is unconfirmed.",
+  "claims": [
+    {
+      "claim": "The app walkthroughs covered 24 GenAI tools.",
+      "status": "QUALIFIED",
+      "basis": "Section 3 says 21 child specific tools, with 3 platform level control systems listed separately. 24 is the abstract's total, so any post must not say 24 apps."
+    },
+    {
+      "claim": "The parent survey analysed responses from 281 parents.",
+      "status": "VERIFIED",
+      "basis": "Section 4.2. US Prolific parents, 281 analysed of 299."
+    },
+    {
+      "claim": "The child inquiry involved 21 children aged 6 to 11.",
+      "status": "VERIFIED",
+      "basis": "Section 5.1.1. One session, recruited by mailing list and snowball sampling."
+    },
+    {
+      "claim": "Most GenAI parental controls rely on restriction and monitoring with little opportunity for co-use.",
+      "status": "QUALIFIED",
+      "basis": "Introduction. A description of a snapshot of tools, not a measured effect."
+    }
+  ],
+  "limitations": [
+    "Preprint, not peer reviewed. Acceptance at CHI 2027 is the sender's claim and is not on the arXiv page.",
+    "US sample of parents recruited online, not a UK or representative sample.",
+    "One session with 21 children, recruited through a design group.",
+    "A snapshot of selected tools in 2026, which change quickly.",
+    "The authors' limitations section was not read in this run."
+  ],
+  "contradictoryEvidence": [
+    "None searched for in this run. The paper itself notes that non use among older children may reflect parental restriction, lack of interest or parental unawareness."
+  ],
+  "whatThisDoesNotProve": [
+    "That any control protects a child or that co-use improves outcomes.",
+    "That UK parents want what US parents in this sample asked for.",
+    "That our product is better than the tools described."
+  ],
+  "mediaMisrepresentation": "Not searched. The likely misreading is a headline that AI parental controls are failing, which a snapshot of tools cannot show.",
+  "gdcBeliefs": [
+    "Evidence or silence: this is a design and preferences study with no outcome measured.",
+    "Connection is the protection: the co-use theme fits, but the paper does not test it."
+  ],
+  "evidenceConfidence": "MEDIUM that the sample figures are as stated. LOW as a story we could post.",
+  "urgency": "None.",
+  "recommendedAudience": "Nobody for now. Reconsider if it is peer reviewed and the limitations section is read, and only for a school or safeguarding audience asking about AI tools.",
+  "unresolvedQuestions": [
+    "Is it accepted at CHI 2027, and does the final version change any figure?",
+    "What does section 6.2 say?",
+    "Is there a UK sample on parents and children using AI chatbots?"
+  ],
+  "verification": {
+    "originalSource": "The arXiv abstract page and the arXiv HTML manuscript, read in this run. Only the first 100,000 of about 194,000 characters of the manuscript were read.",
+    "publicationDate": "Submitted to arXiv on 22 December 2026, version 1, matching the candidate.",
+    "statisticsAndDenominators": "24 tools (21 child specific plus 3 platform controls), 281 analysed parents from 299 completions, 21 children aged 6 to 11. No percentages were read or are quoted.",
+    "sampleAndPopulation": "US parents of children under 18 recruited on Prolific across four age brackets, and 21 children from a US university design group. Not UK and not representative.",
+    "researchDesign": "Mixed methods: app walkthroughs, an online parent survey and one co-operative inquiry session with children.",
+    "correlationOrCausation": "Descriptive and preference findings only. No outcome for any child was measured, so no cause or association with harm can be stated.",
+    "counterEvidence": "No outside search was run in this run, and the authors' limitations section was not read.",
+    "strongestObjection": "A careful sceptic would say a US online survey, one children's session and a snapshot of tools that change monthly tells a UK parent very little, and the paper is not yet peer reviewed.",
+    "practicalImplications": "None we should act on. It supports a design question about monitoring versus talking alongside a child, which is for product thinking, not a claim.",
+    "claimsNotToMake": "Do not say 24 apps, that controls fail or work, that co-use protects children, that UK parents want this, or that our product solves what the paper describes."
+  },
+  "notQuotable": [
+    "Any claim that a control or co-use protects a child",
+    "Any figure presented as UK evidence",
+    "24 apps as a count of apps"
+  ],
+  "storedAt": "scripts/radar/reviews/GDC-RR-811be6ce39.json"
+}

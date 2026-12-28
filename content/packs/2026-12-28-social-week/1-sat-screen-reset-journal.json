@@ -1,0 +1,90 @@
+{
+  "name": "2026-12-28-sat-screen-reset-journal",
+  "size": "portrait",
+  "lead": "digi",
+  "wordmark": "Guided Childhood",
+  "cards": [
+    {
+      "name": "cover",
+      "type": "printable",
+      "eyebrow": "Free Saturday · ages 8 and up",
+      "headline": "New year.<br><mark>One small change a day.</mark>",
+      "image": "tools/social-cards/assets/free-saturday/screen-reset-journal-table.jpg",
+      "width": 640,
+      "scale": "h-m"
+    },
+    {
+      "name": "not-a-ban",
+      "type": "big",
+      "eyebrow": "The 30 Day Screen Reset Journal",
+      "headline": "A reset,<br>not a ban.",
+      "body": "Nothing gets taken away for good, and nobody is on trial.",
+      "scale": "h-l"
+    },
+    {
+      "name": "first-days",
+      "type": "list",
+      "eyebrow": "The first five days",
+      "headline": "Small starts",
+      "items": [
+        "Phones and tablets sleep outside the bedrooms",
+        "One meal with no screens, telly off",
+        "Turn off notifications for the app that buzzes most",
+        "A walk together, phones in pockets",
+        "One board game or card game after tea"
+      ]
+    },
+    {
+      "name": "grown-ups",
+      "type": "big",
+      "tone": "ink",
+      "eyebrow": "The bit that makes it fair",
+      "headline": "The grown ups<br>do every<br>change too.",
+      "body": "Your phone sleeps outside the bedroom as well.",
+      "scale": "h-l"
+    },
+    {
+      "name": "the-page",
+      "type": "printable",
+      "eyebrow": "The real page, one of the free three",
+      "headline": "Start with how it is now",
+      "image": "public/printables/free/tasters/screen-reset-journal-taster-p3.png",
+      "width": 440,
+      "scale": "h-s"
+    },
+    {
+      "name": "day-thirty",
+      "type": "big",
+      "eyebrow": "Day thirty",
+      "headline": "You decide<br>together<br><mark>what stays.</mark>",
+      "body": "And what goes, and what you'll try next month.",
+      "scale": "h-l"
+    },
+    {
+      "name": "free",
+      "type": "text",
+      "eyebrow": "Free, just your email",
+      "headline": "Three pages<br>to print tonight",
+      "body": "The cover, how it works, and the page where you write down how things are now. All sixteen pages are free in the Guided Childhood app for four days, no card. Or on Etsy to keep.",
+      "scale": "h-m"
+    },
+    {
+      "name": "send",
+      "type": "cta",
+      "eyebrow": "Before you go",
+      "headline": "Send this to the other grown up in your house.",
+      "body": "Want the free pages? Send us the word RESET and we'll message you the link.",
+      "pill": "DM us RESET"
+    }
+  ],
+  "post": {
+    "date": "2027-01-02",
+    "day": "Saturday 2 January",
+    "time": "10:00",
+    "channels": [
+      "Instagram"
+    ],
+    "instagram": "A free printable for families who want a fresh start with screens, without a big announcement.\n\nThe 30 Day Screen Reset Journal is one small change a day. On day one, every phone and tablet sleeps outside the bedrooms. On day two, there's one meal with no screens and the telly off. By day six you're putting your own phones in a drawer for an hour, because the grown ups do every change too.\n\nEach evening takes about ten minutes. Tick the change, circle a face for how the day felt, and write one line about what you noticed. A missed day is just a missed day.\n\nThen on day thirty you sit down together and decide what stays, what goes and what you'll try next month.\n\nYou don't have to start today. A quiet week is best, so the first week back at school might not be the one.\n\nIt's for children of 8 and up with a grown up. Younger ones can draw along.\n\nThree pages are free to print, just your email. All sixteen are free in the Guided Childhood app for four days, no card.\n\nWant the free pages? Send us the word RESET and we'll message you the link.\n\nWhat stage is your child? Three questions, no sign up. Link in bio.\n\nWhich change would be hardest for the grown ups at yours?\n\n#screentime #familyprintables #newyearfamily",
+    "alt": "Card one of eight. A printed journal page headed Days 1 to 3 on a wooden table with a mug of tea, coloured pencils and gold star stickers. The headline reads New year. One small change a day. The later cards list the first five days' changes, show the real page where a family writes down how screens are now, and explain how to get the three free pages."
+  }
+}

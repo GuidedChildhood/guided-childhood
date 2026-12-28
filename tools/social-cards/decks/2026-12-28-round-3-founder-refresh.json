@@ -1,0 +1,35 @@
+{
+  "name": "2026-12-28-round-3-founder-refresh",
+  "round": "2026-12-28-round-3-founder-refresh",
+  "template": "ad",
+  "layout": "stacked",
+  "adset": {
+    "perCard": true,
+    "dailyBudgetPence": 143,
+    "note": "£10 a card over 7 days, each card in its own ad set so Meta cannot move one card's money to another (Justin, 23 November 2026)."
+  },
+  "cards": [
+    {
+      "name": "founder-origin",
+      "src": "r3-founder-origin-b",
+      "headline": "The same argument every evening. <mark>So I built this.</mark>",
+      "screen": {
+        "image": "content/ads/screens/say-snapchat-dec.png",
+        "points": 360.1,
+        "crop": [
+          1.9,
+          300.4,
+          356.3,
+          435.2
+        ]
+      },
+      "ad": {
+        "text": "I am a dad of three, and we were having the same argument every evening.\n\nSo I built three questions that tell you what stage your child is at, and the words to say tonight. This is one of them, for the night everyone else is on Snapchat.\n\nIt is free and there is no card. Justin, Guided Childhood.",
+        "headline": "What stage is your child?",
+        "description": "Three questions, no sign up."
+      },
+      "pill": "What stage is your child? &rarr;",
+      "small": "Three questions, no sign up."
+    }
+  ]
+}
