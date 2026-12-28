@@ -10,7 +10,8 @@ session adds a line each time Justin pastes a thread. Justin does nothing extra.
 |---|---|
 | date | the day the comment was left, as best known |
 | post | the GDC number, or null for someone else's post |
-| space | own (his post) or elsewhere (a comment he left on another post) |
+| space | own (his post), elsewhere (a comment he left on another post) or repost |
+| platform | instagram for the family account; missing means LinkedIn. Instagram handles are not logged: name is "IG commenter" |
 | name, role | first name and the role on their profile line. Nothing else: no surname, no profile link |
 | type | supporter, curious parent, sceptic, ban-it camp, hostile, peer, distress, customer |
 | words | rough word count, for the Friday MER count (ten or more qualifies) |

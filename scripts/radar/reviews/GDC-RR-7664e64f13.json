@@ -1,0 +1,82 @@
+{
+  "reviewedAt": "2026-12-28T09:35:00Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 28 December 2026",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-7664e64f13",
+  "verdict": "HOLD",
+  "editorialPriority": "LOW",
+  "verifiedStatistics": [],
+  "reviewBasis": "The article itself could not be read in this run. The publisher page and the BMC page both answered 503 on every attempt, Europe PMC has no record of the DOI yet, and Crossref returned the metadata with no abstract. What was confirmed is the title, the journal (BMC Medicine), the DOI, the open access licence and the online date of 21 December 2026 from Crossref, plus the funders (National Natural Science Foundation of China, Guangdong and Nanshan District grants). Every figure in ChatGPT's candidate (10,692, 1,677, 9,015, RD minus 5.3 percent, RR 0.78, 2.00 hours a day, RD minus 5.9 percent, RR 0.75) is the sender's claim, read nowhere by us, so none is cleared. ChatGPT itself says it read only the publisher index of the abstract, methods and results.",
+  "claims": [
+    {
+      "claim": "The analysis included 10,692 adolescents, 1,677 in China and 9,015 in the UK Millennium Cohort Study.",
+      "status": "REQUIRES SOURCE",
+      "basis": "Candidate claim only. The abstract and methods were not reachable in this run. 1,677 plus 9,015 does sum to 10,692, which is a consistency check and not a reading of the source."
+    },
+    {
+      "claim": "The UK model estimated a lower risk of total difficulties under a weekday low level restriction, RD minus 5.3 percent, RR 0.78.",
+      "status": "REQUIRES SOURCE",
+      "basis": "Candidate claim only. Not read at source."
+    },
+    {
+      "claim": "The China model estimated a lower risk of total difficulties under a whole week low level scenario, RD minus 5.9 percent, RR 0.75.",
+      "status": "REQUIRES SOURCE",
+      "basis": "Candidate claim only."
+    }
+  ],
+  "limitations": [
+    "Source not read in this run, so nothing can be cleared.",
+    "Even as the sender describes it, this is a modelled hypothetical intervention on observational cohorts. It estimates what would follow if every child met a screen limit, assuming no unmeasured confounding and full compliance. It is not a trial of any restriction.",
+    "The UK cohort measured weekday use only, and recreational use, not social media alone.",
+    "The China and UK scenarios use different cut offs and are not comparable.",
+    "A risk difference in a model is not the effect a family would see."
+  ],
+  "contradictoryEvidence": [
+    "Not searched in this run, because the paper itself was not read. Known tension for the next review: Odgers and others find small average associations between screen time and wellbeing and warn against causal readings of observational models, which is what a g-formula estimate is."
+  ],
+  "whatThisDoesNotProve": [
+    "That limiting screen time would lower a child's difficulties by any amount.",
+    "That two hours a day is a threshold.",
+    "Anything about our lessons, DiGi or the stage check."
+  ],
+  "mediaMisrepresentation": "Not searched. The likely misreading is a headline saying cutting screen time cuts emotional problems by a quarter, which a modelled estimate does not support.",
+  "gdcBeliefs": [
+    "Evidence or silence: we do not have the evidence in hand, so we stay silent.",
+    "The honest line, if it clears later, is the difference between a modelled estimate and the effect a family should expect, as ChatGPT suggests."
+  ],
+  "evidenceConfidence": "NOT ASSESSED. The source was not read.",
+  "urgency": "None. Published 21 December, so it keeps. Retry when the publisher page is back, or when Europe PMC indexes it.",
+  "recommendedAudience": "Nobody for now. If it clears, a LinkedIn post that concedes the modelling limits, not a newsletter lead.",
+  "unresolvedQuestions": [
+    "Do the abstract and tables give the same figures ChatGPT quotes?",
+    "What are the authors' own limitations and their wording on causation?",
+    "Is the UK scenario weekday only, as ChatGPT says, and what is the cut off?"
+  ],
+  "verification": {
+    "originalSource": "The article was not served. springer.com and bmcmedicine.biomedcentral.com answered 503 on repeated tries, Europe PMC held no record, and Crossref held metadata without an abstract. Nothing from the body was read in this run.",
+    "publicationDate": "21 December 2026 online, from Crossref, matching the candidate and the stored record. The DOI is 10.1186/s12916-026-05521-4 and the licence is CC BY NC ND.",
+    "statisticsAndDenominators": "None verified. The candidate gives 10,692 in total, 1,677 in China and 9,015 in the UK, and the parts sum to the total, but that is arithmetic on the sender's numbers and not a reading of the paper.",
+    "sampleAndPopulation": "As the candidate describes it, two longitudinal cohorts, one Chinese and the UK Millennium Cohort Study, with a mean UK baseline age of 10.66 years. Not confirmed at source.",
+    "researchDesign": "As the candidate describes it, a parametric g formula hypothetical intervention analysis on observational cohorts. Not confirmed at source.",
+    "correlationOrCausation": "A modelled estimate from observational data. It rests on assumptions about confounding and full compliance, so it supports an association and a scenario, not a cause. The authors' own wording was not read.",
+    "counterEvidence": "No outside search was run, because the paper was not read. The Odgers line of small average associations is the counter to hold in mind.",
+    "strongestObjection": "A careful sceptic would say a g formula on observational cohorts assumes away the very confounding that makes screen time studies unreliable, and a modelled risk difference is not what any family would experience.",
+    "practicalImplications": "None until read. ChatGPT's own note is that no lesson change or outcome promise follows from this study alone, and that stands.",
+    "claimsNotToMake": "Do not quote any figure, do not say limiting screens lowers risk or improves behaviour, do not give two hours as a limit, and do not call it a trial."
+  },
+  "notQuotable": [
+    "Every figure in the candidate",
+    "Any claim that a restriction works",
+    "Any threshold in hours"
+  ],
+  "storedAt": "scripts/radar/reviews/GDC-RR-7664e64f13.json"
+}

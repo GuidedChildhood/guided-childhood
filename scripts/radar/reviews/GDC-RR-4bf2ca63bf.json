@@ -1,0 +1,85 @@
+{
+  "reviewedAt": "2026-12-25T09:30:00Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 25 December 2026",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change. The paper is about parental controls on other AI tools, not about DiGi.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-4bf2ca63bf",
+  "verdict": "HOLD",
+  "editorialPriority": "LOW",
+  "verifiedStatistics": [
+    "296 records ranked by citations, 30 most cited empirical studies (Web of Science, 2020 to 2024) analysed",
+    "24 of the 30 studies (80%) considered sex or gender, often without formal tests of difference",
+    "Published 24 December 2026 in Societies 17(1), 8; received 30 October, first decision 8 December, accepted 15 December 2026"
+  ],
+  "reviewBasis": "The DOI redirects to the MDPI article page, whose abstract and publication history were read in this run. The full text was not read.",
+  "claims": [
+    {
+      "claim": "24 of the 30 most cited studies (80%) considered sex or gender.",
+      "status": "VERIFIED",
+      "basis": "Abstract, as read on the publisher page. This describes how the studies were reported, not what children experience."
+    },
+    {
+      "claim": "Problematic use, passive use and social comparison were more consistently linked to poorer mental health than time online.",
+      "status": "QUALIFIED",
+      "basis": "The authors' qualitative reading of 30 highly cited studies, selected by citation count. It is a narrative synthesis, not a pooled estimate, and it flatters our function over minutes thesis, so it gets more scrutiny and is not quoted."
+    },
+    {
+      "claim": "Educational guidance should shift from screen time restriction to function focused, gender sensitive digital education.",
+      "status": "UNSUPPORTED",
+      "basis": "The authors' recommendation. Nothing in a document analysis of cited papers tests whether such guidance works."
+    }
+  ],
+  "limitations": [
+    "Corpus chosen by citation count, which favours well known and early papers.",
+    "Narrative synthesis of 30 studies with no pooled estimate.",
+    "Mostly association studies from several countries, not UK specific.",
+    "Peer review is implied by the publication history but not stated on the page.",
+    "Full text not read."
+  ],
+  "contradictoryEvidence": [
+    "The authors report that many studies did not test sex or gender differences formally, so the 'stronger for girls' pattern rests on uneven analysis."
+  ],
+  "whatThisDoesNotProve": [
+    "That function matters more than time for any child.",
+    "That girls are harmed more than boys.",
+    "That guidance of any kind improves outcomes."
+  ],
+  "mediaMisrepresentation": "Not searched. The likely misreading is 'girls are more harmed by social media', which the authors do not establish.",
+  "gdcBeliefs": [
+    "Evidence or silence: it describes the literature, not children, so there is little to say.",
+    "Connection is the protection: nothing here tests it."
+  ],
+  "evidenceConfidence": "MEDIUM that the abstract is as stated. LOW as a story we could post.",
+  "urgency": "None.",
+  "recommendedAudience": "Nobody for now. A school audience could be told the literature is thin on gender analysis, but only after the full text is read.",
+  "unresolvedQuestions": [
+    "Which 30 studies, and do any sit in our existing register?",
+    "Does the full text say the review was peer reviewed?"
+  ],
+  "verification": {
+    "originalSource": "The MDPI Societies article page reached by the DOI, abstract and publication history read in this run. Full text not read.",
+    "publicationDate": "Published 24 December 2026 per the publisher page, accepted 15 December 2026, matching the stored record.",
+    "statisticsAndDenominators": "296 records retrieved, 58 most cited assessed, 57 full texts reviewed, 27 excluded, 30 analysed. 24 of 30 (80%) considered sex or gender.",
+    "sampleAndPopulation": "Thirty highly cited empirical studies on adolescents from Web of Science, 2020 to 2024. The children in them are from varied countries.",
+    "researchDesign": "Document analysis with descriptive counts and qualitative content analysis, ending in a narrative thematic synthesis.",
+    "correlationOrCausation": "Association only, as reported by the underlying studies. A document analysis cannot say anything about cause.",
+    "counterEvidence": "The authors note uneven testing of gender differences. No outside search was run in this run.",
+    "strongestObjection": "A careful sceptic would say that picking the most cited papers and reading them narratively tells you what is famous, not what is true.",
+    "practicalImplications": "None we should act on. It broadly agrees with our own function over minutes view, which is a reason for caution, not for posting.",
+    "claimsNotToMake": "Do not say girls are more harmed, that function matters more than time, that the review proves our approach, or give any percentage as a risk to children."
+  },
+  "notQuotable": [
+    "Any claim about girls versus boys",
+    "Any claim that the review supports function over time",
+    "The 80 percent as anything but how the studies were reported"
+  ],
+  "storedAt": "scripts/radar/reviews/GDC-RR-4bf2ca63bf.json"
+}

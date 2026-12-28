@@ -13,7 +13,7 @@ import { join } from 'node:path'
 import { spawnSync } from 'node:child_process'
 import {
   LENSES, ingest, alerts, answer, addTask, renderDashboard, loadState, saveState, addDays, daysBetween,
-  recordAnswer, readAnswers, shortTitle, HEADINGS, headingScore, learnings, mergedTaskIds, sinceStartOfDay, notWorking, justinTodo, pulseLine, pulseFromRows, stageCheckLine, firstWeekLine, renderReport,
+  recordAnswer, readAnswers, closeWhatMainClosed, shortTitle, HEADINGS, headingScore, learnings, mergedTaskIds, sinceStartOfDay, notWorking, justinTodo, pulseLine, pulseFromRows, stageCheckLine, firstWeekLine, renderReport,
 } from './review-board.mjs'
 
 const SCRIPT = new URL('./review-board.mjs', import.meta.url).pathname
@@ -270,6 +270,9 @@ test('an answer is its own file, survives a reload, and the weekly ingest folds 
   saveState(state)
   recordAnswer(loadState(), 'done', 'ico-registration', 'registered on the 14th')
   recordAnswer(loadState(), 'notyet', 'ico-registration')
+  assert.equal(readAnswers().length, 1, 'an answer that changes nothing writes no file')
+  // The same late not yet can still arrive as a file, merged from another branch.
+  writeFileSync(join(dir, 'answers', 'other-branch.json'), JSON.stringify({ id: 'ico-registration', verb: 'notyet', arg: null, date: '2026-10-16', at: '2099-01-01T00:00:00.000Z' }))
   assert.equal(readAnswers().length, 2)
   state = loadState()
   const t = state.tasks.tasks.find(x => x.id === 'ico-registration')
@@ -453,4 +456,71 @@ test('the dashboard shows the five headings and what the board did, with the twe
   assert.match(board, /I checked 12 things; none moved since 9 Oct\./)
   assert.match(board, /Read the week of merges/)
   for (const l of LENSES) assert.ok(html.indexOf(`id="lens-${l.id}"`) > html.indexOf('<details class="fold"'))
+})
+
+const oneTask = (over = {}) => ({ id: 'ask-justin', title: 'Tell a session the name', owner: 'justin', size: 'small', priority: 2, lenses: [], proof: '', due: '2026-10-10', status: 'open', created: '2026-10-01', asked: null, snooze_until: null, closed: null, note: '', ...over })
+const boardWith = (...tasks) => ({ board: { dashboard_url: null, runs: [] }, tasks: { tasks } })
+
+test('a drop is final: a late not yet neither reopens it nor writes over the reason', () => {
+  const state = boardWith(oneTask())
+  answer(state, 'drop', 'ask-justin', 'not doing this', '2026-10-12')
+  for (const verb of ['notyet', 'snooze', 'done', 'drop']) {
+    const { task, file } = recordAnswer(state, verb, 'ask-justin', verb === 'snooze' ? '7' : 'later answer')
+    assert.equal(file, null)
+    assert.equal(task.status, 'dropped')
+    assert.equal(task.note, 'not doing this')
+    assert.equal(task.asked, '2026-10-12')
+  }
+  assert.equal(readAnswers().length, 0)
+})
+
+test('a done task ignores not yet but can still be dropped, and an open one takes the newest answer', () => {
+  const state = boardWith(oneTask())
+  answer(state, 'notyet', 'ask-justin', 'first', '2026-10-12')
+  answer(state, 'notyet', 'ask-justin', 'second', '2026-10-13')
+  assert.equal(state.tasks.tasks[0].note, 'second')
+  answer(state, 'done', 'ask-justin', 'sent', '2026-10-14')
+  answer(state, 'notyet', 'ask-justin', 'old session', '2026-10-15')
+  assert.equal(state.tasks.tasks[0].status, 'done')
+  assert.equal(state.tasks.tasks[0].note, 'sent')
+  answer(state, 'drop', 'ask-justin', 'never again', '2026-10-15')
+  assert.equal(state.tasks.tasks[0].status, 'dropped')
+})
+
+test('dropping a task closes the Claude tasks that wait on it, and only those', () => {
+  const state = boardWith(oneTask(),
+    oneTask({ id: 'waits', owner: 'claude', waits_on: 'ask-justin' }),
+    oneTask({ id: 'waits-on-waits', owner: 'claude', waits_on: 'waits' }),
+    oneTask({ id: 'free', owner: 'claude' }))
+  answer(state, 'drop', 'ask-justin')
+  const status = Object.fromEntries(state.tasks.tasks.map(t => [t.id, t.status]))
+  assert.deepEqual(status, { 'ask-justin': 'dropped', waits: 'dropped', 'waits-on-waits': 'dropped', free: 'open' })
+  assert.match(state.tasks.tasks[1].note, /ask-justin/)
+})
+
+test('ingest keeps what a task waits on', () => {
+  const state = loadState()
+  const run = sampleRun()
+  run.chief.tasks[1].waits_on = 'ico-registration'
+  ingest(state, run)
+  assert.equal(state.tasks.tasks.find(t => t.id === 'paywall-copy').waits_on, 'ico-registration')
+})
+
+test('an old checkout does not ask about a task main has closed, in tasks.json or in an answer file', () => {
+  const state = boardWith(oneTask(), oneTask({ id: 'answered' }), oneTask({ id: 'still-open' }), oneTask({ id: 'only-here' }))
+  state.board.runs.push({ date: '2026-10-16', scores: {} })
+  closeWhatMainClosed(state, {
+    tasks: [oneTask({ status: 'dropped', closed: '2026-10-08', note: 'dropped on main' }), oneTask({ id: 'answered' }), oneTask({ id: 'still-open' })],
+    answers: [{ id: 'answered', verb: 'done', arg: 'sent', date: '2026-10-09', at: '2026-10-09T08:00:00Z' }],
+  })
+  const out = alerts(state)
+  assert.match(out, /2 tasks for Justin/)
+  assert.match(out, /\[still-open\]/)
+  assert.doesNotMatch(out, /\[ask-justin\]|\[answered\]/)
+  assert.equal(state.tasks.tasks[0].note, 'dropped on main')
+})
+
+test('with no copy of main to read, the board stays as it is', () => {
+  const state = boardWith(oneTask())
+  assert.equal(closeWhatMainClosed(state).tasks.tasks[0].status, 'open')
 })

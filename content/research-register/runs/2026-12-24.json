@@ -1,0 +1,133 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-24",
+ "startedAt": "2026-12-24T09:23:54.875Z",
+ "stages": [
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": null,
+   "at": "2026-12-24T09:23:54.875Z",
+   "commit": "98becf32",
+   "attempts": 1
+  },
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "documents": 0,
+    "note": "the inbox held no new document"
+   },
+   "at": "2026-12-24T09:23:54.906Z",
+   "commit": "98becf32",
+   "attempts": 1
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 15,
+    "total": 434
+   },
+   "at": "2026-12-24T09:27:00.422Z",
+   "commit": "98becf32",
+   "attempts": 1
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 4,
+    "confirmed": 4,
+    "unconfirmed": []
+   },
+   "at": "2026-12-24T09:27:01.401Z",
+   "commit": "98becf32",
+   "attempts": 1
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "3 reviewed (1 HOLD, 2 REJECT), none cleared, 81 wait for tomorrow; no inbox candidates, no CORE records"
+   ],
+   "detail": null,
+   "at": "2026-12-24T09:28:52.593Z",
+   "commit": "98becf32",
+   "attempts": 2
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [],
+    "alreadyCurrent": [],
+    "duplicateCheck": {},
+    "queue": []
+   },
+   "at": "2026-12-24T09:28:52.733Z",
+   "commit": "98becf32",
+   "attempts": 1
+  },
+  {
+   "stage": "DRIVE SYNC",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "post register mirror ddfb1583 BYTE IDENTICAL (next free 152), start here ddfb1583 TEXT IDENTICAL, both 21 Dec copies retitled ZZ SUPERSEDED. Manifest and handoffs current. No new inbox document since 16 Dec, no brief today, no pack or CHATGPT FEEDBACK waiting (older PACK docs are read only, already handled). Inbox docs are read only to this connector so none could be retitled"
+   ],
+   "detail": null,
+   "at": "2026-12-24T09:30:33.343Z",
+   "commit": "ddfb1583",
+   "attempts": 1
+  },
+  {
+   "stage": "APPROVAL DESK",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "unchanged: 8 packs, Drive copy current. GDC-089 and GDC-107 ready for Justin, six approved and waiting for links. Post Desk and Radar Desk not republished: no pack moved"
+   ],
+   "detail": null,
+   "at": "2026-12-24T09:30:33.412Z",
+   "commit": "ddfb1583",
+   "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "no pack was waiting at 13:20 London: Stage 2 holds only superseded drafts of GDC-062, 063, 089 and 107, nothing new since 17 December"
+   ],
+   "detail": null,
+   "at": "2026-12-24T13:23:30.348Z",
+   "commit": "32272b76",
+   "attempts": 2
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "ChatGPT wrote nothing new today: no CANDIDATES document in the inbox at 09:23 and no new pack in Stage 2, so nothing new reaches Metricool. Morning stages ran, start here is current. Yesterday's 14:30 ChatGPT step cannot be seen from here."
+   ],
+   "detail": null,
+   "at": "2026-12-24T13:23:31.541Z",
+   "commit": "32272b76",
+   "attempts": 1
+  }
+ ],
+ "updatedAt": "2026-12-24T13:23:31.581Z"
+}

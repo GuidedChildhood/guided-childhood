@@ -1,0 +1,85 @@
+{
+  "reviewedAt": "2026-12-22T09:30:15Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 22 December 2026",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-0b6cc1bcdc",
+  "verdict": "HOLD",
+  "editorialPriority": "LOW",
+  "verifiedStatistics": [
+    "1,319 children and adolescents aged 8 to 18 from 21 child and adolescent psychiatry clinics across Turkiye",
+    "569 at risk and 750 non risk on the Bergen Social Media Addiction Scale at a cut off of 19 or more",
+    "Eating disorder and ARFID related symptoms showed small total associations with social media addiction symptoms, beta 0.15 and 0.18",
+    "The reversed model fitted identically"
+  ],
+  "reviewBasis": "The abstract was read on the publisher page (Journal of Eating Disorders, published 10 December 2026, open access) and matches the stored record and the Crossref date. The page served in this session carried the abstract and not the full methods and results, so every figure comes from the abstract only.",
+  "claims": [
+    {
+      "claim": "In 1,319 clinic attending children and adolescents aged 8 to 18, those at risk of social media addiction (569) reported higher eating related symptoms with small effects and higher emotional and behavioural difficulties with moderate to large effects.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results, read on the publisher page."
+    },
+    {
+      "claim": "Eating related symptoms had small total associations with social media addiction symptoms (beta 0.15 and 0.18), accounted for by internalising and externalising symptoms together.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results and Conclusion."
+    },
+    {
+      "claim": "The data do not identify a mediating mechanism or a privileged pathway, and the reversed model fitted identically.",
+      "status": "VERIFIED",
+      "basis": "Abstract. This is the authors own statement that direction cannot be told."
+    }
+  ],
+  "limitations": [
+    "Abstract only: methods, tables and the authors limitations section were not read.",
+    "Cross sectional, so direction cannot be told, and the authors say so.",
+    "Clinic sample in Turkiye, not a general population or UK sample.",
+    "A screening scale, not a diagnosis of addiction.",
+    "Small effects."
+  ],
+  "contradictoryEvidence": [
+    "The authors own reversed model fitted identically, so the finding cannot say social media drives eating symptoms or the other way round."
+  ],
+  "whatThisDoesNotProve": [
+    "That social media causes eating problems or the reverse.",
+    "That any UK child is at risk because of how much they use.",
+    "Anything about our lessons or product."
+  ],
+  "mediaMisrepresentation": "Not searched. The likely misreading is a headline linking social media to eating disorders, which the authors own conclusion does not support.",
+  "gdcBeliefs": [
+    "Evidence or silence: the honest finding is small and cannot show direction.",
+    "Connection is the protection: the lesson for a parent is to look at how the child is feeling, which we already say, but this paper does not prove it."
+  ],
+  "evidenceConfidence": "MEDIUM that the abstract figures are as stated. LOW as a story we could post.",
+  "urgency": "None.",
+  "recommendedAudience": "Nobody for now. Reconsider only if the full text is read and the effect or the sample changes the picture.",
+  "unresolvedQuestions": [
+    "What does the full text say in its limitations section?",
+    "Is there a UK or general population sample finding the same?"
+  ],
+  "verification": {
+    "originalSource": "The abstract on the publisher page (Springer Nature Link, Journal of Eating Disorders) read in this run. The full text was not served to this session, so the methods and tables were not read.",
+    "publicationDate": "Published 10 December 2026 on the publisher page, matching Crossref and the stored record.",
+    "statisticsAndDenominators": "n 1,319 in total, 569 at risk and 750 non risk. Betas 0.15 and 0.18 for total associations and 0.34 for the externalising path in 14 to 18 year olds. Effects described as small, so no percentage is quotable.",
+    "sampleAndPopulation": "Children and adolescents aged 8 to 18 attending 21 child and adolescent psychiatry clinics across Turkiye. A clinical sample, not the general population.",
+    "researchDesign": "Multicentre cross sectional study using questionnaires, structural equation modelling with sensitivity analyses and a reversed model.",
+    "correlationOrCausation": "Association only. The authors interpret indirect paths as shared variance not mediation, and a reversed model fitted identically.",
+    "counterEvidence": "The authors reversed model and their statement that no mediating mechanism is identified. No outside search was run in this run.",
+    "strongestObjection": "A careful sceptic would say a clinic sample with a screening questionnaire and small effects, from one country, tells a UK parent nothing about their own child.",
+    "practicalImplications": "None we should act on. The authors suggest assessing emotional and behavioural difficulties alongside social media use, which is for clinicians.",
+    "claimsNotToMake": "Do not say social media causes eating problems or that eating problems drive social media use, give any risk figure to parents, or imply this applies to UK children."
+  },
+  "notQuotable": [
+    "Any claim about cause or direction",
+    "Any figure presented as a risk to a UK child"
+  ],
+  "storedAt": "scripts/radar/reviews/GDC-RR-0b6cc1bcdc.json"
+}
