@@ -66,7 +66,7 @@
     "booklet-level-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test schools/lib/booklet-level.test.ts",
     "lesson-changes-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/school/lesson-changes.test.ts",
     "school-pack-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/school/parent-pack.test.ts",
-    "app-safety-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/app-safety/trust.test.ts lib/app-safety/age-rules.test.ts lib/app-safety/age-bands.test.ts lib/app-safety/age-keepers.test.ts lib/app-safety/home-apps.test.ts lib/app-safety/maker-videos.test.ts lib/app-safety/ban-2027.test.ts",
+    "app-safety-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/app-safety/trust.test.ts lib/app-safety/age-rules.test.ts lib/app-safety/age-bands.test.ts lib/app-safety/age-keepers.test.ts lib/app-safety/home-apps.test.ts lib/app-safety/maker-videos.test.ts lib/app-safety/ban-2027.test.ts lib/app-safety/page-guides.test.ts",
     "typed-worry-guard": "node --experimental-strip-types scripts/check-worry-normalise.mjs",
     "starter-order-guard": "node scripts/check-starter-order.mjs",
     "stage-outcomes-guard": "node scripts/check-stage-outcomes.mjs",

@@ -80,6 +80,16 @@ Console table by page, or when a later export no longer lists it.
 
 ## Off the list
 
+- 28 December: no page left the waiting list this week (Search Console to 25
+  December). First impressions for two pages that were not on it:
+  /parental-controls (18 December) and /guides/phones-at-the-dinner-table (21
+  December). Guides ever shown: 3 of 24. The ban guide and /app-age-limits are
+  still at 0. The waiting pages have now had three weeks; a page still at 0 on
+  4 January gets the hub link the four week rule asks for.
+- Age pages, 28 December: back. Shown 2,226 times on 25 December (414 on 18
+  December, 52 on 11 December); hubs 715 (324). Pages shown a day: 173 (68).
+  About a quarter of the age page views in the week (2,797 of 10,958) are still
+  on old addresses that now redirect, so Google is still moving them over.
 - 21 December: /guides/screen-time-arguments (first impression 16 December).
 - Age pages, 21 December: coming back. Google showed the age pages 52 times
   on 11 December, 109 on 13 December and 414 on 18 December; the Roblox and

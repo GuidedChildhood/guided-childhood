@@ -13,7 +13,7 @@ import { SITE_URL } from '@/lib/config/site'
 import { FOUNDER_AUTHOR, JsonLd, faqPage } from '@/lib/seo/json-ld'
 import AuthorCard from '@/components/app-safety/AuthorCard'
 import { appBySlug } from '@/lib/app-safety/apps'
-import { GUIDES } from '@/lib/content/guides'
+import { guidesForApp } from '@/lib/app-safety/page-guides'
 import { AGE_NOTES, gapSentence } from '@/lib/app-safety/ages'
 import { ageHref, agesCoveredBy } from '@/lib/app-safety/age-keepers'
 import { ageRuleFor, nextChangeLine } from '@/lib/app-safety/age-rules'
@@ -76,9 +76,9 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
   const under = age !== null && age < app.minAge.gapAge
   const url = `${SITE_URL}${age ? agePath(app.slug, age) : appPath(app.slug)}`
   const similar = app.similar.map(appBySlug).filter((a): a is AppEntry => !!a)
-  // The guides that already name this app (Guide.apps), so the link runs both
-  // ways. List order decides, which puts the Christmas set first in December.
-  const guides = GUIDES.filter(g => g.apps?.includes(app.slug)).slice(0, 3)
+  // Three guides and the ban guide (lib/app-safety/page-guides.ts), spread so
+  // that every guide has an app page linking to it.
+  const guides = guidesForApp(app.slug)
   // The console it is played on has its own settings (2 December 2026): the
   // device setup pages, for the games lib/device-setup/pages.ts lists.
   const consoles = (CONSOLE_PAGES_FOR_APP[app.slug] ?? []).map(devicePage).filter(p => p !== null)
