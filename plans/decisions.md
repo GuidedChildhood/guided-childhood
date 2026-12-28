@@ -232,3 +232,7 @@ Justin chose "Build all four" from the audit of 28 December (project covers www 
 
 Justin: make sure ChatGPT's engine and ours both know what is working, and don't always use the same look. The rule is section 7 of `content/analytics/chatgpt-engine-rules.md` and `visual.variety` in the config: keep the idea (named app or game, the child's age, its own rating), rotate six looks, never the same one twice running on a network, crinkled paper at most two in seven days. The paper stops being the default because the subject looks stronger: three named app or game Reels had a median of 1,306 views, five other paper Reels 219. Small groups, so a lead.
 The booked January run is 13 paper Reels of 17 and stays as it is; no new paper Reel on Instagram before 4 February. His 27 December Paper, Editorial, Evidence mix reached us only as a line in ChatGPT's status, so his own words win where they differ.
+
+## 28 December 2026: the site says where we are, and the first live engine check
+
+Justin: "location yes". With engine keys saved, ChatGPT named us for the first time (1 of 20, Perplexity 1 named and 3 cited) and said we were "based in Bath". No page of ours said a place, so `lib/content/brand.ts` now gives Winscombe, North Somerset, to the Organization data and `/llms.txt`. Town and county only. Log: `content/seo/ai-visibility/2026-12-28-engines.md`.

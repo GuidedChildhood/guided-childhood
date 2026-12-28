@@ -31,3 +31,13 @@ export const BRAND_DESCRIPTION = `${BRAND_SENTENCE} ${BRAND_AUDIENCE}`
 
 /** Other names the same brand goes by. Not for display. */
 export const BRAND_ALSO_KNOWN_AS = ['Guided Digital Childhood', 'The Guided Digital Childhood'] as const
+
+// WHERE IT IS RUN FROM. Justin, 28 December 2026 ("location yes"): on the first
+// live check with engine keys, ChatGPT named us and said we were "based in
+// Bath", which no page of ours says. Nothing machine readable gave a place, so
+// the engine guessed from a council listing. Town and county only: the full
+// postal address stays on the legal pages (lib/content/contact.ts) and is not
+// repeated here.
+export const BRAND_LOCALITY = 'Winscombe'
+export const BRAND_REGION = 'North Somerset'
+export const BRAND_LOCATION = `${BRAND_NAME} is run from ${BRAND_LOCALITY}, ${BRAND_REGION}, in the UK.`

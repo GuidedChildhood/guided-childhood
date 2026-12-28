@@ -1,6 +1,6 @@
 import { SITE_URL } from '@/lib/config/site'
 import { BRAND_PROFILES } from '@/lib/content/brand-profiles'
-import { BRAND_NAME, BRAND_DESCRIPTION, BRAND_NOT, BRAND_ALSO_KNOWN_AS } from '@/lib/content/brand'
+import { BRAND_NAME, BRAND_DESCRIPTION, BRAND_NOT, BRAND_ALSO_KNOWN_AS, BRAND_LOCALITY, BRAND_REGION } from '@/lib/content/brand'
 import { CONTACT } from '@/lib/content/contact'
 
 // STRUCTURED DATA, WRITTEN ONCE.
@@ -65,6 +65,9 @@ export const ORGANIZATION: Thing = {
   // lib/content/brand-profiles.ts, which the visible homepage footer reads too.
   sameAs: BRAND_PROFILES.map(p => p.url),
   areaServed: { '@type': 'Country', name: 'United Kingdom' },
+  // Town and county only, so an engine stops guessing where we are (28 December
+  // 2026, lib/content/brand.ts). The postal address is on the legal pages.
+  address: { '@type': 'PostalAddress', addressLocality: BRAND_LOCALITY, addressRegion: BRAND_REGION, addressCountry: 'GB' },
   email: 'hello@guidedchildhood.com',
   knowsAbout: ['digital parenting', 'screen time', 'online safety', 'children and social media', 'parental controls', 'digital wellbeing', 'AI literacy for children', 'digital literacy curriculum', 'under 16 social media ban'],
   slogan: 'A clear digital pathway from first screen to 16.',
