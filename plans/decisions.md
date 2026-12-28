@@ -563,3 +563,7 @@ Found on the way: our notes said praise raises motivation. For children the same
 ## 27 December 2026: 30 cleared posts booked straight into Metricool
 
 Justin: "Yes check for duplicate." Claude booked them to 4 March and read the planner back, one of each. GDC 141 was booked while on hold and is back to a draft with publishing off. Lesson: read the document's current title in Drive on the day, not the list made earlier.
+
+## 28 December 2026: one search playbook, and a monthly loop that proposes changes to it
+
+Justin: "lets build a skill loop that knows every seo tactic and updates if we think good idea but not break any seo rules." `.claude/skills/seo-playbook/` holds every tactic as USE, CARE or NEVER with Google's or Bing's own page as the source. The Monday session checks its fixes against it, and on the first Monday of the month reads the official pages again and proposes changes. Nothing in the list changes without his yes, except a tactic that a source moves to NEVER. No new schedule, no site change. The first read found six points (FAQ rich results gone since May, llms.txt not needed by Google, the forty page box needs care), all waiting for him in changelog.md.
