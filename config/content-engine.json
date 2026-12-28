@@ -209,6 +209,33 @@
       "production labels"
     ],
     "approvedAssetsOnly": true,
+    "variety": {
+      "about": "Justin, 28 December 2026: know what is working, and do not always use the same look. Full rule: content/analytics/chatgpt-engine-rules.md section 7",
+      "keep": "the idea: one named app or game, the child's age, the child's words, the source's own age or rating, one thing to do tonight",
+      "looks": {
+        "PAPER": "crinkled paper, black type, one yellow highlight",
+        "EDITORIAL": "a real everyday object or place with a short headline, no people",
+        "EVIDENCE": "one checked number, large, on plain cream, with who was asked",
+        "FAMILY CARD": "a parent situation on a friend tint, approved characters only",
+        "REAL SCREEN": "the actual setting or app screen from a test account, never mocked or generated",
+        "PRINTABLE": "a real printable or something off screen to do"
+      },
+      "neverSameLookTwiceRunningPerNetwork": true,
+      "maxPaperPer7DaysPerNetwork": 2,
+      "noNewInstagramPaperReelBefore": "2027-02-04",
+      "appliesTo": "new pieces only; booked posts and the January tests stay as they are",
+      "linkedin": "text only; no image is added for variety",
+      "lineInEveryVisualBrief": "LOOK: one of the names above"
+    },
+    "whatIsWorking": {
+      "asOf": "2026-12-28",
+      "source": "Metricool, organic; leads from small groups, not rules, and views do not prove sign ups",
+      "instagramReels": "37 since 16 November, median 143; named app or game the child is too young for, 3 Reels, median 1,306; same paper look on other subjects, 5 Reels, median 219",
+      "linkedin": "December text posts, 14, median 543, best 22,801; PDFs, 7, median 134; images, 4, median 105",
+      "tiktok": "best: Snapchat 811, parental controls 774, mirror lesson 751, autoplay 735",
+      "facebook": "native Reels 157 to 220, cross posts 2 to 42",
+      "youtubeAndPinterest": "almost nothing yet, no lesson to draw"
+    },
     "evidenceCarousel": {
       "reference": "GDC 064, the GTA VI carousel, 23 November 2026",
       "look": "crinkled paper, black type, one restrained yellow highlight a page, minimal branding, one idea per page",
@@ -227,8 +254,8 @@
         "instagram": "lead with the portrait motion Reel (--motion --portrait); GDC 064 as a Reel did 1,237 views against a median Reel of about 137 and feed carousels of 43 to 163",
         "linkedin": "the text post stays the lead; the carousel PDF goes out as a document on another day (GDC 064 was the best document at 467, text posts reach up to 5,607)",
         "tiktok": "post the portrait motion as a test and log it against the Reel",
-        "default": "every evidence led story gets the crinkled paper carousel for Instagram unless the pack says NOT RECOMMENDED with a reason. On Justin's LinkedIn profile the carousel and the PDF document are paused (LinkedIn recovery, 16 December 2026: 14 documents and multi image posts on his profile, none over 500)",
-        "standing": "one proven piece, topic and look not yet separated; review at two weeks"
+        "default": "the crinkled paper is one look among six, chosen by visual.variety, never automatic (28 December 2026). On Justin's LinkedIn profile the carousel and the PDF document are paused (LinkedIn recovery, 16 December 2026: 14 documents and multi image posts on his profile, none over 500)",
+        "standing": "reviewed 28 December 2026: the subject looks stronger than the paper (three named app or game Reels, median 1,306; five other paper Reels, median 219). A lead from small groups. Compare the same idea in two looks after 3 February"
       }
     }
   },

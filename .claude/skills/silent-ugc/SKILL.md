@@ -125,6 +125,8 @@ If a reference video is supplied, study the held shot, the framing, the pace and
 where the text sits. Rebuild that structure with our own subject and our own
 line.
 
+**Vary the look** (Justin, 28 December 2026): pick one of the six in `visual.variety` in `config/content-engine.json`, never the one that ran last on that network, crinkled paper at most two in seven days. Keep the idea that works, change how it looks, and write `LOOK:` in the brief.
+
 ## Producing it
 
 Higgsfield is connected and `lesson-video` already uses it, so the pipeline

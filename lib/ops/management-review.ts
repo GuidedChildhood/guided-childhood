@@ -46,6 +46,8 @@ export type ManagementReview = {
   findings: ManagementFinding[]
   metrics: Record<string, unknown>
   model: string | null
+  /** Why no model wrote it. Only set when model is null, never saved. */
+  failure?: string | null
 }
 
 /** Counts only, gathered across every family, nothing identifying. */
@@ -126,6 +128,7 @@ export async function runManagementReview(weekStart?: string): Promise<Managemen
   const metrics = await gatherWeekMetrics(start, end)
 
   const models = [DIGI_MODEL, ...DIGI_MODEL_FALLBACKS.filter(m => m !== DIGI_MODEL)]
+  let failure: string | null = null
   for (const model of models) {
     try {
       const msg = await anthropic.messages.create({
@@ -143,7 +146,10 @@ export async function runManagementReview(weekStart?: string): Promise<Managemen
         metrics,
         model,
       }
-    } catch { /* try the next model */ }
+    } catch (err) {
+      // Kept so the cron can say why, then on to the next model.
+      failure = err instanceof Error ? err.message : String(err)
+    }
   }
 
   // Every model failed. The metrics are still worth keeping: the numbers are the
@@ -155,6 +161,7 @@ export async function runManagementReview(weekStart?: string): Promise<Managemen
     findings: [],
     metrics,
     model: null,
+    failure,
   }
 }
 

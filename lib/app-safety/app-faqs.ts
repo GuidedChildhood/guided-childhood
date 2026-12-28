@@ -18,11 +18,20 @@
 // two were narrowed to what the entry does say: the Roblox friends row is
 // about chat, because the entry has nothing on private servers, and the
 // YouTube Kids comparison sits on both pages, each from its own entry.
+//
+// 28 December 2026: "can a 10 year old play Fortnite", "can a 12 year old have
+// TikTok" and "can my parent allow all things in Among Us", the three question
+// shapes Search Console showed most in the week to 25 December, with no click.
 
 export type AppFaq = { q: string; a: string; sourceUrl: string }
 
 export const APP_FAQS: Record<string, AppFaq[]> = {
   tiktok: [
+    {
+      q: 'Can a 12 year old have TikTok?',
+      a: 'TikTok\'s own terms set the minimum age at 13, so at 12 a child is a year under it and TikTok does not offer them an account. The App Store rates it 13+ too. The year before is a good time to agree what happens at 13: Family Pairing linked from your phone, their real date of birth on the account, and direct messages off, which TikTok keeps off until 16.',
+      sourceUrl: 'https://www.tiktok.com/legal/page/eea/terms-of-service/en',
+    },
     {
       q: 'Can my child send direct messages on TikTok?',
       a: 'Not under 16. TikTok switches direct messages off for 13 to 15 year olds. From 16, other people can send messages and message requests unless the settings say otherwise, and Family Pairing lets you choose who can message a 16 or 17 year old.',
@@ -146,6 +155,11 @@ export const APP_FAQS: Record<string, AppFaq[]> = {
   ],
   fortnite: [
     {
+      q: 'Can a 9 or 10 year old play Fortnite?',
+      a: 'Epic lets a child under 13 in the UK play on a Cabined Account, with some features held back until a parent consents. PEGI rates Battle Royale, the main mode, 12 for moderate violence, so at 9 or 10 a child is under that rating. If you start smaller, a content rating limit of PEGI 7 keeps LEGO Fortnite Odyssey open and locks islands above it. Watch a round of Battle Royale yourself before you decide what to open next.',
+      sourceUrl: 'https://pegi.info/search-pegi?q=fortnite',
+    },
+    {
       q: 'What is a Fortnite Cabined Account?',
       a: 'If a player in the UK says they are under 13, Epic makes it a Cabined Account and asks for a parent\'s email. Until a parent consents they can still play, but some features are held back.',
       sourceUrl: 'https://dev.epicgames.com/documentation/en-us/fortnite/cabined-account',
@@ -198,6 +212,11 @@ export const APP_FAQS: Record<string, AppFaq[]> = {
     },
   ],
   'among-us': [
+    {
+      q: 'What can a parent allow in Among Us?',
+      a: 'Two things on a child account, in the Innersloth Parent Portal: Free Chat, where players type their own messages, and a custom name. You verify first, through an email from Kids Web Services, and you can change either choice at any time. Until then a child under 13 in the UK stays in Quick Chat, with fixed phrases and a random name.',
+      sourceUrl: 'https://innersloth.zendesk.com/hc/en-us/articles/14016329973524-I-m-a-parent-guardian-What-is-the-process-and-flow-for-verifying-my-child-s-account',
+    },
     {
       q: 'Can my child chat with strangers on Among Us?',
       a: 'A child account, under 13 in the UK, stays in Quick Chat mode, which uses fixed phrases only, until a parent verifies through Kids Web Services and allows Free Chat. Public lobbies do put players with people they do not know.',
