@@ -18,11 +18,11 @@ on:
       samples:
         description: 'Samples a case (1 to 10)'
         required: false
-        default: '5'
+        default: '2'
       versions:
         description: 'Which versions to run, as letters (A plain, B DiGi, C the rule, D the small fix)'
         required: false
-        default: 'ABC'
+        default: 'BC'
 
 permissions:
   contents: read
@@ -45,7 +45,7 @@ jobs:
       - name: Run the comparison
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          SAMPLES: ${{ github.event.inputs.samples || '5' }}
+          SAMPLES: ${{ github.event.inputs.samples || '2' }}
           VERSIONS: ${{ github.event.inputs.versions || 'ABC' }}
         run: |
           set -o pipefail

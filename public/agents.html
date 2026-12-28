@@ -231,7 +231,10 @@ a { color:var(--green-dark); text-decoration:none; }
 </div>
 
 <script>
-const OUTPUTS_URL = "https://raw.githubusercontent.com/guidedchildhood/guided-childhood/main/agents/outputs/latest.json";
+// Served by the site itself. This used to be read straight from the public
+// GitHub repo, which stops working the day the repo goes private (26 December
+// 2026). The daily briefing workflow copies its output here when it runs.
+const OUTPUTS_URL = "/agents-latest.json";
 
 const AGENTS = [
   {

@@ -15,7 +15,7 @@ description: Make a Guided Childhood film in the Muse style, with a white ground
 
 ## Always first
 
-Load product-shorts. It owns the engine, the reading rule, the safe zones and the checklist. This skill adds only what makes it a Muse film.
+Load product-shorts. It owns the engine, the reading rule, the safe zones and the checklist. Its checklist starts with the outlier check, which applies to every Muse film too. This skill adds only what makes it a Muse film.
 
 ## Muse style
 

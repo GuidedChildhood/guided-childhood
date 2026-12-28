@@ -4,6 +4,8 @@ import type { CSSProperties } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
 import { listedTasters, tasterPreview, pagesWord } from '@/lib/magnets/tasters'
+import { JsonLd } from '@/lib/seo/json-ld'
+import { SITE_URL } from '@/lib/config/site'
 
 // The free printables, in one place (13 October 2026; every taster added 11
 // November 2026). The two free newspapers lead, whole things to print and do.
@@ -14,7 +16,7 @@ import { listedTasters, tasterPreview, pagesWord } from '@/lib/magnets/tasters'
 
 export const metadata: Metadata = pageMetadata({
   title: 'Free printables for kids and screens',
-  description: 'Free, print at home activities that help kids and grown ups get screen time right together, and a free taster of every printable pack.',
+  description: 'Free printables from Guided Childhood: print at home activities that help kids and grown ups get screen time right together, and a free taster of every printable pack.',
   path: '/free',
 })
 
@@ -42,10 +44,24 @@ export default function FreePrintables() {
   const tasters = listedTasters()
   return (
     <div style={{ maxWidth: '960px', margin: '0 auto', padding: '44px 18px 80px' }}>
+      {/* The same list the page shows, as data (26 December 2026). ChatGPT
+          sends parents to single printables; this tells it the whole set
+          exists and that Guided Childhood makes it. Names and links only,
+          built from the two lists the tiles are drawn from. */}
+      <JsonLd data={{
+        '@context': 'https://schema.org',
+        '@type': 'ItemList',
+        name: 'Free printables for kids and screens',
+        url: `${SITE_URL}/free`,
+        itemListElement: [
+          ...NEWSPAPERS.map(f => ({ name: f.title, url: `${SITE_URL}${f.href}` })),
+          ...tasters.map(t => ({ name: t.title, url: `${SITE_URL}/free/${t.slug}` })),
+        ].map((item, i) => ({ '@type': 'ListItem', position: i + 1, ...item })),
+      }} />
       <p style={EYEBROW}>Free printables</p>
       <h1 style={H1}>Print it, do it together</h1>
       <p style={LEAD}>
-        Free things for kids to read, colour and fill in, each one a small step to getting screens right in your house.
+        Guided Childhood makes free printables for kids and screens: things to read, colour and fill in with a grown up, each one a small step to getting screens right in your house.
       </p>
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))', gap: 20 }}>
         {NEWSPAPERS.map(f => (

@@ -6,6 +6,12 @@ name: IndexNow
 # means the page is found by the next crawl.
 
 on:
+  # AFTER A MERGE ONLY WHILE THE REPO IS PUBLIC (Justin, 26 December 2026,
+  # "stay at 0"). The push run waits ten minutes for the deploy on a runner,
+  # 86 times in a month: about 1,000 of the 2,000 minutes a private repo is
+  # given. So once the repo is private the job skips a push and the daily run
+  # carries it: that sends anything whose lastmod is in the last two days, so
+  # a page is never missed, it reaches Bing up to a day later.
   push:
     branches: [main]
     paths:
@@ -15,8 +21,6 @@ on:
       - 'app/(marketing)/**'
       - 'schools/lib/checker/guides.ts'
       - 'schools/app/sitemap.ts'
-  # Once a day as well: a deploy that took longer than the wait below is
-  # caught here, since the script sends anything whose lastmod is recent.
   schedule:
     - cron: '17 6 * * *'
   workflow_dispatch:
@@ -32,6 +36,7 @@ concurrency:
 
 jobs:
   ping:
+    if: github.event_name != 'push' || !github.event.repository.private
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
