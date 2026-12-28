@@ -563,3 +563,7 @@ Found on the way: our notes said praise raises motivation. For children the same
 ## 27 December 2026: 30 cleared posts booked straight into Metricool
 
 Justin: "Yes check for duplicate." Claude booked them to 4 March and read the planner back, one of each. GDC 141 was booked while on hold and is back to a draft with publishing off. Lesson: read the document's current title in Drive on the day, not the list made earlier.
+
+## 28 December 2026: Google is back, and app pages now link to every guide
+
+Shown 16,764 times and clicked 34 in the week to 25 December, from 2,247 and 5. It began nine days after the age pages were cut to one per band. Google has still shown only 3 of our 24 guides, so each app page links to three, spread by `lib/app-safety/page-guides.ts`, plus the ban guide; Christmas guides only fill a gap. Fortnite pages under 12 answer "can a 10 year old play Fortnite", the way parents type it. Still cited in 0 AI answers. Plan: `plans/seo/2026-12-28-plan.md`.
