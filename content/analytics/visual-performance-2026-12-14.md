@@ -62,5 +62,7 @@ Recorded in `config/content-engine.json` under `visual.evidenceCarousel.performa
 
 ## Needed from Justin
 
-Which look did the 11 December Snapchat Reel use? If it was the crinkled paper
-too, the case is two for two.
+Answered 28 December 2026. The 11 December Snapchat Reel did use the crinkled
+paper. So did five Reels on other subjects, with a median of 219 views. The
+three on a named app or game had a median of 1,306. So the paper is no longer
+the default: rule 1 above is replaced by `visual.variety` in the config.

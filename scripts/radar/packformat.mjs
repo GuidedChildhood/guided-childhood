@@ -306,7 +306,7 @@ export function stage2Brief({ links = {} } = {}) {
   line('  THE EVIDENCE REVEAL: challenge an assumption without stretching the evidence. Write three hooks of different kinds under HOOKS and mark the one used CHOSEN.')
   line('  Reject any hook that implies a cause the study did not show, inflates the risk, misdescribes who was studied or drops a needed qualification. The check reads every hook for figures and causal words.')
   line('  Then the STORYBOARD: DISRUPT, REVEAL, REFRAME, INVITE, with seconds that suit the story, a COVER that works as a still, and a CAROUSEL only where it helps.')
-  line('  CARD TEXT adds TIMING and VISUAL lines. The look is black and white editorial paper with one restrained yellow highlight and slow, deliberate motion. Nothing essential depends on sound.')
+  line('  CARD TEXT adds TIMING and VISUAL lines. Name the LOOK in the visual brief: PAPER, EDITORIAL, EVIDENCE, FAMILY CARD, REAL SCREEN or PRINTABLE. Never the look that ran last on that network, and PAPER at most twice in seven days. Motion is slow and deliberate. Nothing essential depends on sound.')
   line()
   const S = SETTINGS
   line('THE WEEKLY LIMIT AND SCHEDULING (from config/content-engine.json)')
