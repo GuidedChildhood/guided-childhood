@@ -217,3 +217,8 @@ Shown 16,764 times and clicked 34 in the week to 25 December, from 2,247 and 5. 
 - No paid advert ran and no ad code began a stage check, so no verdicts and no new hooks: the three round 3 cards are the £30 page test Justin approved for 4 January.
 - The founder card shows the Snapchat script as it read before migration 436 reworded it. A corrected card is made and gated, not loaded: it waits on Justin's "load the founder card". When a script changes, any card showing it needs a fresh capture.
 - DiGi was still refused on 25 December ("regain access on 2027-01-01"), after the limit was said to be raised on 22 December. Nothing is switched on until DiGi replies on the day. Detail in content/ads/results-log.md.
+
+## 28 December 2026: both engines hold what is working, and the look has to vary
+
+Justin: make sure ChatGPT's engine and ours both know what is working, and don't always use the same look. The rule is section 7 of `content/analytics/chatgpt-engine-rules.md` and `visual.variety` in the config: keep the idea (named app or game, the child's age, its own rating), rotate six looks, never the same one twice running on a network, crinkled paper at most two in seven days. The paper stops being the default because the subject looks stronger: three named app or game Reels had a median of 1,306 views, five other paper Reels 219. Small groups, so a lead.
+The booked January run is 13 paper Reels of 17 and stays as it is; no new paper Reel on Instagram before 4 February. His 27 December Paper, Editorial, Evidence mix reached us only as a line in ChatGPT's status, so his own words win where they differ.
