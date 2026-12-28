@@ -1,5 +1,5 @@
 import { parentFirstName } from '@/lib/email/parent-name'
-import { withHeartbeat } from '@/lib/ops/heartbeat'
+import { modelRefusal, withHeartbeat } from '@/lib/ops/heartbeat'
 import { NextResponse } from 'next/server'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { buildWeeklyReview } from '@/lib/digi/weekly-review'
@@ -54,6 +54,8 @@ async function handler(request: Request) {
   ])]
 
   let built = 0
+  // Why the stock template stood in for DiGi, per family it happened to.
+  const templated: string[] = []
 
   // The fridge chart's Sunday card (lib/quests/fridge-sunday.ts): snap this
   // week's chart, print next week's. Its own try, so the review never waits on it.
@@ -100,7 +102,7 @@ async function handler(request: Request) {
 
   for (const userId of userIds) {
     try {
-      const review = await buildWeeklyReview(userId)
+      const review = await buildWeeklyReview(userId, new Date(), reason => { templated.push(`model: ${reason}`.slice(0, 600)) })
       built++
       // Nudge the parent, best effort.
       await sendPush({
@@ -178,7 +180,14 @@ async function handler(request: Request) {
     } catch { /* one family failing never stops the run */ }
   }
 
-  return NextResponse.json({ ok: true, families: userIds.length, built, fridgeCards })
+  // Every family still got a review. But when DiGi wrote none of them the run is
+  // reported failed, with the reason: it was green for weeks of templates.
+  const written = built - templated.length
+  const error = modelRefusal(templated, written)
+  return NextResponse.json({
+    ok: !error, families: userIds.length, built, written, templated: templated.length, fridgeCards,
+    ...(error ? { error } : {}),
+  })
 }
 
 export const GET = withHeartbeat('/api/cron/weekly-review', handler)

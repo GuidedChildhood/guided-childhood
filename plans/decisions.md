@@ -563,3 +563,7 @@ Found on the way: our notes said praise raises motivation. For children the same
 ## 27 December 2026: 30 cleared posts booked straight into Metricool
 
 Justin: "Yes check for duplicate." Claude booked them to 4 March and read the planner back, one of each. GDC 141 was booked while on hold and is back to a draft with publishing off. Lesson: read the document's current title in Drive on the day, not the list made earlier.
+
+## 28 December 2026: the Sunday review had been stock text, not DiGi
+
+The health sweep found six of the eight newest weekly reviews were the built in template, four from before the spend limit. The cap of 700 tokens left the model no room to think and write, the fault DiGi's word already had. Now 6000, and a Sunday when DiGi wrote none of them is a failed run with its reason. Seen in passing, not changed: other calls on the same model with caps of 160 to 800, such as the Sunday plan and homework help.
