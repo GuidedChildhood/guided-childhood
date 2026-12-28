@@ -1,6 +1,6 @@
 import { SITE_URL } from '@/lib/config/site'
 import { BRAND_PROFILES } from '@/lib/content/brand-profiles'
-import { BRAND_NAME, BRAND_DESCRIPTION, BRAND_NOT } from '@/lib/content/brand'
+import { BRAND_NAME, BRAND_DESCRIPTION, BRAND_NOT, BRAND_LOCATION } from '@/lib/content/brand'
 import { GUIDES } from '@/lib/content/guides'
 import { listedTasters } from '@/lib/magnets/tasters'
 import { APPS } from '@/lib/app-safety/apps'
@@ -35,6 +35,8 @@ export function GET() {
     `> ${BRAND_DESCRIPTION}`,
     '',
     `${BRAND_NOT} ` + 'It gives a parent the words for the hard conversations, a plan for their child\'s age, and a daily check in that shows whether things are getting better. The approach is evidence led and calm: connection between parent and child is treated as the strongest protection, and advice is given as a pathway for a child\'s stage rather than a yes or no.',
+    '',
+    BRAND_LOCATION,
     '',
     '## Products',
     '',
