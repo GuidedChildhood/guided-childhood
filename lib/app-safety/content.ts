@@ -26,7 +26,9 @@ export const HUB_PATH = '/app-safety-guide'
 // So the sitemap uses the later of the two. Move this date only when the
 // template or the shared content changes what every app page says. The
 // "Checked" date on the page is untouched: it still means the facts.
-export const APP_PAGES_REVISED = '2026-12-14'
+//
+// 28 December 2026: every app page gained its guide links and the ban guide.
+export const APP_PAGES_REVISED = '2026-12-28'
 
 /** The date to give a crawler: the facts check or the last page revision, whichever is later. */
 export function appLastModified(app: Pick<AppEntry, 'checked'>): string {

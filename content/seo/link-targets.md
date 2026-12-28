@@ -36,7 +36,43 @@ reply, declined.
   PostHog in the week to 7 December (1 view). Our first link from a council
   site. Submitted by Justin 2 December.
 
-## The three to send first this week (Monday search session, 21 December)
+## The three to send first this week (Monday search session, 28 December)
+
+Nothing new landed. No new referring site showed in PostHog this week apart
+from our own Substack, and Livewell B&NES sent no visit. Nothing in the repo
+says the 21 December three went, so two of them stay. The ban email to the
+local papers is replaced: it asked for a piece "before Christmas". Google now
+shows us about 16,800 times a week, mostly at positions 7 to 10, the bottom of
+page one, so links are what would move us up it.
+
+1. **Parent Zone and the ten school chasers** (drafts in hello@ Gmail since 7
+   December). Schools are closed until about 4 January: send Parent Zone now,
+   the chasers in the first week back.
+2. **Made For Mums, on its "will Roblox be banned" piece.** Text below, under
+   the 21 December heading, unchanged and still true.
+3. **New: the Christmas phone, to the local papers** (Weston Mercury
+   newsdesk@westonmercury.co.uk, North Somerset Times and Mendip Times in the
+   existing threads). Best sent before 4 January. It passed the machine guard
+   and was read against the voice rules; the Ofcom figures are the ones on our
+   first phone guide:
+
+> Subject: The phone they opened on Christmas Day, now school is back
+>
+> Hello,
+>
+> I am a dad in Winscombe and I run Guided Childhood, a small online service that helps parents with screens, phones and games.
+>
+> Plenty of children near us will have opened a first phone last week. Ofcom found that 56 percent of ten year olds have one, and 83 percent of eleven year olds. The questions tend to come in January, once school is back. Where does it sleep at night? What happens when the class group chat starts? Is it too late to change the settings now they are using it?
+>
+> It is not too late, and most of it is a conversation rather than a setting. I have written free guides to both halves. The iPhone and Android steps come from Apple's and Google's own help pages, and there is nothing to sign up for. The first phone guide is at guidedchildhood.com/guides/new-phone-for-christmas.
+>
+> If it would make a piece for the first week back, I am happy to write 400 words for you or talk it through on the phone.
+>
+> Thanks,
+> Justin Phillips
+> Guided Childhood, Winscombe
+
+## Last week (Monday search session, 21 December)
 
 Nothing new landed. The only referring site in PostHog this week not seen in
 the 60 days before is Copilot (api.microsoft.ai, 1 visit), an assistant rather
