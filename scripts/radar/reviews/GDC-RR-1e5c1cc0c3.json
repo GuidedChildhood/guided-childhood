@@ -1,0 +1,79 @@
+{
+  "reviewedAt": "2026-12-23T09:30:20Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 23 December 2026",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "verifiedStatistics": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-1e5c1cc0c3",
+  "verdict": "HOLD",
+  "editorialPriority": "LOW",
+  "reviewBasis": "The abstract only, as held by Europe PMC and the register (Academic Pediatrics, doi.org/10.1016/j.acap.2026.103779, first published 21 December 2026). The publisher page (Elsevier, via linkinghub) returned a redirect stub of under 3 KB and there is no open access copy, so methods, tables and the screen time result were not read. Nothing from it is cleared.",
+  "claims": [
+    {
+      "claim": "In 22,473 preschoolers (3 to 5) from the 2022 to 2023 National Survey of Children's Health, 29.9 percent had one or more adverse childhood experiences, and 65.0 percent were on track for school readiness.",
+      "status": "QUALIFIED",
+      "basis": "Abstract only, as stated. Caregiver reported, cross sectional, weighted survey."
+    },
+    {
+      "claim": "Odds of lower school readiness rose with the number of ACEs (1 ACE AOR 1.74, 95% CI 1.48 to 2.03; 4 or more AOR 3.44, 95% CI 2.39 to 4.96).",
+      "status": "QUALIFIED",
+      "basis": "Abstract only. The tables, the covariates and the ordinal model were not read."
+    },
+    {
+      "claim": "None of four intervenable factors (family literacy activities, screen time, sleep duration, bedtime routine) consistently mitigated the link.",
+      "status": "UNSUPPORTED",
+      "basis": "Abstract only. The screen time modifier result is the only part that touches us, and it was not read. The abstract's wording \"consistent negative effect\" is causal language for a cross sectional survey."
+    }
+  ],
+  "notQuotable": [
+    "That ACEs reduce school readiness: the design is cross sectional and caregiver reported",
+    "That screen time or bedtime routines do or do not protect children from ACEs: the screen time result was not read",
+    "Any of the figures until the full text is read"
+  ],
+  "urgency": "None. Held until the full text can be read.",
+  "evidenceConfidence": "LOW. Abstract only. Even if read in full, the main finding is about adversity, which is not what we teach, and the part about screen time is one of four modifiers.",
+  "limitations": [
+    "Abstract only, so no check of methods, tables or the screen time result.",
+    "Cross sectional and caregiver reported, so no order of events and no cause.",
+    "US national survey. Not UK children.",
+    "Screen time here is one of four modifiers and is not the study's focus."
+  ],
+  "contradictoryEvidence": [
+    "Not read. The abstract reports that the modifiers did not consistently mitigate the link, which is itself a null on screen time and on bedtime routine, and cuts against any \"routines protect\" line."
+  ],
+  "whatThisDoesNotProve": [
+    "That screens or routines do not matter for children who have had adversity.",
+    "That ACEs cause lower school readiness.",
+    "Anything about UK children."
+  ],
+  "mediaMisrepresentation": "Coverage was not searched in this run. The likely misreading is \"routines and limits do not help children with adverse experiences\", which the abstract does not establish.",
+  "gdcBeliefs": [
+    "Evidence or silence. We cannot clear a figure we have not read.",
+    "Connection is the protection. A finding about adversity should be handled with the greatest care and never used to blame parents."
+  ],
+  "recommendedAudience": "Nobody yet.",
+  "unresolvedQuestions": [
+    "What does the full text say about the screen time modifier, and how was screen time measured?"
+  ],
+  "verification": {
+    "originalSource": "The abstract was read through Europe PMC. The publisher page could not be read in this run, so the original source was not fully checked.",
+    "publicationDate": "First published 21 December 2026 according to Europe PMC. Not confirmed on the publisher page.",
+    "statisticsAndDenominators": "22,473 preschoolers, 29.9 percent with one or more ACEs, 65.0 percent on track and 8.3 percent needing support, as the abstract states. Subgroup sizes and the weighting were not read.",
+    "sampleAndPopulation": "US children aged 3 to 5 in the 2022 to 2023 National Survey of Children's Health, nationally representative and caregiver reported. Not UK.",
+    "researchDesign": "Cross sectional survey with multivariable ordinal logistic regression and complex survey weighting, per the abstract. The model details were not read.",
+    "correlationOrCausation": "Association only. The abstract uses \"negative effect\", which the design cannot support, so copy must say \"was associated with\".",
+    "counterEvidence": "The abstract itself reports that no modifier consistently softened the link. No outside search was run in this run.",
+    "strongestObjection": "A careful sceptic would say a caregiver reported survey cannot separate adversity from the family circumstances that come with it, and that a school readiness measure weighted to motor development is a narrow outcome.",
+    "practicalImplications": "None, and none can be written until the full text is read. A line that implied routines do not help would be unsafe.",
+    "claimsNotToMake": "Do not say ACEs cause poor school readiness, that screen time or bedtime routines do or do not help, or that this applies to UK children. Do not quote a figure beyond the abstract."
+  },
+  "storedAt": "scripts/radar/reviews/GDC-RR-1e5c1cc0c3.json"
+}

@@ -1,0 +1,88 @@
+{
+  "reviewedAt": "2026-12-23T09:30:20Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 23 December 2026",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "verifiedStatistics": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-29464bc814",
+  "verdict": "REJECT",
+  "editorialPriority": "LOW",
+  "reviewBasis": "The full text PDF of the article at doi.org/10.52225/narra.v6i3.3164 (Narra J, Hajar and colleagues, published 15 December 2026), read in this run: abstract, introduction, methods, results, discussion, limitations, conclusion, ethics and funding. Tables were read as text.",
+  "claims": [
+    {
+      "claim": "120 students in grades 5 and 6 at one Islamic elementary school in Banda Aceh, Indonesia, were studied in 2024.",
+      "status": "VERIFIED",
+      "basis": "Methods and Table 1: 120 included, 53 boys and 67 girls, ages 9 to 11, total sampling of one school."
+    },
+    {
+      "claim": "73.5 percent (25 of 34) of children with more than 5 hours a day of parent reported screen time had myopia, against 30.2 percent (26 of 86) of those with 5 hours or less.",
+      "status": "QUALIFIED",
+      "basis": "Results, Table 2. Parent reported on a single questionnaire item at home. 42.5 percent of all children (51 of 120) had myopia."
+    },
+    {
+      "claim": "More than 5 hours a day was associated with greater odds of myopia (crude OR 6.41, 95% CI 2.63 to 15.61, p<0.001).",
+      "status": "QUALIFIED",
+      "basis": "Results. Crude, unadjusted, from a 2 by 2 table. The conclusion itself says \"unadjusted odds\". The CI is wide because only 34 children were in the high group."
+    },
+    {
+      "claim": "Screen time causes myopia in children.",
+      "status": "UNSUPPORTED",
+      "basis": "The authors state the cross sectional design precludes any temporal or causal inference, and that outdoor exposure, near work, viewing distance and parental myopia were not accounted for."
+    }
+  ],
+  "notQuotable": [
+    "That screens cause short sightedness",
+    "The odds ratio as an effect size: it is unadjusted and from one school",
+    "The 5 hour threshold as a UK limit: UK children in this age range do not report anything like that and the paper does not test other cutoffs",
+    "Any figure as a prevalence for Indonesia or anywhere else"
+  ],
+  "urgency": "None. Rejected.",
+  "evidenceConfidence": "HIGH that the paper says what is written here, because the full text was read. LOW as a GDC story: one school, 120 children, a crude odds ratio, and none of the known confounders (outdoor time above all) measured.",
+  "limitations": [
+    "Cross sectional, so no order of events and no cause.",
+    "One private Islamic elementary school in one city, total sampling of 120. Not representative of Indonesia and not UK children.",
+    "Screen time was parent reported on one item, split at 5 hours, which may hide any dose response.",
+    "Myopia was found by Snellen acuity then refractive assessment, with no cycloplegic refraction.",
+    "No adjustment. Outdoor time, near work, viewing distance and parental myopia were not measured.",
+    "No external funding. Ethical approval was stated."
+  ],
+  "contradictoryEvidence": [
+    "The authors themselves note that the ratio of near work to outdoor exposure may be more informative than screen duration, and that the link varies across studies.",
+    "Not searched in this run: larger longitudinal work on near work, outdoor time and myopia, which would be the right basis for any story."
+  ],
+  "whatThisDoesNotProve": [
+    "That screens cause myopia.",
+    "That screen time matters once outdoor time is counted.",
+    "That anything here applies to UK children."
+  ],
+  "mediaMisrepresentation": "Coverage was not searched in this run. The likely misreading is \"children who use screens more than 5 hours are six times more likely to be short sighted\", which drops the word unadjusted and the single school.",
+  "gdcBeliefs": [
+    "Evidence or silence. The finding is real in this small sample and too weak to build on.",
+    "Connection is the protection. Nothing here changes what we teach."
+  ],
+  "recommendedAudience": "Nobody.",
+  "unresolvedQuestions": [
+    "Is there a large, adjusted, longitudinal study that separates screen time from outdoor time, and does it support a calm line for parents?"
+  ],
+  "verification": {
+    "originalSource": "Read the full text PDF on the journal site in this run. It matches the abstract held in the register.",
+    "publicationDate": "Published 15 December 2026 in Narra J volume 6, issue 3, read on the article page.",
+    "statisticsAndDenominators": "120 included. 51 of 120 (42.5 percent) myopic. 25 of 34 (73.5 percent) in the over 5 hour group and 26 of 86 (30.2 percent) in the 5 hour or less group. Crude OR 6.41, 95% CI 2.63 to 15.61.",
+    "sampleAndPopulation": "Students in grades 5 and 6, ages 9 to 11, at one Islamic elementary school in Banda Aceh, Indonesia, all eligible students invited. Not a random or national sample, and not UK.",
+    "researchDesign": "Cross sectional questionnaire plus clinical screening, with a chi squared test and a crude odds ratio. No multivariable model.",
+    "correlationOrCausation": "Association only, unadjusted. Copy would have to say \"was associated with\" and the authors say causal inference is not possible.",
+    "counterEvidence": "Within the paper: the authors cite that outdoor time may protect and that the link varies across studies. No outside search was run in this run.",
+    "strongestObjection": "A careful sceptic would say one school, 120 children and no control for outdoor time or parental myopia means the odds ratio mostly reflects who spends hours indoors.",
+    "practicalImplications": "None we could stand behind. The paper itself calls only for further study.",
+    "claimsNotToMake": "Do not say screens cause myopia, do not quote the odds ratio as a risk, do not use 5 hours as a threshold, and do not apply it to UK children."
+  },
+  "storedAt": "scripts/radar/reviews/GDC-RR-29464bc814.json"
+}

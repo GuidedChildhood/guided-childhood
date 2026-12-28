@@ -1,0 +1,111 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-22",
+ "startedAt": "2026-12-22T09:25:09.936Z",
+ "stages": [
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "documents": 0,
+    "note": "the inbox held no new document"
+   },
+   "at": "2026-12-22T09:25:09.981Z",
+   "commit": "7e0a7979",
+   "attempts": 1
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 8,
+    "total": 409
+   },
+   "at": "2026-12-22T09:27:52.358Z",
+   "commit": "7e0a7979",
+   "attempts": 1
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 6,
+    "confirmed": 6,
+    "unconfirmed": []
+   },
+   "at": "2026-12-22T09:27:53.904Z",
+   "commit": "7e0a7979",
+   "attempts": 1
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "3 reviewed, 0 cleared. 59cd3f9057 REJECT (trial protocol, no results), 1c8a22699d REJECT (conceptual Islamic education framework, no data, read in full text to 100k of 133k chars), 0b6cc1bcdc HOLD (Turkish clinic sample, small associations, publisher abstract only). None came through the inbox: ChatGPT left no CANDIDATES document today. 79 wait for tomorrow"
+   ],
+   "detail": null,
+   "at": "2026-12-22T09:30:19.782Z",
+   "commit": "7e0a7979",
+   "attempts": 2
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [],
+    "alreadyCurrent": [],
+    "duplicateCheck": {},
+    "queue": []
+   },
+   "at": "2026-12-22T09:30:20.012Z",
+   "commit": "7e0a7979",
+   "attempts": 1
+  },
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "radar-reconcile: 0 to settle, 9 to note (older Nov slots with no reviewed record, unchanged)"
+   ],
+   "detail": null,
+   "at": "2026-12-22T09:30:34.355Z",
+   "commit": "7e0a7979",
+   "attempts": 2
+  },
+  {
+   "stage": "DRIVE SYNC",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "sync state CURRENT, all copies BYTE IDENTICAL, no story cleared today so nothing new to copy; no pack awaiting review and no CHATGPT FEEDBACK document in the Stage 2 folder; inbox held no new CANDIDATES (latest 16 Dec), no daily brief today (latest 16 Nov)"
+   ],
+   "detail": null,
+   "at": "2026-12-22T09:30:34.450Z",
+   "commit": "7e0a7979",
+   "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "no new pack in the Stage 2 folder today; newest is GDC-089 v4 from 17 Dec, already on Justin's desk, and no pack was written for 22 Dec"
+   ],
+   "detail": null,
+   "at": "2026-12-22T13:23:16.950Z",
+   "commit": "6e216480",
+   "attempts": 1
+  }
+ ],
+ "updatedAt": "2026-12-22T13:23:18.952Z"
+}

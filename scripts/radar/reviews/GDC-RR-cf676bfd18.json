@@ -1,0 +1,80 @@
+{
+  "reviewedAt": "2026-12-23T09:30:20Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 23 December 2026",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "verifiedStatistics": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-cf676bfd18",
+  "verdict": "REJECT",
+  "editorialPriority": "LOW",
+  "reviewBasis": "The full text of the perspective article at doi.org/10.3389/fdgth.2026.2040992 (Frontiers in Digital Health, Benosman, published 21 December 2026, accepted 3 December), read in this run: abstract, introduction, developmental section, discussion, conclusion, funding, conflict and generative AI statements. The reference list was not checked item by item.",
+  "claims": [
+    {
+      "claim": "Highly attuned conversational AI can act as a stable transference target for users, and children and adolescents may be more susceptible.",
+      "status": "UNSUPPORTED",
+      "basis": "Introduction and developmental section. These are hypotheses drawn from psychoanalytic theory. The paper says so itself (\"we hypothesize\", \"warranting further empirical investigation\"). No data are reported."
+    },
+    {
+      "claim": "Repeated exposure to low friction AI interaction may reinforce expectations of unfrustrated responsiveness in young people.",
+      "status": "UNSUPPORTED",
+      "basis": "Developmental section, stated as a hypothesis. The paper also says responsive AI may offer developmental opportunities, including self reflection and emotional expression."
+    },
+    {
+      "claim": "A five layer pipeline from theory to detection and modulation can reduce relational risk.",
+      "status": "UNSUPPORTED",
+      "basis": "Proposed, not tested. Table 1 lists candidate indicators with alternative interpretations and says they need construct validation."
+    }
+  ],
+  "notQuotable": [
+    "Any sentence that says AI causes attachment, dependency or harm to children",
+    "That children are more susceptible than adults: it is a hypothesis in the paper",
+    "The paper as research: it is a position paper with no sample, no measure and no result"
+  ],
+  "urgency": "None. Rejected.",
+  "evidenceConfidence": "HIGH that the paper is a theory piece with no empirical content, because the full text was read. NONE as evidence for any claim about children.",
+  "limitations": [
+    "A perspective article by one author, with no sample, no method and no result.",
+    "Psychoanalytic framing, which is one lens among several and is not tested here.",
+    "The generative AI statement says a chatbot was used for proofreading and improving the text. The ideas are the author's.",
+    "No funding and no conflicts declared."
+  ],
+  "contradictoryEvidence": [
+    "The paper itself says responsive AI can also offer developmental opportunities, so it does not support a one directional risk story.",
+    "Not searched in this run: empirical work on children and AI companions. A story on that topic would need that evidence, not this paper."
+  ],
+  "whatThisDoesNotProve": [
+    "That conversational AI harms attachment in children.",
+    "That children are more vulnerable than adults to AI relationships.",
+    "That any detection or modulation method works."
+  ],
+  "mediaMisrepresentation": "Coverage was not searched in this run. The likely misreading is \"study finds AI is rewiring children's attachment\", which a theory paper with no data cannot support.",
+  "gdcBeliefs": [
+    "Evidence or silence. A hypothesis cannot be quoted as a finding.",
+    "Connection is the protection. The paper's worry about low friction relationships fits our line, but fitting it makes it more important to refuse it as proof."
+  ],
+  "recommendedAudience": "Nobody. It may be useful background for a person reading about AI companions, never as a cited result.",
+  "unresolvedQuestions": [
+    "Is there a measured, peer reviewed study of children and AI companions that a story could be built on instead?"
+  ],
+  "verification": {
+    "originalSource": "Read the full text on the Frontiers site in this run. It is a perspective article, and the abstract calls it a position paper.",
+    "publicationDate": "Received 25 October, revised 23 November, accepted 3 December, published 21 December 2026, all read on the article page.",
+    "statisticsAndDenominators": "There are no statistics and no denominators. Nothing in it can be cleared as a figure.",
+    "sampleAndPopulation": "There is no sample. The paper discusses children and adolescents in general terms from theory.",
+    "researchDesign": "Conceptual framework and research agenda by a single author from a psychoanalytic and developmental perspective. No data collection.",
+    "correlationOrCausation": "Neither is tested. The paper proposes mechanisms. Copy must never say AI causes or leads to anything on this basis.",
+    "counterEvidence": "The paper concedes AI interaction may offer developmental opportunities. No outside search was run in this run, so no empirical counter evidence is recorded.",
+    "strongestObjection": "A careful sceptic would say this is untested theory, that the transference idea is hard to measure at all, and that Table 1 admits the indicators have competing explanations.",
+    "practicalImplications": "None for a parent. It is a research agenda for designers and researchers.",
+    "claimsNotToMake": "Do not say research shows AI harms children, that children form attachments to chatbots, or that any figure supports it. Do not present a position paper as a study."
+  },
+  "storedAt": "scripts/radar/reviews/GDC-RR-cf676bfd18.json"
+}
