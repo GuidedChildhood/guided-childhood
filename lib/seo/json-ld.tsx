@@ -1,5 +1,7 @@
 import { SITE_URL } from '@/lib/config/site'
 import { BRAND_PROFILES } from '@/lib/content/brand-profiles'
+import { BRAND_NAME, BRAND_DESCRIPTION, BRAND_NOT, BRAND_ALSO_KNOWN_AS } from '@/lib/content/brand'
+import { CONTACT } from '@/lib/content/contact'
 
 // STRUCTURED DATA, WRITTEN ONCE.
 //
@@ -36,10 +38,16 @@ export const ORGANIZATION: Thing = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
   '@id': `${SITE_URL}/#organization`,
-  name: 'Guided Childhood',
+  name: BRAND_NAME,
+  // One name, and the names it also goes by (26 December 2026). The register
+  // says Guided Digital Childhood Ltd and so does the newsletter, so an
+  // engine is told they are one brand rather than left to guess.
+  alternateName: [...BRAND_ALSO_KNOWN_AS],
+  legalName: CONTACT.companyName,
   url: SITE_URL,
   logo: `${SITE_URL}/icons/icon-512.png`,
-  description: 'A clear digital pathway from first screen to 16. Age by age lessons, habits and quests for UK families, evidence informed, finished with their Digital Passport.',
+  // The same sentence /llms.txt and the home page print: lib/content/brand.ts.
+  description: `${BRAND_DESCRIPTION} ${BRAND_NOT}`,
   founder: {
     '@type': 'Person',
     '@id': `${SITE_URL}/#founder`,

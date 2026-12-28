@@ -52,7 +52,14 @@ jobs:
         run: npm run planet-test
 
   cycle:
-    if: github.event_name != 'pull_request'
+    # The Monday run drafts with the model, so it is held like the app's
+    # scheduled model jobs (lib/ops/ai-hold.ts, Justin 26 December 2026): it
+    # runs on schedule only when the repository variable AI_JOBS_ON (Settings,
+    # Secrets and variables, Actions, Variables) holds "guided-planet" or
+    # "all". Running it by hand from the Actions tab always works.
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'schedule' && (contains(vars.AI_JOBS_ON, 'guided-planet') || contains(vars.AI_JOBS_ON, 'all')))
     runs-on: ubuntu-latest
     timeout-minutes: 60
     permissions:

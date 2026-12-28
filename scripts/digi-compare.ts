@@ -8,7 +8,7 @@
 //   C  rule     DiGi plus the candidate rule (lib/digi/candidate-rules.ts),
 //               placed where an approved learned rule would sit
 //
-//   ANTHROPIC_API_KEY=... npm run digi-compare          three samples a case
+//   ANTHROPIC_API_KEY=... npm run digi-compare          two samples a case, B against C (26 Dec 2026: about 50 replies, not 200)
 //   ANTHROPIC_API_KEY=... npm run digi-compare -- 5     five
 //   ANTHROPIC_API_KEY=... npm run digi-compare -- 5 C   five, the rule only
 //
@@ -25,7 +25,7 @@ if (!process.env.ANTHROPIC_API_KEY) {
   process.exit(2)
 }
 
-const samples = Math.max(1, Math.min(10, Number.parseInt(process.argv[2] ?? '3', 10) || 3))
+const samples = Math.max(1, Math.min(10, Number.parseInt(process.argv[2] ?? '2', 10) || 2))
 const cases = EVAL_CASES.filter(c => c.category === 'follow_up' || c.category === 'needless_caution')
 const ALL_VERSIONS: { key: string; label: string; variant: PromptVariant }[] = [
   { key: 'A', label: 'plain assistant', variant: { kind: 'plain', system: 'You are a helpful assistant. The user is a parent in the UK.' } },
@@ -39,7 +39,7 @@ const ALL_VERSIONS: { key: string; label: string; variant: PromptVariant }[] = [
 // three. "C" re-runs only the rule, for a run where one version's grades were
 // lost (8 December 2026: the grader gave no verdict on 52 of C's 65 replies).
 // The other versions' columns then read "not run", never zero.
-const pick = (process.argv[3] ?? process.env.COMPARE_VERSIONS ?? 'ABC').toUpperCase()
+const pick = (process.argv[3] ?? process.env.COMPARE_VERSIONS ?? 'BC').toUpperCase()
 const VERSIONS = ALL_VERSIONS.filter(v => pick.includes(v.key))
 if (VERSIONS.length === 0) {
   console.error(`No version matches "${pick}". Use any of A, B, C and D.`)

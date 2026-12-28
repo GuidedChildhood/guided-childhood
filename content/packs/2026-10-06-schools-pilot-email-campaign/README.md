@@ -362,14 +362,23 @@ that said no is never emailed again (rule 10).
 
 ## 6. The list, on file
 
-`schools-send-list.csv` is the sheet as uploaded to the Control Room on
-6 October 2026: 109 rows, the Wessex Learning Trust first, then 36 secondaries,
-all through and studio schools by distance, then the nearest 40 primaries and
-the special and alternative provision schools. Every row has a verified source
-(the school's own site or its gov.uk register entry) and only addresses those
-publish. `schools-reserve-primaries.csv` holds the other 157 primaries within
-15 miles from the register, websites not yet opened, for when the places are
-still open after the first list.
+The two lists are no longer in this repo (26 December 2026). They hold named
+school staff, and the repo is public. They are in Justin's Google Drive, in
+the private folder "Guided Childhood private contact lists (moved out of
+GitHub 26 Dec 2026)", under the same file names:
+
+- `schools-send-list.csv` is the sheet as uploaded to the Control Room on
+  6 October 2026: 109 rows, the Wessex Learning Trust first, then 36
+  secondaries, all through and studio schools by distance, then the nearest 40
+  primaries and the special and alternative provision schools. Every row has a
+  verified source (the school's own site or its gov.uk register entry) and
+  only addresses those publish.
+- `schools-reserve-primaries.csv` holds the other 157 primaries within 15
+  miles from the register, websites not yet opened, for when the places are
+  still open after the first list.
+
+A list of people does not go back into the repo. Keep it in Drive and point to
+it from here.
 
 Distances are straight line from Star by Winscombe, marked EST. Named people are
 reproduced as the schools publish them. Nothing was sent.

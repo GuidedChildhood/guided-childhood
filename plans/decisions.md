@@ -524,3 +524,42 @@ making-gdc-carousels. The full Instagram carousel skill still lives only on his 
 Then a review of every session, 115 named in pull requests plus the Social Billboard worktrees. Eight more had nothing: improving-sign-up,
 writing-parent-guides, making-learning-games, running-the-etsy-shop, running-a-campaign, making-playlist-films, inviting-sb-creators and
 building-the-social-billboard. making-playlists now has the ten step weekly run. The newest playlist checker, fifteen reviewers, is only in a worktree on his Mac.
+
+## 26 December 2026: every short film starts with an outlier check; parent films with real people
+
+Justin, after a video on making shorts with Claude, weighed through the feedback filter. Adopted: before a brief, find three films on the problem that beat their own channel's usual views five times over, write one format sheet, borrow the shape and never the message (`.claude/skills/product-shorts/outlier-check.md`). Declined: picking topics by ad revenue, and generated people, scenes or voices, which the 22 December decision already rules out. He confirmed new films are for parents, with real people using the app, not cartoons. Already ours: proof led topics, storyboards, batching.
+- Same day, the hold becomes a revenue gate: the scheduled model jobs stay held until Stripe MRR reaches £5,000 (daily /api/cron/mrr-check, one email to Justin when first reached), then each runs at most once a month. The three parent facing jobs wait too. DiGi test runs default to about 50 replies, not 200. PR 2159.
+- Same day: the three DiGi jobs families receive (weekly review, DiGi's word, step in note) are never held and keep their schedule; only behind the scenes model jobs wait for £5,000 MRR. PR 2159.
+
+## 26 December 2026: the acted trial, AI actors in a separate engine
+
+Justin: "Let's do it as a trial and new engine not the existing one so we do not break anything." AI actors may act out a top parent worry, in `videos/2026-12-26-acted-trial` only. The 22 December rule stays everywhere else. Fixed: never an actor as a parent who used the app, "Acted scene, made with AI" on screen plus the platform label, no generated child's face, real app screens for the answer, the stage check at the end. Film 1 is the first phone worry, judged against the 9 January film on stage checks per thousand views.
+
+## 26 December 2026: YouTube blocked a Short over the Pixabay track; long Shorts move to our own music
+
+YouTube blocked "She's 10 and asks for a phone every single day" (yt-first-phone, 63.5s). Content ID claims our Pixabay track (music-leberch) as "Crossroads" by LowMile, owner We Are Era Music AB, and the notice says the film is over the length the owner allows. yt-youtube-alone is the same length on the same track, and was a YouTube draft for 28 December. Both cuts now point at music-ren-style-66. The finished files still need a fresh render on the Mac, where the screen recordings live. The track is in 59 cuts: no new film uses it, and any YouTube film over a minute is recut first.
+
+## 26 December 2026: one public name, Guided Childhood, and one sentence for it
+
+Justin: "guided childhood yes", to the name and to the 30 day AI search plan. Assistants cited us 0 times in 39 questions for four weeks; the pages pass, the brand is unknown and was described three ways under two names. The sentence now lives once in `lib/content/brand.ts` and the Organization data, the home page and /llms.txt all print it. Guided Digital Childhood stays as the company's registered name and is given to engines as another name for the same brand. The agreement and printables pages open by saying what they are, with the name in it. No new pages. Plan: `plans/week-of-2026-12-21-ai-search-30-day-plan.md`.
+
+## 26 December 2026: the guards run once a night, not on every push, while minutes cost money
+
+Justin: "keep close to free until we hit the 2000", then "stay at 0" as schools is not live. The repo is going private (it holds school contact lists) and a private repo pays for GitHub's minutes: about 50,000 in the last 30 days against a free 2,000. So the quick guards run once a night as one job, the parent app browser check on Mondays, the school slide check only from the Run workflow button until a school signs, Typecheck skips drafts, the Bing ping is daily only, and the decisions log merge runs after a merge to main only. `npm run guards` is the check before a merge, run by the session. About 950 minutes a month. This overrides "guards on every push" until revenue covers it. Plan: plans/2026-12-26-free-checks-plan.md. PR 2166.
+
+## 26 December 2026: contact lists live in Drive, not in the repo
+
+Justin chose to keep the repo public until there are 10 paying customers, so the three files that name people came out now: the two school lists in the October pilot pack and the December local list. They are in his private Drive folder "Guided Childhood private contact lists (moved out of GitHub 26 Dec 2026)", shared with nobody, and the old paths hold a pointer. Older copies stay in the git history until the repo goes private; rewriting history was weighed and left. From here a list of people is kept in Drive and pointed to. PR 2167.
+
+## 26 December 2026: the checks switch themselves on whether the repo is private
+
+Justin: wait for 10 paying customers before going private, and run the checks on every change until then, as public minutes are free. So nothing is switched by hand: every job in wiring, typecheck, indexnow and the decisions merge asks `github.event.repository.private`. Public, they run on every push and pull request as before. Private, they fall to the lean set of PR 2166 (about 950 minutes a month) the moment the visibility changes. `npm run guards` before a merge stays either way. PR 2167.
+
+## 27 December 2026: the "too soft" episode, six posts, no clinician named
+
+Justin asked for posts with our view on The Diary Of A CEO episode of 24 December. Weighed in `content/packs/2026-12-27-too-soft-episode/README.md`: GDC 156 to 159 and two for Facebook, each on a study we read, none quoting the episode, which nobody here has watched. The 29 July rule holds, so no clinician is named. 157 waits for Justin.
+Found on the way: our notes said praise raises motivation. For children the same 1999 review found no clear rise, so that line is corrected.
+
+## 27 December 2026: 30 cleared posts booked straight into Metricool
+
+Justin: "Yes check for duplicate." Claude booked them to 4 March and read the planner back, one of each. GDC 141 was booked while on hold and is back to a draft with publishing off. Lesson: read the document's current title in Drive on the day, not the list made earlier.
