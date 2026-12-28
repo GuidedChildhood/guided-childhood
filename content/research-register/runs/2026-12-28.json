@@ -109,18 +109,6 @@
    "attempts": 1
   },
   {
-   "stage": "PACK QA",
-   "verdict": "SKIPPED",
-   "by": "claude",
-   "reasons": [
-    "no PACK document waiting in the Stage 2 folder; nothing cleared today so nothing to write"
-   ],
-   "detail": null,
-   "at": "2026-12-28T09:34:09.074Z",
-   "commit": "edf5491f",
-   "attempts": 1
-  },
-  {
    "stage": "APPROVAL DESK",
    "verdict": "PASS",
    "by": "claude",
@@ -131,7 +119,31 @@
    "at": "2026-12-28T09:34:09.139Z",
    "commit": "edf5491f",
    "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "afternoon: no new PACK document in the Stage 2 folder (newest is 17 Dec, already handled); morning cleared nothing, so ChatGPT had nothing to write"
+   ],
+   "detail": null,
+   "at": "2026-12-28T13:23:06.518Z",
+   "commit": "545db6dd",
+   "attempts": 2
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "08:00 candidates present (1 batch); 09:17 morning stages ran and start here copied; 11:00 nothing was cleared so no pack was due; 13:17 no pack to check, no handoff due; yesterday 14:30 ChatGPT step not visible from here"
+   ],
+   "detail": null,
+   "at": "2026-12-28T13:23:06.683Z",
+   "commit": "545db6dd",
+   "attempts": 1
   }
  ],
- "updatedAt": "2026-12-28T09:34:09.168Z"
+ "updatedAt": "2026-12-28T13:23:06.730Z"
 }
