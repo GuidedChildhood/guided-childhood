@@ -1,5 +1,5 @@
 import { appPageTitle } from './content'
-import type { AppEntry } from './types'
+import { aAge, type AppEntry } from './types'
 
 // THE SEARCH RESULT, WRITTEN TO BE CLICKED (Justin, 1 December 2026).
 //
@@ -72,6 +72,14 @@ function fortnite(age: number | null): Snippet | null {
   const account = age < 13
     ? 'Fortnite gives your child a Cabined Account until you consent'
     : 'Fortnite no longer needs your consent, though PEGI rates it 12'
+  // Under the rating, parents ask "can a 10 year old play Fortnite", not "is it
+  // safe": about 130 views to 25 against, in the week to 25 December 2026.
+  if (age < 12) {
+    return {
+      title: `Can ${aAge(age)} play Fortnite? PEGI 12, chat, settings`,
+      description: `Fortnite's main mode is rated PEGI 12, and at ${age} your child gets a Cabined Account until you consent. What to lock first, V Bucks and what to say.`,
+    }
+  }
   return {
     title: `${appPageTitle({ name: 'Fortnite' }, age)} Chat, V Bucks, settings`,
     description: `At ${age}, ${account}. The voice chat, V Bucks and island rating settings to change first, and what to say.`,

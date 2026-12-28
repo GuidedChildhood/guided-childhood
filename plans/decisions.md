@@ -206,6 +206,9 @@ Found on the way: our notes said praise raises motivation. For children the same
 
 Justin: "Yes check for duplicate." Claude booked them to 4 March and read the planner back, one of each. GDC 141 was booked while on hold and is back to a draft with publishing off. Lesson: read the document's current title in Drive on the day, not the list made earlier.
 
+## 28 December 2026: Google is back, and app pages now link to every guide
+
+Shown 16,764 times and clicked 34 in the week to 25 December, from 2,247 and 5. It began eight days after the age pages were cut to one per band. Google has still shown only 3 of our 24 guides, so each app page links to three, spread by `lib/app-safety/page-guides.ts`, plus the ban guide; Christmas guides only fill a gap. Fortnite pages under 12 answer "can a 10 year old play Fortnite", the way parents type it. Still cited in 0 AI answers. Plan: `plans/seo/2026-12-28-plan.md`.
 ## 28 December 2026: weekly ad loop, nothing ran, and DiGi must be checked before the 4 January test
 
 - No paid advert ran and no ad code began a stage check, so no verdicts and no new hooks: the three round 3 cards are the £30 page test Justin approved for 4 January.

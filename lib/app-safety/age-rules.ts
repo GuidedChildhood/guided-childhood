@@ -106,7 +106,10 @@ export const AGE_RULES: Record<string, AgeRule[]> = {
   fortnite: [
     {
       from: 5, to: 11, name: 'a Cabined Account, under PEGI 12', sourceUrl: EPIC_CABINED,
-      does: 'Under 13 in the UK, Epic puts your child on a Cabined Account and holds some features back until you consent. The Battle Royale mode is rated PEGI 12, and islands made by other players can be rated up to PEGI 16.',
+      // Opens on the rating (weekly search, 28 December 2026): parents reach this
+      // page by asking "can a 10 year old play Fortnite", and 641 views in a week
+      // brought one click.
+      does: 'Battle Royale, the main Fortnite mode, is rated PEGI 12, so your child is under that rating. Epic lets under 13s in the UK play on a Cabined Account, with some features held back until you consent. Islands made by other players can be rated up to PEGI 16, and a content rating limit locks the ones above the age you choose.',
       set: [
         'The content rating limit on PEGI 7, which keeps LEGO Fortnite Odyssey (PEGI 7) open and locks islands above it.',
         'A Parental Controls PIN, so you unlock one island at a time after you have looked at it.',
