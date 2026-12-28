@@ -1,0 +1,94 @@
+{
+  "since": "2026-11-28",
+  "until": "2026-12-28",
+  "people": [
+    {
+      "id": "odgers",
+      "name": "Candice Odgers",
+      "role": "researcher",
+      "stance": "Ally. Small average effects, risk concentrated in vulnerable children, against moral panic. Closest to our thesis.",
+      "mayName": true,
+      "items": [],
+      "lost": []
+    },
+    {
+      "id": "haidt",
+      "name": "Jonathan Haidt",
+      "role": "researcher",
+      "stance": "Respected opponent on mechanism. Agrees the worry is real; we differ on cause (screen time versus what the child carries in and what the feed does with it). Challenge only where the evidence lets us.",
+      "mayName": true,
+      "items": [
+        {
+          "kind": "post",
+          "source": "After Babel (Substack)",
+          "venue": "After Babel (Substack)",
+          "doi": null,
+          "preprint": false,
+          "title": "This Is How Social Media Harms Society",
+          "url": "https://www.afterbabel.com/p/how-social-media-harms-society",
+          "date": "2026-12-15",
+          "authors": "Kristina Lerman",
+          "summary": "Algorithmic feedback loops magnify small biases in our attention to polarize and distress us"
+        },
+        {
+          "kind": "post",
+          "source": "After Babel (Substack)",
+          "venue": "After Babel (Substack)",
+          "doi": null,
+          "preprint": false,
+          "title": "It Is Time to Recall AI Toys",
+          "url": "https://www.afterbabel.com/p/its-time-to-recall-ai-toys",
+          "date": "2026-12-11",
+          "authors": "Gaia Bernstein",
+          "summary": "Do you really want to buy your niece a stuffed rabbit powered by ChatGPT?"
+        },
+        {
+          "kind": "post",
+          "source": "After Babel (Substack)",
+          "venue": "After Babel (Substack)",
+          "doi": null,
+          "preprint": false,
+          "title": "Stop Saying the Teen Mental Health Crisis Is Over. It's Not.",
+          "url": "https://www.afterbabel.com/p/mental-health-crisis-not-over",
+          "date": "2026-12-08",
+          "authors": "Jean M. Twenge",
+          "summary": "Things have improved since the pandemic, but all is not well."
+        },
+        {
+          "kind": "post",
+          "source": "After Babel (Substack)",
+          "venue": "After Babel (Substack)",
+          "doi": null,
+          "preprint": false,
+          "title": "Which Video Games Are Safest? Look First at the Business Model",
+          "url": "https://www.afterbabel.com/p/safe-video-games",
+          "date": "2026-12-02",
+          "authors": "Joost van Dreunen",
+          "summary": "Analysis and advice for parents from an expert on the industry."
+        },
+        {
+          "kind": "post",
+          "source": "After Babel (Substack)",
+          "venue": "After Babel (Substack)",
+          "doi": null,
+          "preprint": false,
+          "title": "What if Social Media Companies Competed on Safety, Like Car Companies?",
+          "url": "https://www.afterbabel.com/p/social-media-car-safety",
+          "date": "2026-12-01",
+          "authors": "Jon Haidt",
+          "summary": "We must measure the harms occurring on each platform, to incentivize social media companies to design for safety."
+        }
+      ],
+      "lost": []
+    },
+    {
+      "id": "knibbs",
+      "name": "Catherine Knibbs",
+      "role": "clinician",
+      "stance": "Ally. Child online harm and trauma clinician. Never named beside our advice; her published work may inform it.",
+      "mayName": false,
+      "items": [],
+      "lost": []
+    }
+  ]
+}
