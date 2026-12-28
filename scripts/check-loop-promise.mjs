@@ -75,7 +75,7 @@ check(/DiGi's check backs, the worries that need a word tonight, and what came u
 const weekly = read('lib/digi/weekly-review.ts')
 check(/getProvenSolutions\(/.test(weekly) && /Worries still open on their daily check in/.test(weekly), 'G: the Sunday suggestion is told what is still open and what worked')
 check(/say plainly that it is what worked for other families with a child this age\. Never invent a pattern\./.test(weekly), 'G: the suggestion may only use a real pattern and must say whose it is')
-const genAt = weekly.indexOf('await gatherOpenWorries('), bodyAt = weekly.indexOf('await generateReview(stats, reflections, open)')
+const genAt = weekly.indexOf('await gatherOpenWorries('), bodyAt = weekly.indexOf('await generateReview(stats, reflections, open')
 check(genAt > -1 && bodyAt > genAt, 'G: the open worries are gathered before the review is written')
 
 // I: once a week, the Sunday check in asks for anything new to track, and it lands on the tracker
