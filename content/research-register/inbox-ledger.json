@@ -501,6 +501,27 @@
      "warnings": []
     }
    ]
+  },
+  "e4d1f24ceec1ab164caea282bc7938f0a08f95d107fbe0a7d6bd7cdfda59c203": {
+   "batchId": "2026-12-26-chatgpt-0800",
+   "createdBy": "chatgpt-scheduled-0800",
+   "createdAt": "2026-12-26T07:58:00Z",
+   "readAs": "as sent",
+   "driveFileId": "1zHutYpVBmKCyGWu3tLjzdWQbAYJ3lhJ_hTzVz7rcYi0",
+   "driveTitle": "1zHutYpVBmKCyGWu3tLjzdWQbAYJ3lhJ_hTzVz7rcYi0__candidates",
+   "ingestedAt": "2026-12-28T09:23:22.100Z",
+   "results": [
+    {
+     "candidateId": "C-2026-12-26-01",
+     "title": "Potential effects of recreational screen use restrictions on adolescent emotional and behavioral problems and prosocial behavior: a hypothetical intervention analysis using longitudinal cohorts in China and the UK",
+     "outcome": "INGESTED",
+     "researchId": "GDC-RR-7664e64f13",
+     "band": "PERIPHERAL",
+     "score": 6,
+     "reasons": [],
+     "warnings": []
+    }
+   ]
   }
  },
  "candidates": {
@@ -804,6 +825,18 @@
    "warnings": [],
    "batchId": "2026-12-24-chatgpt-recovery",
    "at": "2026-12-25T09:23:03.393Z"
+  },
+  "2026-12-26-chatgpt-0800/C-2026-12-26-01": {
+   "candidateId": "C-2026-12-26-01",
+   "title": "Potential effects of recreational screen use restrictions on adolescent emotional and behavioral problems and prosocial behavior: a hypothetical intervention analysis using longitudinal cohorts in China and the UK",
+   "outcome": "INGESTED",
+   "researchId": "GDC-RR-7664e64f13",
+   "band": "PERIPHERAL",
+   "score": 6,
+   "reasons": [],
+   "warnings": [],
+   "batchId": "2026-12-26-chatgpt-0800",
+   "at": "2026-12-28T09:23:22.100Z"
   }
  }
 }

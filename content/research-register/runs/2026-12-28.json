@@ -1,0 +1,101 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-28",
+ "startedAt": "2026-12-28T09:23:22.027Z",
+ "stages": [
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": null,
+   "at": "2026-12-28T09:23:22.027Z",
+   "commit": "3a2aee24",
+   "attempts": 1
+  },
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "documents": 1,
+    "batches": [
+     {
+      "file": "1zHutYpVBmKCyGWu3tLjzdWQbAYJ3lhJ_hTzVz7rcYi0__candidates",
+      "verdict": "PASS",
+      "batchId": "2026-12-26-chatgpt-0800",
+      "alreadyIngested": false,
+      "results": [
+       {
+        "candidateId": "C-2026-12-26-01",
+        "outcome": "INGESTED",
+        "researchId": "GDC-RR-7664e64f13",
+        "reasons": []
+       }
+      ]
+     }
+    ],
+    "postingPackRead": true
+   },
+   "at": "2026-12-28T09:23:22.100Z",
+   "commit": "3a2aee24",
+   "attempts": 1
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 11,
+    "total": 464
+   },
+   "at": "2026-12-28T09:26:59.619Z",
+   "commit": "3a2aee24",
+   "attempts": 1
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 3,
+    "confirmed": 3,
+    "unconfirmed": []
+   },
+   "at": "2026-12-28T09:27:00.366Z",
+   "commit": "3a2aee24",
+   "attempts": 1
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "1 reviewed (inbox GDC-RR-7664e64f13, BMC Medicine screen restriction g-formula): HOLD, source not reachable (503 on publisher, Europe PMC no record, Crossref no abstract), no figure cleared. Top CORE waiting (GDC-RR-820f3e6a8e JAD clinical social media, GDC-RR-dfd03ebb14 Research Square sleep and gambling preprint) tried and unreachable, left unreviewed. 87 wait."
+   ],
+   "detail": null,
+   "at": "2026-12-28T09:31:39.797Z",
+   "commit": "3a2aee24",
+   "attempts": 2
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [],
+    "alreadyCurrent": [],
+    "duplicateCheck": {},
+    "queue": []
+   },
+   "at": "2026-12-28T09:31:42.721Z",
+   "commit": "3a2aee24",
+   "attempts": 1
+  }
+ ],
+ "updatedAt": "2026-12-28T09:31:42.750Z"
+}
