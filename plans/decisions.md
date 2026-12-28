@@ -205,3 +205,9 @@ Found on the way: our notes said praise raises motivation. For children the same
 ## 27 December 2026: 30 cleared posts booked straight into Metricool
 
 Justin: "Yes check for duplicate." Claude booked them to 4 March and read the planner back, one of each. GDC 141 was booked while on hold and is back to a draft with publishing off. Lesson: read the document's current title in Drive on the day, not the list made earlier.
+
+## 28 December 2026: weekly ad loop, nothing ran, and DiGi must be checked before the 4 January test
+
+- No paid advert ran and no ad code began a stage check, so no verdicts and no new hooks: the three round 3 cards are the £30 page test Justin approved for 4 January.
+- The founder card shows the Snapchat script as it read before migration 436 reworded it. A corrected card is made and gated, not loaded: it waits on Justin's "load the founder card". When a script changes, any card showing it needs a fresh capture.
+- DiGi was still refused on 25 December ("regain access on 2027-01-01"), after the limit was said to be raised on 22 December. Nothing is switched on until DiGi replies on the day. Detail in content/ads/results-log.md.
