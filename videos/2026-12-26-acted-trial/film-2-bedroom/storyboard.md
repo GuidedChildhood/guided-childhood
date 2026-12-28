@@ -29,3 +29,23 @@ All three screens are recordings already in `videos/2026-10-09-digi-shorts`, so 
 ## Where it stopped
 
 Beat 1 was made (35 credits). The other five were refused: the balance was 37, not the 860 left after film 1. Another session spent about 820 credits on 27 December between 10:50 and 14:15, mostly on another video model. Five clips need 175 credits, 210 to cover one remake.
+
+## Built on 28 December 2026
+
+Justin topped up and said go ahead, and asked for creators' advice to be checked first (`../research/2026-12-28-creator-advice.md`).
+
+Clips: beat 2 d8999d45-52d8-4f6a-bf98-1d91d26df891, beat 4 4d3f3a89-deba-4c14-9e98-4c5506b49b36, beat 5 f6328d85-68f7-4bfb-976a-2161a0145f47, beat 6 2b135a87-5535-4d12-a509-a081290b26c9. 140 credits, 175 with beat 1.
+
+Changed from the plan:
+
+- Opens on the lifted hand with the question, then the door. An action under way beats an empty landing.
+- Beat 3 was not generated. The knock clip already holds the hand lowering, so it is cut in two. 35 credits saved.
+- A slow push in on the hook, and a lamp click on the last acted beat.
+- Screen caption is the card's own words: "This is about sleep, not trust."
+- "Hers goes there too" became "Mum's phone too", which reads without thinking.
+
+Order and lengths: hook 2.9s, door 2.6s, hand lowers 2.6s, kitchen 3.4s, script 3.6s, two phones 4.2s, Tonight step 3.2s, lamp 3.4s, check back 3.6s, end card 4s. 33.6 seconds.
+
+Checked: every frame strip (the teenager is one hand in a green sleeve, no face; no logo or text; mum's mouth closed; phones face down or face away); the contact sheet of the cut; captions pass the voice guard; loudness minus 16.4 LUFS; own music.
+
+Not checked: nobody has listened to it. Not booked.
