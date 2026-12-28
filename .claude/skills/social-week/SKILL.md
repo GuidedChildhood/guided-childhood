@@ -99,6 +99,8 @@ For each Instagram, Facebook or Guided Childhood LinkedIn page post:
 agent before it ships. CORRECTED means use the corrected figure; DEMOTED
 means cut it. An association is never written as a cause.
 
+**Vary the look** (Justin, 28 December 2026): pick one of the six in `visual.variety` in `config/content-engine.json`, never the one that ran last on that network, crinkled paper at most two in seven days. Keep the idea that works, change how it looks, and write `LOOK:` in the brief.
+
 ## Phase 3 · Render and check
 
 ```bash

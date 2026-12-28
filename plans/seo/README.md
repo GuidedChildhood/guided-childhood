@@ -48,6 +48,19 @@ reads the competitor sitemaps. A gap it finds with a proof path is ranked
 with the other fixes. A page family is never dropped for being quiet in its
 first month: search pays off around month six.
 
+**The playbook, every Monday and once a month** (Justin, 28 December 2026: a
+skill loop that knows every search tactic, updates when we think it is a good
+idea, and never breaks a search rule). Before the three fixes are ranked,
+check each against `.claude/skills/seo-playbook/tactics.md`: NEVER stops it,
+CARE means the plan line says how it stays inside the rule, and a tactic not
+on the list is a proposal first. On the first Monday of the month, and after
+any core or spam update finishes, run the update loop in that skill's
+SKILL.md. Its proposals go in part 4, one line each, and nothing changes in
+the list until Justin says yes. Adopted 28 December 2026: read the generative
+AI report in Search Console and the AI Performance report in Bing Webmaster
+Tools with the Monday numbers, once Justin confirms each shows in his account;
+and read Bing's own guidelines page on the first loop run.
+
 **Leave the crawler out of every visit count** (8 December 2026). One crawler
 from Singapore, desktop Chrome with a new viewport each time, one page per
 visit and no time on it, made 520 of the 600 page views on 6 and 7 December

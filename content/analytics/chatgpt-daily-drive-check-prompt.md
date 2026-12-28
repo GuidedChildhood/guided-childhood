@@ -1,6 +1,6 @@
 # Prompt for ChatGPT: the daily Drive check
 
-Save this in ChatGPT as a task that runs every day at 14:30 UK. The rules behind it are in `content/analytics/chatgpt-engine-rules.md`, section 5, and in `config/content-engine.json` under `scheduling.standingRoutine`. Change the rules there first, then this prompt.
+Save this in ChatGPT as a task that runs every day at 14:30 UK. The rules behind it are in `content/analytics/chatgpt-engine-rules.md`, sections 5 to 7, and in `config/content-engine.json` under `scheduling.standingRoutine`. Change the rules there first, then this prompt.
 
 Copy everything below the line into ChatGPT.
 
@@ -27,7 +27,7 @@ Upload each missing piece to Metricool with its image, carousel or video and its
 - Facebook: one piece every day, alongside Instagram.
 - LinkedIn: one post every other day, never two in one day.
 
-Time sensitive pieces go first. Pieces in a numbered series go in order with at least two days between them. Two pieces that lead on the same figure never go out in the same week. Crinkled paper evidence pieces go to Instagram as the portrait Reel first; the swipe carousel can follow a week later. On LinkedIn the text post leads and the paper carousel goes out as a document on a different day. Family account pieces go to the family account only. Pieces in my own voice go to my own channels only.
+Time sensitive pieces go first. Pieces in a numbered series go in order with at least two days between them. Two pieces that lead on the same figure never go out in the same week. Crinkled paper evidence pieces go to Instagram as the portrait Reel first; the swipe carousel can follow a week later. On LinkedIn the text post leads and the paper carousel goes out as a document on a different day. Vary the look: never the same look twice running on one network, and no more than two crinkled paper pieces on one network in any seven days, counting what is already booked. Section 7 of the standing rules has the looks and what is working. Family account pieces go to the family account only. Pieces in my own voice go to my own channels only.
 
 **5. What you never do.**
 - Never move, edit or delete anything already in the planner.
@@ -39,7 +39,7 @@ Time sensitive pieces go first. Pieces in a numbered series go in order with at 
 
 **6. Write the log.**
 Open the Google Doc METRICOOL LOG in my Drive and add today at the top:
-- Booked today: date, platform, piece, slot.
+- Booked today: date, platform, piece, slot, and the look for anything with a visual.
 - Held, and exactly why.
 - Documents found without CLAUDE REVIEWED in the title.
 - Empty days in the next fourteen, by platform.

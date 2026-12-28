@@ -209,6 +209,9 @@ Justin: "Yes check for duplicate." Claude booked them to 4 March and read the pl
 ## 28 December 2026: the Sunday review had been stock text, not DiGi
 
 The health sweep found six of the eight newest weekly reviews were the built in template, four from before the spend limit. The cap of 700 tokens left the model no room to think and write, the fault DiGi's word already had. Now 6000, and a Sunday when DiGi wrote none of them is a failed run with its reason. Seen in passing, not changed: other calls on the same model with caps of 160 to 800, such as the Sunday plan and homework help.
+## 28 December 2026: one search playbook, and a monthly loop that proposes changes to it
+
+Justin: "lets build a skill loop that knows every seo tactic and updates if we think good idea but not break any seo rules." `.claude/skills/seo-playbook/` holds every tactic as USE, CARE or NEVER with Google's or Bing's own page as the source. The Monday session checks its fixes against it, and on the first Monday of the month reads the official pages again and proposes changes. Nothing in the list changes without his yes, except a tactic that a source moves to NEVER. No new schedule, no site change. The first read found six points (FAQ rich results gone since May, llms.txt not needed by Google, the forty page box needs care) (changelog.md). Justin said yes to all six the same day; the search lens no longer scores llms.txt or FAQ data.
 ## 28 December 2026: Google is back, and app pages now link to every guide
 
 Shown 16,764 times and clicked 34 in the week to 25 December, from 2,247 and 5. It began eight days after the age pages were cut to one per band. Google has still shown only 3 of our 24 guides, so each app page links to three, spread by `lib/app-safety/page-guides.ts`, plus the ban guide; Christmas guides only fill a gap. Fortnite pages under 12 answer "can a 10 year old play Fortnite", the way parents type it. Still cited in 0 AI answers. Plan: `plans/seo/2026-12-28-plan.md`.
@@ -217,3 +220,8 @@ Shown 16,764 times and clicked 34 in the week to 25 December, from 2,247 and 5. 
 - No paid advert ran and no ad code began a stage check, so no verdicts and no new hooks: the three round 3 cards are the £30 page test Justin approved for 4 January.
 - The founder card shows the Snapchat script as it read before migration 436 reworded it. A corrected card is made and gated, not loaded: it waits on Justin's "load the founder card". When a script changes, any card showing it needs a fresh capture.
 - DiGi was still refused on 25 December ("regain access on 2027-01-01"), after the limit was said to be raised on 22 December. Nothing is switched on until DiGi replies on the day. Detail in content/ads/results-log.md.
+
+## 28 December 2026: both engines hold what is working, and the look has to vary
+
+Justin: make sure ChatGPT's engine and ours both know what is working, and don't always use the same look. The rule is section 7 of `content/analytics/chatgpt-engine-rules.md` and `visual.variety` in the config: keep the idea (named app or game, the child's age, its own rating), rotate six looks, never the same one twice running on a network, crinkled paper at most two in seven days. The paper stops being the default because the subject looks stronger: three named app or game Reels had a median of 1,306 views, five other paper Reels 219. Small groups, so a lead.
+The booked January run is 13 paper Reels of 17 and stays as it is; no new paper Reel on Instagram before 4 February. His 27 December Paper, Editorial, Evidence mix reached us only as a line in ChatGPT's status, so his own words win where they differ.

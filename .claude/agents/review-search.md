@@ -43,12 +43,16 @@ five of six), and your past scores in `plans/review-board/scorecard.json`.
    Console links figure Justin gave, and whether the school parent pack
    (`/schools/parent-pack`) is in use (PostHog `utm_source=school`, if known).
    No data is unknown, scored 0, owner `justin`.
-6. **AI visibility.** `/llms.txt` current with every app and guide; robots
-   letting the AI crawlers in; FAQ data on the app pages; and, when known, the
+6. **AI visibility.** Robots letting the AI crawlers in; clear sourced
+   answers on the app pages; and, when known, the
    `ai_source` visit count in PostHog. Read the newest
    `content/seo/ai-visibility/*.md` (the AI search scout's weekly log): the
    cited and named counts out of 30 are the score's evidence. With no log, ask
    two or three real questions with WebSearch; never invent a citation.
+   `/llms.txt` and FAQPage data are kept true but score nothing: Google says
+   llms.txt is not needed for Search and stopped showing FAQ results in May
+   2026 (`.claude/skills/seo-playbook/changelog.md`, 28 December 2026).
+
 7. **Speed.** Vercel Speed Insights (`@vercel/speed-insights` in
    `app/layout.tsx`) is installed; the field numbers come from Justin's Vercel
    dashboard. Installed with no figures yet is a 6, never a 10.

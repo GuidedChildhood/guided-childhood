@@ -34,7 +34,7 @@ b. What counts as ready. A Drive document whose title carries both CLAUDE REVIEW
 
 c. What to do with each ready document. Check Metricool first, both the planner and what has already published. If the piece is there, leave it alone. If it is not, upload it with its image, carousel or video and its first comment, using the approved words exactly, and book it at the next free slot with publishing on.
 
-d. The cadence, from Sunday 27 December 2026. Instagram one piece every day. TikTok one piece every day. Facebook one piece every day, alongside Instagram. LinkedIn one post every other day, never two in one day. Time sensitive pieces go first. Pieces in a numbered series go in order with at least two days between them. Two pieces that lead on the same figure never go out in the same week. Evidence pieces in the crinkled paper look go to Instagram as the portrait Reel first; the swipe carousel can follow a week later. On LinkedIn the text post leads and the paper carousel goes out as a document on a different day.
+d. The cadence, from Sunday 27 December 2026. Instagram one piece every day. TikTok one piece every day. Facebook one piece every day, alongside Instagram. LinkedIn one post every other day, never two in one day. Time sensitive pieces go first. Pieces in a numbered series go in order with at least two days between them. Two pieces that lead on the same figure never go out in the same week. Evidence pieces in the crinkled paper look go to Instagram as the portrait Reel first; the swipe carousel can follow a week later. How often that look may be used is set in section 7. On LinkedIn the text post leads and the paper carousel goes out as a document on a different day.
 
 e. The four holds. Do not book a piece with a wrong number, a quote that is not word for word from its source, a product feature that does not exist, or a missing image, carousel or video. Leave it unbooked, say exactly what is wrong in the log, and carry on with the rest.
 
@@ -70,3 +70,35 @@ h. AI label. A piece whose document says AI voice gets the platform's AI generat
 i. The log line. For every short form booking write the arm and the /v/ code from the document, so the 7 day read can join the booking to its result.
 
 j. Pinterest. Pins go only to Pinterest guidedchildhood on brand 8056608, each with its 2:3 image and its tracked link to guidedchildhood.com. No image or no link means hold.
+
+7. WHAT IS WORKING, AND VARY THE LOOK (28 December 2026)
+Justin, 28 December 2026: both engines should know what is working, and posts should not always have the same look. This section applies to new pieces only. Nothing already in the planner is moved, restyled or swapped, and the January tests run as booked.
+
+a. What is working, organic figures read on 28 December. These are leads, not rules. Groups of three are small, and views do not prove sign ups.
+Instagram Reels since 16 November: 37 posted, median 143 views. The three about a named app or game the child is too young for had a median of 1,306 (Call of Duty 1,374, Snapchat 1,306, GTA VI 1,237). Five other Reels in the same crinkled paper look had a median of 219. Snapchat told as an app demo had 25. So the idea seems to matter more than the paper.
+LinkedIn in December: 14 text posts, median 543, best 22,801 (the phone shaped box). Seven PDFs, median 134. Four image posts, median 105. Keep LinkedIn text only.
+TikTok: Snapchat 811, parental controls 774, the mirror lesson 751, autoplay 735. Call of Duty had 237 after one day.
+Facebook: Reels uploaded natively had 157 to 220. Cross posts had 2 to 42.
+YouTube and Pinterest: almost nothing yet, so nothing to learn from.
+
+b. The idea to keep. One named app or game. The child's age. The words a child would say. The age or rating the app or game itself gives, checked at its source. Then one thing to do tonight. A parent whose child already has it has done nothing wrong, so never shame them and never tell them to allow or ban it.
+
+c. The looks to rotate.
+PAPER: crinkled paper, black type, one yellow highlight.
+EDITORIAL: a real everyday object or place with a short headline, such as a phone in a drawer or a charger in the hallway. No people.
+EVIDENCE: one checked number, large, on plain cream, with who was asked.
+FAMILY CARD: a parent situation on one of the friend tints in the brand visual system, using approved characters only.
+REAL SCREEN: the actual setting or app screen, captured from a test account. Never mocked or generated.
+PRINTABLE: a real printable or something off screen for the child to do.
+Paper, Editorial and Evidence are the three names in your 28 December status for the mix Justin gave you on 27 December. Claude has not seen his exact words, so the descriptions here are Claude's reading. If what he told you differs, his words win. Copy them into METRICOOL LOG so both engines hold the same version.
+
+d. The variety rule.
+Never use the same look twice running on one network. Count what is already published and booked either side of the slot.
+No more than two PAPER pieces on one network in any seven days.
+The booked Instagram Reels from 7 January to 3 February are already 13 PAPER out of 17, with four in the seven days from 14 to 20 January. They stay as they are. Add no new PAPER Reel to Instagram before 4 February.
+Change the look and keep the idea. Changing only the highlight colour or the background does not count as a new look.
+No LinkedIn image is added for the sake of variety.
+
+e. Say which look. Every new visual piece has a line in its Drive document, LOOK: and one of the names in c. If it is missing, name the look yourself in the log. If a booking would break d, take the next free slot that does not, or leave the piece unbooked and say so in the log. Do not restyle a finished piece to make it fit.
+
+f. After 3 February. Claude will propose three pairs, each with the same idea in two looks, so idea and look can be told apart. Do not start that comparison early.

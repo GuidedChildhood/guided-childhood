@@ -16,7 +16,7 @@ running now and wins over older notes.
 
 | He wants | Use here |
 | --- | --- |
-| One study or finding | evidence-reveal, then the crinkled paper carousel in `tools/motion-engine/carousel` |
+| One study or finding | evidence-reveal, then a look from `visual.variety` in `config/content-engine.json`. Never the look that ran last on that network; the crinkled paper carousel in `tools/motion-engine/carousel` is one of the six, at most two in seven days |
 | Next week's family posts | social-week, with cards from `tools/social-cards` |
 | One family post | family-social |
 | LinkedIn swipe document | viral-post for the words, saved as a PDF |
