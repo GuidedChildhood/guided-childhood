@@ -36,6 +36,15 @@ reply, declined.
   PostHog in the week to 7 December (1 view). Our first link from a council
   site. Submitted by Justin 2 December.
 
+## Status corrected from the hello@ sent folder, 28 December 2026
+
+- **Sent 7 December, by Justin:** Parent Zone (the Tech Shock pitch and the age table), the ten school chasers, TechSpark, and the Mendip Times and North Somerset Times follow ups. Only automatic replies came back (Parent Zone, Worle).
+- **Sent 11 December:** Weston Mercury (the schools checklist story), Schools Week opinion pitch, Good News Post.
+- **Sent 28 December, at Justin's go ahead:** Made For Mums (contactus@madeformums.com, the editorial address on its contact page), Kurve (parentingapps@kurve.co.uk, the address its list gives for suggestions) and a short follow up to Parent Zone in the 7 December thread.
+- **Dropped:** TechRadar's parental control page gives no way to suggest an app.
+- **Not sent:** the 14 December "ban, app by app" email to the three local papers. Its "before Christmas" line is now out of date.
+- The sections below were written without sight of the sent folder, so read "unsent" in them against this list.
+
 ## The three to send first this week (Monday search session, 28 December)
 
 Nothing new landed. No new referring site showed in PostHog this week apart
