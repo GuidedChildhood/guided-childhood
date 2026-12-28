@@ -7,7 +7,7 @@ hidden or deleted by Claude.
 
 ## What the run does
 
-1. `node tools/ig-comments/fetch.mjs 13` lists comments from the last 13 hours
+1. `NODE_USE_ENV_PROXY=1 node tools/ig-comments/fetch.mjs 13` lists comments from the last 13 hours
    (the gap between runs plus an hour of overlap) that we have not answered.
    No new comments: send nothing and stop.
 2. Read the family voice first: `.claude/skills/family-social` and
