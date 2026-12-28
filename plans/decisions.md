@@ -221,6 +221,13 @@ Shown 16,764 times and clicked 34 in the week to 25 December, from 2,247 and 5. 
 - The founder card shows the Snapchat script as it read before migration 436 reworded it. A corrected card is made and gated, not loaded: it waits on Justin's "load the founder card". When a script changes, any card showing it needs a fresh capture.
 - DiGi was still refused on 25 December ("regain access on 2027-01-01"), after the limit was said to be raised on 22 December. Nothing is switched on until DiGi replies on the day. Detail in content/ads/results-log.md.
 
+## 28 December 2026: four small fixes from the Ahrefs audit, and what was left alone
+
+Justin chose "Build all four" from the audit of 28 December (project covers www and schools; most of its counts were schools pages).
+- School teach pages name one canonical address, so `?slide=N` stops reading as 67 thin pages. Every schools page now carries og:url from the layout.
+- App pages describe the app as a CreativeWork with additionalType SoftwareApplication: typed as software, Google's check wants a star rating we will not invent.
+- The ban workarounds title is under 60 characters.
+- Left alone: the nine "too short" descriptions. Each is a whole true sentence and five are one or two characters under Ahrefs' line; padding them means a cut sentence or a new claim. The noindex, nofollow and redirect counts are the script pages (PR 2092) and the locked lessons, by design.
 ## 28 December 2026: both engines hold what is working, and the look has to vary
 
 Justin: make sure ChatGPT's engine and ours both know what is working, and don't always use the same look. The rule is section 7 of `content/analytics/chatgpt-engine-rules.md` and `visual.variety` in the config: keep the idea (named app or game, the child's age, its own rating), rotate six looks, never the same one twice running on a network, crinkled paper at most two in seven days. The paper stops being the default because the subject looks stronger: three named app or game Reels had a median of 1,306 views, five other paper Reels 219. Small groups, so a lead.

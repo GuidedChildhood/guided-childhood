@@ -3,7 +3,7 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Under 16 social media workarounds: what parents should look for',
+  title: 'Under 16 social media workarounds: what to look for',
   description: 'The age for social media rises to 16 on 26 May 2027 and some children will look for a way round. What to look for, why it matters, and what to say.',
   path: '/ban-workarounds',
 })
