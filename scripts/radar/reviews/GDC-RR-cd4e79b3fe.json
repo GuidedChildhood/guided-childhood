@@ -1,0 +1,80 @@
+{
+  "reviewedAt": "2026-12-24T09:28:50Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 24 December 2026",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-cd4e79b3fe",
+  "editorialPriority": "LOW",
+  "urgency": "None.",
+  "recommendedAudience": "Nobody.",
+  "verdict": "HOLD",
+  "verifiedStatistics": [
+    "Nineteen reviews encompassing 119 unique studies and 165 associations, mainly children and young adults aged 8 to 35"
+  ],
+  "reviewBasis": "The abstract in the stored record was read and the DOI resolves to the Taylor and Francis page, which refused this session (HTTP 403). The Crossref date, 22 December 2026, agrees with the stored record. Every figure comes from the abstract only and no methods, quality ratings or tables were read.",
+  "claims": [
+    {
+      "claim": "The meta-review included 19 reviews and meta-analyses covering 119 unique studies and 165 associations, mainly of people aged 8 to 35.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results, as stored from the publisher record."
+    },
+    {
+      "claim": "Social media use was more consistently associated with disordered eating and unhealthy eating behaviours, particularly problematic use and appearance or food related content.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results. Direction of the pattern only, no effect size was read."
+    },
+    {
+      "claim": "The overall quality of the included reviews (AMSTAR-2) and the size of any association.",
+      "status": "REQUIRES SOURCE",
+      "basis": "The abstract names the tool and gives no rating or effect size, and the full text was not reachable."
+    }
+  ],
+  "limitations": [
+    "Abstract only: methods, AMSTAR-2 ratings, overlap and effect sizes were not read.",
+    "Ages 8 to 35 are pooled, so nothing here is specific to a primary or early secondary child.",
+    "A review of reviews of mostly observational studies, so associations only.",
+    "The authors say findings for healthy eating were mixed."
+  ],
+  "contradictoryEvidence": [
+    "The abstract itself says findings for healthy eating were mixed, with favourable effects from informational or peer driven content. No outside search was run."
+  ],
+  "whatThisDoesNotProve": [
+    "That social media causes disordered eating.",
+    "That any figure applies to UK children under 16.",
+    "Anything about our lessons or product."
+  ],
+  "mediaMisrepresentation": "Not searched. The likely misreading is a headline saying social media causes eating disorders, which an association review cannot support.",
+  "gdcBeliefs": [
+    "Evidence or silence: we have the abstract and not the paper, so the honest answer is to wait.",
+    "Never blame a parent: a post on eating and social media risks sounding like blame without a practical step."
+  ],
+  "evidenceConfidence": "MEDIUM that the abstract says what is stored. LOW as a story we could post today.",
+  "unresolvedQuestions": [
+    "Can an open access copy or the full text be read, and what are the quality ratings and effect sizes?",
+    "Is there an age split that reaches children under 16?"
+  ],
+  "verification": {
+    "originalSource": "The stored abstract of the Health Psychology Review article. The publisher page refused this session with HTTP 403, so the full text was not read.",
+    "publicationDate": "Published online 22 December 2026, matching Crossref and the stored record.",
+    "statisticsAndDenominators": "Nineteen reviews, 119 unique studies and 165 associations. No participant totals, rates or effect sizes were available in the abstract.",
+    "sampleAndPopulation": "Children and young adults aged 8 to 35 across the primary studies, countries not stated in the abstract. It is not a UK sample and the age band is wide.",
+    "researchDesign": "Meta-review of systematic reviews and meta-analyses following PRISMA, with AMSTAR-2 quality appraisal and an overlap check, as the abstract states.",
+    "correlationOrCausation": "Association only. The abstract reports patterns of association and indirect pathways through social comparison and body dissatisfaction, and does not claim cause.",
+    "counterEvidence": "The abstract notes mixed findings for healthy eating. No outside search for counter evidence was run in this run.",
+    "strongestObjection": "A careful sceptic would say a pooled review of mostly cross sectional studies across ages 8 to 35 cannot tell a parent whether their child is at risk, and that the review quality is unread.",
+    "practicalImplications": "None we should act on yet. If the full text is read, it could support our existing line about looking at what a child sees and how they feel, not minutes.",
+    "claimsNotToMake": "Do not say social media causes disordered eating, give any risk figure, imply it applies to under 11s, or quote anything beyond the counts in the abstract."
+  },
+  "notQuotable": [
+    "Any effect size or risk figure",
+    "Any claim about review quality"
+  ]
+}
