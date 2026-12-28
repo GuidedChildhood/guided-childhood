@@ -18,7 +18,14 @@ import { CURRICULUM as MODULE_MANIFEST, FLAGGED_MODULES, positionLabel } from '@
 export async function generateMetadata({ params }: { params: Promise<{ module: string }> }) {
   const { module: moduleId } = await params
   const title = MODULE_MANIFEST.find(m => m.moduleId === moduleId)?.title ?? standaloneTitle(moduleId)
-  return { title: title ? `Teach: ${title}` : 'Teach: Module' }
+  // ONE ADDRESS PER LESSON (Ahrefs audit, 28 December 2026). The player keeps
+  // its place in ?slide=N, and the two free lessons are open to crawlers, so
+  // 67 slide addresses were being read as 67 separate thin pages with the
+  // same title. The canonical names the lesson once; the slides still work.
+  return {
+    title: title ? `Teach: ${title}` : 'Teach: Module',
+    alternates: { canonical: `https://schools.guidedchildhood.com/teach/${moduleId}` },
+  }
 }
 
 // The teach route: any live module, played full screen for the classroom.

@@ -38,8 +38,15 @@ export const metadata: Metadata = {
   // The site's face in a forwarded link and on a phone's home screen. The
   // share image is a static render (public/og.png), the icon an SVG star on
   // butter (app/icon.svg) with a PNG for iOS (app/apple-icon.png).
+  //
+  // `url: './'` is the page's own address, without any query string: Next
+  // resolves it against metadataBase and the path of the page being rendered,
+  // so one line here covers every page that does not write its own Open Graph.
+  // The Ahrefs audit of 28 December 2026 found og:url missing on 96 of the
+  // 106 open pages, which leaves a share card to guess its own link.
   openGraph: {
     type: 'website',
+    url: './',
     siteName: 'Guided Childhood Schools',
     images: [{ url: '/og.png', width: 1200, height: 630, alt: 'Guided Childhood Schools: the digital literacy curriculum, Reception to Year 13' }],
   },

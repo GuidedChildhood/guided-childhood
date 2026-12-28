@@ -101,7 +101,13 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
           // one question. The "Checked" date a parent sees is still the facts.
           dateModified: appLastModified(app),
           mainEntityOfPage: url, author: FOUNDER_AUTHOR, publisher: { '@id': `${SITE_URL}/#organization` },
-          about: { '@type': 'SoftwareApplication', name: app.name, author: { '@type': 'Organization', name: app.maker } },
+          // The app the page is about, named as a work with a maker, and
+          // pointed at SoftwareApplication through additionalType. Typed as
+          // SoftwareApplication itself, Google's rich result check asks for a
+          // price and a star rating, and we will not invent a rating for
+          // someone else's app: the Ahrefs audit of 28 December 2026 counted
+          // that as a validation error on every one of these pages.
+          about: { '@type': 'CreativeWork', additionalType: 'https://schema.org/SoftwareApplication', name: app.name, author: { '@type': 'Organization', name: app.maker } },
         },
         {
           '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [

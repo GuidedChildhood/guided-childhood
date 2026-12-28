@@ -211,3 +211,11 @@ Justin: "Yes check for duplicate." Claude booked them to 4 March and read the pl
 - No paid advert ran and no ad code began a stage check, so no verdicts and no new hooks: the three round 3 cards are the £30 page test Justin approved for 4 January.
 - The founder card shows the Snapchat script as it read before migration 436 reworded it. A corrected card is made and gated, not loaded: it waits on Justin's "load the founder card". When a script changes, any card showing it needs a fresh capture.
 - DiGi was still refused on 25 December ("regain access on 2027-01-01"), after the limit was said to be raised on 22 December. Nothing is switched on until DiGi replies on the day. Detail in content/ads/results-log.md.
+
+## 28 December 2026: four small fixes from the Ahrefs audit, and what was left alone
+
+Justin chose "Build all four" from the audit of 28 December (project covers www and schools; most of its counts were schools pages).
+- School teach pages name one canonical address, so `?slide=N` stops reading as 67 thin pages. Every schools page now carries og:url from the layout.
+- App pages describe the app as a CreativeWork with additionalType SoftwareApplication: typed as software, Google's check wants a star rating we will not invent.
+- The ban workarounds title is under 60 characters.
+- Left alone: the nine "too short" descriptions. Each is a whole true sentence and five are one or two characters under Ahrefs' line; padding them means a cut sentence or a new claim. The noindex, nofollow and redirect counts are the script pages (PR 2092) and the locked lessons, by design.
