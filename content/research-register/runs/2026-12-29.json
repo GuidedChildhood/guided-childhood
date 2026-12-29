@@ -105,18 +105,6 @@
    "attempts": 1
   },
   {
-   "stage": "PACK QA",
-   "verdict": "SKIPPED",
-   "by": "claude",
-   "reasons": [
-    "No pack waiting: no PACK document in the Stage 2 folder lacking CLAUDE REVIEWED"
-   ],
-   "detail": null,
-   "at": "2026-12-29T09:31:46.252Z",
-   "commit": "9608e5ab",
-   "attempts": 1
-  },
-  {
    "stage": "PACK REVIEW",
    "verdict": "SKIPPED",
    "by": "claude",
@@ -127,7 +115,31 @@
    "at": "2026-12-29T09:31:46.327Z",
    "commit": "9608e5ab",
    "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "Afternoon run: no PACK document waiting in the Stage 2 folder. ChatGPT's 11:00 write status says QUIET, no pack written"
+   ],
+   "detail": null,
+   "at": "2026-12-29T13:22:56.908Z",
+   "commit": "f193e59d",
+   "attempts": 2
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "1 no: no CANDIDATES file for today in the inbox (ChatGPT 08:00). 2 yes: morning stages logged, start here CURRENT dated today. 3 yes: nothing under WHAT TO WRITE, QUIET. 4 yes: no pack to check, no ready pack lacks a handoff beyond the existing ones. 5 not visible from here."
+   ],
+   "detail": null,
+   "at": "2026-12-29T13:22:58.315Z",
+   "commit": "f193e59d",
+   "attempts": 1
   }
  ],
- "updatedAt": "2026-12-29T09:31:46.363Z"
+ "updatedAt": "2026-12-29T13:22:58.353Z"
 }
