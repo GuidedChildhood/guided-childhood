@@ -1,0 +1,85 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-29",
+ "startedAt": "2026-12-29T09:23:26.580Z",
+ "stages": [
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": null,
+   "at": "2026-12-29T09:23:26.580Z",
+   "commit": "b7ce10c2",
+   "attempts": 1
+  },
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "documents": 0,
+    "note": "the inbox held no new document"
+   },
+   "at": "2026-12-29T09:23:26.616Z",
+   "commit": "b7ce10c2",
+   "attempts": 1
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 10,
+    "total": 474
+   },
+   "at": "2026-12-29T09:27:32.383Z",
+   "commit": "b7ce10c2",
+   "attempts": 1
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 2,
+    "confirmed": 2,
+    "unconfirmed": []
+   },
+   "at": "2026-12-29T09:27:32.938Z",
+   "commit": "b7ce10c2",
+   "attempts": 1
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "3 reviewed: GDC-RR-820f3e6a8e HOLD (abstract only, publisher 403), GDC-RR-dfd03ebb14 REJECT (unreviewed preprint), GDC-RR-a972aac244 REJECT (no result, off topic). 87 wait."
+   ],
+   "detail": null,
+   "at": "2026-12-29T09:29:49.366Z",
+   "commit": "b7ce10c2",
+   "attempts": 2
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [],
+    "alreadyCurrent": [],
+    "duplicateCheck": {},
+    "queue": []
+   },
+   "at": "2026-12-29T09:29:49.662Z",
+   "commit": "b7ce10c2",
+   "attempts": 1
+  }
+ ],
+ "updatedAt": "2026-12-29T09:29:49.694Z"
+}
