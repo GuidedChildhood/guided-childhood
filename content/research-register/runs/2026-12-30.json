@@ -103,7 +103,31 @@
    "at": "2026-12-30T09:28:12.465Z",
    "commit": "d20148b1",
    "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "no pack was waiting: Stage 2 folder holds no PACK document awaiting review (four GDC-089 drafts are retitled OLD do not use, same study as approved 120); ChatGPT's 11:00 write status says WHAT TO WRITE was empty"
+   ],
+   "detail": null,
+   "at": "2026-12-30T13:23:17.888Z",
+   "commit": "028f35d4",
+   "attempts": 1
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "1 no CANDIDATES document today (morning inbox held none), ChatGPT 08:00 step missing; 2 morning stages and start here CURRENT present, dated 29 Dec 09:31 and unchanged since no story cleared; 3 WHAT TO WRITE empty so no pack owed, ChatGPT wrote its 11:00 status; 4 no pack to check, no new READY FOR JUSTIN needing a handoff; 5 yesterday's 14:30 ChatGPT step cannot be seen from here"
+   ],
+   "detail": null,
+   "at": "2026-12-30T13:23:19.526Z",
+   "commit": "028f35d4",
+   "attempts": 1
   }
  ],
- "updatedAt": "2026-12-30T09:28:12.507Z"
+ "updatedAt": "2026-12-30T13:23:19.574Z"
 }
