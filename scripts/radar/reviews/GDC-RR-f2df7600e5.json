@@ -1,0 +1,75 @@
+{
+  "reviewedAt": "2026-12-30T09:27:56Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 30 December 2026",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-f2df7600e5",
+  "editorialPriority": "LOW",
+  "storedAt": "scripts/radar/reviews/GDC-RR-f2df7600e5.json",
+  "verdict": "HOLD",
+  "verifiedStatistics": [
+    "Searches of Scopus, Web of Science, ERIC, PubMed and Google Scholar identified 1,482 records, giving 32 quality appraised sources (MMAT), covering 2016 to 2025 and children aged 0 to 8"
+  ],
+  "reviewBasis": "The publisher page (Indonesian Journal of Early Childhood Educational Research, Vol 5 No 2) was read in this run and matches the stored abstract. It lists the article as published 30 December 2026. Only the abstract and metadata are reachable: no full text, tables, per study results or limitations section were read.",
+  "claims": [
+    {
+      "claim": "A systematic review of 32 quality appraised sources (2016 to 2025) on children aged 0 to 8 and short form video reports three themes: repetitive audio loops and fast cuts are associated with imitation, parental burnout encourages digital pacifier use, and critical family digital literacy bridges online content into offline play better than screen time restriction alone.",
+      "status": "VERIFIED",
+      "basis": "Abstract and publisher page, read in this run. The page reports the 1,482 and 32 counts and no effect sizes."
+    },
+    {
+      "claim": "Family digital literacy works better than restricting screen time.",
+      "status": "REQUIRES SOURCE",
+      "basis": "A thematic synthesis of mixed designs cannot rank an approach as more effective. The comparison is the authors' reading, not a tested result, and the evidence it rests on was not visible."
+    }
+  ],
+  "limitations": [
+    "Abstract only: which 32 sources, their designs, ages and countries, and the authors' own limitations were not read.",
+    "Thematic synthesis of mixed designs, so it describes patterns and does not measure effects.",
+    "A small journal, with peer review described by the journal but not confirmed for this article.",
+    "Most included sources are unlikely to be UK, and the page gives no country breakdown."
+  ],
+  "contradictoryEvidence": [
+    "Large reviews of screen time and language in under fives find small and mixed associations, and the authors' \"associated with\" wording on imitation cannot show that short form video teaches or harms anything."
+  ],
+  "whatThisDoesNotProve": [
+    "That short form video causes imitation or language harm in young children.",
+    "That family digital literacy beats restriction.",
+    "That any of this holds for UK primary age children, or anything about our product."
+  ],
+  "mediaMisrepresentation": "Not searched. The likely misreading is a headline that TikTok style video rewires toddlers, which a thematic review with no effect sizes cannot support.",
+  "gdcBeliefs": [
+    "Evidence or silence: with no figures and no full text there is nothing we could quote, and the \"connection over restriction\" line would be flattering to us, so it gets more scrutiny, not less."
+  ],
+  "evidenceConfidence": "LOW until the full text is read.",
+  "urgency": "None.",
+  "recommendedAudience": "Nobody yet.",
+  "unresolvedQuestions": [
+    "Which 32 sources, from which countries and designs.",
+    "Whether the family literacy comparison is in the sources or only the authors' framing."
+  ],
+  "verification": {
+    "originalSource": "The publisher page of the journal, read in this run. Abstract and metadata only, no full text.",
+    "publicationDate": "30 December 2026 as listed on the publisher page, matching the stored record.",
+    "statisticsAndDenominators": "1,482 records identified and 32 sources kept after quality appraisal. The page gives no counts for screening stages or exclusions.",
+    "sampleAndPopulation": "Studies of children aged 0 to 8 from 2016 to 2025, the countries not stated on the page, so UK relevance is unknown.",
+    "researchDesign": "A systematic literature review with thematic synthesis, reported to PRISMA 2020, quality appraised with MMAT.",
+    "correlationOrCausation": "The abstract says \"associated with\" for imitation and describes the other findings as patterns, so this is association and description, not cause.",
+    "counterEvidence": "Not read in this run. Reviews of screen time and language in young children report small and mixed links, which we would need to set beside this one.",
+    "strongestObjection": "A careful sceptic would say a thematic review of mixed studies in a small journal cannot show that one approach beats another, and that the abstract hands us the answer we already sell.",
+    "practicalImplications": "None to act on yet. If the full text confirms it, it would support the lesson on talking with a child about what the feed is doing, but only as one source among several.",
+    "claimsNotToMake": "Do not say short form video harms young children, that digital literacy beats restriction, or quote the counts as evidence of an effect."
+  },
+  "notQuotable": [
+    "Any effect of short form video on children",
+    "That literacy beats restriction"
+  ]
+}

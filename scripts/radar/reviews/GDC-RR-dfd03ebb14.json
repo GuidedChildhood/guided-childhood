@@ -1,0 +1,76 @@
+{
+  "reviewedAt": "2026-12-29T09:29:45Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 29 December 2026",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-dfd03ebb14",
+  "editorialPriority": "LOW",
+  "storedAt": "scripts/radar/reviews/GDC-RR-dfd03ebb14.json",
+  "verdict": "REJECT",
+  "verifiedStatistics": [
+    "Seventeen studies included: 10 cross sectional, two longitudinal and five experimental",
+    "Fourteen of the seventeen reported at least one significant association between poorer sleep and adverse gambling related outcomes"
+  ],
+  "reviewBasis": "The abstract was read on Europe PMC in this run. It is a Research Square preprint, posted 25 December 2026, not peer reviewed, and the full text was not read.",
+  "claims": [
+    {
+      "claim": "Seventeen studies of young people aged 10 to 24 were included, and fourteen reported at least one association between poorer sleep and gambling related outcomes.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Recent Findings, read on Europe PMC. This is the preprint authors' own count."
+    },
+    {
+      "claim": "The evidence is heterogeneous and one directional: sleep was examined only as a predictor of gambling, never the reverse.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Recent Findings and Summary."
+    }
+  ],
+  "limitations": [
+    "A preprint that has not been peer reviewed, so the findings can change.",
+    "Narrative synthesis, not a pooled estimate, of mostly cross sectional studies.",
+    "Gambling and gambling like behaviours, not ordinary gaming, so it does not speak to what most of our families face.",
+    "Full text, quality ratings and country mix were not read."
+  ],
+  "contradictoryEvidence": [
+    "Three of the seventeen studies reported no significant association, and the authors call the evidence heterogeneous."
+  ],
+  "whatThisDoesNotProve": [
+    "That poor sleep causes gambling or that gaming leads to gambling.",
+    "That any child's gaming harms their sleep.",
+    "Anything about our lessons or product."
+  ],
+  "mediaMisrepresentation": "Not searched. The likely misreading is a headline linking video games to gambling and bad sleep, which the review does not say.",
+  "gdcBeliefs": [
+    "Evidence or silence: an unreviewed preprint of mostly cross sectional studies is not a base for a parent post.",
+    "Don't exaggerate the evidence: the link is to gambling, not to gaming."
+  ],
+  "evidenceConfidence": "MEDIUM that the abstract counts are as stated. LOW as a story we could post.",
+  "urgency": "None.",
+  "recommendedAudience": "Nobody. Revisit only if it is published after peer review.",
+  "unresolvedQuestions": [
+    "Does the peer reviewed version change the counts or the conclusion?"
+  ],
+  "verification": {
+    "originalSource": "The abstract of the Research Square preprint, read on Europe PMC in this run. The full text was not read.",
+    "publicationDate": "25 December 2026 as a preprint, matching the stored record, so it is current but unreviewed.",
+    "statisticsAndDenominators": "Seventeen studies included, ten cross sectional, two longitudinal and five experimental, with fourteen reporting at least one significant association. The abstract gives no participant totals or effect sizes.",
+    "sampleAndPopulation": "Studies of young people aged 10 to 24 years drawn from four databases searched from 2005 to February 2026, populations and countries not stated in the abstract.",
+    "researchDesign": "A systematic review with a narrative synthesis by outcome and study design and a quality assessment, not a meta analysis.",
+    "correlationOrCausation": "Association only for most studies. Experimental sleep loss altered risk preferences in some studies, which is the only causal hint and is not enough to claim a cause for ordinary life.",
+    "counterEvidence": "Three studies found no significant association and the authors describe the evidence as heterogeneous. No outside search was run in this run.",
+    "strongestObjection": "A careful sceptic would say this is a preprint of mostly cross sectional studies about gambling, and it says nothing about how long a child plays a game or how well they sleep.",
+    "practicalImplications": "None for parents. The authors call for research on whether sleep is a modifiable factor in gambling prevention.",
+    "claimsNotToMake": "Do not say gaming or screens cause gambling or poor sleep, quote seventeen studies as settled, or present a preprint as peer reviewed research."
+  },
+  "notQuotable": [
+    "Any claim that gaming leads to gambling",
+    "Any cause claim between sleep and gambling"
+  ]
+}
