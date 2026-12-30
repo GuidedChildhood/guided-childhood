@@ -1,0 +1,62 @@
+{
+  "reviewedAt": "2026-12-30T09:27:56Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 30 December 2026",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-62fc02523a",
+  "editorialPriority": "LOW",
+  "storedAt": "scripts/radar/reviews/GDC-RR-62fc02523a.json",
+  "verdict": "REJECT",
+  "verifiedStatistics": [],
+  "reviewBasis": "The stored abstract (Clinical Child Psychology and Psychiatry, 8 December 2026, a review article by a single author) was read in this run. It proposes a framework and reports no data. The full text is behind a paywall and was not read.",
+  "claims": [
+    {
+      "claim": "The paper proposes four domains for a clinician to ask about in a psychiatric interview: patterns of use, content accessed, content posted and online risk experiences.",
+      "status": "VERIFIED",
+      "basis": "Abstract. It is a proposal by the author, with no sample and no result."
+    }
+  ],
+  "limitations": [
+    "A conceptual framework with no data, so there is no finding to check.",
+    "Written for clinicians assessing young people already in psychiatric care, not for parents of primary age children.",
+    "Full text not read."
+  ],
+  "contradictoryEvidence": [
+    "None sought, because the paper makes no empirical claim."
+  ],
+  "whatThisDoesNotProve": [
+    "Anything about outcomes for children or families.",
+    "That the framework improves care, because it was not tested."
+  ],
+  "mediaMisrepresentation": "Not searched. No claim worth misreading.",
+  "gdcBeliefs": [
+    "Evidence or silence: there is no result and the audience is clinicians, so it has no proof path to the stage check."
+  ],
+  "evidenceConfidence": "HIGH that it is out of scope. NONE as a story.",
+  "urgency": "None.",
+  "recommendedAudience": "Nobody.",
+  "unresolvedQuestions": [],
+  "verification": {
+    "originalSource": "The abstract record on Europe PMC, as stored. The full text is not open access and was not read.",
+    "publicationDate": "8 December 2026, matching the stored record.",
+    "statisticsAndDenominators": "None. The paper reports no figures.",
+    "sampleAndPopulation": "No sample. The framework is aimed at child and adolescent psychiatric evaluation.",
+    "researchDesign": "A narrative clinical framework by one author, with no empirical design.",
+    "correlationOrCausation": "Not applicable, because it makes no tested claim. It says technology can both help and contribute to distress, which is a statement of view.",
+    "counterEvidence": "None sought, because there is no finding to test and no proof path in the product.",
+    "strongestObjection": "A careful sceptic would say it is one clinician's proposal with no data and nothing to post.",
+    "practicalImplications": "None for parents or for the product.",
+    "claimsNotToMake": "Do not cite it as evidence that any assessment approach works, or about screen time and psychiatric outcomes."
+  },
+  "notQuotable": [
+    "Any result, because none is reported"
+  ]
+}
