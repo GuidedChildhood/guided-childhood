@@ -49,3 +49,16 @@ Order and lengths: hook 2.9s, door 2.6s, hand lowers 2.6s, kitchen 3.4s, script 
 Checked: every frame strip (the teenager is one hand in a green sleeve, no face; no logo or text; mum's mouth closed; phones face down or face away); the contact sheet of the cut; captions pass the voice guard; loudness minus 16.4 LUFS; own music.
 
 Not checked: nobody has listened to it. Not booked.
+
+## Booked on 30 December 2026
+
+Justin: "yes upload and book it for 30 Dec". Four drafts in Metricool for Wednesday 30 December at 17:30 London, read back. 19:00 and 19:30 were already taken.
+
+| Network | Metricool id | AI label | Link |
+| --- | --- | --- | --- |
+| YouTube Short | 494219587 | on | /v/acted-bedroom |
+| Instagram Reel | 494220114 | on | link in bio |
+| TikTok | 494220323 | on | search line |
+| Facebook Reel | 494222752 | Metricool would not hold it, set by hand | /v/acted-bedroom-fb |
+
+Drive holds a 4 MB copy (file 1G8uB7mx-mUhZ2H7A4Kayh_Sp5SSmwWA2). Both links land on the stage check. Film 1's four drafts for 29 December were ids 488766800, 490166002, 490166959 and 490174693, with links /v/acted-gaming and /v/acted-gaming-fb.
