@@ -244,3 +244,12 @@ Stacked under the words it is now a short card, Watch how it works, that plays
 when tapped and opens to full size without the pop ups. The wide layout is
 unchanged. Judge it on 100 real phone visits against 6 in 43 going on to the
 stage check. Plan: plans/2026-12-31-hero-on-phone-plan.md.
+
+## 2026-12-31, the homepage headline says what we do
+
+"Get your child ready for their first phone." replaces "From first tablet to
+first phone.", with three ticks in place of the paragraph: safe
+settings, what to say tonight, ten minute lessons. The old line named a journey
+and never mentioned device set up. "Safe settings", never a promise of a safe
+child. Page length waits for about 100 real phone visits.
+Plan: plans/2026-12-31-hero-says-what-plan.md.
