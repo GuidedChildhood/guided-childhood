@@ -1,0 +1,61 @@
+{
+  "reviewedAt": "2026-12-31T09:26:31Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 31 December 2026",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-f985542372",
+  "editorialPriority": "LOW",
+  "storedAt": "scripts/radar/reviews/GDC-RR-f985542372.json",
+  "verdict": "REJECT",
+  "verifiedStatistics": [],
+  "reviewBasis": "Only the title, journal (JMIR Aging) and date (14 December 2026) are stored. The record holds no abstract and the full text was not read in this run, so nothing about its findings is known.",
+  "claims": [
+    {
+      "claim": "A randomised waitlist controlled trial of a web based chatbot for adult children living overseas whose parent has dementia (from the title).",
+      "status": "VERIFIED",
+      "basis": "Title only. It concerns carers of older adults, which is outside this product."
+    }
+  ],
+  "limitations": [
+    "Title only, with no abstract stored.",
+    "About carers of parents with dementia, not about children and screens.",
+    "Full text not read."
+  ],
+  "contradictoryEvidence": [
+    "None sought, because the paper makes no claim that bears on what we sell and there is no proof path in the product."
+  ],
+  "whatThisDoesNotProve": [
+    "Anything about children, parents of children, screens or phones."
+  ],
+  "mediaMisrepresentation": "Not searched. No claim worth misreading.",
+  "gdcBeliefs": [
+    "Evidence or silence: the topic is outside the stage check and the first phone, so there is no proof path."
+  ],
+  "evidenceConfidence": "HIGH that it is out of scope. NONE as a story.",
+  "urgency": "None.",
+  "recommendedAudience": "Nobody.",
+  "unresolvedQuestions": [],
+  "verification": {
+    "originalSource": "The stored record: title, journal and date only. No abstract and no full text.",
+    "publicationDate": "14 December 2026, matching the stored record.",
+    "statisticsAndDenominators": "None read, because no abstract is stored.",
+    "sampleAndPopulation": "Adult children caring from abroad for a parent with dementia, from the title. Not our audience.",
+    "researchDesign": "A randomised waitlist controlled trial, from the title.",
+    "correlationOrCausation": "Not assessed, because the results were not read.",
+    "counterEvidence": "None sought, because the subject is outside the product.",
+    "strongestObjection": "A careful sceptic would say it has nothing to do with children and that nothing was read beyond the title.",
+    "practicalImplications": "None for parents of children or for the product.",
+    "claimsNotToMake": "Do not cite it for anything."
+  },
+  "notQuotable": [
+    "Any figure from this paper."
+  ]
+}

@@ -1,0 +1,133 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-30",
+ "startedAt": "2026-12-30T09:23:11.626Z",
+ "stages": [
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": null,
+   "at": "2026-12-30T09:23:11.626Z",
+   "commit": "d20148b1",
+   "attempts": 1
+  },
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "documents": 0,
+    "note": "the inbox held no new document"
+   },
+   "at": "2026-12-30T09:23:11.668Z",
+   "commit": "d20148b1",
+   "attempts": 1
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 17,
+    "total": 491
+   },
+   "at": "2026-12-30T09:25:55.709Z",
+   "commit": "d20148b1",
+   "attempts": 1
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 8,
+    "confirmed": 8,
+    "unconfirmed": []
+   },
+   "at": "2026-12-30T09:25:57.809Z",
+   "commit": "d20148b1",
+   "attempts": 1
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "3 reviewed: GDC-RR-f2df7600e5 HOLD (abstract only, no effect sizes), GDC-RR-62fc02523a REJECT (framework, no data), GDC-RR-fda9551846 REJECT (off topic survey). 92 wait."
+   ],
+   "detail": null,
+   "at": "2026-12-30T09:28:01.468Z",
+   "commit": "d20148b1",
+   "attempts": 2
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [],
+    "alreadyCurrent": [],
+    "duplicateCheck": {},
+    "queue": []
+   },
+   "at": "2026-12-30T09:28:02.461Z",
+   "commit": "d20148b1",
+   "attempts": 1
+  },
+  {
+   "stage": "DRIVE SYNC",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "sync.mjs state verdict CURRENT, queue, numbers and all handoffs byte identical; no story cleared today so nothing new to copy"
+   ],
+   "detail": null,
+   "at": "2026-12-30T09:28:12.364Z",
+   "commit": "d20148b1",
+   "attempts": 1
+  },
+  {
+   "stage": "APPROVAL DESK",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "unchanged: GDC-089 and GDC-107 ready for Justin, six approved awaiting links"
+   ],
+   "detail": null,
+   "at": "2026-12-30T09:28:12.465Z",
+   "commit": "d20148b1",
+   "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "no pack was waiting: Stage 2 folder holds no PACK document awaiting review (four GDC-089 drafts are retitled OLD do not use, same study as approved 120); ChatGPT's 11:00 write status says WHAT TO WRITE was empty"
+   ],
+   "detail": null,
+   "at": "2026-12-30T13:23:17.888Z",
+   "commit": "028f35d4",
+   "attempts": 1
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "1 no CANDIDATES document today (morning inbox held none), ChatGPT 08:00 step missing; 2 morning stages and start here CURRENT present, dated 29 Dec 09:31 and unchanged since no story cleared; 3 WHAT TO WRITE empty so no pack owed, ChatGPT wrote its 11:00 status; 4 no pack to check, no new READY FOR JUSTIN needing a handoff; 5 yesterday's 14:30 ChatGPT step cannot be seen from here"
+   ],
+   "detail": null,
+   "at": "2026-12-30T13:23:19.526Z",
+   "commit": "028f35d4",
+   "attempts": 1
+  }
+ ],
+ "updatedAt": "2026-12-30T13:23:19.574Z"
+}

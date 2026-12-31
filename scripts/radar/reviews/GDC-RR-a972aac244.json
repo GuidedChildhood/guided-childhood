@@ -1,0 +1,64 @@
+{
+  "reviewedAt": "2026-12-29T09:29:45Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 29 December 2026",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-a972aac244",
+  "editorialPriority": "LOW",
+  "storedAt": "scripts/radar/reviews/GDC-RR-a972aac244.json",
+  "verdict": "REJECT",
+  "verifiedStatistics": [
+    "300 university students in Bangladesh, convenience sample, cross sectional survey"
+  ],
+  "reviewBasis": "The stored abstract was read on Europe PMC in this run. It is a conference proceedings paper, published 24 December 2026.",
+  "claims": [
+    {
+      "claim": "The abstract describes a survey of 300 university students in Bangladesh about AI generated content and sustainable purchasing.",
+      "status": "VERIFIED",
+      "basis": "Abstract. It says the research 'expects to find' a positive association, so it reports no result."
+    }
+  ],
+  "limitations": [
+    "The abstract states an expectation, not a finding.",
+    "Convenience sample of university students in Bangladesh, cross sectional.",
+    "About purchasing behaviour, not children, screens or family life."
+  ],
+  "contradictoryEvidence": [
+    "The authors themselves say the findings may have limited generalisability and cannot be read as causal."
+  ],
+  "whatThisDoesNotProve": [
+    "Anything about children, parents, screens or wellbeing.",
+    "Anything about our product."
+  ],
+  "mediaMisrepresentation": "Not searched. No claim worth misreading.",
+  "gdcBeliefs": [
+    "Evidence or silence: there is no result and no link to the stage check or the product."
+  ],
+  "evidenceConfidence": "HIGH that it is out of scope. NONE as a story.",
+  "urgency": "None.",
+  "recommendedAudience": "Nobody.",
+  "unresolvedQuestions": [],
+  "verification": {
+    "originalSource": "The abstract on Europe PMC for a conference proceedings paper, read in this run. The full text was not read.",
+    "publicationDate": "24 December 2026, matching the stored record.",
+    "statisticsAndDenominators": "300 university students and no results figures, because the abstract says only what the study expects to find.",
+    "sampleAndPopulation": "University students in Bangladesh recruited by convenience sampling, so not children and not UK.",
+    "researchDesign": "A cross sectional questionnaire analysed with correlation and simple regression, per the abstract.",
+    "correlationOrCausation": "Association at best, and the authors say it cannot be read as causal.",
+    "counterEvidence": "None sought, because there is no finding to test and no proof path in the product.",
+    "strongestObjection": "A careful sceptic would say it has no result and nothing to do with children or families, so there is nothing to post.",
+    "practicalImplications": "None for parents or for the product.",
+    "claimsNotToMake": "Do not cite it for anything about children or screens, or present an expected result as a finding."
+  },
+  "notQuotable": [
+    "Any result, because none is reported"
+  ]
+}
