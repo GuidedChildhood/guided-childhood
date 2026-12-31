@@ -146,6 +146,13 @@ const ASKED = [
   { key: 'settings', ask: 'What do I lock on their first phone?', answer: 'Every step in order, with the menus to tap, checked against the maker’s own help pages.', cta: 'Settings, step by step', href: '/parental-controls' },
 ]
 
+// What a parent gets, in the hero. Three, in the order they need them.
+const HERO_GETS = [
+  'Safe settings for phones and tablets',
+  'What to say in tonight’s screen fight',
+  'Ten minute lessons to do together',
+] as const
+
 // The three cards under the hero. One real screen each, a heading and a line.
 // On cream since 17 December 2026: the stage pastels they wore meant nothing
 // here, and the stage colours now appear only where they mean a stage.
@@ -317,28 +324,30 @@ export default function HomePage() {
         <div className="hero-split">
           <div className="hero-copy">
             <p className="fu eyebrow hero-eyebrow" style={{ marginBottom: 'clamp(10px, 1.6vw, 18px)' }}>
-              For parents of children aged 4 to 16
+              For parents of 4 to 16s
             </p>
             {/* One type scale (17 December 2026): the H1 is 1.27 times the H2
                 on a phone, where the two were 10 per cent apart and a price
                 was bigger than both. The old phone override in globals.css is
                 gone; this clamp is the only size. */}
             <h1 className="fu hero-h1" style={{ fontSize: 'clamp(1.75rem, .8rem + 3.9vw, 4.2rem)', fontWeight: 900, lineHeight: 1.05, letterSpacing: '-.035em', color: 'var(--ink)', maxWidth: '560px', marginBottom: 'clamp(10px, 1.6vw, 18px)' }}>
-              From first tablet to first phone.
+              Get your child ready for their first phone.
             </h1>
-            {/* What the parent gets, not what the product contains. The line
-                used to list features (lessons, habits, quests, the passport);
-                an outside review on 24 September 2026 said the hero should
-                carry the benefit, and the benefit is our own one line story
-                (THE-STORY.md, section 1). The features are the sections below.
-                Since 17 December 2026 it says the story itself, problem first:
-                the words for tonight, a plan for each step (the first phone
-                comes around 9 to 11, social media at 16), ten minutes at a
-                time. Justin chose this line; "a day" read as a duty and "a phone
-                by 16" read as wait until 16. */}
-            <p className="fu hero-sub" style={{ fontSize: 'clamp(.9375rem, .8rem + .55vw, 1.1875rem)', color: 'var(--ink-soft)', lineHeight: 1.5, maxWidth: '490px', marginBottom: 'clamp(16px, 2vw, 26px)' }}>
-              The words for tonight’s screen fight, and a plan for each step: their first phone, then social media at 16. Ten minutes at a time, together.
-            </p>
+            {/* The headline says what we do and the three lines say what a parent
+                gets (Justin, 31 December 2026: does the headline say enough of
+                what we offer, "not just words, the device set up safely"). Each
+                line is a real screen: the set up walks (/dashboard/phone-setup),
+                the scripts, the lessons. "Safe settings" names the menus; it
+                never promises a safe child. Lines, not a paragraph, because a
+                phone visitor reads the first screen and little else. */}
+            <ul className="fu hero-gets" aria-label="What you get">
+              {HERO_GETS.map(line => (
+                <li key={line}>
+                  <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="11.5" fill="var(--butter)" /><path d="M7 12.4l3.4 3.4L17 9" fill="none" stroke="var(--ink)" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></svg>
+                  <span>{line}</span>
+                </li>
+              ))}
+            </ul>
             {/* The stage check, named. Every CTA routes to /starter-pack, the
                 three question stage check, and THE-STORY.md says the hook is
                 used everywhere, identical. This button said "Start for free",
