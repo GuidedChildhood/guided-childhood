@@ -68,18 +68,6 @@
    "attempts": 1
   },
   {
-   "stage": "PACK QA",
-   "verdict": "SKIPPED",
-   "by": "claude",
-   "reasons": [
-    "no pack was waiting in the Stage 2 folder; only GDC WRITE STATUS and OLD do not use files"
-   ],
-   "detail": null,
-   "at": "2026-12-31T09:26:40.422Z",
-   "commit": "d10e1479",
-   "attempts": 1
-  },
-  {
    "stage": "INBOX",
    "verdict": "PASS",
    "by": "claude",
@@ -114,7 +102,31 @@
    "at": "2026-12-31T09:26:47.889Z",
    "commit": "d10e1479",
    "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "afternoon run 13:20: no pack was waiting in the Stage 2 folder; ChatGPT's 11:00 run left only GDC WRITE STATUS 2026-12-31"
+   ],
+   "detail": null,
+   "at": "2026-12-31T13:22:52.707Z",
+   "commit": "5edf2642",
+   "attempts": 2
+  },
+  {
+   "stage": "PACK REVIEW",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "no pack to review"
+   ],
+   "detail": null,
+   "at": "2026-12-31T13:22:54.741Z",
+   "commit": "5edf2642",
+   "attempts": 1
   }
  ],
- "updatedAt": "2026-12-31T09:26:47.931Z"
+ "updatedAt": "2026-12-31T13:22:54.773Z"
 }
