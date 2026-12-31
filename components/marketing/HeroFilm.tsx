@@ -41,6 +41,13 @@ import { STAGE_CHARACTERS } from '@/lib/content/stage-characters'
 // child ready for social media by 16". The family photo intro that opened
 // the window before is gone; the cover does its job.
 const INTRO_MS = 1600
+// ON A PHONE IT WAITS TO BE ASKED (31 December 2026). Justin: "I think the film
+// on the phone is a bit over powering." It ran for over a minute on its own
+// under the button, with pop ups over it, and filled the screen a parent
+// scrolls to first. Stacked under the words it is now a short card that says
+// what it is and how long, and it plays on a tap. Beside the words, on a wide
+// screen, nothing has changed.
+const STACKED = '(max-width: 960px)'
 // 17 December 2026: that near empty opening is now cut from the film itself
 // (videos/2026-12-15-hero-film/build11.sh), so the film plays from its first
 // frame again and the cover still comes first.
@@ -157,9 +164,11 @@ export default function HeroFilm() {
   const [note, setNote] = useState(-1)
   const [intro, setIntro] = useState(true)
   const [now, setNow] = useState(0)
+  const [started, setStarted] = useState(false)
 
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { setStill(true); return }
+    if (window.matchMedia(STACKED).matches) return
     const v = ref.current
     const el = box.current
     if (!v || !el) return
@@ -167,11 +176,11 @@ export default function HeroFilm() {
     // sits under the headline, and a film that plays once must not play unseen.
     // A third rather than most since 17 December 2026: on a small phone the
     // square sits half under the fold, and at 60 per cent it never started.
-    let started = false
+    let begun = false
     let timer: ReturnType<typeof setTimeout> | undefined
     const io = new IntersectionObserver(entries => {
-      if (started || !entries[0]?.isIntersecting) return
-      started = true
+      if (begun || !entries[0]?.isIntersecting) return
+      begun = true
       // The photo holds for a beat, then the film takes over.
       timer = setTimeout(() => {
         try { v.currentTime = FILM_START } catch { /* not seekable yet: it plays from the start */ }
@@ -196,6 +205,7 @@ export default function HeroFilm() {
   const togglePlay = () => {
     const v = ref.current
     if (!v) return
+    setStarted(true)
     setIntro(false)
     if (ended) { v.currentTime = FILM_START; setEnded(false); v.play().catch(() => {}); return }
     if (v.paused) { if (v.currentTime < FILM_START) v.currentTime = FILM_START; v.play().catch(() => {}) }
@@ -214,7 +224,7 @@ export default function HeroFilm() {
   const playLabel = ended ? 'Play the film again' : playing ? 'Pause the film' : 'Play the film'
 
   return (
-    <figure ref={box} data-hero-film className="hero-film" style={{ margin: 0, minWidth: 0 }}>
+    <figure ref={box} data-hero-film data-started={started} className="hero-film" style={{ margin: 0, minWidth: 0 }}>
       {!still && NOTES.map((n, i) => (
         <div key={n.title} className="hero-note" data-on={note === i && !ended} aria-hidden>
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -257,7 +267,7 @@ export default function HeroFilm() {
             ref={ref}
             muted
             playsInline
-            preload="metadata"
+            preload="none"
             poster="/hero-film/how-it-works.jpg"
             width={900}
             height={900}
@@ -276,6 +286,10 @@ export default function HeroFilm() {
           // The film stops on its own button, so the whole window is that button.
           <Link href="/starter-pack" data-track="home-film-cta" aria-label="Check your child's stage" style={{ position: 'absolute', inset: 0, zIndex: 2 }} />
         )}
+        {!still && !started && (
+          // The whole cover is the button, on a phone only (globals.css).
+          <button type="button" className="hero-film-tap" onClick={togglePlay} data-track="home-film-play" aria-label="Watch how it works, about a minute" />
+        )}
         {!still && (
           <div className="hero-intro" data-on={intro} aria-hidden={!intro}>
             <Image src="/hero-film/how-it-works.jpg" alt={COVER_ALT} width={900} height={900} sizes="(max-width: 960px) 90vw, 440px" priority style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
@@ -283,7 +297,18 @@ export default function HeroFilm() {
         )}
       </div>
 
-      <figcaption style={{
+      {!still && !started && (
+        <button type="button" className="hero-film-ask" onClick={togglePlay} data-track="home-film-play">
+          <span aria-hidden className="hero-film-ask-dot">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l10.5-6.5z" /></svg>
+          </span>
+          <span style={{ minWidth: 0 }}>
+            <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontSize: 'var(--text-md)', fontWeight: 800, letterSpacing: '-.02em', lineHeight: 1.2, color: 'var(--ink)' }}>Watch how it works</span>
+            <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', marginTop: 2 }}>About a minute. Real app screens.</span>
+          </span>
+        </button>
+      )}
+      <figcaption className="hero-film-cap" style={{
         display: 'flex', alignItems: 'center', gap: 14, padding: '12px 16px',
         background: 'var(--white)', borderTop: '1px solid var(--border)',
       }}>
