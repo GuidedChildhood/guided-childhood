@@ -1,0 +1,120 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-31",
+ "startedAt": "2026-12-31T09:23:16.692Z",
+ "stages": [
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": null,
+   "at": "2026-12-31T09:25:09.822Z",
+   "commit": "d10e1479",
+   "attempts": 2
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 0,
+    "total": 507
+   },
+   "at": "2026-12-31T09:26:00.026Z",
+   "commit": "d10e1479",
+   "attempts": 2
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 0,
+    "confirmed": 0,
+    "unconfirmed": []
+   },
+   "at": "2026-12-31T09:26:00.075Z",
+   "commit": "d10e1479",
+   "attempts": 2
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "3 reviewed, all REJECT as off topic (SSRI TikTok analysis, dementia carer chatbot with no abstract stored, influencer sexual health videos); 97 verified records wait, none CORE"
+   ],
+   "detail": null,
+   "at": "2026-12-31T09:26:35.304Z",
+   "commit": "d10e1479",
+   "attempts": 3
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [],
+    "alreadyCurrent": [],
+    "duplicateCheck": {},
+    "queue": []
+   },
+   "at": "2026-12-31T09:26:35.500Z",
+   "commit": "d10e1479",
+   "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "no pack was waiting in the Stage 2 folder; only GDC WRITE STATUS and OLD do not use files"
+   ],
+   "detail": null,
+   "at": "2026-12-31T09:26:40.422Z",
+   "commit": "d10e1479",
+   "attempts": 1
+  },
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "no new document: latest CANDIDATES is 26 December, already ingested; no ChatGPT brief since 16 November in the briefs folder"
+   ],
+   "detail": null,
+   "at": "2026-12-31T09:26:40.528Z",
+   "commit": "d10e1479",
+   "attempts": 3
+  },
+  {
+   "stage": "DRIVE SYNC",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "sync state CURRENT, no handoff or queue change today, nothing to copy"
+   ],
+   "detail": null,
+   "at": "2026-12-31T09:26:47.788Z",
+   "commit": "d10e1479",
+   "attempts": 1
+  },
+  {
+   "stage": "APPROVAL DESK",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "unchanged: 2 ready for Justin (GDC-089, GDC-107), 6 approved awaiting his link"
+   ],
+   "detail": null,
+   "at": "2026-12-31T09:26:47.889Z",
+   "commit": "d10e1479",
+   "attempts": 1
+  }
+ ],
+ "updatedAt": "2026-12-31T09:26:47.931Z"
+}

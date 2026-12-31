@@ -1,0 +1,63 @@
+{
+  "reviewedAt": "2026-12-31T09:26:31Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 31 December 2026",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-e6fb9fca7e",
+  "editorialPriority": "LOW",
+  "storedAt": "scripts/radar/reviews/GDC-RR-e6fb9fca7e.json",
+  "verdict": "REJECT",
+  "verifiedStatistics": [],
+  "reviewBasis": "The stored abstract (BMC Public Health, 16 December 2026) was read in this run, though the stored text is cut short. Full text not read.",
+  "claims": [
+    {
+      "claim": "A content analysis of 174 influencer YouTube videos promoting sexual health, which examined eleven persuasive communication strategies and their association with views, likes and comment characteristics.",
+      "status": "VERIFIED",
+      "basis": "Abstract. It measures audience engagement with the videos, not any change in anyone's behaviour."
+    }
+  ],
+  "limitations": [
+    "Engagement with videos is not health behaviour.",
+    "Young people in general, with no stated age band for primary age children.",
+    "Sexual health promotion is outside what the product teaches.",
+    "Full text not read."
+  ],
+  "contradictoryEvidence": [
+    "None sought, because the paper makes no claim that bears on what we sell and there is no proof path in the product."
+  ],
+  "whatThisDoesNotProve": [
+    "That influencer videos change sexual health behaviour.",
+    "Anything about the first phone, screen time or readiness for social media."
+  ],
+  "mediaMisrepresentation": "Not searched. No claim worth misreading.",
+  "gdcBeliefs": [
+    "Evidence or silence: the topic is outside the stage check and the first phone, so there is no proof path."
+  ],
+  "evidenceConfidence": "HIGH that it is out of scope. NONE as a story.",
+  "urgency": "None.",
+  "recommendedAudience": "Nobody.",
+  "unresolvedQuestions": [],
+  "verification": {
+    "originalSource": "The stored BMC Public Health abstract with its DOI, which is cut short. Full text not read.",
+    "publicationDate": "16 December 2026, matching the stored record.",
+    "statisticsAndDenominators": "The abstract gives 174 videos and eleven strategies. No effect sizes were read.",
+    "sampleAndPopulation": "Influencer YouTube videos, not young people. The population is the content.",
+    "researchDesign": "Content analysis with associations to engagement counts.",
+    "correlationOrCausation": "Association only, between strategies and engagement. It does not show that anything changed behaviour.",
+    "counterEvidence": "None sought, because there is no proof path in the product.",
+    "strongestObjection": "A careful sceptic would say engagement counts say nothing about health outcomes.",
+    "practicalImplications": "None for parents of primary age children or for the product.",
+    "claimsNotToMake": "Do not cite it as evidence that influencers improve or harm young people's health."
+  },
+  "notQuotable": [
+    "Any figure from this paper."
+  ]
+}
