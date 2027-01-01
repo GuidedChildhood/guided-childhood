@@ -1,4 +1,5 @@
 import type { Viewport } from 'next'
+import LandingUtm from '@/components/analytics/LandingUtm'
 
 // PINCH TO ZOOM ON EVERY PUBLIC PAGE (search review, 21 December 2026).
 //
@@ -15,5 +16,12 @@ export const viewport: Viewport = {
 }
 
 export default function MarketingLayout({ children }: { children: React.ReactNode }) {
-  return children
+  // Keeps the tag of the post that sent them, from whichever public page they
+  // land on, until the stage check reads it. Mounted here once, never on a page.
+  return (
+    <>
+      <LandingUtm />
+      {children}
+    </>
+  )
 }

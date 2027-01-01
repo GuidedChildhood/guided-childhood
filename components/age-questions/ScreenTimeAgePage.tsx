@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import LandingUtm from '@/components/analytics/LandingUtm'
 
 import { SITE_URL } from '@/lib/config/site'
 import { JsonLd, faqPage } from '@/lib/seo/json-ld'
@@ -34,7 +33,6 @@ export default function ScreenTimeAgePage({ age }: { age: ScreenAge }) {
 
   return (
     <main style={WRAP}>
-      <LandingUtm />
       <JsonLd data={[
         faqPage(qa),
         {
