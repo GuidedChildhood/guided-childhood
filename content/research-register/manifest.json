@@ -1,6 +1,6 @@
 {
  "schemaVersion": "1.1.0",
- "generatedAt": "2026-12-28T09:31:42.709Z",
+ "generatedAt": "2027-01-01T09:28:06.365Z",
  "purpose": "Stage 1 to Stage 2 queue. Take queue[0], open its handoffDoc, produce the pack, save it back to Drive. Nothing publishes without Justin.",
  "rules": [
   "Do not assign a GDC post number here. content/gdc-post-register.md is the only place a number is claimed.",
@@ -12,13 +12,13 @@
   "At most three personal LinkedIn posts per calendar week. A pack completed beyond that is held in reserve, never scheduled until Justin approves it."
  ],
  "counts": {
-  "total": 464,
+  "total": 512,
   "byStatus": {
-   "DISCOVERED": 291,
+   "DISCOVERED": 318,
    "APPROVED": 6,
-   "HOLD": 55,
-   "REJECTED": 22,
-   "VERIFIED": 88,
+   "HOLD": 60,
+   "REJECTED": 30,
+   "VERIFIED": 96,
    "ASSETS READY": 2
   }
  },

@@ -1,0 +1,67 @@
+{
+  "reviewedAt": "2026-12-30T09:27:56Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 30 December 2026",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-fda9551846",
+  "editorialPriority": "LOW",
+  "storedAt": "scripts/radar/reviews/GDC-RR-fda9551846.json",
+  "verdict": "REJECT",
+  "verifiedStatistics": [
+    "261 parents of preschool children in Croatia, cross sectional questionnaire",
+    "89.65% of parents said they used social media several times a day",
+    "Almost one third named social media as a source on children's speech, language and communication development; 61.69% followed accounts with that content; three quarters trusted certain sources"
+  ],
+  "reviewBasis": "The stored abstract (Hrvatska revija za rehabilitacijska istraživanja, 22 December 2026) was read in this run. The publisher full text was not opened, so every figure is from the abstract and none is cleared for quoting.",
+  "claims": [
+    {
+      "claim": "In a Croatian sample of 261 parents of preschoolers, 61.69% followed social media accounts about speech and language development and about three quarters trusted certain sources there.",
+      "status": "REQUIRES SOURCE",
+      "basis": "Abstract only. The questionnaire was written for the study and no validation was described."
+    }
+  ],
+  "limitations": [
+    "Croatian parents of preschoolers, not UK parents of children aged 4 to 16 facing a first phone.",
+    "A self made questionnaire and a cross sectional design, with no information on how parents were recruited.",
+    "The topic is speech and language information, which our product does not teach.",
+    "Full text not read."
+  ],
+  "contradictoryEvidence": [
+    "The finding that parents trust such accounts says nothing about whether the content is accurate, and the authors argue only that therapists could use these platforms."
+  ],
+  "whatThisDoesNotProve": [
+    "That parents are misled, or helped, by what they find.",
+    "Anything about UK parents, older children or screen habits."
+  ],
+  "mediaMisrepresentation": "Not searched. A headline that parents get speech advice from TikTok would overreach what a self reported survey shows.",
+  "gdcBeliefs": [
+    "Evidence or silence: it describes where parents look for speech information, and no step of the stage check or a lesson depends on it."
+  ],
+  "evidenceConfidence": "MODERATE that it is out of scope. NONE as a story.",
+  "urgency": "None.",
+  "recommendedAudience": "Nobody.",
+  "unresolvedQuestions": [],
+  "verification": {
+    "originalSource": "The abstract record as stored, read in this run. The full text was not opened.",
+    "publicationDate": "22 December 2026, matching the stored record.",
+    "statisticsAndDenominators": "261 parents is the denominator for the percentages. 89.65% used social media several times a day, 61.69% followed relevant accounts, about one third used it as a source, three quarters trusted certain sources.",
+    "sampleAndPopulation": "Parents of preschool children in the Republic of Croatia, with recruitment not described in the abstract.",
+    "researchDesign": "A cross sectional questionnaire designed for this study, analysed with descriptive and non parametric statistics.",
+    "correlationOrCausation": "Descriptive self report only, with no claim about cause.",
+    "counterEvidence": "None sought, because the topic sits outside what the product teaches.",
+    "strongestObjection": "A careful sceptic would say it is a small self report survey from another country on speech advice, with nothing to do with screens and nothing to post.",
+    "practicalImplications": "None for parents or for the product.",
+    "claimsNotToMake": "Do not generalise to UK parents, do not say parents trust misinformation, and do not use the percentages anywhere."
+  },
+  "notQuotable": [
+    "Any percentage from this survey"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "reviewedAt": "2026-12-31T09:26:31Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 31 December 2026",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-26bcb909b9",
+  "editorialPriority": "LOW",
+  "storedAt": "scripts/radar/reviews/GDC-RR-26bcb909b9.json",
+  "verdict": "REJECT",
+  "verifiedStatistics": [],
+  "reviewBasis": "The stored abstract (PLOS One, 11 December 2026) was read in this run. Full text not read.",
+  "claims": [
+    {
+      "claim": "A qualitative thematic analysis of the 50 top liked TikTok videos for the keyword SSRIs, and up to 50 comments each, collected from an alias account set up as a 13 year old on 31 March 2024.",
+      "status": "VERIFIED",
+      "basis": "Abstract methods section. It is a content analysis of one platform on one day, with no outcome for any child."
+    }
+  ],
+  "limitations": [
+    "One keyword, one platform, one account on one day in 2024.",
+    "Qualitative themes only, so no prevalence and no effect on any young person.",
+    "About psychiatric medication information, which is not what the product teaches.",
+    "Full text not read."
+  ],
+  "contradictoryEvidence": [
+    "None sought, because the paper makes no claim that bears on what we sell and there is no proof path in the product."
+  ],
+  "whatThisDoesNotProve": [
+    "That TikTok videos change any young person's medication decisions.",
+    "Anything about screen time, phones or readiness for social media."
+  ],
+  "mediaMisrepresentation": "Not searched. No claim worth misreading.",
+  "gdcBeliefs": [
+    "Evidence or silence: the topic is outside the stage check and the first phone, so there is no proof path."
+  ],
+  "evidenceConfidence": "HIGH that it is out of scope. NONE as a story.",
+  "urgency": "None.",
+  "recommendedAudience": "Nobody.",
+  "unresolvedQuestions": [],
+  "verification": {
+    "originalSource": "The stored PLOS One abstract with its DOI. Full text not read.",
+    "publicationDate": "11 December 2026, matching the stored record.",
+    "statisticsAndDenominators": "The abstract gives the sample as 50 videos and up to 50 comments per video, and no prevalence figures.",
+    "sampleAndPopulation": "Top liked videos for one keyword, seen through one alias account set up as a 13 year old. It is a sample of content, not of children.",
+    "researchDesign": "Reflexive thematic analysis, a qualitative content analysis.",
+    "correlationOrCausation": "Not applicable. It describes themes and tests no link.",
+    "counterEvidence": "None sought, because there is no proof path in the product.",
+    "strongestObjection": "A careful sceptic would say it describes 50 videos from one day and says nothing about what children do or feel.",
+    "practicalImplications": "None for parents or for the product.",
+    "claimsNotToMake": "Do not cite it as evidence about children and medication, or about TikTok harm."
+  },
+  "notQuotable": [
+    "Any figure from this paper."
+  ]
+}

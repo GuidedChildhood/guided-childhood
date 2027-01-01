@@ -1,0 +1,84 @@
+{
+  "reviewedAt": "2026-12-29T09:29:45Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 29 December 2026",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-820f3e6a8e",
+  "editorialPriority": "LOW",
+  "storedAt": "scripts/radar/reviews/GDC-RR-820f3e6a8e.json",
+  "verdict": "HOLD",
+  "verifiedStatistics": [
+    "1,113 youth aged 8 to 20 with depression, suicidal ideation and/or behaviours, followed for six months",
+    "Four groups by duration and problematic use; the high duration, problematic group had higher substance use, anxiety, suicidal ideation, irritability and insomnia and lower functioning and resilience at the first visit",
+    "Greater depressive symptoms and TikTok use at the first visit predicted worsening problematic use at six months"
+  ],
+  "reviewBasis": "The abstract was read on Europe PMC in this run (record from 25 December 2026, Journal of Affective Disorders) and matches the stored record. The publisher page (Elsevier) refused this session with a 403 and PubMed served a browser check, so no full text, tables, effect sizes or limitations section were read. Every figure comes from the abstract only.",
+  "claims": [
+    {
+      "claim": "In a clinical sample of 1,113 youth aged 8 to 20 with depression or suicidal thoughts, those with both high duration and problematic social media use had higher anxiety, substance use, suicidal ideation, irritability and insomnia and lower functioning and resilience at the first visit.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results, read on Europe PMC. No effect sizes were available to this run."
+    },
+    {
+      "claim": "Greater depressive symptoms and TikTok use at the first visit predicted worsening problematic social media patterns six months later.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results. Predictors only, no figures read."
+    },
+    {
+      "claim": "Ongoing assessment of social media use and interventions targeting problematic use may improve the trajectory of problematic use.",
+      "status": "REQUIRES SOURCE",
+      "basis": "The authors' suggestion in the abstract, not something the data tested."
+    }
+  ],
+  "limitations": [
+    "Abstract only: methods, tables, effect sizes and the authors' limitations were not read.",
+    "Clinical sample of youth already depressed or suicidal, not a general or UK population.",
+    "Six months of follow up, observational, so it cannot show that social media caused any outcome.",
+    "Problematic use is a screening measure, not a diagnosis."
+  ],
+  "contradictoryEvidence": [
+    "The design cannot separate social media driving distress from distressed youth turning to it more, and the finding that depression predicts worse use points the second way."
+  ],
+  "whatThisDoesNotProve": [
+    "That social media or TikTok causes depression or suicidal thoughts.",
+    "That the pattern holds for ordinary UK primary age children.",
+    "Anything about our lessons or product."
+  ],
+  "mediaMisrepresentation": "Not searched. The likely misreading is a headline blaming TikTok for suicidal thoughts in teens, which a clinical sample and an association cannot support.",
+  "gdcBeliefs": [
+    "Evidence or silence: the abstract alone carries no effect sizes, so there is no figure we could stand behind.",
+    "Connection is the protection: the useful message for a parent is to notice how a low child is using screens, which we already say, but this paper does not prove it."
+  ],
+  "evidenceConfidence": "MEDIUM that the abstract says what is recorded. LOW as a story we could post, because only the abstract was readable.",
+  "urgency": "None.",
+  "recommendedAudience": "Nobody for now. Reconsider only if the full text is read and a general population or UK finding sits beside it.",
+  "unresolvedQuestions": [
+    "What are the effect sizes and the authors' own limitations?",
+    "Is the TikTok finding robust after adjusting for depression?"
+  ],
+  "verification": {
+    "originalSource": "The abstract on Europe PMC for the Journal of Affective Disorders paper, read in this run. The publisher page returned a 403 and PubMed a browser check, so the full text was not read.",
+    "publicationDate": "25 December 2026 on Europe PMC, matching the stored record and the Crossref date, so it is current.",
+    "statisticsAndDenominators": "1,113 youth aged 8 to 20 in total, in four groups by duration and problematic use. The abstract gives no group sizes, percentages or effect sizes, so none can be quoted.",
+    "sampleAndPopulation": "Youth aged 8 to 20 with depression, suicidal ideation and/or behaviours, recruited clinically. A clinical sample, not the general population and not stated as UK.",
+    "researchDesign": "Observational, with a baseline evaluation and a six month follow up, analysed by usage group and by predictors of worsening use.",
+    "correlationOrCausation": "Association and prediction only. Nothing here shows social media caused a mental health outcome, and depression predicting worse use points the other way.",
+    "counterEvidence": "No outside search was run in this run. The reversal inside the paper itself, depression predicting worsening use, is the counter reading.",
+    "strongestObjection": "A careful sceptic would say a sample chosen for depression and suicidal thoughts cannot say anything about ordinary children, and an abstract with no effect sizes gives a parent nothing to act on.",
+    "practicalImplications": "None we should act on. Clinicians are told to ask about social media use, which is for them, not for a parent post.",
+    "claimsNotToMake": "Do not say TikTok or social media causes depression or suicidal thoughts, give any risk figure to parents, or say this describes UK children."
+  },
+  "notQuotable": [
+    "Any claim about cause or direction",
+    "Any figure presented as a risk to a UK child",
+    "Any claim that TikTok in particular is harmful"
+  ]
+}

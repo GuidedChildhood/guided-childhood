@@ -1,0 +1,66 @@
+{
+  "reviewedAt": "2027-01-01T09:28:02Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 1 January 2027",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-5ba0ecaeb5",
+  "editorialPriority": "LOW",
+  "storedAt": "scripts/radar/reviews/GDC-RR-5ba0ecaeb5.json",
+  "verdict": "REJECT",
+  "verifiedStatistics": [],
+  "reviewBasis": "The stored abstract (PsyArXiv preprint, DOI 10.31234/euf5q) was read in this run. The preprint page redirected and was not fetched, so full text was not read.",
+  "claims": [
+    {
+      "claim": "Each step of agreement with letting the child use screens while the parent was busy was associated with 36% more screen time (95% CI 17 to 60, E-value 1.78), or 16.6 minutes per day, in 252 children aged 5 to 96 months from 232 families in Tehran.",
+      "status": "VERIFIED",
+      "basis": "Stored abstract, results section. Figure is as printed there, not checked against the full text."
+    }
+  ],
+  "limitations": [
+    "A preprint, not peer reviewed.",
+    "Families recruited through child psychology centres in Tehran, so not a general or UK population.",
+    "Ages 5 to 96 months, so mostly under 8.",
+    "Cross sectional, so the direction of the link cannot be shown.",
+    "Parent reported screen time. The ASQ-3 subsample is only 50 children.",
+    "Full text not read."
+  ],
+  "contradictoryEvidence": [
+    "Parent screen time was not detectably associated with child screen time (6%, 95% CI -7 to 21), so not every parental factor moves the child's use."
+  ],
+  "whatThisDoesNotProve": [
+    "That using screens as a caregiving tool causes more screen time.",
+    "That it holds in UK families or for children over 8.",
+    "Any effect on development."
+  ],
+  "mediaMisrepresentation": "Not searched. Nothing is being promoted.",
+  "gdcBeliefs": [
+    "Evidence or silence: no claim here is strong enough, or close enough to our customer, to lead a post."
+  ],
+  "evidenceConfidence": "LOW. Preprint, one city, young children, association only.",
+  "urgency": "None.",
+  "recommendedAudience": "Nobody for now.",
+  "unresolvedQuestions": [],
+  "verification": {
+    "originalSource": "The stored PsyArXiv abstract with its DOI. Full text not read.",
+    "publicationDate": "2026 preprint, matching the stored record. Not peer reviewed.",
+    "statisticsAndDenominators": "252 children in 232 families. 36% more screen time per step (95% CI 17 to 60), E-value 1.78, 16.6 minutes a day, median 15 to 105 minutes across the five answers. ASQ-3 subsample of 50.",
+    "sampleAndPopulation": "Families attending child psychology centres in Tehran, children aged 5 to 96 months. Clinic attenders, not the general population.",
+    "researchDesign": "Cross sectional mixed methods study with a directed acyclic graph, E-values, a specification curve of 16,384 models and a negative control outcome.",
+    "correlationOrCausation": "Association only. The authors quantify confounding but the design cannot show cause.",
+    "counterEvidence": "Parent screen time was not detectably linked to child screen time in the same data.",
+    "strongestObjection": "A careful sceptic would say a clinic sample in Tehran, under 8, unreviewed, says little about a UK parent of a nine year old.",
+    "practicalImplications": "None strong enough for the product. The nearest proof path is the screen plan, which this does not test.",
+    "claimsNotToMake": "Do not say using screens to keep a child busy causes more screen time. Do not present a preprint as settled or as UK evidence."
+  },
+  "notQuotable": [
+    "Any figure from this paper as a headline claim."
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "reviewedAt": "2027-01-01T09:28:02Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 1 January 2027",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-1279e8a5ee",
+  "editorialPriority": "LOW",
+  "storedAt": "scripts/radar/reviews/GDC-RR-1279e8a5ee.json",
+  "verdict": "HOLD",
+  "verifiedStatistics": [],
+  "reviewBasis": "The stored record has no abstract and the PubMed page (PMID 43252790) answered with a browser check, so nothing about the study could be read in this run.",
+  "claims": [
+    {
+      "claim": "A JDBP paper on screen time, digital game exposure, problematic gaming and parental internet literacy in children aged 6 to 12 with ADHD.",
+      "status": "REQUIRES SOURCE",
+      "basis": "Title only. No abstract stored and the source could not be read, so no figure or finding is taken from it."
+    }
+  ],
+  "limitations": [
+    "Title only, so design, sample and results are unknown.",
+    "Children with ADHD, a clinical group, not the general parent."
+  ],
+  "contradictoryEvidence": [
+    "None sought, because nothing could be read."
+  ],
+  "whatThisDoesNotProve": [
+    "Anything at all about the findings."
+  ],
+  "mediaMisrepresentation": "Not searched. Nothing is being promoted.",
+  "gdcBeliefs": [
+    "Evidence or silence: no claim here is strong enough, or close enough to our customer, to lead a post."
+  ],
+  "evidenceConfidence": "NONE until the abstract is read.",
+  "urgency": "None.",
+  "recommendedAudience": "Nobody for now.",
+  "unresolvedQuestions": [],
+  "verification": {
+    "originalSource": "Not read. The PubMed page blocked the fetch and the stored record has an empty abstract.",
+    "publicationDate": "Not confirmed beyond the stored record.",
+    "statisticsAndDenominators": "None available. No figure is taken from this record.",
+    "sampleAndPopulation": "Title says children aged 6 to 12 with ADHD. Nothing else is known.",
+    "researchDesign": "Not known, because the abstract could not be read. A paper in a developmental and behavioural pediatrics journal on children with ADHD, so the design cannot be judged and nothing may be said about what it can bear.",
+    "correlationOrCausation": "Not known, so no wording is allowed.",
+    "counterEvidence": "None sought, because the paper could not be read.",
+    "strongestObjection": "A careful sceptic would say we cannot use a paper we have not read, and a clinical ADHD group is not our customer.",
+    "practicalImplications": "None until read. Parked for a run that can reach the abstract.",
+    "claimsNotToMake": "Do not say anything about what the study found."
+  },
+  "notQuotable": [
+    "Any figure from this paper until a run has read it at source."
+  ]
+}
