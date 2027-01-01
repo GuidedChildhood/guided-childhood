@@ -156,7 +156,7 @@ Read as text only. Nothing from them is installed or run).
 - A summary closer that restates the opening in the same shape.
 - Even sentences and even paragraphs. Real writing is lumpy.
 - Synonym cycling: calling the same study three names to avoid repeating one.
-- A tacked on clause claiming significance ("..., highlighting the need").
+- A tacked on clause claiming significance (the "highlighting the need" kind).
 
 **Tone**
 - Puffery: legacy, importance, landmark, where a plain fact would do.
@@ -226,6 +226,11 @@ quoted exactly where he gave them, the line before and after, and the rule it
 teaches. If the rule is mechanical, add it to `scripts/check-ai-tells.mjs` as
 well, so it is caught by code from then on. Never put private detail from his
 correction into the Bible: the public safe version only.
+
+Before a session ends, sweep the whole session for any that were missed:
+`closing-sessions`, "His corrections: never ask twice". Before drafting a
+comment reply, read what that person said before
+(`content-engine/linkedin-engagement.md`, "Before drafting a reply").
 
 ## For ChatGPT
 

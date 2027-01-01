@@ -253,3 +253,6 @@ settings, what to say tonight, ten minute lessons. The old line named a journey
 and never mentioned device set up. "Safe settings", never a promise of a safe
 child. Page length waits for about 100 real phone visits.
 Plan: plans/2026-12-31-hero-says-what-plan.md.
+
+## 2027-01-01 Never ask twice is a step in the skills
+Closing a session now saves every correction Justin made, repeats are logged and count as a Friday failure, replies start from `tools/comment-history.mjs`, and changed skills get the intern test. One reason: a rule only holds once it is written where the job reads it. Detail: plans/2027-01-01-never-ask-twice-plan.md.
