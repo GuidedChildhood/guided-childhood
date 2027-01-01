@@ -236,3 +236,20 @@ The booked January run is 13 paper Reels of 17 and stays as it is; no new paper 
 ## 28 December 2026: the site says where we are, and the first live engine check
 
 Justin: "location yes". With engine keys saved, ChatGPT named us for the first time (1 of 20, Perplexity 1 named and 3 cited) and said we were "based in Bath". No page of ours said a place, so `lib/content/brand.ts` now gives Winscombe, North Somerset, to the Organization data and `/llms.txt`. Town and county only. Log: `content/seo/ai-visibility/2026-12-28-engines.md`.
+
+## 31 December 2026, the hero film waits for a tap on a phone
+
+It started on its own, ran 70 seconds and filled the screen under the button.
+Stacked under the words it is now a short card, Watch how it works, that plays
+when tapped and opens to full size without the pop ups. The wide layout is
+unchanged. Judge it on 100 real phone visits against 6 in 43 going on to the
+stage check. Plan: plans/2026-12-31-hero-on-phone-plan.md.
+
+## 2026-12-31, the homepage headline says what we do
+
+"Get your child ready for their first phone." replaces "From first tablet to
+first phone.", with three ticks in place of the paragraph: safe
+settings, what to say tonight, ten minute lessons. The old line named a journey
+and never mentioned device set up. "Safe settings", never a promise of a safe
+child. Page length waits for about 100 real phone visits.
+Plan: plans/2026-12-31-hero-says-what-plan.md.

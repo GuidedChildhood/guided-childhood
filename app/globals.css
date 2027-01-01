@@ -495,6 +495,9 @@ body.gc-input-focused .gc-dash:has(.digi-chat) > main { padding-bottom: 0 !impor
    page uses. On a phone the film is a full width square under the button. */
 .hero-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 440px); gap: clamp(28px, 5vw, 72px); align-items: center; max-width: 1100px; margin: 0 auto; padding: clamp(36px, 4.5vw, 64px) 32px; }
 .hero-copy { min-width: 0; }
+.hero-gets { list-style: none; margin: 0 0 clamp(16px, 2vw, 26px); padding: 0; display: grid; gap: 8px; max-width: 490px; }
+.hero-gets li { display: flex; gap: 10px; align-items: flex-start; font-size: clamp(1rem, .85rem + .55vw, 1.1875rem); font-weight: 700; line-height: 1.35; color: var(--ink); }
+.hero-gets svg { flex: none; }
 /* Fourth pass (Justin, 15 December 2026: "it takes up too much screen with the
    video"). The film is a neat rounded window beside the headline, not half the
    page. It is square, so its stage is too: nothing on a real screen is cropped. */
@@ -502,6 +505,7 @@ body.gc-input-focused .gc-dash:has(.digi-chat) > main { padding-bottom: 0 !impor
 .hero-film-card { border-radius: 26px; overflow: hidden; background: var(--white); border: 1px solid var(--border); box-shadow: 0 18px 44px -22px color-mix(in srgb, var(--ink) 38%, transparent); display: flex; flex-direction: column; }
 .hero-film-stage { aspect-ratio: 1 / 1; flex: none !important; }
 .hero-film-card { position: relative; z-index: 1; }
+.hero-film-tap, .hero-film-ask { display: none; }
 /* The cover the film opens on, and the friends peeking over the top. */
 .hero-intro { position: absolute; inset: 0; z-index: 2; opacity: 0; transition: opacity .6s ease; pointer-events: none; }
 /* While the film runs, a cream fade along the top edge, so its close ups,
@@ -536,6 +540,20 @@ body.gc-input-focused .gc-dash:has(.digi-chat) > main { padding-bottom: 0 !impor
 @media (max-width: 600px) {
   .hero-split { padding-top: 26px; gap: 24px; }
   .hero-btn { width: 100%; }
+}
+/* Stacked under the words, the film is a short card that waits for a tap
+   (31 December 2026). The cover is cropped to its lower half, the ages and the
+   five friends, so the friends over the window and the pop ups go: the film
+   opens to its full square once it is asked for. */
+@media (max-width: 960px) {
+  .hero-split { gap: 12px; }
+  .hero-friends, .hero-note, .hero-checks { display: none; }
+  .hero-film[data-started="false"] .hero-film-stage { aspect-ratio: 9 / 5; }
+  .hero-film[data-started="false"] .hero-film-stage img { object-position: 50% 100%; }
+  .hero-film[data-started="false"] .hero-film-ask ~ .hero-film-cap { display: none !important; }
+  .hero-film-tap { display: block; position: absolute; inset: 0; z-index: 3; width: 100%; border: 0; padding: 0; background: transparent; cursor: pointer; }
+  .hero-film-ask { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 68px; padding: 12px 16px; border: 0; border-bottom: 1px solid var(--border); background: var(--white); text-align: left; cursor: pointer; font-family: var(--font-body); order: -1; /* first, so it is on the first screen */ }
+  .hero-film-ask-dot { flex-shrink: 0; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--white); border: 1.5px solid var(--ink); color: var(--ink); }
 }
 .close-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 64px); align-items: center; max-width: 1100px; margin: 0 auto; }
 .close-copy { max-width: 520px; }
