@@ -36037,7 +36037,7 @@
    "foundBy": [
     "europepmc"
    ],
-   "status": "VERIFIED",
+   "status": "REJECTED",
    "relevanceScore": 6,
    "relevanceBand": "ADJACENT",
    "relevanceParts": {
@@ -36055,11 +36055,11 @@
     "until": "2026-12-23"
    },
    "studyId": "GDC-RR-5ba0ecaeb5",
-   "version": 3,
+   "version": 6,
    "firstFound": "2026-12-21T09:25:47.928Z",
-   "lastChecked": "2026-12-23T09:27:10.209Z",
-   "changeReason": "discovery run, streams 19,24",
-   "changedBy": "radar:discover",
+   "lastChecked": "2027-01-01T09:28:02.490Z",
+   "changeReason": "REVIEW: PASS",
+   "changedBy": "radar:pipeline",
    "dossier": {
     "studyId": "GDC-RR-5ba0ecaeb5",
     "checkedAt": "2026-12-21T09:25:48.994Z",
@@ -36120,7 +36120,80 @@
     "citedBy": 0,
     "automaticVerdict": "RECORD CONFIRMED"
    },
-   "claudeStatus": "PENDING"
+   "claudeStatus": "CLAUDE REVIEWED",
+   "gate": {
+    "verdict": "PASS",
+    "stage": "REVIEW",
+    "reasons": [],
+    "at": "2027-01-01T09:28:02.482Z"
+   },
+   "claudeReview": {
+    "reviewedAt": "2027-01-01T09:28:02Z",
+    "reviewedBy": "Claude Code, scheduled morning run, 1 January 2027",
+    "proposedTitle": null,
+    "proposedAngle": null,
+    "recommendedPlatforms": [],
+    "productImplications": {
+     "digitalPathwayOS": "No change.",
+     "schoolLesson": "No change.",
+     "parentTool": "No change.",
+     "digi": "No change.",
+     "historyChecker": "No change."
+    },
+    "studyId": "GDC-RR-5ba0ecaeb5",
+    "editorialPriority": "LOW",
+    "storedAt": "scripts/radar/reviews/GDC-RR-5ba0ecaeb5.json",
+    "verdict": "REJECT",
+    "verifiedStatistics": [],
+    "reviewBasis": "The stored abstract (PsyArXiv preprint, DOI 10.31234/euf5q) was read in this run. The preprint page redirected and was not fetched, so full text was not read.",
+    "claims": [
+     {
+      "claim": "Each step of agreement with letting the child use screens while the parent was busy was associated with 36% more screen time (95% CI 17 to 60, E-value 1.78), or 16.6 minutes per day, in 252 children aged 5 to 96 months from 232 families in Tehran.",
+      "status": "VERIFIED",
+      "basis": "Stored abstract, results section. Figure is as printed there, not checked against the full text."
+     }
+    ],
+    "limitations": [
+     "A preprint, not peer reviewed.",
+     "Families recruited through child psychology centres in Tehran, so not a general or UK population.",
+     "Ages 5 to 96 months, so mostly under 8.",
+     "Cross sectional, so the direction of the link cannot be shown.",
+     "Parent reported screen time. The ASQ-3 subsample is only 50 children.",
+     "Full text not read."
+    ],
+    "contradictoryEvidence": [
+     "Parent screen time was not detectably associated with child screen time (6%, 95% CI -7 to 21), so not every parental factor moves the child's use."
+    ],
+    "whatThisDoesNotProve": [
+     "That using screens as a caregiving tool causes more screen time.",
+     "That it holds in UK families or for children over 8.",
+     "Any effect on development."
+    ],
+    "mediaMisrepresentation": "Not searched. Nothing is being promoted.",
+    "gdcBeliefs": [
+     "Evidence or silence: no claim here is strong enough, or close enough to our customer, to lead a post."
+    ],
+    "evidenceConfidence": "LOW. Preprint, one city, young children, association only.",
+    "urgency": "None.",
+    "recommendedAudience": "Nobody for now.",
+    "unresolvedQuestions": [],
+    "verification": {
+     "originalSource": "The stored PsyArXiv abstract with its DOI. Full text not read.",
+     "publicationDate": "2026 preprint, matching the stored record. Not peer reviewed.",
+     "statisticsAndDenominators": "252 children in 232 families. 36% more screen time per step (95% CI 17 to 60), E-value 1.78, 16.6 minutes a day, median 15 to 105 minutes across the five answers. ASQ-3 subsample of 50.",
+     "sampleAndPopulation": "Families attending child psychology centres in Tehran, children aged 5 to 96 months. Clinic attenders, not the general population.",
+     "researchDesign": "Cross sectional mixed methods study with a directed acyclic graph, E-values, a specification curve of 16,384 models and a negative control outcome.",
+     "correlationOrCausation": "Association only. The authors quantify confounding but the design cannot show cause.",
+     "counterEvidence": "Parent screen time was not detectably linked to child screen time in the same data.",
+     "strongestObjection": "A careful sceptic would say a clinic sample in Tehran, under 8, unreviewed, says little about a UK parent of a nine year old.",
+     "practicalImplications": "None strong enough for the product. The nearest proof path is the screen plan, which this does not test.",
+     "claimsNotToMake": "Do not say using screens to keep a child busy causes more screen time. Do not present a preprint as settled or as UK evidence."
+    },
+    "notQuotable": [
+     "Any figure from this paper as a headline claim."
+    ]
+   },
+   "editorialPriority": "LOW"
   },
   "GDC-RR-a8d3d70c62": {
    "title": "Between Cultural Continuity and Digital Innovation: Preschool Teachers’ Metaphors of Traditional and Digital Play",
@@ -42739,30 +42812,25 @@
    "title": "Screen Time, Digital Game Exposure, Problematic Gaming, and Parental Internet Literacy in Children Aged 6 to 12 Years With Attention-Deficit Hyperactivity Disorder.",
    "doi": "10.1097/dbp.0000000000001555",
    "pmid": "43252790",
-   "pmcid": null,
-   "url": "https://doi.org/10.1097/dbp.0000000000001555",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43252790/",
    "journal": "Journal of developmental and behavioral pediatrics : JDBP",
    "published": "2026-12-29",
-   "authors": "Biçer BB, Çıkılı Uytun M, Ulukol B.",
-   "abstract": "<h4>Objective</h4>We compared screen time, early digital media exposure, gaming behaviors, problematic digital media use, parental Internet-related practices, and shared parent-child activities between treatment-naive children with attention-deficit hyperactivity disorder (ADHD) and controls.<h4>Methods</h4>This case-control study included 84 children aged 6 to 12 years (42 with newly diagnosed, treatment-naive ADHD and 42 controls). Questionnaires and validated scales assessed screen exposure, gaming habits, problematic gaming, shared activities, and parental Internet-related knowledge and practices. Analyses included group comparisons, multivariable linear regression, ANCOVA, and Bonferroni correction.<h4>Results</h4>After Bonferroni correction, violent game use was more frequent and family Internet-use agreements were less frequent in the ADHD group. Shared book reading was less frequent at ages 0 to 2 and 6 to 12 years in the ADHD group. Parental Internet safety knowledge was similar. Differences in Digital Game Addiction Scale-Short Form scores and continuous gaming duration did not remain significant after Bonferroni correction but were significant in separate age-adjusted analyses. Group status was associated with daily screen time in multivariable regression (p = 0.046), but not in ANCOVA adjusting for age alone (p = 0.062).<h4>Conclusion</h4>Children with ADHD differed from controls in gaming content and family practices, including more frequent violent game use, fewer family Internet-use agreements, and less shared book reading. These differences survived Bonferroni correction. The association between ADHD status and daily screen time varied according to the covariates included in the statistical models. These prepandemic data suggest gaming content, and family media practices warrant further investigation alongside screen duration.",
+   "authors": "Biçer BB, Çıkılı Uytun M, Ulukol B",
+   "abstract": "",
    "isPreprint": false,
    "peerReviewed": true,
    "pubTypes": "Journal Article",
    "grants": [],
-   "citedBy": 0,
-   "openAccess": false,
    "streams": [
     "05",
     "08",
     "10",
-    "19",
-    "20"
+    "19"
    ],
    "foundBy": [
-    "europepmc",
     "pubmed"
    ],
-   "status": "VERIFIED",
+   "status": "HOLD",
    "relevanceScore": 8,
    "relevanceBand": "ADJACENT",
    "relevanceParts": {
@@ -42775,15 +42843,15 @@
     "uk": []
    },
    "windowSearched": {
-    "since": "2026-12-28",
-    "until": "2026-12-31"
+    "since": "2026-12-29",
+    "until": "2027-01-01"
    },
    "studyId": "GDC-RR-1279e8a5ee",
-   "version": 3,
+   "version": 7,
    "firstFound": "2026-12-30T09:25:55.433Z",
-   "lastChecked": "2026-12-31T09:25:59.720Z",
-   "changeReason": "discovery run, streams 05,08,10,19,20",
-   "changedBy": "radar:discover",
+   "lastChecked": "2027-01-01T09:28:02.610Z",
+   "changeReason": "REVIEW: PASS",
+   "changedBy": "radar:pipeline",
    "dossier": {
     "studyId": "GDC-RR-1279e8a5ee",
     "checkedAt": "2026-12-30T09:25:56.570Z",
@@ -42838,7 +42906,74 @@
     "citedBy": 0,
     "automaticVerdict": "RECORD CONFIRMED"
    },
-   "claudeStatus": "PENDING"
+   "claudeStatus": "CLAUDE REVIEWED",
+   "gate": {
+    "verdict": "PASS",
+    "stage": "REVIEW",
+    "reasons": [],
+    "at": "2027-01-01T09:28:02.602Z"
+   },
+   "claudeReview": {
+    "reviewedAt": "2027-01-01T09:28:02Z",
+    "reviewedBy": "Claude Code, scheduled morning run, 1 January 2027",
+    "proposedTitle": null,
+    "proposedAngle": null,
+    "recommendedPlatforms": [],
+    "productImplications": {
+     "digitalPathwayOS": "No change.",
+     "schoolLesson": "No change.",
+     "parentTool": "No change.",
+     "digi": "No change.",
+     "historyChecker": "No change."
+    },
+    "studyId": "GDC-RR-1279e8a5ee",
+    "editorialPriority": "LOW",
+    "storedAt": "scripts/radar/reviews/GDC-RR-1279e8a5ee.json",
+    "verdict": "HOLD",
+    "verifiedStatistics": [],
+    "reviewBasis": "The stored record has no abstract and the PubMed page (PMID 43252790) answered with a browser check, so nothing about the study could be read in this run.",
+    "claims": [
+     {
+      "claim": "A JDBP paper on screen time, digital game exposure, problematic gaming and parental internet literacy in children aged 6 to 12 with ADHD.",
+      "status": "REQUIRES SOURCE",
+      "basis": "Title only. No abstract stored and the source could not be read, so no figure or finding is taken from it."
+     }
+    ],
+    "limitations": [
+     "Title only, so design, sample and results are unknown.",
+     "Children with ADHD, a clinical group, not the general parent."
+    ],
+    "contradictoryEvidence": [
+     "None sought, because nothing could be read."
+    ],
+    "whatThisDoesNotProve": [
+     "Anything at all about the findings."
+    ],
+    "mediaMisrepresentation": "Not searched. Nothing is being promoted.",
+    "gdcBeliefs": [
+     "Evidence or silence: no claim here is strong enough, or close enough to our customer, to lead a post."
+    ],
+    "evidenceConfidence": "NONE until the abstract is read.",
+    "urgency": "None.",
+    "recommendedAudience": "Nobody for now.",
+    "unresolvedQuestions": [],
+    "verification": {
+     "originalSource": "Not read. The PubMed page blocked the fetch and the stored record has an empty abstract.",
+     "publicationDate": "Not confirmed beyond the stored record.",
+     "statisticsAndDenominators": "None available. No figure is taken from this record.",
+     "sampleAndPopulation": "Title says children aged 6 to 12 with ADHD. Nothing else is known.",
+     "researchDesign": "Not known, because the abstract could not be read. A paper in a developmental and behavioural pediatrics journal on children with ADHD, so the design cannot be judged and nothing may be said about what it can bear.",
+     "correlationOrCausation": "Not known, so no wording is allowed.",
+     "counterEvidence": "None sought, because the paper could not be read.",
+     "strongestObjection": "A careful sceptic would say we cannot use a paper we have not read, and a clinical ADHD group is not our customer.",
+     "practicalImplications": "None until read. Parked for a run that can reach the abstract.",
+     "claimsNotToMake": "Do not say anything about what the study found."
+    },
+    "notQuotable": [
+     "Any figure from this paper until a run has read it at source."
+    ]
+   },
+   "editorialPriority": "LOW"
   },
   "GDC-RR-35df165063": {
    "title": "Sexual and gender minority youth's participation in organized sport: A scoping review protocol.",
@@ -43812,13 +43947,13 @@
     "uk": []
    },
    "windowSearched": {
-    "since": "2026-12-28",
-    "until": "2026-12-31"
+    "since": "2026-12-29",
+    "until": "2027-01-01"
    },
    "studyId": "GDC-RR-eb1349681e",
-   "version": 1,
+   "version": 2,
    "firstFound": "2026-12-31T09:24:59.537Z",
-   "lastChecked": "2026-12-31T09:25:59.679Z",
+   "lastChecked": "2027-01-01T09:26:47.626Z",
    "changeReason": "discovery run, streams 04,07",
    "changedBy": "radar:discover"
   },
@@ -44543,7 +44678,7 @@
    "foundBy": [
     "crossref"
    ],
-   "status": "VERIFIED",
+   "status": "HOLD",
    "relevanceScore": 7,
    "relevanceBand": "ADJACENT",
    "relevanceParts": {
@@ -44560,11 +44695,11 @@
     "until": "2026-12-31"
    },
    "studyId": "GDC-RR-8b9f1f4b75",
-   "version": 2,
+   "version": 5,
    "firstFound": "2026-12-31T09:24:59.808Z",
-   "lastChecked": "2026-12-31T09:25:59.937Z",
-   "changeReason": "automatic dossier: RECORD CONFIRMED",
-   "changedBy": "radar:dossier",
+   "lastChecked": "2027-01-01T09:28:02.373Z",
+   "changeReason": "REVIEW: PASS",
+   "changedBy": "radar:pipeline",
    "dossier": {
     "studyId": "GDC-RR-8b9f1f4b75",
     "checkedAt": "2026-12-31T09:25:00.797Z",
@@ -44618,7 +44753,84 @@
     "citedBy": 0,
     "automaticVerdict": "RECORD CONFIRMED"
    },
-   "claudeStatus": "PENDING"
+   "claudeStatus": "CLAUDE REVIEWED",
+   "gate": {
+    "verdict": "PASS",
+    "stage": "REVIEW",
+    "reasons": [],
+    "at": "2027-01-01T09:28:02.365Z"
+   },
+   "claudeReview": {
+    "reviewedAt": "2027-01-01T09:28:02Z",
+    "reviewedBy": "Claude Code, scheduled morning run, 1 January 2027",
+    "proposedTitle": null,
+    "proposedAngle": null,
+    "recommendedPlatforms": [],
+    "productImplications": {
+     "digitalPathwayOS": "No change.",
+     "schoolLesson": "No change.",
+     "parentTool": "No change.",
+     "digi": "No change.",
+     "historyChecker": "No change."
+    },
+    "studyId": "GDC-RR-8b9f1f4b75",
+    "editorialPriority": "LOW",
+    "storedAt": "scripts/radar/reviews/GDC-RR-8b9f1f4b75.json",
+    "verdict": "HOLD",
+    "verifiedStatistics": [],
+    "reviewBasis": "The Frontiers in Developmental Psychology article page was read in this run (first 100,000 of 143,086 characters, which covers the abstract, methods, conclusions and limitations). Full reference list not read.",
+    "claims": [
+     {
+      "claim": "A PRISMA informed critical review of guidelines for digital media use by children aged 0 to 8 searched four databases, found 2,073 articles, and included 16 on cognitive development and 13 on physical health.",
+      "status": "VERIFIED",
+      "basis": "Abstract and methods on the article page, read in this run."
+     },
+     {
+      "claim": "The authors conclude that concerns about media displacing physical activity and sleep are supported by some evidence, limited by methodological weaknesses, and that the correlational sleep evidence limits conclusions about causality.",
+      "status": "VERIFIED",
+      "basis": "Section 4.2 conclusion, read in this run."
+     }
+    ],
+    "limitations": [
+     "Ages 0 to 8 only. Our customer is a parent of a 4 to 16 year old with the heart at primary age, so it covers the youngest third at most.",
+     "No formal risk of bias or quality appraisal was done, by the authors' own account.",
+     "The screening tool was stopped after 785 abstracts, so relevant studies may be missed.",
+     "Most cited sleep evidence is correlational and confounded by family routines and income.",
+     "It is a review of what guidelines claim, so it says nothing about what helps a family at 5 o'clock."
+    ],
+    "contradictoryEvidence": [
+     "The authors report mixed results on learning: designed educational interventions often show benefit while total screen exposure correlates with worse outcomes. That cuts against any simple 'screens harm learning' line."
+    ],
+    "whatThisDoesNotProve": [
+     "That screens cause sleep or learning problems.",
+     "That any named guideline is wrong.",
+     "Anything about children over 8, phones or social media."
+    ],
+    "mediaMisrepresentation": "Not searched. Nothing is being promoted.",
+    "gdcBeliefs": [
+     "Evidence or silence: no claim here is strong enough, or close enough to our customer, to lead a post."
+    ],
+    "evidenceConfidence": "MODERATE that the review says this. LOW as a base for a post: narrow age, no quality appraisal.",
+    "urgency": "None.",
+    "recommendedAudience": "Nobody for now.",
+    "unresolvedQuestions": [],
+    "verification": {
+     "originalSource": "The Frontiers in Developmental Psychology article page at the DOI, read in this run.",
+     "publicationDate": "2026, Frontiers in Developmental Psychology, matching the stored record.",
+     "statisticsAndDenominators": "2,073 articles found, 16 included for cognitive development and 13 for physical health. No effect sizes are pooled.",
+     "sampleAndPopulation": "Published studies of children aged 0 to 8 from 2019 to 2024. Not a sample of families and not UK specific.",
+     "researchDesign": "Focused critical review following PRISMA informed procedures, with no formal quality appraisal.",
+     "correlationOrCausation": "Mostly association. The authors themselves say the correlational evidence limits conclusions about causality.",
+     "counterEvidence": "The review itself reports mixed results, with designed educational interventions often showing positive outcomes.",
+     "strongestObjection": "A careful sceptic would say a review with no risk of bias appraisal, stopped screening and a 0 to 8 focus cannot tell a parent of a ten year old anything.",
+     "practicalImplications": "At most a supporting line that the evidence behind screen guidelines is mixed, so a plan for one family beats a blanket rule. No proof path strong enough to lead a post.",
+     "claimsNotToMake": "Do not say screens harm sleep or learning. Do not say guidelines are wrong. Do not apply it to children over 8."
+    },
+    "notQuotable": [
+     "Any figure from this paper as a headline claim."
+    ]
+   },
+   "editorialPriority": "LOW"
   },
   "GDC-RR-89eb2a3e1a": {
    "title": "Готовність педагогів закладів дошкільної освіти до використання цифрових технологій у логіко-математичному розвитку дошкільників",
@@ -44803,6 +45015,339 @@
     "automaticVerdict": "RECORD UNCONFIRMED"
    },
    "claudeStatus": "PENDING"
+  },
+  "GDC-RR-3cfc90de70": {
+   "title": "Health, digital, and eHealth literacies among children experiencing extreme vulnerability in institutional care: A multicenter cross-sectional study.",
+   "doi": "10.1016/j.pedn.2026.09.040",
+   "pmid": "42875296",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42875296/",
+   "journal": "Journal of pediatric nursing",
+   "published": "2027-01-01",
+   "authors": "Park J, Ten Hoor GA, Hwang G, Lee W, Baek S, Ryu S, Lau ST",
+   "abstract": "",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Journal Article; Multicenter Study; Observational Study",
+   "grants": [],
+   "streams": [
+    "20"
+   ],
+   "foundBy": [
+    "pubmed"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-29",
+    "until": "2027-01-01"
+   },
+   "studyId": "GDC-RR-3cfc90de70",
+   "version": 1,
+   "firstFound": "2027-01-01T09:26:47.695Z",
+   "lastChecked": "2027-01-01T09:26:47.695Z",
+   "changeReason": "discovery run, streams 20",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-05d5836588": {
+   "title": "Associations Between Digital Parenting Practices and Indicators of Digital Technology Impacts in Children Aged 6–13 Years: An Exploratory Correlational Study",
+   "doi": "10.59141/comserva.v6i8.3695",
+   "pmid": null,
+   "url": "https://doi.org/10.59141/comserva.v6i8.3695",
+   "journal": "COMSERVA : Jurnal Penelitian dan Pengabdian Masyarakat",
+   "published": "2026-12-31",
+   "authors": "Aswidani Aswidani",
+   "abstract": "Children’s use of digital technology provides opportunities for learning and access to information while raising concerns about attention, social interactions, emotional responses, and character development. This study examined the associations between specific digital parenting practices and indicators of technology-related impacts among children aged 6–13 years. A quantitative exploratory correlational research design was employed using parent-reported questionnaire data collected from 53 respondents. The research instrument comprised 23 Likert-type items, including six digital parenting indicators and 17 indicators of technology-related impacts on children across cognitive, social, emotional, and character development dimensions. Data were analyzed using descriptive statistics, Cronbach’s alpha as a supplementary measure of internal consistency, and two-tailed Spearman’s rank-order correlation tests for 19 conceptually selected indicator pairs. These pairs were specified after the internal consistency assessment but before the correlation results were examined. The Holm adjustment was subsequently applied to account for multiple comparisons. Establishing household internet usage rules yielded the highest mean score (4.21), whereas accompanying children during technology-supported learning yielded the lowest mean score (3.49). Four indicator pairs exhibited unadjusted p values below .05; however, none remained statistically significant after the Holm correction. Because the study focused on item-level associations, no composite scores were constructed. The findings provide an exploratory overview of parent-reported patterns of digital parenting practices and technology-related impacts on children, highlighting the need for further instrument refinement and subsequent research involving larger samples and multiple informants",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "05",
+    "08",
+    "19"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-29",
+    "until": "2027-01-01"
+   },
+   "studyId": "GDC-RR-05d5836588",
+   "version": 1,
+   "firstFound": "2027-01-01T09:26:47.718Z",
+   "lastChecked": "2027-01-01T09:26:47.718Z",
+   "changeReason": "discovery run, streams 05,08,19",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-81ab5d0e04": {
+   "title": "Unraveling the Complexities of Offender Strategies as Part of Online Sexual Grooming and Technology-Assisted Child Sexual Abuse: A Systematic Review.",
+   "doi": "10.1177/15248380251411261",
+   "pmid": "41618489",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/41618489/",
+   "journal": "Trauma, violence & abuse",
+   "published": "2027-01-01",
+   "authors": "Porcelli C, Anderson F, Kloess JA",
+   "abstract": "",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Journal Article; Systematic Review",
+   "grants": [],
+   "streams": [
+    "02",
+    "13",
+    "16"
+   ],
+   "foundBy": [
+    "pubmed"
+   ],
+   "status": "VERIFIED",
+   "relevanceScore": 6,
+   "relevanceBand": "ADJACENT",
+   "relevanceParts": {
+    "core": [
+     "+3 \\bsexting|grooming|image-based abu"
+    ],
+    "method": [
+     "+3 \\bsystematic review|umbrella revie"
+    ],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-29",
+    "until": "2027-01-01"
+   },
+   "studyId": "GDC-RR-81ab5d0e04",
+   "version": 2,
+   "firstFound": "2027-01-01T09:26:47.738Z",
+   "lastChecked": "2027-01-01T09:26:48.426Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-81ab5d0e04",
+    "checkedAt": "2027-01-01T09:26:48.263Z",
+    "doi": "10.1177/15248380251411261",
+    "doiResolves": true,
+    "canonicalTitle": "Unraveling the Complexities of Offender Strategies as Part of Online Sexual Grooming and Technology-Assisted Child Sexual Abuse: A Systematic Review.",
+    "indexedDate": "2027-01-01",
+    "crossrefOnlineDate": "2026-01-30",
+    "datesAgree": false,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "Trauma, violence & abuse",
+    "sampleSize": null,
+    "ageRange": null,
+    "country": null,
+    "design": "systematic review",
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": false,
+     "hasEffectSize": false,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": []
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": false,
+    "abstractAvailable": false,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "date disagreement: index says 2027-01-01, Crossref online date is 2026-01-30",
+     "no usable abstract reached this container, so sample size, design and statistics could not be extracted. Full text needed before any figure is quoted.",
+     "sample size not extractable: do not quote an N",
+     "no effect size found in the available text: do not describe the size of the finding",
+     "no confidence interval found: do not present the estimate as precise"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
+  },
+  "GDC-RR-3b22982b08": {
+   "title": "The role of artificial intelligence applications in monitoring and combating intellectual extremism on social media: An analytical study from an Islamic perspective",
+   "doi": "10.58256/4cg9zm59",
+   "pmid": null,
+   "url": "https://doi.org/10.58256/4cg9zm59",
+   "journal": "Research Journal in Advanced Humanities",
+   "published": "2027-01-01",
+   "authors": "Abdulghani Saad Abdulrahman Alshamrani, Mohammad A. Tashtoush, Sameh Salah Mahmoud Amer, Mohammed Rahmath",
+   "abstract": "This study aims to examine the role of artificial intelligence applications in monitoring and countering intellectual extremism on social media, while highlighting the Islamic perspective grounded in moderation, rejection of extremism, and the protection of awareness. The study adopts the descriptive-analytical approach, with an inductive dimension used to derive common patterns from the previous literature and a deductive dimension to build an explanatory framework that clarifies the relationship between extremist content, digital algorithms, and preventive countermeasures. The findings indicate that intellectual extremism in digital environments is no longer an isolated discourse, but rather a networked phenomenon sustained by interaction, algorithms, and content recirculation. The literature also shows that artificial intelligence can support early detection through the analysis of language, networks, and behavioral indicators. In addition, the study demonstrates that the effectiveness of these applications is not limited to detection, but extends to supporting counter-messages and preventive content, provided that human oversight and clear ethical regulations are in place. The findings further emphasize that the Islamic perspective constitutes an important value-based framework for confronting extremism by promoting moderation, preserving reason, and protecting youth from distorted interpretations. The study recommends developing intelligent systems that take into account the Arab and Islamic context, integrating human supervision with automated decision-making, supporting moderate Islamic discourse in digital spaces, expanding digital literacy and media awareness programs, strengthening cooperation among platforms, religious institutions, research centers, and security agencies, and developing Arab indicators for measuring digital extremism.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "06",
+    "08",
+    "09",
+    "19",
+    "22",
+    "23"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "VERIFIED",
+   "relevanceScore": 12,
+   "relevanceBand": "ADJACENT",
+   "relevanceParts": {
+    "core": [
+     "+5 \\bsocial media\\b",
+     "+4 \\balgorithm|recommender|\\bfeed\\b|f",
+     "+3 \\bdigital literacy|media literacy\\"
+    ],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-29",
+    "until": "2027-01-01"
+   },
+   "studyId": "GDC-RR-3b22982b08",
+   "version": 2,
+   "firstFound": "2027-01-01T09:26:47.758Z",
+   "lastChecked": "2027-01-01T09:26:48.249Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-3b22982b08",
+    "checkedAt": "2027-01-01T09:26:48.105Z",
+    "doi": "10.58256/4cg9zm59",
+    "doiResolves": true,
+    "canonicalTitle": "The role of artificial intelligence applications in monitoring and combating intellectual extremism on social media: An analytical study from an Islamic perspective",
+    "indexedDate": "2027-01-01",
+    "crossrefOnlineDate": "2027-01-01",
+    "datesAgree": true,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "Research Journal in Advanced Humanities",
+    "sampleSize": null,
+    "ageRange": null,
+    "country": null,
+    "design": null,
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": false,
+     "hasEffectSize": false,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": []
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": false,
+    "abstractAvailable": true,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "sample size not extractable: do not quote an N",
+     "no effect size found in the available text: do not describe the size of the finding",
+     "no confidence interval found: do not present the estimate as precise"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
+  },
+  "GDC-RR-bd34816f83": {
+   "title": "From maternal proximity to independent sleep: how do mother-child sleeping arrangements and their determinants vary across the first decade of life?",
+   "doi": "10.64898/2026.12.28.26371594",
+   "pmid": null,
+   "url": "https://doi.org/10.64898/2026.12.28.26371594",
+   "journal": "medRxiv (preprint)",
+   "published": "2026-12-29",
+   "authors": "Schwarzkopf, N.; Pena, F.; Rivas, M.; Devera, A.; Torterolo, P.; Benedetto, L.",
+   "abstract": "Background: Where children sleep in relation to their mother is influenced by child age and sociocultural factors, varying across countries. While most studies focus on infancy and Western countries, little is known about sleeping arrangements in older children and in other cultural regions. We aim to describe the evolution of mother-child sleeping arrangements and their determinants throughout the first 10 years of life in an urban population in Uruguay, a Latin American country with strong European influence. Methods: A cross-sectional online survey was conducted among 1189 mothers of children aged 0-10 years. Mother-child sleeping arrangements, family nighttime dynamics, sociodemographic characteristics and maternal and child sleeping characteristics were assessed. Chi-square tests and adjusted pairwise comparisons examined differences across age groups. Logistic regression models identified factors associated with sleeping arrangements. Results: Sleep location differed significantly across age groups (chi-square=16, N = 1189) = 405.11, p < 0.001, Cramer's V = 0.413. Room-sharing predominated during early infancy (64.9% at 0-5 months), whereas bed-sharing exhibited a non-linear age-related pattern, peaking at 18-23 months (54.7%). Solitary sleeping increased with age, becoming predominant from 3 years (64.7%) onward. Most associated variables varied by child age: maternal sleep quality predicted sleeping arrangements primarily among preschoolers, but also among toddlers, whereas family composition was associated with sleeping arrangements among preschool and school-aged children. However, maternal activities after the child's sleep onset and methods to resettle the child after nighttime awakenings were associated with sleeping arrangements throughout childhood. Conclusions: Overall findings suggest a developmental transition from parental proximity-based sleeping arrangements toward independent sleep across childhood, emphasizing the importance of considering developmental stage. This study provides the first Latin American data on sleeping arrangements over the first decade of life with novel evidence on how maternal, child, and family characteristics shape sleeping arrangements across childhood.",
+   "isPreprint": true,
+   "peerReviewed": false,
+   "pubTypes": "preprint",
+   "grants": [],
+   "streams": [
+    "04",
+    "08",
+    "19",
+    "23"
+   ],
+   "foundBy": [
+    "medrxiv"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 1,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [
+     "+2 \\bsleep\\b"
+    ],
+    "method": [],
+    "penalty": [],
+    "uk": [
+     "+1 \\bEurope|European\\b"
+    ]
+   },
+   "windowSearched": {
+    "since": "2026-12-29",
+    "until": "2027-01-01"
+   },
+   "studyId": "GDC-RR-bd34816f83",
+   "version": 1,
+   "firstFound": "2027-01-01T09:26:47.780Z",
+   "lastChecked": "2027-01-01T09:26:47.780Z",
+   "changeReason": "discovery run, streams 04,08,19,23",
+   "changedBy": "radar:discover"
   }
  },
  "keys": {
@@ -46574,6 +47119,24 @@
   "title:self report perceived discrimination measures for racialized young people a scoping review protocol": "GDC-RR-76a1a66396",
   "doi:10.64898/2026.12.26.26371531": "GDC-RR-21acb19be8",
   "url:doi.org/10.64898/2026.12.26.26371531": "GDC-RR-21acb19be8",
-  "title:hypoxia burden and clinical outcomes in the preterm infant": "GDC-RR-21acb19be8"
+  "title:hypoxia burden and clinical outcomes in the preterm infant": "GDC-RR-21acb19be8",
+  "url:pubmed.ncbi.nlm.nih.gov/43252790": "GDC-RR-1279e8a5ee",
+  "doi:10.1016/j.pedn.2026.09.040": "GDC-RR-3cfc90de70",
+  "pmid:42875296": "GDC-RR-3cfc90de70",
+  "url:pubmed.ncbi.nlm.nih.gov/42875296": "GDC-RR-3cfc90de70",
+  "title:health digital and ehealth literacies among children experiencing extreme vulnerability in institutional care a": "GDC-RR-3cfc90de70",
+  "doi:10.59141/comserva.v6i8.3695": "GDC-RR-05d5836588",
+  "url:doi.org/10.59141/comserva.v6i8.3695": "GDC-RR-05d5836588",
+  "title:associations between digital parenting practices and indicators of digital technology impacts in children aged": "GDC-RR-05d5836588",
+  "doi:10.1177/15248380251411261": "GDC-RR-81ab5d0e04",
+  "pmid:41618489": "GDC-RR-81ab5d0e04",
+  "url:pubmed.ncbi.nlm.nih.gov/41618489": "GDC-RR-81ab5d0e04",
+  "title:unraveling the complexities of offender strategies as part of online sexual grooming and technology": "GDC-RR-81ab5d0e04",
+  "doi:10.58256/4cg9zm59": "GDC-RR-3b22982b08",
+  "url:doi.org/10.58256/4cg9zm59": "GDC-RR-3b22982b08",
+  "title:the role of artificial intelligence applications in monitoring and combating intellectual extremism on social": "GDC-RR-3b22982b08",
+  "doi:10.64898/2026.12.28.26371594": "GDC-RR-bd34816f83",
+  "url:doi.org/10.64898/2026.12.28.26371594": "GDC-RR-bd34816f83",
+  "title:from maternal proximity to independent sleep how do mother child sleeping arrangements and their": "GDC-RR-bd34816f83"
  }
 }

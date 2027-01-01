@@ -1,0 +1,70 @@
+{
+  "reviewedAt": "2027-01-01T09:28:02Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 1 January 2027",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-8b9f1f4b75",
+  "editorialPriority": "LOW",
+  "storedAt": "scripts/radar/reviews/GDC-RR-8b9f1f4b75.json",
+  "verdict": "HOLD",
+  "verifiedStatistics": [],
+  "reviewBasis": "The Frontiers in Developmental Psychology article page was read in this run (first 100,000 of 143,086 characters, which covers the abstract, methods, conclusions and limitations). Full reference list not read.",
+  "claims": [
+    {
+      "claim": "A PRISMA informed critical review of guidelines for digital media use by children aged 0 to 8 searched four databases, found 2,073 articles, and included 16 on cognitive development and 13 on physical health.",
+      "status": "VERIFIED",
+      "basis": "Abstract and methods on the article page, read in this run."
+    },
+    {
+      "claim": "The authors conclude that concerns about media displacing physical activity and sleep are supported by some evidence, limited by methodological weaknesses, and that the correlational sleep evidence limits conclusions about causality.",
+      "status": "VERIFIED",
+      "basis": "Section 4.2 conclusion, read in this run."
+    }
+  ],
+  "limitations": [
+    "Ages 0 to 8 only. Our customer is a parent of a 4 to 16 year old with the heart at primary age, so it covers the youngest third at most.",
+    "No formal risk of bias or quality appraisal was done, by the authors' own account.",
+    "The screening tool was stopped after 785 abstracts, so relevant studies may be missed.",
+    "Most cited sleep evidence is correlational and confounded by family routines and income.",
+    "It is a review of what guidelines claim, so it says nothing about what helps a family at 5 o'clock."
+  ],
+  "contradictoryEvidence": [
+    "The authors report mixed results on learning: designed educational interventions often show benefit while total screen exposure correlates with worse outcomes. That cuts against any simple 'screens harm learning' line."
+  ],
+  "whatThisDoesNotProve": [
+    "That screens cause sleep or learning problems.",
+    "That any named guideline is wrong.",
+    "Anything about children over 8, phones or social media."
+  ],
+  "mediaMisrepresentation": "Not searched. Nothing is being promoted.",
+  "gdcBeliefs": [
+    "Evidence or silence: no claim here is strong enough, or close enough to our customer, to lead a post."
+  ],
+  "evidenceConfidence": "MODERATE that the review says this. LOW as a base for a post: narrow age, no quality appraisal.",
+  "urgency": "None.",
+  "recommendedAudience": "Nobody for now.",
+  "unresolvedQuestions": [],
+  "verification": {
+    "originalSource": "The Frontiers in Developmental Psychology article page at the DOI, read in this run.",
+    "publicationDate": "2026, Frontiers in Developmental Psychology, matching the stored record.",
+    "statisticsAndDenominators": "2,073 articles found, 16 included for cognitive development and 13 for physical health. No effect sizes are pooled.",
+    "sampleAndPopulation": "Published studies of children aged 0 to 8 from 2019 to 2024. Not a sample of families and not UK specific.",
+    "researchDesign": "Focused critical review following PRISMA informed procedures, with no formal quality appraisal.",
+    "correlationOrCausation": "Mostly association. The authors themselves say the correlational evidence limits conclusions about causality.",
+    "counterEvidence": "The review itself reports mixed results, with designed educational interventions often showing positive outcomes.",
+    "strongestObjection": "A careful sceptic would say a review with no risk of bias appraisal, stopped screening and a 0 to 8 focus cannot tell a parent of a ten year old anything.",
+    "practicalImplications": "At most a supporting line that the evidence behind screen guidelines is mixed, so a plan for one family beats a blanket rule. No proof path strong enough to lead a post.",
+    "claimsNotToMake": "Do not say screens harm sleep or learning. Do not say guidelines are wrong. Do not apply it to children over 8."
+  },
+  "notQuotable": [
+    "Any figure from this paper as a headline claim."
+  ]
+}

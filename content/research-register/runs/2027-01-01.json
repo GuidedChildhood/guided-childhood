@@ -1,0 +1,120 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2027-01-01",
+ "startedAt": "2027-01-01T09:23:08.297Z",
+ "stages": [
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": null,
+   "at": "2027-01-01T09:23:08.297Z",
+   "commit": "44e78257",
+   "attempts": 1
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 5,
+    "total": 512
+   },
+   "at": "2027-01-01T09:26:47.818Z",
+   "commit": "44e78257",
+   "attempts": 1
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 2,
+    "confirmed": 2,
+    "unconfirmed": []
+   },
+   "at": "2027-01-01T09:26:48.442Z",
+   "commit": "44e78257",
+   "attempts": 1
+  },
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "no new document: latest CANDIDATES is 26 December, already ingested; briefs folder holds nothing since 16 November"
+   ],
+   "detail": null,
+   "at": "2027-01-01T09:26:53.462Z",
+   "commit": "44e78257",
+   "attempts": 2
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "3 reviewed: GDC-RR-8b9f1f4b75 HOLD (0 to 8 review, no quality appraisal), GDC-RR-5ba0ecaeb5 REJECT (Tehran preprint, association only), GDC-RR-1279e8a5ee HOLD (no abstract, PubMed blocked); 96 ADJACENT or PERIPHERAL verified records wait, none CORE"
+   ],
+   "detail": null,
+   "at": "2027-01-01T09:28:06.186Z",
+   "commit": "44e78257",
+   "attempts": 2
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [],
+    "alreadyCurrent": [],
+    "duplicateCheck": {},
+    "queue": []
+   },
+   "at": "2027-01-01T09:28:06.378Z",
+   "commit": "44e78257",
+   "attempts": 1
+  },
+  {
+   "stage": "DRIVE SYNC",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "sync state CURRENT (byte identical), no handoff or queue change today, nothing to copy"
+   ],
+   "detail": null,
+   "at": "2027-01-01T09:28:12.838Z",
+   "commit": "44e78257",
+   "attempts": 1
+  },
+  {
+   "stage": "APPROVAL DESK",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "unchanged: 2 ready for Justin (GDC-089, GDC-107), 6 approved awaiting his link"
+   ],
+   "detail": null,
+   "at": "2027-01-01T09:28:12.920Z",
+   "commit": "44e78257",
+   "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "morning run: no PACK document waiting in the Stage 2 folder; latest is GDC WRITE STATUS 2026-12-31"
+   ],
+   "detail": null,
+   "at": "2027-01-01T09:28:13.001Z",
+   "commit": "44e78257",
+   "attempts": 1
+  }
+ ],
+ "updatedAt": "2027-01-01T09:28:13.038Z"
+}
