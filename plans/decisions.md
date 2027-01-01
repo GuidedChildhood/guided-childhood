@@ -253,3 +253,7 @@ settings, what to say tonight, ten minute lessons. The old line named a journey
 and never mentioned device set up. "Safe settings", never a promise of a safe
 child. Page length waits for about 100 real phone visits.
 Plan: plans/2026-12-31-hero-says-what-plan.md.
+
+## 1 January 2027: the board keeps each job's last run (migration 445, not applied yet)
+
+The daily sweep found heartbeats are deleted after 90 days, but legal-watch is quarterly and two DiGi test jobs are twice a year, so the board called them "never ran" and could never call them late. 445 keeps the newest row for each job. It waits on Justin's "apply it".
