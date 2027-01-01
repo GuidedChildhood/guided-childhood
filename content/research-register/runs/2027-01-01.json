@@ -108,13 +108,25 @@
    "verdict": "SKIPPED",
    "by": "claude",
    "reasons": [
-    "morning run: no PACK document waiting in the Stage 2 folder; latest is GDC WRITE STATUS 2026-12-31"
+    "no pack waiting: newest PACK in the Stage 2 folder is 15 Dec (already handled); this morning's handoff queue was empty so ChatGPT had nothing to write"
    ],
    "detail": null,
-   "at": "2027-01-01T09:28:13.001Z",
-   "commit": "44e78257",
+   "at": "2027-01-01T13:22:38.870Z",
+   "commit": "86cae7b0",
+   "attempts": 2
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "1 no new CANDIDATES since 26 Dec; 2 morning stages ran; 3 nothing under WHAT TO WRITE so no pack due; 4 no pack to check; 5 ChatGPT 14:30 step not visible from here. Owner of the gap: ChatGPT research (no CANDIDATES today)"
+   ],
+   "detail": null,
+   "at": "2027-01-01T13:22:38.995Z",
+   "commit": "86cae7b0",
    "attempts": 1
   }
  ],
- "updatedAt": "2027-01-01T09:28:13.038Z"
+ "updatedAt": "2027-01-01T13:22:39.033Z"
 }
