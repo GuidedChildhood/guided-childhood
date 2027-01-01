@@ -586,6 +586,84 @@
           }
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "report": "plans/review-board/runs/2027-01-01.md",
+      "did": [
+        "Pushed the started file to GitHub before any lens ran",
+        "Read the real numbers through the database connector: no new accounts and no family finished a day in Christmas week",
+        "Read stage check visits in PostHog with bots left out: 54 people, 7 reached a result, none made an account",
+        "Found that the monthly spend limit refused DiGi from 20 December and the daily health check did not show it. A DiGi job ran again this morning",
+        "Checked on the live table that the Year 6 phone plan is locked for a parent in the free days",
+        "Opened the source for the 9 in 10 figure on the result page: it is a survey of American parents",
+        "Closed 2 tasks: one answer per task, and the Parent Zone email, which went on 7 December",
+        "Ran all eleven lenses and none moved. The skeptic let the 9 for value above AI stand. Business running fell to 5"
+      ],
+      "lessons": [
+        "When a priority 1 Claude task needs an ordinary session, the board should name the day and make it that session's first job, because two sat untouched for a week while about 40 merges went elsewhere.",
+        "Before scoring DiGi or any routine as working, the board should look for a real model reply that week, because the health check stayed green while the spend limit refused calls from 20 December.",
+        "When a lens praises a script or a step as the answer to a worry, it should check on the live table that a parent in the free days can open it, because the first phone script was locked while the board praised the path to it."
+      ],
+      "one_thing": "Fix the upgrade page so a parent who picks a plan during the free days keeps those days and sees the date of the first charge before paying.",
+      "roundup": "It was Christmas week, so read the numbers gently. No new accounts, and no family finished a day.\n\nSome things did move. The homepage now says get your child ready for their first phone. DiGi writes the Sunday review again. Google showed us 16,764 times in the week to Christmas Day, up from 2,247, though only 34 people clicked.\n\nThe two jobs I called most important for Claude didn't get built. The upgrade page can still start charging during the free days without saying so. That comes from reading the code, and nobody has paid. The ban page still shows two figures we can't back up. Both should go first in the next working session, before any more marketing.\n\nDiGi was also refused by our monthly spend limit from 20 December, and our daily check didn't notice. It looks to be answering again today, but it could happen again.\n\nMost of the smaller jobs are due or late, so I've spread them across January and February. That makes the list honest. It doesn't make the work done.\n\nFrom you, four things:\n\n1. By Tuesday, paste the LinkedIn profile words, with the stage check first in Featured. It freezes on 6 January.\n2. By Monday, set a spend alert for DiGi below the monthly limit, and check January has room for the £30 page test.\n3. By 8 January, say whether the first phone script can open in the free days. Today it's locked.\n4. By 15 January, list us on Crunchbase and AlternativeTo. Claude writes the words first.\n\nHappy New Year.",
+      "scores": {
+        "value-above-ai": 9,
+        "solves-problem": 8,
+        "right-audience": 8,
+        "will-pay": 8,
+        "simplicity-flow": 7,
+        "keeps-coming-back": 8,
+        "marketing": 7,
+        "ux-expert": 7,
+        "competitor-watch": 8,
+        "ai-tools-watch": 7,
+        "search": 5,
+        "business-running": 5
+      },
+      "headlines": {
+        "value-above-ai": "The app does things a free chatbot cannot, but no family has yet been shown to feel three of them in week one.",
+        "solves-problem": "A parent can go from the fight to tonight's step to a tracked score, but in the free days the first phone words look locked, the first Sunday email still skips where they started, and no real family has yet shown a worry getting smaller.",
+        "right-audience": "The front door speaks well to the parent with the first phone coming, but the result page quotes an American survey at UK parents, some older words are still ours, and reach is not yet shown.",
+        "will-pay": "The ask still shows a parent what they keep and what a free chatbot will not do, but the upgrade page can still charge them during their free days without saying so, and nobody has paid yet.",
+        "simplicity-flow": "A new parent is shown the path first, but Home still offers the same places two or three times and the monthly card sends you somewhere that cannot finish it.",
+        "keeps-coming-back": "The daily pull is built for parent and child, but no family finished a day in the last seven, and the Sunday email can tell a parent who checked in that they showed up on no days at all.",
+        "marketing": "The channels are right and the share loop is live, but the weekly count still calls every parent direct, some post links lose their tag on the way to the stage check, and the plan has no live bet for January.",
+        "ux-expert": "The screens are calm, clear and look like one family of product, but faint gold and grey text and a few very small buttons still stop it matching the best apps.",
+        "competitor-watch": "A quiet Christmas week where I found nobody shipping our core loop, but the notes we keep on the closest rivals are still out of date.",
+        "ai-tools-watch": "DiGi's main model is recent and the Sunday review is fixed, but some short answers are still tight, the small and backup models are behind, and nothing clearly warns you if the chat stops answering.",
+        "search": "Google is showing our app pages far more than before, but few parents click, hardly anyone links to us and we still cannot count the stage checks that start from a search.",
+        "business-running": "A quiet Christmas week in which neither of the two priority 1 Claude jobs was built, most of the board's list is now due or late, and no family finished a day."
+      },
+      "top_gap": {
+        "value-above-ai": "Stop the Sunday email dropping worries with only one score and print a Where you started line with the face word, the date and when we look next (open task first-48-hours-shows-three, now late).",
+        "solves-problem": "Add a migration that puts the phone plan script, and each top worry's first choice script at each age, into the free days starter set, and make the concern loop guard fail if Tonight names a script a new parent cannot open (today the phone plan was added after the starter set was filled, so Read the words should fall back to the whole family rules shelf).",
+        "right-audience": "On the stage check result, take out the 9 in 10, 54% and 47% lines or swap them for figures from a named UK primary source, and correct THE STORY section 2, which calls them UK surveys, because the 9 in 10 is a survey of 2,000 American parents paid for by Aura, a parental control firm, and the 54% is a combined figure for five countries.",
+        "will-pay": "Build the open task upgrade-page-keeps-free-days now: have all three upgrade page plan buttons keep any free days still owed, print the first charge date above them and test each case, but send no trial marker once the free days are over, because trialDaysToGrant never returns less than one day and the page would then promise a charge today that does not happen.",
+        "simplicity-flow": "On Home, remove the Scripts, Ask DiGi and Passport circles from HomeShortcuts and the Passport and Ask DiGi rows from HomeRows, because the tab bar already holds them, and keep Moments, More, Family quests and the weekly round up.",
+        "keeps-coming-back": "In the Sunday review, count Days you showed up from the same sources as the parent streak (daily sessions, moments, approved jobs and DiGi replies) instead of job ticks alone, so a parent who checked in all week never reads 0 of 7, and test a family with check ins and no jobs, building it together with first-48-hours-shows-three because it is the same email.",
+        "marketing": "Before the profile freezes on 6 January, paste the final LinkedIn headline, About and Featured words, with the tagged stage check link first in Featured. This is still the one change most likely to bring more parents this month (open task linkedin-profile-words-pasted).",
+        "ux-expert": "Build the open readable gold text task, starting with the account step error line in ink, then the result page sign in link after the 15 January reading, the script card labels Say this and Why it works, and the lesson filter and module labels, and make the contrast guard fail on the old dark gold used as text.",
+        "competitor-watch": "Finish the open competitor log task today: correct Kairoo (live on both stores with a child app, jobs and coins), correct the TAP price (Kairoo's comparison page gives free, then 9.99 pounds a month or 59.99 pounds a year, read on 25 October), add Ask Family Link, Ginko and OtherPhone, and add Qustodio's iPhone smart alerts and Google's coming AI Search switch, noting that no device guide step changes until Google's help page shows it.",
+        "ai-tools-watch": "Make the daily health check go red and email when recent DiGi chat replies are failing or the API has refused for a spend limit, instead of only checking that a key is set, and add a test for it.",
+        "search": "Remember on landing that a visit came from a search engine or AI assistant, count its stage check starts under their own search channel (with the small migration it needs) and show that number in the Friday pulse.",
+        "business-running": "Build the two priority 1 Claude tasks in the first ordinary session after the holiday, before any marketing or search work starts."
+      },
+      "skeptic": {},
+      "fix_outcomes": [
+        {
+          "id": "board-takes-one-answer-per-task",
+          "moved": {
+            "business-running": -1
+          }
+        },
+        {
+          "id": "parent-zone-email-sent",
+          "moved": {
+            "search": 0
+          }
+        }
+      ]
     }
   ]
 }
