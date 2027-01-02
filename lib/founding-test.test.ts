@@ -81,13 +81,22 @@ test('every family is in the group its own record says', () => {
   assert.equal(mayAskToTest({ ...base, created_at: at(-6) }, NOW), false)
 })
 
-test('the note reads right with and without a name and words, and has no dash', () => {
-  const full = foundingNote({ firstName: 'Sam', words: 'Time is still up.', checkedIn: true, link: 'https://x' })
+test('the note gives first, asks one thing, and keeps the promise not to ask again', () => {
+  const base = { firstName: 'Sam', words: 'Time is still up.', checkedIn: true, promisedNotToAsk: false, joined: '2026-12-20T23:33:00Z', link: 'https://x' }
+  const full = foundingNote(base)
   assert.match(full.body, /^Hi Sam,\n/)
-  assert.match(full.body, /You checked in, and then/)
+  assert.match(full.body, /account in December\./)
   assert.match(full.body, /“Time is still up\.”/)
-  const bare = foundingNote({ firstName: null, words: null, checkedIn: false, link: 'https://x' })
-  assert.match(bare.body, /never got as far as a check in/)
+  const bare = foundingNote({ ...base, firstName: null, words: null, checkedIn: false })
   assert.match(bare.body, /^Hi,\n/)
-  assert.doesNotMatch(bare.body + full.body, /[–—]|undefined|null|\n\n\n/)
+  const kept = foundingNote({ ...base, promisedNotToAsk: true })
+  const keptBare = foundingNote({ ...base, words: null, promisedNotToAsk: true })
+  for (const n of [full, bare]) assert.equal(n.body.replace(base.link, '').split('?').length - 1, 2, 'one thing asked')
+  for (const n of [kept, keptBare]) assert.doesNotMatch(n.subject + n.body, /\?/)
+  for (const n of [full, bare, kept, keptBare]) {
+    assert.match(n.body, /https:\/\/x\n/)
+    assert.match(n.body, /I won't write again/)
+    assert.doesNotMatch(n.subject + n.body, /[–—]|undefined|null|\n\n\n|twenty minutes|three times/)
+    assert.ok(n.body.split(/\s+/).length < 150, 'short')
+  }
 })

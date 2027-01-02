@@ -85,6 +85,8 @@ const ALLOWED_OPT_OUTS = {
   'app/api/learning/help-request/route.ts': 'operational',
   // One email to Justin per new account, never to the parent.
   'lib/ops/signup-alert.ts': 'operational',
+  // To Justin only, when a parent answers /tell-us. Never to a parent.
+  'app/api/asks/answer/route.ts': 'operational',
   'app/api/cron/digi-insights/route.ts': 'operational',
   'app/api/cron/digi-quality/route.ts': 'operational',
   // The learned rules, tested before Justin can approve them (DiGi plan Day 10).

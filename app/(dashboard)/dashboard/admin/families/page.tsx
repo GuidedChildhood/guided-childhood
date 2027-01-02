@@ -35,25 +35,32 @@ export default async function FamiliesPage() {
   const people = (rows ?? []).map(p => ({ ...p, group: familyGroup(p, now), first: String(p.full_name ?? '').trim().split(/\s+/)[0] || null }))
   const testing = people.filter(p => p.group === 'testing')
   // Asked nothing of us, so asked nothing by us: an opt out is honoured here too.
+  // Our own tests use an address with a plus in it, so those go to the bottom.
+  const looksTest = (email: unknown) => String(email ?? '').includes('+')
   const ask = people.filter(p => mayAskToTest(p, now) && p.email && !p.email_opt_out)
+    .sort((a, b) => Number(looksTest(a.email)) - Number(looksTest(b.email)))
   const ids = [...ask, ...testing].map(p => p.id as string)
 
   const none = { data: [] as never[] }
-  const [{ data: concerns }, { data: kids }, { data: scripts }, { data: started }, { data: looks }] = await Promise.all([
+  const [{ data: concerns }, { data: kids }, { data: scripts }, { data: started }, { data: looks }, { data: lastAsks }] = await Promise.all([
     ids.length ? admin.from('concerns').select('id, user_id, slug, label, status, times_flagged').in('user_id', ids) : none,
     ids.length ? admin.from('children').select('parent_id, stage_id, is_primary').in('parent_id', ids) : none,
     admin.from('scripts').select('sort_order, title, situation, category, stage_id, say_this'),
     ids.length ? admin.from('email_log').select('user_id, sent_at').eq('email_key', FOUNDING_TEST_KEY).in('user_id', ids) : none,
     ids.length ? admin.from('concern_events').select('user_id, created_at').not('score', 'is', null).in('user_id', ids) : none,
+    ids.length ? admin.from('email_log').select('user_id').eq('email_key', 'ask-3').in('user_id', ids) : none,
   ])
   const startedAt = new Map((started ?? []).map(s => [s.user_id as string, s.sent_at as string]))
+
+  // ask-3 said it was the last time we would ask, so the note does not ask again.
+  const promised = new Set((lastAsks ?? []).map(l => l.user_id as string))
 
   const noteFor = (p: typeof people[number]) => {
     const mine = (concerns ?? []).filter(c => c.user_id === p.id)
     const kid = (kids ?? []).filter(k => k.parent_id === p.id).sort((a, b) => Number(b.is_primary) - Number(a.is_primary))[0]
     const worry = firstConcern(mine as FirstConcern[], p.onboarding_answers)
     const script = worry?.slug ? worryScripts([worry as EmailConcern], (kid?.stage_id as string | null) ?? null, (scripts ?? []) as EmailScript[], 1)[0] : undefined
-    return foundingNote({ firstName: p.first, words: script ? wordsForTonight(script.sayThis) : null, checkedIn: Boolean(p.first_checkin_at), link: foundingTestUrl(p.id as string) })
+    return foundingNote({ firstName: p.first, words: script ? wordsForTonight(script.sayThis) : null, checkedIn: Boolean(p.first_checkin_at), promisedNotToAsk: promised.has(p.id as string), joined: p.created_at as string, link: foundingTestUrl(p.id as string) })
   }
   const checkInDays = (id: string) => new Set((looks ?? []).filter(l => l.user_id === id && (l.created_at as string) >= (startedAt.get(id) ?? '')).map(l => String(l.created_at).slice(0, 10))).size
 
@@ -77,7 +84,7 @@ export default async function FamiliesPage() {
         return (
           <div key={p.id as string} style={card}>
             <p style={{ ...text, fontWeight: 800 }}>{p.first ?? 'A parent'}</p>
-            <p style={text}>Checked in on {n} day{n === 1 ? '' : 's'} of the three. Ends {day(p.open_access_until as string)}.</p>
+            <p style={text}>Checked in on {n} day{n === 1 ? '' : 's'}. Ends {day(p.open_access_until as string)}.</p>
           </div>
         )
       })}
@@ -89,7 +96,7 @@ export default async function FamiliesPage() {
         return (
           <div key={p.id as string} style={card}>
             <p style={{ ...text, fontWeight: 800 }}>{p.first ?? 'A parent'}</p>
-            <p style={{ ...text, color: 'var(--ink-soft)' }}>Joined {day(p.created_at as string)}. {p.first_checkin_at ? 'Checked in at least once.' : 'Never checked in.'}{startedAt.has(p.id as string) ? ' Has already had the fourteen days.' : ''}</p>
+            <p style={{ ...text, color: 'var(--ink-soft)' }}>Joined {day(p.created_at as string)}. {p.first_checkin_at ? 'Checked in at least once.' : 'Never checked in.'}{startedAt.has(p.id as string) ? ' Has already had the fourteen days.' : ''}{looksTest(p.email) ? ' Looks like a test account: the address has a plus in it.' : ''}</p>
             {!startedAt.has(p.id as string) && (
               <>
                 <details style={{ margin: '10px 0 14px' }}>
