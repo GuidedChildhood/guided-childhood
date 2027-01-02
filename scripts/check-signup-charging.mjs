@@ -17,7 +17,8 @@
 //
 // Usage: node --experimental-strip-types scripts/check-signup-charging.mjs
 
-import { inStarterTrial, hasFullAccess, needsPlanChoice, trialDaysToGrant, TRIAL_DAYS } from '../lib/access.ts'
+import { inStarterTrial, hasFullAccess, needsPlanChoice, trialDaysToGrant, preChargeDue, TRIAL_DAYS } from '../lib/access.ts'
+import { founderPrechargeEmail } from '../lib/email/templates.ts'
 
 let failures = 0
 const check = (name, ok, detail = '') => {
@@ -141,41 +142,19 @@ const boughtOutright = endTrialOnFirstCharge(
 check('an outright purchase is never handed a sample of what it just bought',
   inStarterTrial(boughtOutright) === false)
 
-// ── THE DAY 3 EMAIL FIRES ON DAY 3, AND ONLY FOR PATH ONE ───────────────────
-//
-// The rule from the pre charge pass in app/api/email/cron/route.ts, restated:
-// path one only, two whole days elapsed, and the trial not yet over.
-const PRECHARGE_AFTER_DAYS = 2
-const daysSince = iso => Math.floor((Date.now() - new Date(iso).getTime()) / 86400000)
-function prechargeDue(p) {
-  if (p.plan_choice !== 'founder') return false
-  if (!p.trial_started_at || !p.trial_ends_at) return false
-  if (daysSince(p.trial_started_at) < PRECHARGE_AFTER_DAYS) return false
-  return new Date(p.trial_ends_at).getTime() > Date.now()
+// ── THE REMINDER GOES IN THE LAST TWO FREE DAYS, CARD HOLDERS ONLY ──────────
+const card = { plan_choice: 'founder', subscription_status: 'active' }
+for (const [what, left, due] of [['four days left', 4, false], ['three days left', 3, false], ['two days left', 2, true], ['one day left, after a missed run', 1, true], ['already charged', -1, false]]) {
+  check(`reminder · ${what}`, preChargeDue({ ...card, trial_ends_at: inDays(left) }) === due)
 }
-
-check('day 3 email · not on day one',
-  prechargeDue({ plan_choice: 'founder', trial_started_at: agoDays(0), trial_ends_at: inDays(4) }) === false)
-
-check('day 3 email · not on day two',
-  prechargeDue({ plan_choice: 'founder', trial_started_at: agoDays(1), trial_ends_at: inDays(3) }) === false)
-
-check('day 3 email · yes on day three, with a day still to run',
-  prechargeDue({ plan_choice: 'founder', trial_started_at: agoDays(2), trial_ends_at: inDays(2) }) === true)
-
-// A missed cron run must not mean a silent charge, which is the exact outcome
-// the consumer act rule exists to prevent.
-check('day 3 email · a missed run still sends on day four',
-  prechargeDue({ plan_choice: 'founder', trial_started_at: agoDays(3), trial_ends_at: inDays(1) }) === true)
-
-check('day 3 email · never after the charge has already happened',
-  prechargeDue({ plan_choice: 'founder', trial_started_at: agoDays(5), trial_ends_at: agoDays(1) }) === false)
-
-check('day 3 email · never to the no card path, which is charged nothing',
-  prechargeDue({ plan_choice: 'free', trial_started_at: agoDays(2), trial_ends_at: inDays(2) }) === false)
-
-check('day 3 email · never to an account with no trial recorded',
-  prechargeDue({ plan_choice: 'founder', trial_started_at: null, trial_ends_at: inDays(2) }) === false)
+check('reminder · a fourteen day family is not told eleven days early', preChargeDue({ ...card, trial_ends_at: inDays(11) }) === false)
+check('reminder · never to the no card path', preChargeDue({ plan_choice: 'free', subscription_status: 'free', trial_ends_at: inDays(1) }) === false)
+check('reminder · never to a parent who cancelled', preChargeDue({ ...card, subscription_status: 'cancelled', trial_ends_at: inDays(1) }) === false)
+check('reminder · never to an account with no trial', preChargeDue({ ...card, trial_ends_at: null }) === false)
+const mail = tier => { const m = founderPrechargeEmail({ tier, childName: 'Teo', chargeDate: 'Monday 4 January', unsubscribe: 'https://x' }); return m.subject + m.html }
+check('reminder · each plan names its own price',
+  mail('annual').includes('£99 a year') && !/7\.99|founder rate|month by month/.test(mail('annual'))
+  && mail('standard').includes('£12.99 a month') && mail('founder').includes('£7.99 a month'))
 
 console.log(failures === 0 ? '\nAll good.' : `\n${failures} failing.`)
 process.exit(failures === 0 ? 0 : 1)

@@ -1,6 +1,6 @@
 import { createClient } from '@/lib/supabase/server'
 import { stripe, STRIPE_PRICES, FOUNDER_CAP, getFounderCount } from '@/lib/stripe'
-import { trialDaysToGrant, type AccessProfile } from '@/lib/access'
+import { freeDaysOwed, hasPaidPlan, trialDaysToGrant, type AccessProfile } from '@/lib/access'
 import { promisedFreeDays } from '@/lib/free-days'
 import { getTrialConfig } from '@/lib/config/trial'
 import { NextResponse } from 'next/server'
@@ -108,9 +108,16 @@ export async function POST(request: Request) {
 
   const { data: profile } = await supabase
     .from('profiles')
-    .select('email, stripe_customer_id, trial_ends_at, open_access_until, subscription_status')
+    .select('email, stripe_customer_id, trial_ends_at, open_access_until, subscription_status, created_at')
     .eq('id', user.id)
     .single()
+
+  // Already paying: a second tap, or a tab left open. Another session would be a
+  // second subscription, and for a founder a second of the fifty places. The
+  // upgrade page tells them they already have everything.
+  if (hasPaidPlan(profile as AccessProfile | null)) {
+    return NextResponse.redirect(`${APP_ORIGIN}/dashboard/upgrade`, { status: 302 })
+  }
 
   let customerId = profile?.stripe_customer_id
 
@@ -161,8 +168,9 @@ export async function POST(request: Request) {
   // changes the app and the Stripe subscription in one move and they cannot
   // drift apart.
   //
-  // An existing member upgrading from the dashboard charges straight away, so
-  // nobody ever gets two free trials. The card is always collected so the
+  // The upgrade page (2 January 2027) keeps whatever free days are left, and
+  // charges today once they are over, so nobody gets two free trials. The
+  // account decides which, never the form. The card is always collected so the
   // founder place is genuinely held.
   // GIVE £5, GET £5 (migration 360). A friend who arrived on a shared link
   // gets £5 off their first paid month, and the referral is recorded so the
@@ -181,7 +189,9 @@ export async function POST(request: Request) {
   // Seven on the free week back, fourteen on the founding parents test, so a
   // card taken early is never charged inside days the parent was told were free.
   const configuredTrialDays = await promisedFreeDays(user.id, profile, usualDays)
-  const trialDays = trialDaysToGrant(profile as AccessProfile | null, configuredTrialDays)
+  const trialDays = isTrialDoor
+    ? trialDaysToGrant(profile as AccessProfile | null, configuredTrialDays)
+    : freeDaysOwed(profile as AccessProfile | null, configuredTrialDays)
 
   let session
   try {
@@ -204,7 +214,7 @@ export async function POST(request: Request) {
     ...(friendCoupon ? { discounts: [{ coupon: friendCoupon }] } : {}),
     subscription_data: {
       metadata: { tier, user_id: user.id, ...(referral ? { ref_code: referral.code } : {}) },
-      ...(isTrialDoor ? { trial_period_days: trialDays } : {}),
+      ...(trialDays > 0 ? { trial_period_days: trialDays } : {}),
     },
     })
   } catch (e) {

@@ -28,7 +28,7 @@ process.env.STRIPE_WEBHOOK_SECRET = 'whsec_dummy'
 process.env.NEXT_PUBLIC_APP_URL = process.env.NEXT_PUBLIC_APP_URL || 'https://app.guidedchildhood.com'
 
 const PRICES = { founder: 'price_founder', standard: 'price_standard', annual: 'price_annual' }
-const state = { comeback: async () => false, founders: 0, sessions: [], customers: [], profileUpdates: [], adminUpdates: [] }
+const state = { profile: {}, comeback: async () => false, founders: 0, sessions: [], customers: [], profileUpdates: [], adminUpdates: [] }
 
 mock.module('@/lib/stripe', {
   namedExports: {
@@ -48,7 +48,7 @@ mock.module('@/lib/supabase/server', {
     createClient: async () => ({
       auth: { getUser: async () => ({ data: { user: { id: 'user_1', email: 'parent@example.com' } } }) },
       from: () => ({
-        select: () => ({ eq: () => ({ single: async () => ({ data: { email: 'parent@example.com', stripe_customer_id: null, trial_ends_at: null, subscription_status: null } }) }) }),
+        select: () => ({ eq: () => ({ single: async () => ({ data: { email: 'parent@example.com', stripe_customer_id: null, trial_ends_at: null, subscription_status: null, ...state.profile } }) }) }),
         update: (row) => ({ eq: async () => { state.profileUpdates.push(row); return { error: null } } }),
       }),
     }),
@@ -59,7 +59,13 @@ mock.module('@supabase/supabase-js', {
   namedExports: {
     createClient: () => ({
       from: (table) => ({
-        update: (row) => ({ eq: async (_col, id) => { state.adminUpdates.push({ table, row, id }); return { error: null } } }),
+        update: (row) => ({
+          eq: (_col, id) => {
+            const entry = { table, row, id }
+            state.adminUpdates.push(entry)
+            return Object.assign(Promise.resolve({ error: null }), { gt: async (col) => { entry.onlyIfAfterNow = col; return { error: null } } })
+          },
+        }),
       }),
     }),
   },
@@ -86,10 +92,12 @@ mock.module('@/lib/email/templates', {
   namedExports: { orderConfirmationEmail: () => ({}), orderFulfilmentEmail: () => ({}) },
 })
 
+const { firstChargeDate } = await import('../lib/access.ts')
 const checkout = await import('../app/api/stripe/checkout/route.ts')
 const webhook = await import('../app/api/stripe/webhook/route.ts')
 
 beforeEach(() => {
+  state.profile = {}
   state.comeback = async () => false
   state.founders = 0
   state.sessions.length = 0
@@ -133,6 +141,59 @@ test('a failed free week lookup never stops the payment', async () => {
   const res = await checkout.POST(form({ tier: 'standard', from: 'choose' }))
   assert.equal(res.headers.get('location'), 'https://checkout.stripe.test/s/1')
   assert.equal(state.sessions[0].subscription_data.trial_period_days, 4)
+})
+
+// THE UPGRADE PAGE (2 January 2027). Its buttons send no marker, so what the
+// account is owed decides: days left go to Stripe, days over charge today.
+const inDays = (d) => new Date(Date.now() + d * 86400000).toISOString()
+const fromUpgrade = async (tier, profile) => {
+  state.profile = profile
+  state.sessions.length = 0
+  await checkout.POST(form({ tier }))
+  assert.equal(state.sessions.length, 1)
+  return state.sessions[0].subscription_data
+}
+for (const tier of ['founder', 'standard', 'annual']) {
+  test(`upgrade page, ${tier}: free days left are kept, and once over the card is charged today`, async () => {
+    assert.equal((await fromUpgrade(tier, { trial_ends_at: inDays(2.4) })).trial_period_days, 3)
+    assert.equal((await fromUpgrade(tier, { trial_ends_at: inDays(0.2) })).trial_period_days, 1)
+    assert.equal((await fromUpgrade(tier, { trial_ends_at: inDays(10.5), open_access_until: inDays(10.5) })).trial_period_days, 11, 'founding parents test')
+    assert.ok(!('trial_period_days' in await fromUpgrade(tier, { trial_ends_at: inDays(-0.1) })), 'just over')
+    assert.ok(!('trial_period_days' in await fromUpgrade(tier, { trial_ends_at: inDays(-40) })), 'long over')
+  })
+}
+
+test('upgrade page: the free week back keeps its days, and never more than were promised', async () => {
+  state.comeback = async () => true
+  assert.equal((await fromUpgrade('standard', { trial_ends_at: inDays(6.5) })).trial_period_days, 7)
+  state.comeback = async () => false
+  assert.equal((await fromUpgrade('standard', { trial_ends_at: inDays(30) })).trial_period_days, 4)
+})
+
+test('upgrade page: no trial date means not written, so the days run from sign up', async () => {
+  assert.equal((await fromUpgrade('standard', { created_at: inDays(-1.5) })).trial_period_days, 3)
+  assert.ok(!('trial_period_days' in await fromUpgrade('standard', { created_at: inDays(-9) })))
+})
+
+test('a form cannot ask the upgrade page for free days it is not owed', async () => {
+  state.profile = { trial_ends_at: inDays(-3) }
+  await checkout.POST(form({ tier: 'annual', from: 'upgrade', trial_period_days: '14' }))
+  assert.ok(!('trial_period_days' in state.sessions[0].subscription_data))
+})
+
+test('somebody already paying never opens a second subscription', async () => {
+  for (const subscription_status of ['active', 'past_due']) {
+    state.profile = { subscription_status, trial_ends_at: inDays(2) }
+    const res = await checkout.POST(form({ tier: 'founder' }))
+    assert.match(res.headers.get('location'), /\/dashboard\/upgrade$/)
+  }
+  assert.equal(state.sessions.length, 0)
+})
+
+test('the date on the page is the day those free days end, by the UK calendar', () => {
+  const now = Date.parse('2027-01-02T23:30:00Z')
+  assert.equal(firstChargeDate(3, now), 'Tuesday 5 January')
+  assert.equal(firstChargeDate(1, Date.parse('2027-07-01T23:30:00Z')), 'Saturday 3 July')
 })
 
 test('the 51st founder is refused before Stripe is called', async () => {
@@ -197,4 +258,16 @@ test('a subscription update keeps the tier and maps the status', async () => {
   const u = state.adminUpdates.find(x => x.table === 'profiles')
   assert.equal(u.row.subscription_tier, 'annual')
   assert.equal(u.row.subscription_status, 'active')
+})
+
+test('while the free days run, the account carries the day Stripe will charge', async () => {
+  const end = Math.floor(Date.now() / 1000) + 3 * 86400
+  await webhook.POST(event('customer.subscription.created', { status: 'trialing', trial_end: end, metadata: { tier: 'annual', user_id: 'user_1' } }))
+  const iso = new Date(end * 1000).toISOString()
+  const main = state.adminUpdates.find(x => x.row.subscription_status)
+  assert.equal(main.row.subscription_status, 'active')
+  assert.equal(main.row.trial_ends_at, iso)
+  const open = state.adminUpdates.find(x => x.row.open_access_until)
+  assert.equal(open.row.open_access_until, iso)
+  assert.equal(open.onlyIfAfterNow, 'open_access_until', 'only a founding parents test still open')
 })

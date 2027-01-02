@@ -9,7 +9,10 @@ import ChatbotCompare from '@/components/upgrade/ChatbotCompare'
 import WhatYouKeep from '@/components/upgrade/WhatYouKeep'
 import { getWhatYouKeep, KEEP_FALLBACK } from '@/lib/paywall/what-you-keep'
 import CheckoutError from '@/components/upgrade/CheckoutError'
-import { hasPaidPlan, inTrial, trialDaysLeft, founderStillOffered } from '@/lib/access'
+import ChargeNote from '@/components/upgrade/ChargeNote'
+import { hasPaidPlan, hasOpenAccess, freeDaysOwed, firstChargeDate, founderStillOffered } from '@/lib/access'
+import { promisedFreeDays } from '@/lib/free-days'
+import { getTrialConfig } from '@/lib/config/trial'
 import { getPrintable } from '@/lib/printables/registry'
 import { getFounderCount, FOUNDER_CAP } from '@/lib/stripe'
 import SchoolCodeBox from '@/components/school/SchoolCodeBox'
@@ -76,7 +79,7 @@ export default async function UpgradePage(
 
   const { data: profile } = await supabase
     .from('profiles')
-    .select('subscription_status, subscription_tier, is_founder, trial_ends_at, plan_choice')
+    .select('subscription_status, subscription_tier, is_founder, trial_ends_at, open_access_until, created_at, plan_choice')
     .eq('id', user.id)
     .single()
 
@@ -122,6 +125,14 @@ export default async function UpgradePage(
   // The no card path was refused it from 14 August 2026. Justin reopened it on
   // 22 December 2026 (lib/access.ts founderStillOffered has the reason).
   const offered = founderStillOffered(profile)
+  // One number for the whole page: the free days checkout will send Stripe, so
+  // the date printed here and the day the card is charged cannot disagree.
+  const { days: usualDays } = await getTrialConfig()
+  const freeDays = freeDaysOwed(profile, await promisedFreeDays(user.id, profile, usualDays))
+  const chargeDate = firstChargeDate(freeDays)
+  const openTest = hasOpenAccess(profile)
+  const firstPayment = freeDays > 0 ? `First payment ${chargeDate}.` : 'First payment today.'
+
   const [founderCount, keep] = await Promise.all([
     offered ? getFounderCount().catch(() => 0) : FOUNDER_CAP,
     getWhatYouKeep(supabase, user.id),
@@ -160,7 +171,7 @@ export default async function UpgradePage(
           once they are gone it says so plainly rather than pretending there is
           still time, because a countdown that reads "0 days left" for ever is
           how a parent learns to ignore it. */}
-      {inTrial(profile) ? (
+      {freeDays > 0 ? (
         <div style={{
           display: 'flex', alignItems: 'center', gap: '10px',
           background: 'var(--stage-1)', border: 'var(--edge)', boxShadow: 'var(--lift)',
@@ -170,16 +181,16 @@ export default async function UpgradePage(
             <HappyIcon name="time" size={32} />
           </span>
           <span style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', fontWeight: 600, lineHeight: 1.4 }}>
-            {trialDaysLeft(profile) === 1
-              ? 'Last free day. Everything stays open if you join today.'
-              : `${trialDaysLeft(profile)} free days left. The starter set is open until then, and a membership opens everything.`}
+            {freeDays === 1
+              ? 'Last free day. Join today and the app stays open.'
+              : `${freeDays} free days left. Join now and you still keep them.`}
           </span>
         </div>
       ) : null}
 
       <div style={{ marginBottom: '28px' }}>
         <h1 style={{ fontSize: 'min(clamp(1.9rem, 6vw, 2.6rem), 13vw)', fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.08, marginBottom: '12px' }}>
-          {inTrial(profile) ? 'Keep everything open' : 'Your free days are up'}
+          {freeDays > 0 ? 'Keep everything open' : 'Your free days are up'}
         </h1>
         {wantedSheet && (
           <p style={{
@@ -202,13 +213,13 @@ export default async function UpgradePage(
           </p>
         )}
         <p style={{ color: 'var(--ink)', fontSize: 'var(--text-md)', lineHeight: 1.5, margin: 0 }}>
-          {inTrial(profile)
+          {freeDays > 0
             ? 'Every stage from 4 to 16, unlimited DiGi and over 300 scripts. One membership covers all your children.'
             : 'Nothing is lost. Your worries, check ins and jobs are saved, and they open again the moment you join.'}
         </p>
         {/* WHY THERE IS A PRICE (Justin, 22 December 2026: "paywall after 4
             days with reason why"). The data line is the privacy page's own. */}
-        {!inTrial(profile) && (
+        {freeDays === 0 && (
           <p data-why-pay style={{ color: 'var(--ink)', fontSize: 'var(--text-md)', lineHeight: 1.5, margin: '12px 0 0' }}>
             <strong>Why it costs.</strong>{' '}Memberships pay for DiGi, the scripts and your child’s own app. We do not sell your data, ever. One membership covers all your children.
           </p>
@@ -233,6 +244,8 @@ export default async function UpgradePage(
 
       {/* Pricing */}
       <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', marginBottom: '24px' }}>
+
+        <ChargeNote days={freeDays} date={chargeDate} limited={!openTest} />
 
         {/* Founder rate, the hero while spots remain */}
         {founderAvailable && (
@@ -295,17 +308,16 @@ export default async function UpgradePage(
                 Claim founder rate, £7.99 a month
               </button>
             </form>
-            {/* Where free stops (Justin, 15 November 2026): the four days carry
-                DiGi on a daily limit and the starter scripts (lib/access.ts
-                inStarterTrial), and the plan lifts both. */}
+            {/* Where free stops (Justin, 15 November 2026) is said once now, in
+                ChargeNote above, for all three plans. */}
             <p style={{ margin: '12px 0 0', fontSize: 'var(--text-sm)', color: 'rgba(255,255,255,0.7)', lineHeight: 1.5, textAlign: 'center' }}>
-              The four free days carry DiGi a few times a day and the starter scripts. The plan lifts both.
+              {firstPayment}
             </p>
           </div>
         )}
 
         {/* Standard plans with the yearly and monthly toggle */}
-        <PlanChooser heading={founderAvailable ? 'Or the standard rate' : 'Choose your plan'} />
+        <PlanChooser heading={founderAvailable ? 'Or the standard rate' : 'Choose your plan'} firstPayment={firstPayment} />
       </div>
 
       {/* The full parts list and the outcome, after the price rather than
@@ -321,7 +333,12 @@ export default async function UpgradePage(
         <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', color: 'var(--ink)', lineHeight: 1.2, margin: '0 0 14px' }}>What happens when you join</h2>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
           {[
-            { t: 'Today', d: 'Full access to everything the moment you join. Every stage, unlimited DiGi, every script.' },
+            ...(freeDays > 0
+              ? [
+                  { t: 'Today', d: 'Your card is saved and nothing is taken. Your free days carry on.' },
+                  { t: chargeDate, d: openTest ? 'Your first payment, and everything stays open.' : 'Your first payment, and everything opens. Every stage, unlimited DiGi, every script.' },
+                ]
+              : [{ t: 'Today', d: 'Your first payment, and full access the moment you join. Every stage, unlimited DiGi, every script.' }]),
             { t: 'Any time', d: 'Cancel in a tap from Settings. No calls, no forms, no guilt.' },
             { t: 'First 30 days', d: 'Not for you? Email us and we refund every penny, no questions asked.' },
           ].map((s, i) => (

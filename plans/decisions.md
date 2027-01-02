@@ -299,6 +299,15 @@ Justin: "Can you auto send this". Once ever, a week after the last "what stopped
 you" ask, to a parent who never started. It keeps the one a week rule and the stop
 link, and skips test addresses. `lib/founding-note-send.ts`. No migration.
 
+## 2 January 2027, paying early keeps the free days
+
+All three upgrade page buttons keep any free or founding test days left, and the
+page prints the first payment date above them; once over it says taken today.
+Limits still hold until that payment (14 August 2026 rule). The webhook copies
+Stripe's trial end, so every screen names the real day. The reminder email goes
+in the last two free days and names the plan's own price. An account already
+paying cannot open a second subscription. No migration.
+`plans/2027-01-02-upgrade-keeps-free-days-plan.md`.
 ## 2 January 2027, Justin is emailed when the API bill stops DiGi
 
 Justin: warn him, and do not change what parents are told. When DiGi's chat is

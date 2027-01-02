@@ -19,7 +19,7 @@ import { tasterEmailDue, TASTER_STAGE_KEY, TASTER_STAGE_DAY, TASTER_NURTURE_WIND
 import { getCourse, courseDayDue, courseDayKey, COURSE_WINDOW_DAYS } from '@/lib/courses/registry'
 import { courseEmailFor } from '@/lib/courses/email'
 import { lifecycleState, trialDaysLeft, trialEndsWord } from '@/lib/email/lifecycle'
-import { TRIAL_DAYS, founderStillOffered } from '@/lib/access'
+import { TRIAL_DAYS, founderStillOffered, preChargeDue } from '@/lib/access'
 import { STAGES, getStageFromAgeBand, type AgeBand } from '@/lib/content/stages'
 import { FOUNDER_CAP } from '@/lib/stripe'
 import { askUrl } from '@/lib/asks/stalled'
@@ -294,21 +294,13 @@ async function handler(req: NextRequest) {
   // nothing on day five, so there is nothing to warn about and the existing
   // trial-ending email already covers them.
   //
-  // DAY 3 IS COUNTED FROM THE START, which is what trial_started_at is for.
-  // Two whole days elapsed is day three, and with four free days that leaves
-  // at least a full day before the money moves whichever hour the cron runs.
-  //
-  // Greater than or equal rather than exactly, so a missed run sends it late
-  // rather than never. The trial_ends_at guard keeps late honest: once the
-  // charge has happened a reminder about it is not a reminder, and the
-  // email_log key stops it going twice.
-  const PRECHARGE_AFTER_DAYS = 2
+  // THE LAST TWO FREE DAYS, whatever their length (preChargeDue). On four days
+  // that is day three, as before. Seven and fourteen day families used to hear
+  // on day three as well, up to eleven days before the money moved. A missed run
+  // sends it late rather than never, and never after the charge.
   for (const profile of (profiles ?? []) as ProfileRow[]) {
     if (!profile.email) continue
-    if (profile.plan_choice !== 'founder') continue
-    if (!profile.trial_started_at || !profile.trial_ends_at) continue
-    if (daysSince(profile.trial_started_at) < PRECHARGE_AFTER_DAYS) continue
-    if (new Date(profile.trial_ends_at).getTime() <= Date.now()) continue
+    if (!profile.trial_ends_at || !preChargeDue(profile)) continue
     if (alreadySent(profile.id, 'founder-precharge')) continue
 
     await deliver(
