@@ -262,3 +262,10 @@ the 08:00 run. It now writes with the service role, and a failed send is left
 for that run. A parent who typed their email was sent their words at that step,
 so their welcome still waits for the morning, never two in a minute. Google and
 Apple sign ups hear straight away. No migration. `lib/email/welcome-now.ts`.
+
+## 2 January 2027, the welcome email is rewritten around one evening
+
+Their worry and its words, when to say them, his Saturday football story, one
+button. The old one promised a child "safe online" by sixteen, which we never
+do, and carried two buttons and five features. Evidence and limits in
+`plans/2027-01-02-best-welcome-email.md`. No migration.

@@ -24,7 +24,8 @@ import { canOpenScript, type ScriptsOpen } from '@/lib/scripts/openable'
 
 export type EmailScript = MatchableScript & { stage_id: string | null; say_this: string | null; id?: string; starter_set?: boolean | null }
 export type EmailConcern = { id?: string; slug: string; label: string; status?: string | null; times_flagged?: number | null }
-export type WorryScript = { concernId?: string; worry: string; title: string; sayThis: string; sortOrder: number; id?: string; starterSet?: boolean }
+/** `near`: the script is from the child's own stage or the next one along. */
+export type WorryScript = { concernId?: string; slug?: string; near?: boolean; worry: string; title: string; sayThis: string; sortOrder: number; id?: string; starterSet?: boolean }
 
 export const STAGE_ORDER = ['foundation', 'builder', 'explorer', 'shaper', 'independent']
 
@@ -97,7 +98,7 @@ export function worryScripts(concerns: EmailConcern[], stageId: string | null, s
     const s = scriptForWorry(c, stageId, scripts)
     if (!s || used.has(s.sort_order)) continue
     used.add(s.sort_order)
-    out.push({ concernId: c.id, worry: c.label.trim(), title: s.title, sayThis: String(s.say_this).trim(), sortOrder: s.sort_order, id: s.id, starterSet: s.starter_set === true })
+    out.push({ concernId: c.id, slug: c.slug, near: gap(s.stage_id, stageId) <= 1, worry: c.label.trim(), title: s.title, sayThis: String(s.say_this).trim(), sortOrder: s.sort_order, id: s.id, starterSet: s.starter_set === true })
     if (out.length >= limit) break
   }
   return out
