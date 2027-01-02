@@ -81,7 +81,7 @@ export const SCIENCE: Record<string, SheetScience> = {
     limit: 'Those lessons were mostly not about life online. Saving, reporting and blocking is official advice, not something a trial has tested.',
     help: [
       { when: 'Sexual or secretive', go: 'report it at ceop.police.uk.' },
-      { when: 'A nude image', go: 'do not save it or send it. Report Remove at childline.org.uk/remove can help take it down.' },
+      { when: 'A nude image', go: 'do not save, send or delete it. Report Remove at childline.org.uk/remove can help take it down.' },
       { when: 'Danger now', go: 'call 999. Childline, for your child: 0800 1111.' },
     ],
   },
