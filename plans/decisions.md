@@ -254,6 +254,8 @@ and never mentioned device set up. "Safe settings", never a promise of a safe
 child. Page length waits for about 100 real phone visits.
 Plan: plans/2026-12-31-hero-says-what-plan.md.
 
+## 2027-01-01 Never ask twice is a step in the skills
+Closing a session now saves every correction Justin made, repeats are logged and count as a Friday failure, replies start from `tools/comment-history.mjs`, and changed skills get the intern test. One reason: a rule only holds once it is written where the job reads it. Detail: plans/2027-01-01-never-ask-twice-plan.md.
 ## 2 January 2027, the welcome goes the moment setup finishes
 
 The route written for this in September never sent one: the database refused its
@@ -291,3 +293,8 @@ From 13 the sleep spot is chosen together. PR 2201.
   Redesigned the same day after laying it beside Sesame Workshop’s guide: page one is the
   family’s own promises (never the parent’s instructions), colour to the paper’s edge, and
   fillable on a phone. A new tick also lifts an old unsubscribe.
+## 2 January 2027, the app sends that note itself
+
+Justin: "Can you auto send this". Once ever, a week after the last "what stopped
+you" ask, to a parent who never started. It keeps the one a week rule and the stop
+link, and skips test addresses. `lib/founding-note-send.ts`. No migration.

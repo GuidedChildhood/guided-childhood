@@ -4,8 +4,8 @@ import { APP_ORIGIN } from '@/lib/config/site'
 // THE FOUNDING PARENTS TEST (Justin, 22 December 2026).
 //
 // Fourteen days with everything open, for families whose free days ran out. No
-// strings since 2 January 2027 (it used to ask for check ins and a call). Offered by
-// Justin in his own email, never by the app. Plan:
+// strings since 2 January 2027 (it used to ask for check ins and a call). Offered in
+// a note the app sends once (lib/founding-note-send.ts) or Justin sends himself. Plan:
 // plans/2026-12-22-founding-parents-plan.md.
 //
 // Same shape as the free week back (lib/comeback.ts): the link only shows the
@@ -117,6 +117,8 @@ export type NoteInput = {
   /** When they joined, for "in November". */
   joined: string
   link: string
+  /** The app's own email carries a stop link, so it does not promise to read a reply asking. */
+  fromApp?: boolean
 }
 
 export function foundingNote(p: NoteInput): { subject: string; body: string } {
@@ -143,8 +145,8 @@ ${p.link}
 
 There's no card to give, nothing is charged at the end, and you don't owe me anything for it.
 
-Justin
+Justin${p.fromApp ? '' : `
 
-PS If you'd rather not hear from me, tell me and I won't write again.`,
+PS If you'd rather not hear from me, tell me and I won't write again.`}`,
   }
 }

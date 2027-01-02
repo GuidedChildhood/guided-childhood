@@ -40,6 +40,12 @@ pushing conversation hardest.
 - **Topic hopping.** Stay in the niche, children, screens, the evidence, the build.
   Consistency is rewarded.
 
+**Before drafting a reply:** run `node tools/comment-history.mjs <first name>`
+and read what they said before and what we answered, so the reply builds on it.
+The log holds first names, so match the role before treating two lines as one
+person. Never quote the log back at them. After drafting, log the comment with
+the gist of our answer (`content/analytics/linkedin-comment-log.md`).
+
 **After posting:** reply fast to early comments to start real conversations. That
 is the signal LinkedIn wants. (Use the linkedin-comment-replies skill.)
 

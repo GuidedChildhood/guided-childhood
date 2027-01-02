@@ -14,6 +14,7 @@ Chats forget and folders don't. The next session should know where to start with
 - [ ] Unfinished work pushed on a branch with a draft pull request that says so
 - [ ] Decisions added to plans/decisions.md, under a dozen lines each
 - [ ] Anything learned put where it will be read
+- [ ] Every correction Justin made this session saved (below)
 - [ ] Handoff written, if work continues
 - [ ] npm run roll-decisions, then npm run context-guard
 - [ ] Command centre row updated
@@ -31,6 +32,15 @@ Chats forget and folders don't. The next session should know where to start with
 | What to do next | The handoff |
 
 Record his words for decisions. Never write a suggestion of ours as something he decided.
+
+## His corrections: never ask twice
+
+Before the session ends, list every time Justin corrected words or a way of working, including small ones.
+
+1. Search the file that owns it first: voice goes in `content/brand-story/voice-bible.md` section 6, process goes in the skill that does that job.
+2. Not there: write it in. The public safe version only.
+3. Already there: it is a repeat. Sharpen the rule and add a dated line to `plans/corrections-repeats.md`: date, the correction, the file that already had it.
+4. Tell him in one line what was saved, or that he made no corrections.
 
 ## The handoff
 

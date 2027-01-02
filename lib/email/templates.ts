@@ -2424,6 +2424,22 @@ export function stalledAskEmail(params: {
   }
 }
 
+// The note to a parent who stopped (lib/founding-note-send.ts, 2 January 2027).
+// Laid out like a letter, with no logo, heading or button, because it is one.
+export function foundingNoteEmail(note: { subject: string; body: string }, link: string, unsubscribe: string): EmailContent {
+  const body = note.body.split('\n\n').map(part =>
+    p(escapeHtml(part).replace(/\n/g, '<br>').replace(escapeHtml(link), `<a href="${escapeHtml(link)}" style="color:${INK};font-weight:700">Open my 14 days</a>`))).join('')
+  return {
+    subject: note.subject,
+    html: `<!doctype html><html><body style="margin:0;padding:24px 20px;background:#ffffff">
+  <div style="max-width:540px;font-family:'Nunito',Helvetica,Arial,sans-serif;font-size:16px;line-height:1.7;color:${INK}">
+  ${body}
+  <p style="margin:28px 0 0;font-size:13px;color:${INK_MUTED}">You get this because you joined Guided Childhood. <a href="${unsubscribe}" style="color:${INK_MUTED}">Stop the emails</a></p>
+  </div>
+</body></html>`,
+  }
+}
+
 // The two asks to a stage check visitor who never made an account (16 November
 // 2026, lib/asks/stalled.ts). Shorter than the account asks, because they gave
 // us less, and honest that this is the last of two.
