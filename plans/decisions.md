@@ -305,7 +305,7 @@ Justin: warn him, and do not change what parents are told. When DiGi's chat is
 refused for the spending limit, credit or the key, he gets one email, at most
 every twelve hours. Parents keep the same "ask again" line. It comes after the
 limit is hit; the early warning is still the Console alert only he can set.
-`lib/ops/digi-refused.ts`. No migration.
+`lib/ops/digi-refused.ts`, PR 2205. No migration.
 ## 2 January 2027, ten tonight sheets, one for each of parents' ten hardest screen moments
 
 Two printed pages from the guide's own answer: the words and five steps in
