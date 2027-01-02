@@ -498,6 +498,33 @@
       "control": "the Etsy pins already running",
       "termMap": "plans/short-form-recovery/13-pinterest.md section 4"
     },
+    "trialReels": {
+      "about": "2 January 2027, Justin: the Instagram engine uses Trial Reels. This block is the source; the skills point here. Sources read on the day: about.instagram.com trial reels post (10 December 2024) and Instagram's original content post (30 April 2026).",
+      "rule": "every new Instagram Reel goes out first as a Trial Reel; no exception for paper, app film, silent or to camera",
+      "existingBookings": "anything already booked stays as booked; the rule starts with the next new Reel, and the 30 day test keeps its arms",
+      "whoSeesIt": "people who do not follow us first; a few followers may still come across it elsewhere on Instagram",
+      "readAfterHours": 24,
+      "decideAtHours": 72,
+      "autoShare": "off. Instagram can share a Trial Reel to followers by itself inside 72 hours; we decide, so each result stays readable",
+      "judgeOn": ["average watch time", "sends per reach"],
+      "alsoLog": ["likes per reach", "three second view rate", "reach"],
+      "baseline": "the median of our last ten Instagram Reels of a similar length. Under five to compare with, log it as a direction and do not call a winner",
+      "shareToFollowersWhen": "it beats the baseline on average watch time and on sends per reach. One of the two is a tie: leave it as a trial and try a new hook",
+      "whenItLoses": "write a new first line and first frame on the same body and trial that. Never post the losing version again",
+      "logIn": "content/analytics/short-form-register.json, one row per trial, with trial true in the row",
+      "whoPosts": "ChatGPT can book one in Metricool (Instagram type TRIAL_REEL, video only) once Justin has approved the piece. Claude never books. Justin can also post from his phone",
+      "needs": "a professional account with trial reels switched on. Follower minimums are quoted only by third parties, so check for the Trial switch on the account itself"
+    },
+    "ranking": {
+      "signals": ["watch time", "likes per reach", "sends per reach"],
+      "note": "Adam Mosseri, head of Instagram, on his own account (instagram.com/p/DFFyRp-pINJ), quoted by Social Media Today on 22 January 2025: the three that matter most are watch time, likes and sends. Likes are slightly more important for connected content, sends slightly more for unconnected. We read the article, not the video",
+      "soWrite": "one thing a parent would send to one other parent, by name"
+    },
+    "originality": {
+      "since": "2026-04-30",
+      "rule": "Instagram stops recommending accounts that mostly post work they did not make, now counting photos and carousels as well as reels, over a rolling 30 days. Followers still see the posts",
+      "so": "every Reel, photo and carousel is our own film, screen, drawing or words. Another creator's clip, screenshot or carousel is never reposted, with or without credit. Reacting to one means our own film, with our own point as most of it"
+    },
     "registers": {
       "creative": "content/short-form/creative-register.json",
       "hooks": "content/short-form/hook-register.json",

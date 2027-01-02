@@ -116,16 +116,29 @@ per version to `~/Carousels/Reel tests/LOG.md`.
 - The edit is the talking-head-video skill in the house look (bold captions, no
   music, natural pace, a third of a second after each sentence).
 - Justin posts all three versions as Trial Reels from his phone, at the same hour
-  on three days running, rotating which version goes first. Nothing is scheduled
-  or posted for him.
+  on three days running, rotating which version goes first. Automatic sharing to
+  followers stays off. ChatGPT can book a Trial Reel in Metricool if he prefers.
+  Claude never posts or books one.
 
 ## 7. Log and learn (72 hours after each post)
 
-Fill the LOG row. The winner keeps the most people past three seconds. Under
-about ten points at around 200 views is a tie, and saying so is fine. After six
-Reels, an opening kind that wins five of six is a result. The winner goes to the
-main feed and runs again four weeks later, and its opening kind leads next week's
-three.
+Read each trial after about 24 hours and decide at 72. Fill the LOG row, and the
+row in `content/analytics/short-form-register.json` so the cloud sessions can see it.
+
+Two questions, in this order.
+
+**Which opening won?** The one that keeps the most people past three seconds.
+Under about ten points at around 200 views is a tie, and saying so is fine. After
+six Reels, an opening kind that wins five of six is a result.
+
+**Does it go to our followers?** Only if its average watch time and its sends per
+reach both beat the median of our last ten Reels of a similar length. If not, the
+hook is rewritten and trialled again, and the losing version is never reposted.
+The numbers, Instagram's ranking signals and its original work rule are in
+`config/content-engine.json`, `shortForm.trialReels`.
+
+The winner that passes goes to the main feed and runs again four weeks later, and
+its opening kind leads next week's three.
 
 ## Reporting
 
