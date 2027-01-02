@@ -13,6 +13,7 @@ import {
 } from '@/lib/email/blocks'
 import { emailFriend, emailDigi } from '@/lib/email/friends'
 import { APP_ORIGIN } from '@/lib/config/site'
+import { isFounderRate, rateWords } from '@/lib/paywall/rate'
 import type { Note } from '@/lib/email/note-content'
 import type { MonthProgress } from '@/lib/email/month-progress'
 import { bandWordOf, type MomentumBlock } from '@/lib/email/momentum'
@@ -705,14 +706,14 @@ export function founderPrechargeEmail(params: {
   tier?: string | null
 }): EmailContent {
   const { childName, chargeDate, unsubscribe } = params
-  const standard = params.tier === 'standard'
+  const standard = !isFounderRate(params.tier)
   return {
     subject: `Your first payment is on ${chargeDate}`,
     html: wrapper(
       heading('Before anything is charged.') +
-      p(`Your free days end on <strong>${chargeDate}</strong>, and that is when your ${standard ? 'membership' : 'founder rate'} starts: <strong>${standard ? '£12.99' : '£7.99'} a month</strong>, on the card you added when you joined. Nothing has been taken yet.`) +
+      p(`Your free days end on <strong>${chargeDate}</strong>, and that is when your ${standard ? 'membership' : 'founder rate'} starts: <strong>${rateWords(params.tier)}</strong>, on the card you added when you joined. Nothing has been taken yet.`) +
       p(standard
-        ? `You do not need to do anything. It carries on month by month, and you can cancel in one tap whenever you like.`
+        ? `You do not need to do anything. It carries on ${params.tier === 'annual' ? 'year by year' : 'month by month'}, and you can cancel in one tap whenever you like.`
         : `You do not need to do anything. It carries on, and £7.99 is your price for life, whatever the platform grows into and whatever it costs anybody joining later.`) +
       p(`If it is not right for ${childName}, cancel before ${chargeDate} and you pay nothing at all. It is one tap in Settings, no forms and no phone call.`) +
       button('See my plan', `${APP}/dashboard/settings`) +

@@ -17,6 +17,7 @@ import { bandForAge } from '@/lib/children/age'
 import AskBoxSwitch from '@/components/settings/AskBoxSwitch'
 import ShowPromise from '@/components/settings/ShowPromise'
 import { inStarterTrial, hasOpenAccess, trialDaysLeft } from '@/lib/access'
+import { isFounderRate, rateWords } from '@/lib/paywall/rate'
 import Link from 'next/link'
 import SchoolCodeBox from '@/components/school/SchoolCodeBox'
 
@@ -644,7 +645,7 @@ export default function SettingsPage() {
           {profile?.plan_choice === 'founder' ? (
             <>
               <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', marginBottom: '16px', lineHeight: 1.55 }}>
-                {trialDaysLeftNow === 1 ? 'Your last free day.' : `${trialDaysLeftNow} free days left.`} {profile?.subscription_tier === 'standard' ? 'Your membership at £12.99 a month starts on' : 'Your founder rate of £7.99 a month starts on'} {trialEndLabel}. Cancel before then and you pay nothing at all.
+                {trialDaysLeftNow === 1 ? 'Your last free day.' : `${trialDaysLeftNow} free days left.`} {isFounderRate(profile?.subscription_tier) ? 'Your founder rate of' : 'Your membership at'} {rateWords(profile?.subscription_tier)} starts on {trialEndLabel}. Cancel before then and you pay nothing at all.
               </p>
               <button
                 onClick={openBilling}

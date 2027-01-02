@@ -357,6 +357,46 @@ export function trialDaysToGrant(
   return Math.min(maxDays, Math.max(1, days))
 }
 
+/**
+ * Whole free days still owed to somebody paying from the upgrade page, or 0 once
+ * they are over and the card is charged today.
+ *
+ * Not trialDaysToGrant, which never goes below one: right for the sign up doors,
+ * but here it would hand a fresh free day to a family whose days ended weeks ago.
+ * No trial date means never written, not finished, so created_at stands in, the
+ * same floor hasFullAccess uses.
+ */
+export function freeDaysOwed(
+  profile: AccessProfile | null | undefined,
+  maxDays: number = TRIAL_DAYS,
+  nowMs: number = Date.now(),
+): number {
+  if (!profile || hasPaidPlan(profile)) return 0
+  const ends = profile.trial_ends_at
+    ? new Date(profile.trial_ends_at).getTime()
+    : profile.created_at ? new Date(profile.created_at).getTime() + TRIAL_DAYS * 86400000 : 0
+  if (!(ends > nowMs)) return 0
+  return Math.min(maxDays, Math.ceil((ends - nowMs) / 86400000))
+}
+
+/** The day the card is first charged, as a UK parent reads it. */
+export function firstChargeDate(days: number, nowMs: number = Date.now()): string {
+  return new Intl.DateTimeFormat('en-GB', {
+    weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/London',
+  }).format(new Date(nowMs + days * 86400000))
+}
+
+/**
+ * Is the "before anything is charged" email due? In the last two free days, for
+ * anybody with a card on file. Counted back from the charge rather than on from
+ * the start, so a seven or fourteen day family is reminded near the day too.
+ */
+export function preChargeDue(profile: AccessProfile | null | undefined, nowMs: number = Date.now()): boolean {
+  if (profile?.plan_choice !== 'founder' || profile.subscription_status !== 'active' || !profile.trial_ends_at) return false
+  const left = new Date(profile.trial_ends_at).getTime() - nowMs
+  return left > 0 && left <= 2 * 86400000
+}
+
 // ── WHAT STAYS OPEN WHEN THE FOUR DAYS ARE UP ───────────────────────────────
 //
 // Justin, 11 August 2026, asked whether the free daily path went behind the

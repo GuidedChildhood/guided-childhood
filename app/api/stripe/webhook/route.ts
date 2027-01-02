@@ -202,6 +202,17 @@ export async function POST(request: Request) {
           update.trial_ends_at = new Date().toISOString()
         }
 
+        // Stripe counts whole days from the card, so its first charge can fall
+        // hours after our own clock. Copied here so Settings, Home and the
+        // reminder email name the day the money really moves (2 January 2027).
+        // A founding parents test still open runs to the same moment.
+        if (sub.status === 'trialing' && sub.trial_end) {
+          const ends = new Date(sub.trial_end * 1000).toISOString()
+          update.trial_ends_at = ends
+          await supabaseAdmin.from('profiles').update({ open_access_until: ends })
+            .eq('id', userId).gt('open_access_until', new Date().toISOString())
+        }
+
         await supabaseAdmin.from('profiles').update(update).eq('id', userId)
       }
       break

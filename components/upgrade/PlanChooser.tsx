@@ -14,7 +14,11 @@ const PLANS: Record<Plan, { tier: string; price: string; unit: string; sub: stri
   standard: { tier: 'standard', price: '£12.99', unit: '/ month', sub: 'Pay month to month, cancel any time', cta: 'Start monthly, £12.99 a month' },
 }
 
-export default function PlanChooser({ heading }: { heading: string }) {
+export default function PlanChooser({ heading, firstPayment }: {
+  heading: string
+  /** When the card is first charged, in the upgrade page's own words. */
+  firstPayment?: string
+}) {
   const [plan, setPlan] = useState<Plan>('annual')
   const p = PLANS[plan]
 
@@ -60,6 +64,9 @@ export default function PlanChooser({ heading }: { heading: string }) {
           {p.cta}
         </button>
       </form>
+      {firstPayment && (
+        <p style={{ margin: '12px 0 0', fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.5, textAlign: 'center' }}>{firstPayment}</p>
+      )}
     </div>
   )
 }

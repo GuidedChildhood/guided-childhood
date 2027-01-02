@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
+import { isFounderRate, rateWords } from '@/lib/paywall/rate'
 
 // The trial's voice on Home, in its three honest registers.
 //
@@ -125,8 +126,8 @@ export default function TrialCountdown({
   // A card trial on the standard tier (the founder door once the 50 are gone)
   // is still a card trial, but it is not £7.99. The webhook writes the door
   // as plan_choice and the price as subscription_tier; the copy reads both.
-  const rate = tier === 'standard' ? '£12.99 a month' : '£7.99 a month, held for life'
-  const rateShort = tier === 'standard' ? '£12.99 a month' : '£7.99 a month'
+  const rateShort = rateWords(tier)
+  const rate = isFounderRate(tier) ? `${rateShort}, held for life` : rateShort
 
   const evidence = jobsTicked > 0 || streakCount > 1
     ? [
