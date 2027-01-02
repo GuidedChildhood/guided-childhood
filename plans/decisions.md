@@ -253,3 +253,12 @@ settings, what to say tonight, ten minute lessons. The old line named a journey
 and never mentioned device set up. "Safe settings", never a promise of a safe
 child. Page length waits for about 100 real phone visits.
 Plan: plans/2026-12-31-hero-says-what-plan.md.
+
+## 2 January 2027, the welcome goes the moment setup finishes
+
+The route written for this in September never sent one: the database refused its
+"sent" row and the code read that as already sent, so every welcome waited for
+the 08:00 run. It now writes with the service role, and a failed send is left
+for that run. A parent who typed their email was sent their words at that step,
+so their welcome still waits for the morning, never two in a minute. Google and
+Apple sign ups hear straight away. No migration. `lib/email/welcome-now.ts`.

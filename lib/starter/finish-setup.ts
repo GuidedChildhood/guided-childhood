@@ -175,7 +175,9 @@ export async function writeStarterSetup(supabase: SupabaseClient, p: PendingSetu
     //
     // Best effort, like everything else in here, and idempotent on the server
     // through email_log, so the cron's own copy tomorrow is a safety net rather
-    // than a second welcome.
+    // than a second welcome. A parent who typed their email already had their
+    // words by email at that step, so theirs waits for the morning
+    // (lib/email/welcome-now.ts).
     try { await fetch('/api/email/welcome', { method: 'POST' }) } catch { /* the cron still has it */ }
 
     try { localStorage.removeItem('gc_starter_answers') } catch { /* private mode */ }
