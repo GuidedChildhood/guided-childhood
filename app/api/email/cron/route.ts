@@ -30,6 +30,7 @@ import { comebackUrl, COMEBACK_KEY } from '@/lib/comeback'
 import { getFamilyHandover, offerableChildren, childrenAwaitingApp, phoneAgeBand } from '@/lib/handover/settled'
 import { scriptsOpenTo } from '@/lib/scripts/openable'
 import { worryPath, worryScripts, type EmailConcern, type EmailScript } from '@/lib/email/worry-script'
+import { householdNames } from '@/lib/email/welcome-now'
 
 export const dynamic = 'force-dynamic'
 export const maxDuration = 60
@@ -175,14 +176,8 @@ async function handler(req: NextRequest) {
    * English rather than as a list. Falls back to "your child" when nobody has a
    * real name yet, which is what each of those templates said before.
    */
-  const namesFor = (parentId: string): string => {
-    const real = (kidsByParent.get(parentId) ?? [])
-      .map(c => (c.name as string | null) ?? '')
-      .filter(n => n && n !== 'Your child')
-    if (real.length === 0) return 'your child'
-    if (real.length === 1) return real[0]
-    return real.slice(0, -1).join(', ') + ' and ' + real[real.length - 1]
-  }
+  const namesFor = (parentId: string): string =>
+    householdNames((kidsByParent.get(parentId) ?? []).map(c => c.name as string | null))
 
   // THE METHOD WEEK'S ANCHOR: the day this family's loop became real.
   //

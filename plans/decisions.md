@@ -257,3 +257,11 @@ Plan: plans/2026-12-31-hero-says-what-plan.md.
 ## 1 January 2027: the board keeps each job's last run (migration 445, not applied yet)
 
 The daily sweep found heartbeats are deleted after 90 days, but legal-watch is quarterly and two DiGi test jobs are twice a year, so the board called them "never ran" and could never call them late. 445 keeps the newest row for each job. It waits on Justin's "apply it".
+## 2 January 2027, the welcome goes the moment setup finishes
+
+The route written for this in September never sent one: the database refused its
+"sent" row and the code read that as already sent, so every welcome waited for
+the 08:00 run. It now writes with the service role, and a failed send is left
+for that run. A parent who typed their email was sent their words at that step,
+so their welcome still waits for the morning, never two in a minute. Google and
+Apple sign ups hear straight away. No migration. `lib/email/welcome-now.ts`.
