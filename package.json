@@ -35,7 +35,7 @@
     "courses-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/courses/registry.test.ts",
     "tasters-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/email/note-plan.test.ts lib/magnets/taster-nurture.test.ts lib/magnets/free-saturday.test.ts lib/asks/how-did-it-go.test.ts lib/email/mailchimp-sync.test.ts",
     "checker-source-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test schools/lib/checker/source.test.ts",
-    "utm-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/video/utm.test.ts",
+    "utm-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/video/utm.test.ts lib/video/landing-utm.test.ts",
     "first-days-road-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test scripts/first-days-road.test.mjs",
     "comeback-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/comeback.test.ts",
     "founding-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/founding-test.test.ts lib/asks/answer-email.test.ts lib/founding-note-send.test.ts",
