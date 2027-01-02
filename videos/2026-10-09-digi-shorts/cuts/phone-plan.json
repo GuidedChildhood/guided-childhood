@@ -1,0 +1,435 @@
+{
+ "name": "phone-plan",
+ "music": {
+  "file": "music-ren-style-66.mp3",
+  "mediaStart": 0,
+  "lane": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0.2
+   ],
+   [
+    6.8,
+    0.16
+   ],
+   [
+    7.3,
+    0.3
+   ],
+   [
+    32.0,
+    0.3
+   ],
+   [
+    35.0,
+    0
+   ]
+  ]
+ },
+ "shots": [
+  {
+   "id": "open",
+   "dur": 3.0,
+   "fadeIn": 0,
+   "overlays": [
+    {
+     "kind": "eyebrow",
+     "text": "The problem",
+     "y": 330,
+     "t0": 0,
+     "instant": true
+    },
+    {
+     "kind": "pill",
+     "text": "“Everyone in my class has a phone.”",
+     "y": 430,
+     "t0": 0,
+     "instant": true
+    },
+    {
+     "kind": "eyebrow",
+     "text": "An example family. Real screens.",
+     "y": 1300,
+     "t0": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-pop",
+     "at": 0.1,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "turn",
+   "dur": 3.0,
+   "overlays": [
+    {
+     "kind": "hook",
+     "text": "Before you say yes,",
+     "y": 640,
+     "t0": 0.15,
+     "size": 92
+    },
+    {
+     "kind": "hook",
+     "text": "agree the plan.",
+     "y": 770,
+     "t0": 0.8,
+     "size": 92
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.15,
+     "vol": 0.3
+    },
+    {
+     "name": "sfx-land",
+     "at": 0.8,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "q1",
+   "dur": 3.4,
+   "src": "captures/phone-plan/q1.png",
+   "srcH": 844,
+   "cropTop": 310,
+   "clipH": 560,
+   "fadeIn": 0.2,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 0,
+     "py": 560
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "step",
+     "n": 1,
+     "eyebrow": "Three questions",
+     "text": "How old are they?",
+     "y": 290,
+     "t0": 0.15
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "ripple",
+     "x": 173,
+     "y": 431,
+     "w": 44,
+     "h": 44,
+     "t0": 2.3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-pop",
+     "at": 0.15,
+     "vol": 0.35
+    },
+    {
+     "name": "sfx-tap",
+     "at": 2.3,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "id": "q2",
+   "dur": 2.8,
+   "src": "captures/phone-plan/q2.png",
+   "srcH": 844,
+   "cropTop": 85,
+   "clipH": 475,
+   "fadeIn": 0.2,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 0,
+     "py": 560
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "step",
+     "n": 2,
+     "eyebrow": "No sign up",
+     "text": "What would help?",
+     "y": 290,
+     "t0": 0.15
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "ripple",
+     "x": 260,
+     "y": 338,
+     "w": 44,
+     "h": 44,
+     "t0": 2.3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-pop",
+     "at": 0.15,
+     "vol": 0.35
+    },
+    {
+     "name": "sfx-tap",
+     "at": 2.3,
+     "vol": 0.5
+    }
+   ],
+   "fadeOut": 0
+  },
+  {
+   "id": "q2b",
+   "dur": 1.2,
+   "src": "captures/phone-plan/q2-picked.png",
+   "srcH": 844,
+   "cropTop": 85,
+   "clipH": 475,
+   "fadeIn": 0,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 0,
+     "py": 560
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "step",
+     "n": 2,
+     "eyebrow": "No sign up",
+     "text": "What would help?",
+     "y": 290,
+     "t0": 0,
+     "instant": true
+    }
+   ]
+  },
+  {
+   "id": "q3",
+   "dur": 3.4,
+   "src": "captures/phone-plan/q3.png",
+   "srcH": 844,
+   "cropTop": 85,
+   "clipH": 420,
+   "fadeIn": 0.2,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 0,
+     "py": 560
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "step",
+     "n": 3,
+     "eyebrow": "A rough guess",
+     "text": "How many nights?",
+     "y": 290,
+     "t0": 0.15
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "ripple",
+     "x": 304,
+     "y": 262,
+     "w": 44,
+     "h": 44,
+     "t0": 2.3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-pop",
+     "at": 0.15,
+     "vol": 0.35
+    },
+    {
+     "name": "sfx-tap",
+     "at": 2.3,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "dur": 2.8,
+   "src": "captures/phone-plan/plan-1.png",
+   "srcH": 552,
+   "fadeIn": 0.25,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.5,
+     "fx": 195,
+     "fy": 0,
+     "py": 520
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "step",
+     "text": "A plan you both sign",
+     "y": 290,
+     "t0": 0.15,
+     "eyebrow": "Free, two pages"
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-chime",
+     "at": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "rules",
+   "dur": 4.8,
+   "src": "captures/phone-plan/plan-1.png",
+   "srcH": 552,
+   "cropTop": 200,
+   "clipH": 388,
+   "fadeIn": 0.2,
+   "cam": [
+    {
+     "t": 0,
+     "S": 3.4,
+     "fx": 165,
+     "fy": 0,
+     "py": 560
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "step",
+     "eyebrow": "On the front",
+     "text": "What you both agree",
+     "y": 290,
+     "t0": 0.15
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-pop",
+     "at": 0.15,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "dur": 5.2,
+   "src": "captures/phone-plan/plan-2.png",
+   "srcH": 552,
+   "cropTop": 300,
+   "clipH": 366,
+   "fadeIn": 0.25,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 0,
+     "py": 1120
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "step",
+     "text": "The words for tonight",
+     "y": 290,
+     "t0": 0.15,
+     "eyebrow": "On the back"
+    },
+    {
+     "kind": "pill",
+     "text": "“At night, phones charge in the kitchen. Mine too.”",
+     "y": 570,
+     "t0": 0.7
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 32,
+     "y": 321,
+     "w": 162,
+     "h": 10,
+     "t0": 1.8
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-pop",
+     "at": 0.15,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "dur": 5.4,
+   "overlays": [
+    {
+     "kind": "digi",
+     "x": 405,
+     "y": 120,
+     "size": 270,
+     "t0": 0
+    },
+    {
+     "kind": "end",
+     "y": 420,
+     "tagline": "One plan for screens, phones and AI.",
+     "eyebrow": "Asking for a phone?",
+     "line": "What stage is your child?",
+     "sub": "Three questions, no sign up. See what to do tonight.",
+     "button": "Find my child's stage",
+     "url": "guidedchildhood.com/v/phone-plan",
+     "slate": "An example family. Real screens.",
+     "t0": 0.3,
+     "pressAt": 3.0
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.25,
+     "vol": 0.35
+    },
+    {
+     "name": "sfx-tap",
+     "at": 3.3,
+     "vol": 0.4
+    }
+   ]
+  }
+ ]
+}

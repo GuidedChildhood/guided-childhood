@@ -188,6 +188,26 @@ failed a check.
 
 ---
 
+## Trial Reels first (2 January 2027, Justin)
+
+Every new Instagram Reel goes out as a Trial Reel before our followers get it.
+The numbers and sources are in `config/content-engine.json`, `shortForm.trialReels`.
+
+1. Post or book it as a Trial Reel, with automatic sharing off.
+2. Read it after about 24 hours, decide at 72. Judge average watch time and
+   sends per reach against the median of our last ten Reels of a similar length.
+3. Beats both: share it to followers. Beats one or none: write a new first line
+   and first frame, and trial that. Never post the losing version again.
+4. Log every trial in `content/analytics/short-form-register.json`.
+
+Instagram's three main signals are watch time, likes per reach and sends per
+reach, and sends count slightly more when it shows us to new people. So each Reel needs one thing a
+parent would send to one other parent.
+
+**Our own work only** (Instagram, 30 April 2026). Accounts that mostly repost
+other people's reels, photos or carousels stop being recommended. Never repost a
+clip, screenshot or carousel, with or without credit.
+
 ## What is automated and what is not
 
 **Automated.** Choosing the chapter and the service. Verifying the product
