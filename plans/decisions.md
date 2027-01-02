@@ -302,3 +302,11 @@ link, and skips test addresses. `lib/founding-note-send.ts`. No migration.
 ## 2 January 2027: every new Instagram Reel goes out as a Trial Reel first
 
 Justin asked the Instagram engine to do Trial Reels. Each new Reel is shown to people who do not follow us first, read after about 24 hours and decided at 72. It goes to followers only if average watch time and sends per reach both beat the median of our last ten Reels of a similar length. If not, the hook is rewritten and the losing version is never reposted. Metricool can book them (type TRIAL_REEL), so ChatGPT books and Claude never does. Instagram's 30 April 2026 rule on original work and its three ranking signals sit beside it. One source: `config/content-engine.json`, `shortForm.trialReels`. Booked posts and the January test do not move. The phone plan Reel is a draft for after 3 February (`content/packs/2027-01-02-phone-plan-reel`).
+## 2 January 2027, ten tonight sheets, one for each of parents' ten hardest screen moments
+
+Two printed pages from the guide's own answer: the words and five steps in
+front, one UK figure and the research on the back, with what it does not show
+beside what it does. No "neuroscience fix" is claimed, because we found none
+proven. Free with no email, then the stage check. `lib/problem-sheets`,
+`/free/tonight-sheets`. Plan: `plans/2027-01-02-tonight-sheets-plan.md`. No
+migration.

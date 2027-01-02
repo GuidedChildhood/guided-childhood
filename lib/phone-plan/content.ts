@@ -194,7 +194,7 @@ const SLIPS: Record<StageId, string> = {
   5: 'Your part is to notice and to ask, more than to control.', // guides.ts, age 16
 }
 // guides.ts, a stranger messaging my child
-const CEOP_LINE = 'Requests for photos, talk of keeping it secret, gifts, or a push to move to a private app are all reasons to report at the CEOP Safety Centre.'
+const CEOP_LINE = 'Requests for photos, secrecy, gifts, threats or a push to a private app: report it at the CEOP Safety Centre.'
 // guides.ts, why the meltdown. In place of Foundation's own why, which says the
 // rule "makes screen time safe" and builds self control for 13: more than the
 // evidence shows (research review, 2 January 2027).
