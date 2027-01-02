@@ -85,6 +85,8 @@ const ALLOWED_OPT_OUTS = {
   'app/api/learning/help-request/route.ts': 'operational',
   // One email to Justin per new account, never to the parent.
   'lib/ops/signup-alert.ts': 'operational',
+  // To Justin only, when the API bill stops DiGi answering. Never to a parent.
+  'lib/ops/digi-refused.ts': 'operational',
   // To Justin only, when a parent answers /tell-us. Never to a parent.
   'app/api/asks/answer/route.ts': 'operational',
   'app/api/cron/digi-insights/route.ts': 'operational',
