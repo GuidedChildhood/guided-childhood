@@ -21,6 +21,8 @@ tokens because it runs the skill again. So notice often and improve rarely.
 - [ ] check-list.mjs: does the list match what is installed?
 - [ ] find-gaps.mjs: what did we do twice with no skill?
 - [ ] find-waste.mjs: which skill costs most?
+- [ ] plans/corrections-repeats.md: any line since last Friday is a failure. Name it and fix the skill.
+- [ ] Intern test on each skill changed this week
 - [ ] One suggestion to the person, with the reason. Then stop.
 ```
 
@@ -28,6 +30,9 @@ tokens because it runs the skill again. So notice often and improve rarely.
 2. `node scripts/find-gaps.mjs --days 30 --show`. It groups requests by matching words,
    so read them before believing them. It only sees this computer, not web or phone chats.
 3. The waste check below.
+4. Intern test: `git log --since="7 days ago" --name-only --pretty=format: -- .claude/skills | sort -u`.
+   Read each changed skill as a new starter on day one. Anywhere you would have to ask someone is a
+   missing rule, so add it in a line or two. Cut something if you can.
 
 **When a skill exists but doesn't get used:** first check it lives where the work is happening. Then check the room.
 Claude Code gives the whole skill list about 1% of its memory, and drops the descriptions of the least used skills when it

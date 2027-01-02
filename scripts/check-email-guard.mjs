@@ -85,6 +85,8 @@ const ALLOWED_OPT_OUTS = {
   'app/api/learning/help-request/route.ts': 'operational',
   // One email to Justin per new account, never to the parent.
   'lib/ops/signup-alert.ts': 'operational',
+  // To Justin only, when a parent answers /tell-us. Never to a parent.
+  'app/api/asks/answer/route.ts': 'operational',
   'app/api/cron/digi-insights/route.ts': 'operational',
   'app/api/cron/digi-quality/route.ts': 'operational',
   // The learned rules, tested before Justin can approve them (DiGi plan Day 10).
@@ -343,6 +345,8 @@ for (const file of Object.keys(ALLOWED_OPT_OUTS)) {
     /'lead-ask-1' \| 'lead-ask-2' \| null/.test(asks))
   check('the ask kind is sent only from the stalled ask cron, twice',
     [...askRoute.matchAll(/kind: 'ask'/g)].length === 2)
+  check('and the note after them keeps the one a week rule',
+    /key: FOUNDING_NOTE_KEY \}\)/.test(askRoute))
 }
 
 // ── AND THE DEFAULT IS THE SAFE ONE ─────────────────────────────────────────

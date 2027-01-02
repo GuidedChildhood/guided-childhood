@@ -61,8 +61,21 @@ function escapeHtml(text: string): string {
   return text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 }
 
+/** Labels that are a sentence on their own, said as something you can name. */
+const SAID_AS: Record<string, string> = {
+  'They get round the rules': 'getting round the rules',
+  'What they come across online': 'what they see online',
+}
+
+/** A worry's label inside a sentence. Only the first letter drops, so "Endless
+ *  YouTube" and "Morning TV" keep their capitals and "AI chatbots" is left alone. */
+export function worryInSentence(label: string): string {
+  const t = label.trim()
+  return SAID_AS[t] ?? (/^[A-Z](?![A-Z])/.test(t) ? t[0].toLowerCase() + t.slice(1) : t)
+}
+
 function worryBlock(w: EmailWorry, second = false): string {
-  const worry = `<strong>${escapeHtml(w.worry.toLowerCase())}</strong>`
+  const worry = `<strong>${escapeHtml(worryInSentence(w.worry))}</strong>`
   const lead = second ? `You also told us ${worry} is hard.` : `You told us ${worry} is the hard one.`
   return p(`${lead} Here are the words for tonight, from <strong>${escapeHtml(w.title)}</strong>:`) +
     `<p style="margin:0 0 6px;padding:16px 18px;background:${CREAM};border-left:4px solid ${BUTTER};border-radius:12px;font-size:18px;line-height:1.55;color:${INK}">&ldquo;${escapeHtml(firstSentences(w.sayThis))}&rdquo;</p>` +
@@ -81,7 +94,7 @@ function worryBlock(w: EmailWorry, second = false): string {
 export function triedTheWordsEmail(params: { worry: EmailWorry; unsubscribe: string }): EmailContent {
   const { worry: w, unsubscribe } = params
   const base = `${APP}/dashboard/scripts/${w.sortOrder}`
-  const worry = escapeHtml(w.worry.toLowerCase())
+  const worry = escapeHtml(worryInSentence(w.worry))
   const answer = (label: string, tried: string) =>
     `<table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 10px"><tr><td style="background:#fff;border:2px solid ${INK};border-radius:14px;box-shadow:0 3px 0 ${INK}">
     <a href="${base}?tried=${tried}" style="display:inline-block;padding:13px 24px;font-size:16px;font-weight:700;color:${INK};text-decoration:none">${label}</a>
@@ -127,7 +140,7 @@ export function howDidItGoEmail(params: { worry: string; url: (band: number) => 
 // The stage check offers to email the plan, and until now nothing was sent for
 // at least a day. This is what they asked for, so it goes at once, once.
 export function starterWordsEmail(params: { worry: string | null; sayThis: string; notThis: string; cta: string; unsubscribe: string }): EmailContent {
-  const worry = params.worry?.toLowerCase()
+  const worry = params.worry ? worryInSentence(params.worry) : null
   return {
     subject: worry ? `The words for ${worry}` : 'The words to try first',
     html: wrapper(
@@ -182,8 +195,9 @@ function twoButtons(yesLabel: string, yesUrl: string, noLabel: string, noUrl: st
   </tr></table>`
 }
 
-function wrapper(body: string, unsubscribe: string, why = 'You get these because you joined Guided Childhood.'): string {
+function wrapper(body: string, unsubscribe: string, why = 'You get these because you joined Guided Childhood.', preview = ''): string {
   return `<!doctype html><html><body style="margin:0;padding:0;background:${CREAM}">
+  ${preview ? `<div style="display:none;max-height:0;overflow:hidden">${preview}</div>` : ''}
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:${CREAM};padding:32px 16px"><tr><td align="center">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:540px;background:#ffffff;border:1px solid ${BORDER};border-radius:20px">
       <tr><td style="padding:36px 32px 8px">
@@ -220,71 +234,61 @@ export interface EmailContent {
 }
 
 // 1 · Welcome, sent the moment onboarding completes
-// ── 1 · THE WELCOME, ON SIGNUP ──────────────────────────────────────────────
+// ── 1 · THE WELCOME ─────────────────────────────────────────────────────────
 //
-// A REWRITE, NOT A NEW EMAIL, and that is the answer to a question Justin
-// asked twice. This has always opened "Welcome, Justin", has always been sent
-// thirty seconds after signup, and wore the subject "Your first script is
-// ready". So the welcome and the first script email were the SAME email in the
-// wrong hat, which is why the sequence looked like it was missing one. Changing
-// the subject here frees that line to be the second email, a week later.
+// Rewritten 2 January 2027 (Justin: "the most researched best welcoming email we
+// can create"). The research, and what each line is there for, is in
+// plans/2027-01-02-best-welcome-email.md. In short:
 //
-// WHAT IT SAYS, in Justin's order, because the order is the argument:
-// thank you, then the destination, then the shape, then the pieces with the
-// star quest LEADING them, then the passport, then one button.
+//   their own worry first   advice fitted to the family beat generic advice
+//   when, not only what     deciding the moment is what gets a plan carried out
+//   why, and encouragement  a tip on its own did less than a tip with both
+//   one button              the old one had two and a list of five features
+//   a person, and a reply   his own true story (founder-context.md, DiGi)
 //
-// His own question was whether to put all of it here or a bit each week. A bit
-// each week. This names the destination and the shape and gives one step; the
-// weekly programme teaches one piece at a time. All of it at once reads as a
-// feature list, and what sells is the promise plus the first small move.
-//
-// THE STAR QUEST LEADS THE PIECES because it is the part nobody else has.
-// Everything else on that list exists somewhere in some form. Jobs and chores
-// earning the screen time, at the balance the research supports, does not.
-//
-// ONE BUTTON, and it goes to setup rather than to a script. The parent has
-// nothing set up yet, so the most useful thing they can do in the next two
-// minutes is finish, and the first thing setup asks for is the check in that
-// becomes their baseline.
+// It used to say a child would be "safe online" by sixteen. We never promise
+// that. welcome-now.test.ts holds the rules.
 export function welcomeEmail(params: {
-  /**
-   * The parent's first name, or NULL when we do not have a real one.
-   *
-   * Null is the normal case for a starter pack family, not an edge one: that
-   * form does not ask for a name, so the database trigger falls back to the
-   * part of the email before the @, and the greeting read "Thank you for
-   * joining, justin+1234." See lib/email/parent-name for the whole of it.
-   *
-   * So the greeting is written to work without one rather than to guess.
-   */
+  /** Their first name, or null when all we have is an email address (lib/email/parent-name). */
   parentName: string | null
   childName: string
   unsubscribe: string
   /** The script for the worry they ticked, when we have one. Leads the email. */
   worry?: EmailWorry | null
+  /** They were emailed these same words as they signed up (app/api/starter/lead). */
+  hadTheWords?: boolean
+  /** "Wednesday 6 January", only while free days are running with no card taken. */
+  freeUntil?: string | null
 }): EmailContent {
-  const { parentName, childName, unsubscribe, worry } = params
+  const { parentName, childName, unsubscribe, worry, hadTheWords, freeUntil } = params
+  const named = worry ? worryInSentence(worry.worry) : ''
+  const subject = `Welcome. First up: ${named}`
+  const say = worry ? firstSentences(worry.sayThis) : ''
+  const first = worry
+    ? p(hadTheWords
+        ? `You&rsquo;ve already had our words for <strong>${escapeHtml(named)}</strong>. Here they are again:`
+        : `You told us about <strong>${escapeHtml(named)}</strong>, so let&rsquo;s start there. Say this, or something close to it:`) +
+      `<p style="margin:0 0 16px;padding:16px 18px;background:${CREAM};border-left:4px solid ${BUTTER};border-radius:12px;font-size:18px;line-height:1.55;color:${INK}">&ldquo;${escapeHtml(say)}&rdquo;</p>` +
+      (say.includes('[') ? p(`Anything in square brackets is yours to fill in.`) : '') +
+      p(`<strong>Now pick your moment.</strong> Something like: &ldquo;When we&rsquo;re clearing up after tea, I&rsquo;ll say it.&rdquo; People who decide when they&rsquo;ll do a thing are more likely to do it.`) +
+      button('See the whole script', `${APP}${worry.path ?? `/dashboard/scripts/${worry.sortOrder}`}`) +
+      p(`That&rsquo;s all for today. The rest of the app can wait.`)
+    : p(`Let&rsquo;s start with one question: how are things with screens right now? It takes a couple of minutes, and it helps us fit what we show you to ${escapeHtml(childName)}.`) +
+      button('Answer the first question', `${APP}/dashboard/setup`) +
+      p(`That&rsquo;s all for today. The rest of the app can wait.`)
   return {
-    // "Your first script is ready" moves to the email a week from now. This
-    // one says what it is: the beginning of something with an end in sight.
-    subject: worry ? `The words for ${worry.worry.toLowerCase()}, tonight` : 'Welcome. Here is where this is going',
+    subject: worry && subject.length <= 50 ? subject : 'Welcome. Start with one small thing',
     html: wrapper(
-      heading(parentName ? `Thank you for joining, ${parentName}.` : 'Thank you for joining.') +
-      (worry ? worryBlock(worry) : '') +
-      p(`You started before the next screen fight rather than after it, which is the hard part and you have done it.`) +
-      p(`<strong>Here is where this goes.</strong> By sixteen, ${childName} ${verb(childName, 'is', 'are')} safe online and ready for social media, because they have been walked there a step at a time instead of handed a phone and hoped for.`) +
-      p(`<strong>You just follow the path.</strong> Each day we bring the next step and the words for it, matched to their stage. About ten minutes, not a course, and nothing to catch up on if you miss a day.`) +
-      p(`What is waiting for you inside:`) +
-      bullets([
-        `<strong>Jobs and chores earn the screen time.</strong> They do something real, they earn stars, stars become minutes, and you set the rate. This is the part nobody else has.`,
-        `<strong>The words for the hard moments</strong>, ready before the moment rather than after it.`,
-        `<strong>Lessons for ${childName}</strong> on AI, social media and staying safe, at their age.`,
-        `<strong>Printables</strong> for the fridge, for the days a screen is not the answer.`,
-      ]) +
-      p(`And a <strong>passport</strong> you fill in together, all the way to sixteen. It is theirs, it fills up as they go, and it is the thing they will actually want to show you.`) +
-      button('Finish setting up', `${APP}/dashboard/setup`) +
-      p(`It takes a couple of minutes and it starts with one question about where things are right now, so we have somewhere to measure from.`),
-      unsubscribe
+      heading(parentName ? `Hello ${escapeHtml(parentName)}, and welcome.` : 'Hello, and welcome.') +
+      first +
+      p(`I&rsquo;m Justin. I built this. When one of my children was about four, I had to stop a dance video. They got very upset, and I threatened to take away Saturday football. Straight away I knew that wasn&rsquo;t right. But what should I have said? That question is part of why this exists.`) +
+      p(worry
+        ? `You won&rsquo;t get it right every time either. If it goes badly, reply and tell me what they said back. It comes to me.`
+        : `If you get stuck, reply and tell me what&rsquo;s happening at home. It comes to me.`) +
+      (freeUntil ? p(`Your free days run until ${freeUntil}. We haven&rsquo;t asked for a card, so nothing gets charged unless you pick a plan.`) : ''),
+      unsubscribe,
+      undefined,
+      worry ? 'What to say, and when to say it.' : 'One question to begin with.',
     ),
   }
 }
@@ -2386,6 +2390,22 @@ export function stalledAskEmail(params: {
       button('One tap, then I am done', askUrl),
       unsubscribe
     ),
+  }
+}
+
+// The note to a parent who stopped (lib/founding-note-send.ts, 2 January 2027).
+// Laid out like a letter, with no logo, heading or button, because it is one.
+export function foundingNoteEmail(note: { subject: string; body: string }, link: string, unsubscribe: string): EmailContent {
+  const body = note.body.split('\n\n').map(part =>
+    p(escapeHtml(part).replace(/\n/g, '<br>').replace(escapeHtml(link), `<a href="${escapeHtml(link)}" style="color:${INK};font-weight:700">Open my 14 days</a>`))).join('')
+  return {
+    subject: note.subject,
+    html: `<!doctype html><html><body style="margin:0;padding:24px 20px;background:#ffffff">
+  <div style="max-width:540px;font-family:'Nunito',Helvetica,Arial,sans-serif;font-size:16px;line-height:1.7;color:${INK}">
+  ${body}
+  <p style="margin:28px 0 0;font-size:13px;color:${INK_MUTED}">You get this because you joined Guided Childhood. <a href="${unsubscribe}" style="color:${INK_MUTED}">Stop the emails</a></p>
+  </div>
+</body></html>`,
   }
 }
 

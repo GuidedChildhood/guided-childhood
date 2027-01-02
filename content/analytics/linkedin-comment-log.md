@@ -16,7 +16,7 @@ session adds a line each time Justin pastes a thread. Justin does nothing extra.
 | type | supporter, curious parent, sceptic, ban-it camp, hostile, peer, distress, customer |
 | words | rough word count, for the Friday MER count (ten or more qualifies) |
 | point | their point in one line, paraphrased |
-| reply | drafted, posted, or skipped; which version if there were two |
+| reply | drafted, posted, or skipped; which version if there were two; then a colon and the gist of what we said, so the next reply can build on it |
 | repliedBack | true or false once known, null until then |
 | postSeed | a post idea the comment suggests, or null |
 

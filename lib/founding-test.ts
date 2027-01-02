@@ -3,9 +3,9 @@ import { APP_ORIGIN } from '@/lib/config/site'
 
 // THE FOUNDING PARENTS TEST (Justin, 22 December 2026).
 //
-// Fourteen days with everything open, for families whose free days ran out, in
-// return for three check ins, a short call and an honest yes or no. Offered by
-// Justin in his own email, never by the app. Plan:
+// Fourteen days with everything open, for families whose free days ran out. No
+// strings since 2 January 2027 (it used to ask for check ins and a call). Offered in
+// a note the app sends once (lib/founding-note-send.ts) or Justin sends himself. Plan:
 // plans/2026-12-22-founding-parents-plan.md.
 //
 // Same shape as the free week back (lib/comeback.ts): the link only shows the
@@ -100,29 +100,53 @@ export function mayAskToTest(p: GroupProfile, nowMs: number): boolean {
 
 // ── THE NOTE ────────────────────────────────────────────────────────────────
 //
-// Plain text for Justin's own inbox. It opens with something to use tonight,
-// so it is worth reading by a parent who never comes back.
+// Plain text for Justin's own inbox. Rewritten 2 January 2027: the first one
+// asked for three check ins, a call and a verdict on paying, and nobody took it.
+// Now it gives first (words for tonight, then fourteen days that are theirs
+// whether they answer or not) and asks one easy question.
+// Evidence and limits: plans/2027-01-02-ask-what-stopped-plan.md.
+//
+// promisedNotToAsk: ask-3 told the parent "this is the last time I will ask".
+// That is kept. They get the days and an open door, never the question again.
 
-export function foundingNote(p: { firstName: string | null; words: string | null; checkedIn: boolean; link: string }): { subject: string; body: string } {
-  const hi = p.firstName ? `Hi ${p.firstName},` : 'Hi,'
+export type NoteInput = {
+  firstName: string | null
+  words: string | null
+  checkedIn: boolean
+  promisedNotToAsk: boolean
+  /** When they joined, for "in November". */
+  joined: string
+  link: string
+  /** The app's own email carries a stop link, so it does not promise to read a reply asking. */
+  fromApp?: boolean
+}
+
+export function foundingNote(p: NoteInput): { subject: string; body: string } {
+  const month = new Intl.DateTimeFormat('en-GB', { month: 'long', timeZone: 'Europe/London' }).format(new Date(p.joined))
   const words = p.words
-    ? `When you signed up you told us what was hardest at home. Here is something to say tonight, whether you come back or not:\n\n“${p.words}”\n\n`
+    ? `You told us what was hardest at home. Here's something to say tonight, whether you come back or not:\n\n“${p.words}”\n\n`
     : ''
+  const ask = p.promisedNotToAsk
+    ? `I said I wouldn't ask again what stopped you, so I won't. If you ever want to tell me, just reply to this. It comes to me.`
+    : `Can I ask you one thing? What made you stop${p.checkedIn ? '' : ' after that first look'}? One line is plenty, and “it wasn't for me” helps just as much.`
+  const gift = p.promisedNotToAsk
+    ? `I'd still like you to have a proper go. This opens everything for ${FOUNDING_TEST_DAYS} days:`
+    : `Whether you answer or not, this opens everything for ${FOUNDING_TEST_DAYS} days:`
   return {
-    subject: p.words ? 'Something to say tonight' : 'Would you test this with me?',
-    body: `${hi}
+    subject: p.words ? 'Something to say tonight' : p.promisedNotToAsk ? 'Two weeks, if you want them' : 'Can I ask you one thing?',
+    body: `${p.firstName ? `Hi ${p.firstName},` : 'Hi,'}
 
-It is Justin, from Guided Childhood. ${p.checkedIn ? 'You checked in, and then your free days ran out.' : 'You made an account and never got as far as a check in. That is completely fine.'}
+It's Justin. I built Guided Childhood, and you made an account in ${month}.
 
-${words}I am asking a few parents to test the app properly with me. You get everything open for ${FOUNDING_TEST_DAYS} days. No card, and nothing is charged at the end.
+${words}${ask}
 
-In return I would ask for three things. Check in three times. Give me twenty minutes on the phone. Then tell me honestly if you would pay for it.
-
-If that sounds fair, this opens it:
+${gift}
 ${p.link}
 
-And if it was not for you, will you reply and tell me why? One line is plenty.
+There's no card to give, nothing is charged at the end, and you don't owe me anything for it.
 
-Justin`,
+Justin${p.fromApp ? '' : `
+
+PS If you'd rather not hear from me, tell me and I won't write again.`}`,
   }
 }

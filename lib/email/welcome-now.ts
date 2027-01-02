@@ -21,7 +21,7 @@ import type { SupabaseClient } from '@supabase/supabase-js'
 import type { EmailKind } from '@/lib/email'
 import { welcomeEmail } from '@/lib/email/templates'
 import { parentFirstName } from '@/lib/email/parent-name'
-import { worryPath, worryScripts, STAGE_ORDER, type EmailConcern, type EmailScript } from '@/lib/email/worry-script'
+import { worryPath, worryScripts, STAGE_ORDER, type EmailConcern, type EmailScript, type WorryScript } from '@/lib/email/worry-script'
 import { scriptsOpenTo } from '@/lib/scripts/openable'
 import { getStageFromAgeBand, type AgeBand } from '@/lib/content/stages'
 import { ONBOARDING_TO_SLUG, tappedLabel } from '@/lib/concerns/worry-map'
@@ -56,6 +56,35 @@ export function worriesFromAnswers(raw: unknown): EmailConcern[] {
   return out
 }
 
+type WelcomeProfile = {
+  trial_ends_at?: string | null
+  subscription_status?: string | null
+  plan_choice?: string | null
+  onboarding_answers?: unknown
+}
+
+/**
+ * The two lines only some parents get, worked out once for both senders.
+ *
+ * `hadTheWords`: the email at sign up used the first worry they ticked
+ * (lib/starter/worry-words.ts), so it only counts when that is the worry this
+ * one leads with. `freeUntil`: never to anyone who has picked a plan, because
+ * they may have given a card.
+ */
+export function welcomeExtras(profile: WelcomeProfile, worry: WorryScript | null, wordsSent: boolean, now = Date.now()): { hadTheWords: boolean; freeUntil: string | null } {
+  const ticked = (profile.onboarding_answers as { challenges?: unknown } | null)?.challenges
+  const firstTicked = Array.isArray(ticked) ? String(ticked[0] ?? '') : ''
+  const slug = Object.hasOwn(ONBOARDING_TO_SLUG, firstTicked) ? ONBOARDING_TO_SLUG[firstTicked] : null
+  const ends = profile.trial_ends_at ? new Date(profile.trial_ends_at) : null
+  const noPlan = !profile.plan_choice && ['free', ''].includes(profile.subscription_status ?? '')
+  return {
+    hadTheWords: wordsSent && !!worry?.near && !!slug && worry.slug === slug,
+    freeUntil: ends && ends.getTime() > now && noPlan
+      ? new Intl.DateTimeFormat('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'Europe/London' }).format(ends).replace(',', '')
+      : null,
+  }
+}
+
 export type WelcomeResult =
   | { ok: true; sent: true }
   | { ok: true; skipped: 'opted_out' | 'not_new' | 'words_just_sent' | 'already_sent' }
@@ -71,7 +100,7 @@ export async function sendWelcomeNow(
   const now = deps.now ?? Date.now()
 
   const { data: profile, error: profileError } = await db.from('profiles')
-    .select('full_name, email, email_opt_out, created_at, trial_ends_at, subscription_status, open_access_until, onboarding_answers')
+    .select('full_name, email, email_opt_out, created_at, trial_ends_at, subscription_status, plan_choice, open_access_until, onboarding_answers')
     .eq('id', user.id).maybeSingle()
   if (profileError || !profile) return { ok: false, error: 'no profile' }
   if (profile.email_opt_out) return { ok: true, skipped: 'opted_out' }
@@ -100,6 +129,7 @@ export async function sendWelcomeNow(
     childName: householdNames((kids ?? []).map(k => k.name as string | null)),
     unsubscribe: deps.unsubscribe,
     worry: first ? { ...first, ...worryPath(first, scriptsOpenTo(profile, new Date(now))) } : null,
+    ...welcomeExtras(profile, first ?? null, !!words, now),
   })
 
   const { error: claimError } = await db.from('email_log').insert({ user_id: user.id, email_key: 'welcome' })

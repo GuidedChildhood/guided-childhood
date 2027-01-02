@@ -257,6 +257,8 @@ Plan: plans/2026-12-31-hero-says-what-plan.md.
 ## 1 January 2027: the board keeps each job's last run (migration 445, not applied yet)
 
 The daily sweep found heartbeats are deleted after 90 days, but legal-watch is quarterly and two DiGi test jobs are twice a year, so the board called them "never ran" and could never call them late. 445 keeps the newest row for each job. It waits on Justin's "apply it".
+## 2027-01-01 Never ask twice is a step in the skills
+Closing a session now saves every correction Justin made, repeats are logged and count as a Friday failure, replies start from `tools/comment-history.mjs`, and changed skills get the intern test. One reason: a rule only holds once it is written where the job reads it. Detail: plans/2027-01-01-never-ask-twice-plan.md.
 ## 2 January 2027, the welcome goes the moment setup finishes
 
 The route written for this in September never sent one: the database refused its
@@ -265,3 +267,26 @@ the 08:00 run. It now writes with the service role, and a failed send is left
 for that run. A parent who typed their email was sent their words at that step,
 so their welcome still waits for the morning, never two in a minute. Google and
 Apple sign ups hear straight away. No migration. `lib/email/welcome-now.ts`.
+
+## 2 January 2027, the welcome email is rewritten around one evening
+
+Their worry and its words, when to say them, his Saturday football story, one
+button. The old one promised a child "safe online" by sixteen, which we never
+do, and carried two buttons and five features. Evidence and limits in
+`plans/2027-01-02-best-welcome-email.md`. No migration.
+
+## 2 January 2027, the note to parents who stopped asks for nothing
+
+The Families page note used to want three check ins, a call and a verdict on
+paying. Now: words for tonight, one question, fourteen days with no strings.
+Parents told "this is the last time I will ask" are not asked again. Justin
+sends each from his own inbox. `plans/2027-01-02-ask-what-stopped-plan.md`.
+Every answer a parent gives on /tell-us is also emailed to Justin, with Reply
+going to the parent: he had never seen one (push and admin page only).
+The Friday board now reads the answers: two parents with one reason make a task.
+
+## 2 January 2027, the app sends that note itself
+
+Justin: "Can you auto send this". Once ever, a week after the last "what stopped
+you" ask, to a parent who never started. It keeps the one a week rule and the stop
+link, and skips test addresses. `lib/founding-note-send.ts`. No migration.

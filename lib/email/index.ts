@@ -161,6 +161,8 @@ export async function sendEmail(params: {
   /** Files to attach, such as the Requirement checker PDF a school asked for
    *  (lib/checker/drain.ts, 1 December 2026). Passed straight to Resend. */
   attachments?: { filename: string; content: Buffer }[]
+  /** Where Reply goes, when that is not us: a parent's answer, sent to Justin. */
+  replyTo?: string
 }): Promise<{ ok: boolean; error?: string; skipped?: 'suppressed' | 'too_soon' }> {
   if (!emailConfigured()) return { ok: false, error: 'RESEND_API_KEY not set' }
 
@@ -188,6 +190,7 @@ export async function sendEmail(params: {
       to: params.to,
       subject: params.subject,
       html: params.html,
+      ...(params.replyTo ? { replyTo: params.replyTo } : {}),
       ...(params.attachments?.length ? { attachments: params.attachments } : {}),
     })
     if (error) return { ok: false, error: error.message }

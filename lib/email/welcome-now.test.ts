@@ -5,7 +5,9 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import type { SupabaseClient } from '@supabase/supabase-js'
-import { householdNames, sendWelcomeNow, worriesFromAnswers } from './welcome-now'
+import { householdNames, sendWelcomeNow, welcomeExtras, worriesFromAnswers } from './welcome-now'
+import { welcomeEmail, worryInSentence } from './templates'
+import { LABEL } from '../concerns/worry-map'
 
 const NOW = Date.UTC(2027, 0, 2, 12)
 const ago = (hours: number) => new Date(NOW - hours * 3600000).toISOString()
@@ -63,9 +65,9 @@ test('a new parent gets one welcome, with the words for their own worry, and onl
   assert.deepEqual(await w.go(), { ok: true, skipped: 'already_sent' })
   assert.equal(w.mail.length, 1)
   assert.equal(w.mail[0].kind, 'trial')
-  assert.equal(w.mail[0].subject, 'The words for endless youtube, tonight')
+  assert.equal(w.mail[0].subject, 'Welcome. First up: endless YouTube')
   assert.match(w.mail[0].html, /living room/)
-  assert.match(w.mail[0].html, /Teo/)
+  assert.match(w.mail[0].html, /Your free days run until Wednesday 6 January\./)
   // The row the 08:00 run reads before it sends its own copy.
   assert.deepEqual(w.log(), [{ user_id: 'u1', email_key: 'welcome' }])
 })
@@ -119,4 +121,36 @@ test('the answers become the same worries the app saves', () => {
 test('the route writes with the service role, never the parent sign in', () => {
   const route = readFileSync(new URL('../../app/api/email/welcome/route.ts', import.meta.url), 'utf8')
   assert.match(route, /sendWelcomeNow\(createAdminClient\(\), \{ id: user\.id/)
+})
+
+test('the welcome says "already had" only for the same worry, and the free days only with no plan', () => {
+  const answers = { challenges: ['game_chat', 'getting_round'] }
+  const script = (slug: string, near = true) => ({ slug, near, worry: '', title: '', sayThis: '', sortOrder: 1 })
+  assert.equal(welcomeExtras({ onboarding_answers: answers }, script('game-chat'), true, NOW).hadTheWords, true)
+  for (const [s, sent] of [[script('getting-round-rules'), true], [script('game-chat', false), true], [script('game-chat'), false], [null, true]] as const) {
+    assert.equal(welcomeExtras({ onboarding_answers: answers }, s, sent, NOW).hadTheWords, false)
+  }
+  const free = { trial_ends_at: ago(-96), subscription_status: 'free' }
+  assert.equal(welcomeExtras(free, null, false, NOW).freeUntil, 'Wednesday 6 January')
+  for (const p of [{ ...free, plan_choice: 'founder' }, { ...free, subscription_status: 'active' }, { ...free, trial_ends_at: ago(1) }]) {
+    assert.equal(welcomeExtras(p, null, false, NOW).freeUntil, null)
+  }
+})
+
+test('every welcome: one button, short, no promise of a safe child, no dashes, a subject that fits', () => {
+  const worries = [null, ...Object.values(LABEL), 'my daughter keeps asking for things she has seen other children doing']
+  for (const label of worries) for (const hadTheWords of [false, true]) for (const parentName of ['Sam', null]) {
+    const mail = welcomeEmail({
+      parentName, childName: 'Teo', unsubscribe: 'https://example.com/stop', hadTheWords, freeUntil: 'Wednesday 6 January',
+      worry: label ? { worry: label, title: 'A script', sayThis: 'Phones charge in the kitchen. You have [their thing tomorrow].', sortOrder: 6 } : null,
+    })
+    assert.ok(mail.subject.length <= 50, mail.subject)
+    assert.equal((mail.html.match(/<a /g) ?? []).length, 2, 'one button and the stop link')
+    const text = mail.html.replace(/<[^>]+>/g, ' ').replace(/&[a-z]+;/g, "'").replace(/\s+/g, ' ')
+    assert.ok(text.split(' ').length <= 230, `${text.split(' ').length} words`)
+    assert.doesNotMatch(text + mail.subject, /safe online|[\u2013\u2014]| - /)
+  }
+  assert.equal(worryInSentence('Endless YouTube'), 'endless YouTube')
+  assert.equal(worryInSentence('AI chatbots'), 'AI chatbots')
+  assert.equal(worryInSentence('They get round the rules'), 'getting round the rules')
 })

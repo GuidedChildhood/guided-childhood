@@ -30,7 +30,7 @@ import { comebackUrl, COMEBACK_KEY } from '@/lib/comeback'
 import { getFamilyHandover, offerableChildren, childrenAwaitingApp, phoneAgeBand } from '@/lib/handover/settled'
 import { scriptsOpenTo } from '@/lib/scripts/openable'
 import { worryPath, worryScripts, type EmailConcern, type EmailScript } from '@/lib/email/worry-script'
-import { householdNames } from '@/lib/email/welcome-now'
+import { householdNames, welcomeExtras } from '@/lib/email/welcome-now'
 
 export const dynamic = 'force-dynamic'
 export const maxDuration = 60
@@ -53,6 +53,7 @@ interface ProfileRow {
   trial_ends_at: string | null
   trial_started_at: string | null
   plan_choice: string | null
+  onboarding_answers?: unknown
   open_access_until?: string | null
   subscription_tier: string | null
   email_opt_out: boolean
@@ -99,7 +100,7 @@ async function handler(req: NextRequest) {
   const [{ data: profiles }, { data: log }, { data: children }, { data: firstQuests }, { data: firstSessions }, { data: firstLinks }] = await Promise.all([
     supabase
       .from('profiles')
-      .select('id, email, full_name, created_at, subscription_status, trial_ends_at, trial_started_at, open_access_until, plan_choice, subscription_tier, email_opt_out, onboarding_complete')
+      .select('id, email, full_name, created_at, subscription_status, trial_ends_at, trial_started_at, open_access_until, plan_choice, subscription_tier, email_opt_out, onboarding_complete, onboarding_answers')
       .eq('onboarding_complete', true),
     supabase.from('email_log').select('user_id, email_key, sent_at'),
     // EVERY child, not the primary one. Justin, 18 August 2026: "emails need
@@ -146,12 +147,18 @@ async function handler(req: NextRequest) {
     .filter(pr => daysSince(pr.created_at) <= 7).map(pr => pr.id)
   const concernsByParent = new Map<string, EmailConcern[]>()
   let emailScripts: EmailScript[] = []
+  // Who was emailed their words as they signed up, so the welcome can say so.
+  const hadWords = new Set<string>()
   if (newIds.length > 0) {
     try {
-      const [{ data: cs }, { data: sc }] = await Promise.all([
+      const newEmails = ((profiles ?? []) as { email: string | null; created_at: string }[])
+        .filter(pr => pr.email && daysSince(pr.created_at) <= 7).map(pr => pr.email!.trim().toLowerCase())
+      const [{ data: cs }, { data: sc }, { data: wl }] = await Promise.all([
         supabase.from('concerns').select('id, user_id, slug, label, status, times_flagged').in('user_id', newIds),
         supabase.from('scripts').select('id, sort_order, title, situation, category, stage_id, say_this, starter_set'),
+        supabase.from('lead_email_log').select('email').eq('email_key', 'starter-words').in('email', newEmails),
       ])
+      for (const w of wl ?? []) hadWords.add(w.email as string)
       for (const c of (cs ?? []) as (EmailConcern & { user_id: string })[]) {
         concernsByParent.set(c.user_id, [...(concernsByParent.get(c.user_id) ?? []), c])
       }
@@ -513,7 +520,10 @@ async function handler(req: NextRequest) {
     const tryable = worries[0]?.inApp ? worries[0] : null
 
     if (days <= 2 && !alreadySent(profile.id, 'welcome')) {
-      await deliver(profile.id, profile.email, 'welcome', welcomeEmail({ parentName: greetName, childName, unsubscribe, worry: worries[0] ?? null }), 'welcome', trialKind)
+      await deliver(profile.id, profile.email, 'welcome', welcomeEmail({
+        parentName: greetName, childName, unsubscribe, worry: worries[0] ?? null,
+        ...welcomeExtras(profile, worries[0] ?? null, hadWords.has(profile.email.trim().toLowerCase())),
+      }), 'welcome', trialKind)
     }
 
     // Day 1, how did it go. The morning after the first evening, about the one
