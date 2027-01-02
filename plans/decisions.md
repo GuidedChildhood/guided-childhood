@@ -298,3 +298,12 @@ From 13 the sleep spot is chosen together. PR 2201.
 Justin: "Can you auto send this". Once ever, a week after the last "what stopped
 you" ask, to a parent who never started. It keeps the one a week rule and the stop
 link, and skips test addresses. `lib/founding-note-send.ts`. No migration.
+
+## 2 January 2027, ten tonight sheets, one for each of parents' ten hardest screen moments
+
+Two printed pages from the guide's own answer: the words and five steps in
+front, one UK figure and the research on the back, with what it does not show
+beside what it does. No "neuroscience fix" is claimed, because we found none
+proven. Free with no email, then the stage check. `lib/problem-sheets`,
+`/free/tonight-sheets`. Plan: `plans/2027-01-02-tonight-sheets-plan.md`. No
+migration.

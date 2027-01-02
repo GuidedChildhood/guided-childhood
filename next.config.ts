@@ -14,6 +14,7 @@ const nextConfig: NextConfig = {
   outputFileTracingIncludes: {
     '/api/phone-plan': ['./assets/fonts/**/*', './assets/pdf/**/*', './public/digi-squad/friends/**/*'],
     '/api/phone-plan/pdf': ['./assets/fonts/**/*', './assets/pdf/**/*', './public/digi-squad/friends/**/*'],
+    '/api/tonight-sheet/[slug]': ['./assets/fonts/**/*', './assets/pdf/**/*', './public/digi-squad/friends/**/*'],
   },
   // The schools product moved to its own app at the split cutover
   // (plans/split-plan.md step 7). Old links land on the schools site.
