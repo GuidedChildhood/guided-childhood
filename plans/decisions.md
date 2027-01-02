@@ -256,3 +256,11 @@ Plan: plans/2026-12-31-hero-says-what-plan.md.
 
 ## 2027-01-01 Never ask twice is a step in the skills
 Closing a session now saves every correction Justin made, repeats are logged and count as a Friday failure, replies start from `tools/comment-history.mjs`, and changed skills get the intern test. One reason: a rule only holds once it is written where the job reads it. Detail: plans/2027-01-01-never-ask-twice-plan.md.
+## 2 January 2027, the welcome goes the moment setup finishes
+
+The route written for this in September never sent one: the database refused its
+"sent" row and the code read that as already sent, so every welcome waited for
+the 08:00 run. It now writes with the service role, and a failed send is left
+for that run. A parent who typed their email was sent their words at that step,
+so their welcome still waits for the morning, never two in a minute. Google and
+Apple sign ups hear straight away. No migration. `lib/email/welcome-now.ts`.
