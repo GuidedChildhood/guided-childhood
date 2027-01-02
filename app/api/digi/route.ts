@@ -35,6 +35,7 @@ import type { AgeBand as HorizonBand } from '@/lib/content/stages'
 import { STATIC_SYSTEM } from '@/lib/digi/system'
 import { PRECEDENCE_RULES } from '@/lib/digi/precedence'
 import { CLAIM_STAYS_A_CLAIM } from '@/lib/digi/memory-rules'
+import { warnDigiRefused } from '@/lib/ops/digi-refused'
 import { loadLearnedRules } from '@/lib/digi/learned-rules'
 import { casebookFor } from '@/lib/digi/casebook'
 import { schoolSubjectFor, learningContextFor, learningRules } from '@/lib/learning/digi-context'
@@ -1114,6 +1115,8 @@ When a parent asks whether or for how long their child should use any device, do
     })
   } catch (err) {
     const status = err instanceof Anthropic.APIError ? err.status : null
+    // To Justin only, when the bill has switched DiGi off. The parent's line is unchanged.
+    after(() => warnDigiRefused(err))
     return NextResponse.json({ error: status === 429 || status === 529 ? BUSY_ERROR : WARM_ERROR }, { status: 503 })
   }
   // The await above resolves when Anthropic starts sending, so this is time to
