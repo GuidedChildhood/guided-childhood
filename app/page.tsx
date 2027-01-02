@@ -1012,7 +1012,7 @@ export default function HomePage() {
 
             <div className="ft-tools">
               <div className="ft-label">Tools</div>
-              {[['Free Trial', '/starter-pack'], ['Digital Health Check', 'https://www.guidedchildhood.com/digitalwellbeing'], ['Ask DiGi', '/starter-pack'], ['For Schools', 'https://schools.guidedchildhood.com'], ['Parent pack for schools', '/schools/parent-pack'], ['Five questions before a screen', '/five-questions'], ['Free family week pack', '/free/family-week'], ['DiGi and the Planet Friends', '/digi-squad'], ['The evidence', '/evidence'], ['Pricing', '#pricing']].map(([label, href]) => (
+              {[['Free Trial', '/starter-pack'], ['Digital Health Check', 'https://www.guidedchildhood.com/digitalwellbeing'], ['Ask DiGi', '/starter-pack'], ['For Schools', 'https://schools.guidedchildhood.com'], ['Parent pack for schools', '/schools/parent-pack'], ['What to say: the scripts', '/scripts'], ['Family screen agreement', '/agreement'], ['Free printables', '/free'], ['The child app', '/kids-app'], ['Five questions before a screen', '/five-questions'], ['Free family week pack', '/free/family-week'], ['DiGi and the Planet Friends', '/digi-squad'], ['The evidence', '/evidence'], ['Pricing', '#pricing']].map(([label, href]) => (
                 <div key={label}>
                   <Link
                     href={href}
