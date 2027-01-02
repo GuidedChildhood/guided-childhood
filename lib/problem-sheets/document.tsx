@@ -61,6 +61,11 @@ function Figure({ figure, tone }: { figure: SheetFigure; tone: string }) {
 /** The size the script can be set at and still leave the steps their room. */
 const sayFont = (t: string) => t.length < 190 ? 17 : t.length < 260 ? 15.5 : t.length < 330 ? 14 : t.length < 430 ? 13.3 : 11.6
 
+// On a screen, every address and number in the red box is one tap away.
+const REACH = /(ceop\.police\.uk|childline\.org\.uk\/remove|iwf\.org\.uk|0800[ \u00a0]1111|0808[ \u00a0]808[ \u00a0]8000|\b999\b|\b111\b)/
+const tappable = (t: string) => t.split(REACH).map((bit, i) => i % 2
+  ? <Link key={i} src={/[a-z]/.test(bit) ? `https://www.${bit}` : `tel:${bit.replace(/\D/g, '')}`} style={{ color: C.ink, fontWeight: 800, textDecoration: 'none' }}>{bit}</Link>
+  : bit)
 const NIGHTS = [1, 2, 3, 4, 5, 6, 7]
 
 export function ProblemSheetDocument({ sheet }: { sheet: ProblemSheet }) {
@@ -161,16 +166,18 @@ export function ProblemSheetDocument({ sheet }: { sheet: ProblemSheet }) {
         </View>
 
         <View style={{ flexGrow: 1, justifyContent: 'space-between', paddingTop: 4, paddingBottom: 6 }}>
-        <View style={{ flexDirection: 'row' }} wrap={false}>
+        <View wrap={false}>
+        <View style={{ flexDirection: 'row' }}>
           <View style={{ flex: 1, marginRight: 20 }}>
             <Text style={s.h2}>What the research supports</Text>
             <Text style={{ fontSize: 10.5, marginTop: 3 }}>{sheet.science.works}</Text>
-            <Text style={{ fontSize: 9, color: C.inkSoft, marginTop: 2 }}>{sheet.science.worksSource}</Text>
           </View>
           <View style={{ flex: 1 }}>
             <Text style={s.h2}>What it does not show</Text>
             <Text style={{ fontSize: 10.5, marginTop: 3 }}>{sheet.science.limit}</Text>
           </View>
+        </View>
+        <Text style={{ fontSize: 9, color: C.inkSoft, marginTop: 3 }}>{sheet.science.worksSource}</Text>
         </View>
 
         <View>
@@ -205,7 +212,7 @@ export function ProblemSheetDocument({ sheet }: { sheet: ProblemSheet }) {
               <>
                 <Text style={s.h2}>If it is more serious</Text>
                 {sheet.science.help.map(h => (
-                  <Text key={h.when} style={{ fontSize: 10, lineHeight: 1.34, marginTop: 3.5 }}><Text style={{ fontWeight: 800, color: C.danger }}>{`${h.when}: `}</Text>{h.go}</Text>
+                  <Text key={h.when} style={{ fontSize: 10, lineHeight: 1.34, marginTop: 3.5 }}><Text style={{ fontWeight: 800, color: C.danger }}>{`${h.when}: `}</Text>{tappable(h.go)}</Text>
                 ))}
               </>
             ) : sheet.follow === 'nights' ? (

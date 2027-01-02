@@ -125,9 +125,9 @@ export const SCIENCE: Record<string, SheetScience> = {
     worksSource: 'McGuire and others, European Journal of Psychotraumatology, 2019.', // abstract
     limit: 'Those studies were of real events, not things seen on a screen, and about one child in eight found the talk hard. Staying calm and letting them lead is our judgement.',
     help: [
-      { when: 'Life at risk', go: 'call 999.' },
+      { when: 'Life at risk', go: 'call 999. Childline, for your child: 0800 1111.' },
       { when: 'Suicide or self harm', go: 'call 111 and choose mental health, any hour. In Northern Ireland, Lifeline is 0808 808 8000.' },
-      { when: 'For your child to call', go: 'Childline, free, 0800 1111.' },
+      { when: 'A sexual image of a child', go: 'report it at iwf.org.uk.' },
     ],
   },
   'child-got-round-parental-controls': {

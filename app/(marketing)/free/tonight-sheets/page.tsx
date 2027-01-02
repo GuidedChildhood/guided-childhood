@@ -30,10 +30,14 @@ const CSS = `
 .ts-body { flex: 1; min-width: 0; }
 .ts-title { font-family: var(--font-display); font-weight: 900; font-size: var(--text-lg); line-height: 1.2; margin: 0 0 2px; color: var(--ink); }
 .ts-last { padding: 22px 4px 0; }
+@media (max-width: 600px) {
+  /* After the tap, the next step runs the full width of the card. */
+  .ts-tile [role=status] > div { margin-left: -120px; }
+}
 @media (min-width: 601px) {
   .ts-grid { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; align-items: start; }
   .ts-tile { flex-direction: column; gap: 12px; }
-  .ts-pic { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: top; border-radius: 8px; }
+  .ts-pic { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; border-radius: 8px; }
   .ts-body { width: 100%; }
   .ts-title { min-height: 2.4em; display: flex; align-items: flex-end; }
   .ts-last { grid-column-end: span 2; align-self: center; padding: 12px 20px; }

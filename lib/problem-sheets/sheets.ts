@@ -42,7 +42,7 @@ export const sheetFilename = (slug: string) => `guided-childhood-${slug}.pdf`
 /** Straight quotes become printed ones, and no line ends on one short word or
  *  parts a number from its "year". The words are untouched. */
 const curl = (t: string) => t
-  .replace(/ (\S{1,10})$/, '\u00a0$1').replace(/(\d) (year)/g, '$1\u00a0$2')
+  .replace(/ (\S{1,15})$/, '\u00a0$1').replace(/(\d) (year)/g, '$1\u00a0$2')
   .replace(/(^|[\s(])'/g, '$1\u2018').replace(/'/g, '\u2019')
   .replace(/(^|[\s(])"/g, '$1\u201c').replace(/"/g, '\u201d')
 const both = <T extends object>(rows: T[]) =>
