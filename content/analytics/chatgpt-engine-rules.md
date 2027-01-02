@@ -63,7 +63,7 @@ e. Facebook. Upload natively with the Facebook caption in the document. Never cr
 
 f. YouTube Shorts. Copies only, of the piece the document names. No original Shorts.
 
-g. Trial Reels. If Metricool can post an Instagram Trial Reel, say so in the log and use it for pieces marked Trial. If it cannot, list those pieces for Justin with the words ready, because he posts them from his phone.
+g. Trial Reels. Every new Instagram Reel is booked as a Trial Reel first (Justin, 2 January 2027). Metricool can do it: the Instagram type is TRIAL_REEL and it needs a video. Only book a piece Justin has approved. Leave automatic sharing to followers off. If the account refuses, say so in the log and list the piece for Justin to post from his phone. Anything already booked stays as it is. After about 24 hours log average watch time, sends, likes and reach. Share to followers only when watch time and sends per reach both beat the median of our last ten Reels. If not, ask Claude for a new hook. Never repost the losing version, and never repost another creator's work.
 
 h. AI label. A piece whose document says AI voice gets the platform's AI generated label switched on. If the label cannot be set through Metricool, hold it and say so.
 
