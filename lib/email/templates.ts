@@ -832,6 +832,37 @@ export function magnetEmail(params: {
   }
 }
 
+// The family phone plan (2 January 2027), asked for on the stage check result
+// or /free/phone-plan. The plan itself is the attached PDF. No child's name in
+// here, ever: the name box is typed by whoever holds the form, so it only ever
+// reaches the sheet, never an inbox's words (same rule as starterWordsEmail).
+export function phonePlanEmail(params: {
+  stageName: string
+  ages: string
+  consented: boolean
+  /** Where it was asked for: the result page has done the stage check already. */
+  from: 'result' | 'free'
+  cta: string
+  unsubscribe: string
+}): EmailContent {
+  return {
+    subject: 'Your family phone plan',
+    html: wrapper(
+      heading('Here is your family phone plan.') +
+      p(`It is attached as a PDF, made to print and put on the fridge. Every line in it comes from the Guided Childhood pathway for the ${params.stageName} stage (${params.ages.charAt(0).toLowerCase() + params.ages.slice(1)}).`) +
+      p('<strong>Start with page 2 tonight.</strong> It has the words to say. Then agree page 1 together, and both sign it.') +
+      (params.consented
+        ? p('You said yes to an idea to try at home. One a week at most, and the stop link is at the bottom of every one.')
+        : '') +
+      p('When you want the plan to keep going, the app turns it into ten minute lessons, the words for the hard nights and a check in that shows what is getting better.') +
+      button(params.from === 'free' ? 'Take the stage check' : 'Start free', params.cta),
+      params.unsubscribe,
+      'You get this because you asked for your family phone plan.',
+      'Your plan is attached, ready to print.',
+    ),
+  }
+}
+
 // The series length in words, for the line under the download.
 function seriesCount(n: number): string {
   return ['Three', 'Four', 'Five'][n - 3] ?? String(n)

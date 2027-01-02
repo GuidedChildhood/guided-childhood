@@ -21,6 +21,12 @@ export const metadata: Metadata = pageMetadata({
 })
 
 const NEWSPAPERS = [
+  // The family phone plan (2 January 2027): made for the child's stage, so it
+  // leads the page. Not a newspaper, but the same full size tile.
+  {
+    href: '/free/phone-plan', img: '/printables/free/phone-plan-stage-2.png',
+    title: 'Your family phone plan', sub: 'What to agree now, where phones sleep and what comes next, for your child\u2019s age. Ages 4 to 16.',
+  },
   {
     href: '/free/guided-times', img: '/printables/free/guided-times-1-taster-p1.png',
     title: 'The Guided Times, the free taster', sub: 'Four pages of our Christmas newspaper for kids: a new screen ID card, puzzles and the Christmas morning plan. Ages 6 to 11.',

@@ -38,7 +38,9 @@ export async function GET(req: NextRequest) {
   const addr = sealed ?? (legacy && token && token === starterCtaToken(legacy) ? legacy : '')
 
   const n = req.nextUrl.searchParams.get('n')
-  const utm = isNoteKey(n) ? `?utm_source=email&utm_medium=note&utm_campaign=${n}` : ''
+  const utm = isNoteKey(n) ? `?utm_source=email&utm_medium=note&utm_campaign=${n}`
+    : n === 'phone-plan' ? '?utm_source=email&utm_medium=plan&utm_campaign=family-phone-plan'
+    : ''
   const pack = NextResponse.redirect(`${APP}/starter-pack${utm}`, 302)
   const home = NextResponse.redirect(`${APP}/dashboard`, 302)
 
