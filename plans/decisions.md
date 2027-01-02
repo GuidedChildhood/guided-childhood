@@ -287,3 +287,11 @@ The Friday board now reads the answers: two parents with one reason make a task.
 Justin: "Can you auto send this". Once ever, a week after the last "what stopped
 you" ask, to a parent who never started. It keeps the one a week rule and the stop
 link, and skips test addresses. `lib/founding-note-send.ts`. No migration.
+
+## 2 January 2027, Justin is emailed when the API bill stops DiGi
+
+Justin: warn him, and do not change what parents are told. When DiGi's chat is
+refused for the spending limit, credit or the key, he gets one email, at most
+every twelve hours. Parents keep the same "ask again" line. It comes after the
+limit is hit; the early warning is still the Console alert only he can set.
+`lib/ops/digi-refused.ts`. No migration.
