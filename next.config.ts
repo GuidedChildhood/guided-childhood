@@ -6,6 +6,14 @@ const nextConfig: NextConfig = {
   // The shared package ships as plain TypeScript (no build step), so Next
   // compiles it alongside the app. Both apps carry this same line.
   transpilePackages: ['@gc/shared'],
+  // The family phone plan PDF (lib/phone-plan): react-pdf runs as plain Node,
+  // not bundled, and its fonts are read from assets/fonts at request time, so
+  // they are traced into the two routes that render it.
+  serverExternalPackages: ['@react-pdf/renderer'],
+  outputFileTracingIncludes: {
+    '/api/phone-plan': ['./assets/fonts/**/*'],
+    '/api/phone-plan/pdf': ['./assets/fonts/**/*'],
+  },
   // The schools product moved to its own app at the split cutover
   // (plans/split-plan.md step 7). Old links land on the schools site.
   //

@@ -29,6 +29,7 @@ import { ownLines } from '@/lib/concerns/normalise'
 import MethodIcon, { METHOD, type MethodId } from '@/components/starter/MethodIcon'
 import { termTimeDailyMinutes, termTimeBaseMinutes } from '@/lib/quests/screen-balance'
 import { MockJars } from './Mocks'
+import PhonePlanOffer from '@/components/phone-plan/PhonePlanOffer'
 
 if (typeof window !== 'undefined') {
   gsap.registerPlugin(ScrollTrigger)
@@ -562,6 +563,16 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
             </span>
             <span aria-hidden style={{ fontSize: 'var(--text-lg)', color: 'var(--ink-muted)', transform: whole ? 'rotate(90deg)' : 'none' }}>›</span>
           </button>
+        )}
+        {/* ── THE FAMILY PHONE PLAN (2 January 2027) ─────────────────────
+            The free thing this page gives away: this stage as a printable,
+            with the child's name on it, emailed or downloaded. Under the one
+            real button, never in place of it, and not for a parent whose
+            worry tripped the risk gate, whose page leads with help. */}
+        {!helpFirst && (
+          <div id="ready-phone-plan" style={{ ...SECTION, marginTop: 28 }}>
+            <PhonePlanOffer stageId={stage.id} childName={childName || undefined} email={email} from="result" />
+          </div>
         )}
         {(helpFirst || whole) && (
           <div id="ready-whole">

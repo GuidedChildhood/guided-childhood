@@ -73,6 +73,8 @@ export function track(event: 'account_created' | 'account_email_saved'): void
 export function track(event: 'account_error', props: { kind: (typeof ACCOUNT_ERROR_KINDS)[number] }): void
 export function track(event: 'link_click', props: { to?: string; label?: string }): void
 export function track(event: 'mini_check_done', props: { app: string }): void
+export function track(event: 'phone_plan_emailed', props: { from: 'result' | 'free'; consent: boolean }): void
+export function track(event: 'phone_plan_downloaded', props: { from: 'result' | 'free' }): void
 export function track(event: string, props?: Record<string, unknown>) {
   if (!KEY || !isTrackedPath(window.location.pathname)) return
   // The stage check reports its step from an effect that can run twice for
