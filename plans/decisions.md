@@ -279,3 +279,9 @@ sends each from his own inbox. `plans/2027-01-02-ask-what-stopped-plan.md`.
 Every answer a parent gives on /tell-us is also emailed to Justin, with Reply
 going to the parent: he had never seen one (push and admin page only).
 The Friday board now reads the answers: two parents with one reason make a task.
+
+## 2 January 2027, the app sends that note itself
+
+Justin: "Can you auto send this". Once ever, a week after the last "what stopped
+you" ask, to a parent who never started. It keeps the one a week rule and the stop
+link, and skips test addresses. `lib/founding-note-send.ts`. No migration.

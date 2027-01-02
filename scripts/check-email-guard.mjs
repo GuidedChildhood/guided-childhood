@@ -345,6 +345,8 @@ for (const file of Object.keys(ALLOWED_OPT_OUTS)) {
     /'lead-ask-1' \| 'lead-ask-2' \| null/.test(asks))
   check('the ask kind is sent only from the stalled ask cron, twice',
     [...askRoute.matchAll(/kind: 'ask'/g)].length === 2)
+  check('and the note after them keeps the one a week rule',
+    /key: FOUNDING_NOTE_KEY \}\)/.test(askRoute))
 }
 
 // ── AND THE DEFAULT IS THE SAFE ONE ─────────────────────────────────────────
