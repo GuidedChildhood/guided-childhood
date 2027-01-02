@@ -49,7 +49,7 @@ const SCREENS_OFF: Clause = {
   ],
 }
 
-const DEVICE_SLEEP: Clause = {
+export const DEVICE_SLEEP: Clause = {
   key: 'device-sleep',
   title: 'Where devices sleep',
   why: 'A device in the bedroom overnight gets used overnight. Grown ups follow this one too.',

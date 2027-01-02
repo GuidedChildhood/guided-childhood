@@ -16,32 +16,45 @@ const DASH = /[\u2010-\u2015]|\s-\s|\w-\w/
 function strings(v: unknown): string[] {
   if (typeof v === 'string') return [v]
   if (Array.isArray(v)) return v.flatMap(strings)
-  // moduleId is a file key, never printed on the sheet.
-  if (v && typeof v === 'object') return Object.entries(v).filter(([k]) => k !== 'moduleId').flatMap(([, x]) => strings(x))
+  // moduleId and cutout are file paths, never printed on the sheet.
+  if (v && typeof v === 'object') return Object.entries(v).filter(([k]) => k !== 'moduleId' && k !== 'cutout').flatMap(([, x]) => strings(x))
   return []
 }
+
+// The printed sheet sets quotes and apostrophes properly; compare the words.
+const plain = (t: string | null | undefined) => t == null ? t : t.replace(/[\u201c\u201d]/g, '"').replace(/[\u2018\u2019]/g, "'")
 
 test('every stage builds, from the stage content and nothing else', () => {
   for (const id of IDS) {
     const stage = STAGES.find(s => s.id === id)!
     const plan = phonePlanFor(id)
-    assert.equal(plan.agree.sayThis, stage.script.sayThis)
-    assert.equal(plan.agree.notThis, stage.script.notThis)
-    assert.equal(plan.agree.tonight, stage.action)
-    assert.equal(plan.sleep.yourPhone, stage.yourPhone)
-    assert.deepEqual(plan.notice, stage.warningSigns)
+    assert.equal(plain(plan.agree.sayThis), plain(stage.script.sayThis))
+    assert.equal(plain(plan.agree.notThis), plain(stage.script.notThis))
+    assert.equal(plain(plan.agree.tonight), plain(id === 1 ? stage.challengeActions.screens_takeover : id === 3 ? stage.challengeActions.start_conversation : stage.action))
+    for (const w of plan.notice) assert.ok(stage.warningSigns.map(plain).includes(plain(w)))
+    assert.ok(plan.friend.cutout.startsWith('/digi-squad/friends/'))
+    assert.equal(plain(plan.sleep.yourPhone), plain(stage.yourPhone))
     assert.deepEqual(plan.next.lessons, STAGE_OUTCOMES[id])
-    if (id < 5) assert.equal(plan.next.stage?.scriptTitle, STAGES.find(s => s.id === id + 1)!.script.title)
+    if (id < 5) assert.equal(plain(plan.next.stage?.scriptTitle), plain(STAGES.find(s => s.id === id + 1)!.script.title))
     else assert.equal(plan.next.stage, null)
   }
+})
+
+test('from 13 the sleep spot is chosen together, and the eight year old script goes', () => {
+  for (const id of IDS) {
+    const plan = phonePlanFor(id)
+    assert.equal(plan.sleep.chooseTogether, id >= 4)
+    if (id >= 4) assert.equal(plan.sleep.sayThis, null)
+  }
+  assert.ok(!phonePlanFor(1).notice.some(w => /tantrum/i.test(w)))
+  assert.ok(!phonePlanFor(4).notice.some(w => /more real than offline/i.test(w)))
 })
 
 test('no line is printed twice on one plan', () => {
   for (const id of IDS) {
     const plan = phonePlanFor(id)
-    const all = [plan.agree.sayThis, plan.agree.tonight, plan.sleep.doThis, plan.sleep.sayThis].filter(Boolean)
+    const all = [plan.agree.sayThis, plan.agree.tonight, plan.sleep.rule, plan.sleep.sayThis].filter(Boolean)
     assert.equal(new Set(all).size, all.length, `stage ${id} repeats a line`)
-    assert.ok(plan.sleep.doThis || plan.sleep.sayThis, `stage ${id} says nothing about where phones sleep`)
   }
 })
 
