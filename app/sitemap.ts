@@ -34,6 +34,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/free', priority: 0.6, changeFrequency: 'weekly' },
     { path: '/free/planet-post', priority: 0.5, changeFrequency: 'monthly' },
     { path: '/free/family-week', priority: 0.5, changeFrequency: 'monthly' },
+    { path: '/free/phone-plan', priority: 0.6, changeFrequency: 'monthly' },
+    { path: '/free/tonight-sheets', priority: 0.6, changeFrequency: 'monthly' },
     { path: '/free/guided-times', priority: 0.5, changeFrequency: 'monthly' },
     { path: '/guides', priority: 0.7, changeFrequency: 'weekly' },
     // Where the parent emails about the child's app and the family agreement

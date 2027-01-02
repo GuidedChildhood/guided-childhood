@@ -116,6 +116,7 @@ const ALLOWED_OPT_OUTS = {
   // A parent is waiting for this one right now.
   'app/api/starter/lead/route.ts': 'transactional',      // the words, when they tap Email me my plan, once per address
   'app/api/magnet/route.ts': 'transactional',            // the file they just asked for
+  'app/api/phone-plan/route.ts': 'transactional',       // the family phone plan they just asked for, once per address per stage
   'app/api/school/remind/route.ts': 'transactional',     // a reminder they set up, about tomorrow
   'app/api/school/connect/email-me/route.ts': 'transactional', // the connect steps they just asked us to email
   // The heads up before one of the six heaviest lessons a child started alone

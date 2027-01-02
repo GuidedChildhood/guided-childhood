@@ -150,11 +150,14 @@
     "app-handoff-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/app-safety/handoff.test.ts lib/seo/stage-start.test.ts lib/video/human.test.ts",
     "job-suggestions-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/quests/job-suggestions.test.ts",
     "ai-visibility": "NODE_USE_ENV_PROXY=1 node scripts/ai-visibility.mjs",
-    "ai-visibility-test": "node --test scripts/lib/ai-visibility.test.mjs"
+    "ai-visibility-test": "node --test scripts/lib/ai-visibility.test.mjs",
+    "phone-plan-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/phone-plan/content.test.ts",
+    "tonight-sheet-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/problem-sheets/sheets.test.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.104.1",
     "@gc/shared": "file:./shared",
+    "@react-pdf/renderer": "^4.9.2",
     "@supabase/ssr": "^0.12.0",
     "@supabase/supabase-js": "^2.108.1",
     "@vercel/speed-insights": "2.1.0",

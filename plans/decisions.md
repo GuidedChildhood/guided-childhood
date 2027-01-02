@@ -282,6 +282,17 @@ Every answer a parent gives on /tell-us is also emailed to Justin, with Reply
 going to the parent: he had never seen one (push and admin page only).
 The Friday board now reads the answers: two parents with one reason make a task.
 
+## 2 January 2027, the family phone plan is a two page PDF from the stage check
+
+The result page and /free/phone-plan offer a plan with the child's first name
+on it: a fridge sheet and a page of words for the grown up. Every line comes
+from the stage content, nothing new is written. Built with @react-pdf/renderer
+on the server, with no browser. The consent box is unticked and the plan goes
+either way; only a tick enters nurture (source in migration 446, applied 2 January).
+From 13 the sleep spot is chosen together. PR 2201.
+  Redesigned the same day after laying it beside Sesame Workshop’s guide: page one is the
+  family’s own promises (never the parent’s instructions), colour to the paper’s edge, and
+  fillable on a phone. A new tick also lifts an old unsubscribe.
 ## 2 January 2027, the app sends that note itself
 
 Justin: "Can you auto send this". Once ever, a week after the last "what stopped
@@ -295,3 +306,11 @@ refused for the spending limit, credit or the key, he gets one email, at most
 every twelve hours. Parents keep the same "ask again" line. It comes after the
 limit is hit; the early warning is still the Console alert only he can set.
 `lib/ops/digi-refused.ts`. No migration.
+## 2 January 2027, ten tonight sheets, one for each of parents' ten hardest screen moments
+
+Two printed pages from the guide's own answer: the words and five steps in
+front, one UK figure and the research on the back, with what it does not show
+beside what it does. No "neuroscience fix" is claimed, because we found none
+proven. Free with no email, then the stage check. `lib/problem-sheets`,
+`/free/tonight-sheets`. Plan: `plans/2027-01-02-tonight-sheets-plan.md`. No
+migration.
