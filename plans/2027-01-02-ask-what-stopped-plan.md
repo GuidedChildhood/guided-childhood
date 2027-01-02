@@ -61,3 +61,11 @@ no real parent has answered yet.
 Replies, and how many start the days and open the app on a second day. Look on
 16 January. If nobody starts, the next step is a phone call or a parent we can
 sit beside, not a fourth email.
+
+## Later the same day: the app sends it
+Justin: "Can you auto send this". The daily stalled-ask job sends the note once,
+a week after ask-3, to a parent who never started, under 75 days old, with no
+plus in the address, who has not answered, paid, opted out or had it already. It
+keeps the one a week rule, so it waits if they had any email in the last six
+days. Replies go to the address all our emails come from. The Families page
+shows who the app is writing to and has no button for them.
