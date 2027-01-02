@@ -9,7 +9,7 @@
 | Music | Our own, `music-ren-style-66`. Not the claimed Pixabay track |
 | Outlier check | None found with view counts we could read, so this film is a guess and is judged as one |
 | Free step | The stage check |
-| Status | Draft. Not booked. Needs Justin's yes |
+| Status | Approved by Justin, 2 January 2027. ChatGPT books it, not before 4 February |
 | Post as | Instagram Trial Reel, automatic sharing off |
 
 ## On screen
@@ -64,7 +64,13 @@ Which of the three would be hardest in your house?
 
 - The plan went live on 2 January 2027 (pull request 2201).
 - Make two film links in Admin: `phone-plan` and `phone-plan-fb`. Until then the link still opens the stage check, but nobody is counted.
-- PLAN needs someone, or an Instagram automatic reply, to answer with `guidedchildhood.com/free/phone-plan`. If nothing is set up, take that line out.
+- Justin answers PLAN himself, by hand. The reply to paste:
+
+> Here you go: guidedchildhood.com/free/phone-plan
+>
+> Pick your child's age and it makes your two pages. Fill it in together before the phone arrives if you can. If you get stuck on any of it, message me back.
+>
+> Justin
 - The 30 day test runs 5 January to 3 February and takes no extra pieces, and 4 January already has two Instagram posts. So this goes out from 4 February.
 
 ## Log it
