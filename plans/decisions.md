@@ -279,3 +279,12 @@ sends each from his own inbox. `plans/2027-01-02-ask-what-stopped-plan.md`.
 Every answer a parent gives on /tell-us is also emailed to Justin, with Reply
 going to the parent: he had never seen one (push and admin page only).
 The Friday board now reads the answers: two parents with one reason make a task.
+
+## 2 January 2027, the family phone plan is a two page PDF from the stage check
+
+The result page and /free/phone-plan offer a plan with the child's first name
+on it: a fridge sheet and a page of words for the grown up. Every line comes
+from the stage content, nothing new is written. Built with @react-pdf/renderer
+on the server, with no browser. The consent box is unticked and the plan goes
+either way; only a tick enters nurture (source in migration 446, not applied).
+From 13 the sleep spot is chosen together. PR 2201.
