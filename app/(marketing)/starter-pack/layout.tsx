@@ -7,7 +7,7 @@ import { pageMetadata } from '@/lib/seo/meta'
 // only names it; it renders nothing of its own.
 export const metadata: Metadata = pageMetadata({
   title: 'Free screen time plan for your child\'s age',
-  description: 'The Guided Childhood stage check is a free screen time plan for your child\'s age. Answer three questions and you see the words to use tonight and the plan, before you sign up.',
+  description: 'The Guided Childhood stage check is a free screen time plan for your child\'s age. Three questions, then the words to use tonight, before you sign up.',
   path: '/starter-pack',
 })
 
