@@ -11,6 +11,7 @@ import path from 'path'
 import { Document, Page, View, Text, Svg, Rect, Circle, Path, Image, Link, TextInput, Checkbox, renderToBuffer } from '@react-pdf/renderer'
 import { BRAND_NAME, BRAND_DOMAIN } from '@gc/shared/brand'
 import { SITE_URL } from '@/lib/config/site'
+import { STAGE_CHECK_HOOK } from '@/lib/content/guides'
 import { registerFonts, C, STAGE, M, PW, s, FIELD, Masthead, Cross, Qr } from '@/lib/phone-plan/document'
 import { Prop } from './props'
 import type { ProblemSheet, SheetFigure } from './sheets'
@@ -36,14 +37,13 @@ function People({ lit, of, tone }: { lit: number; of: number; tone: string }) {
 
 /** Two or three bars with their number on the end. */
 function Bars({ rows, tone }: { rows: { label: string; value: number; shown: string }[]; tone: string }) {
-  const max = Math.max(...rows.map(r => r.value))
   return (
     <View style={{ width: 230 }}>
       {rows.map((r, i) => (
         <View key={r.label} style={{ marginBottom: 5 }}>
           <Text style={{ fontSize: 9.5, fontWeight: 600 }}>{r.label}</Text>
           <View style={{ flexDirection: 'row', alignItems: 'center' }}>
-            <Svg width={170} height={13} viewBox="0 0 170 13"><Rect x={0} y={1} width={Math.max(8, 170 * r.value / max)} height={11} rx={5.5} ry={5.5} fill={tone} fillOpacity={i === 0 ? 1 : 0.35} /></Svg>
+            <Svg width={170} height={13} viewBox="0 0 170 13"><Rect x={0} y={1} width={170} height={11} rx={5.5} ry={5.5} fill={tone} fillOpacity={0.14} /><Rect x={0} y={1} width={170 * r.value / 100} height={11} rx={5.5} ry={5.5} fill={tone} fillOpacity={i === 0 ? 1 : 0.55} /></Svg>
             <Text style={{ fontWeight: 900, fontSize: 12, marginLeft: 6 }}>{r.shown}</Text>
           </View>
         </View>
@@ -59,7 +59,7 @@ function Figure({ figure, tone }: { figure: SheetFigure; tone: string }) {
 }
 
 /** The size the script can be set at and still leave the steps their room. */
-const sayFont = (t: string) => t.length < 190 ? 17 : t.length < 260 ? 15.5 : t.length < 330 ? 14 : t.length < 430 ? 12.8 : 11.6
+const sayFont = (t: string) => t.length < 190 ? 17 : t.length < 260 ? 15.5 : t.length < 330 ? 14 : t.length < 430 ? 13.3 : 11.6
 
 const NIGHTS = [1, 2, 3, 4, 5, 6, 7]
 
@@ -67,9 +67,12 @@ export function ProblemSheetDocument({ sheet }: { sheet: ProblemSheet }) {
   registerFonts()
   const tone = STAGE[sheet.tone]
   const url = `${SITE_URL}/guides/${sheet.slug}?utm_source=sheet&utm_medium=print`
-  const footer = (
+  const stageUrl = `${SITE_URL}/starter-pack?utm_source=sheet&utm_medium=print&utm_campaign=${sheet.slug}`
+  const footer = (next = false) => (
     <View style={s.foot} fixed>
-      <Text>{`${BRAND_DOMAIN}, for ${sheet.ages.toLowerCase()}`}</Text>
+      {next
+        ? <Link src={stageUrl} style={{ fontFamily: 'Nunito', fontSize: 10, fontWeight: 800, color: C.ink, textDecoration: 'none' }}>{`${STAGE_CHECK_HOOK} ${BRAND_DOMAIN}/starter-pack`}</Link>
+        : <Text style={{ fontSize: 9 }}>{`${BRAND_DOMAIN}, for ${sheet.ages.toLowerCase()}`}</Text>}
       <Text render={({ pageNumber, totalPages }) => `${pageNumber} of ${totalPages}`} />
     </View>
   )
@@ -85,26 +88,27 @@ export function ProblemSheetDocument({ sheet }: { sheet: ProblemSheet }) {
         <View style={{ position: 'absolute', left: 0, top: 0, width: PW, height: 330 }}>
           <Svg width={PW} height={330} viewBox={`0 0 ${PW} 330`}>
             <Path d={`M0 0 H${PW} V270 C500 312 400 306 300 292 C200 278 100 272 0 290 Z`} fill={tone.bold} />
-            <Circle cx={478} cy={134} r={96} fill={C.white} fillOpacity={0.45} />
+            <Circle cx={480} cy={150} r={86} fill={C.white} fillOpacity={0.45} />
           </Svg>
           <Image src={friend} style={{ position: 'absolute', left: 384, top: 48, width: 200, height: 200 }} />
           <View style={{ position: 'absolute', left: 364, top: 116, width: 76, height: 76, borderRadius: 38, backgroundColor: C.white, borderWidth: 1.8, borderColor: C.ink, alignItems: 'center', justifyContent: 'center', transform: 'rotate(-7deg)' }}>
             <Prop slug={sheet.slug} size={48} />
           </View>
         </View>
-        {footer}
+        {footer()}
         <View style={{ height: 782 - M }}>
         <Masthead right={sheet.ages} ink={tone.text} />
         <View style={{ height: 132, justifyContent: 'center' }}>
-          <Text style={{ fontWeight: 900, fontSize: sheet.title.length > 26 ? 32 : 37, lineHeight: 1.04, letterSpacing: -1.1, width: 325 }}>{sheet.title}</Text>
+          <Text style={{ fontWeight: 900, fontSize: 33, lineHeight: 1.04, letterSpacing: -1.1, width: 325 }}>{sheet.title}</Text>
           <Text style={{ fontSize: 12, fontWeight: 600, color: tone.text, marginTop: 11, width: 315, lineHeight: 1.35 }}>{sheet.promise}</Text>
         </View>
 
         {/* The words, in DiGi's speech bubble, over the edge of the colour. */}
-        <View style={{ marginTop: 8, backgroundColor: C.white, borderRadius: 22, borderWidth: 1.6, borderColor: C.ink, paddingTop: 14, paddingBottom: 14, paddingHorizontal: 22 }} wrap={false}>
+        <View style={{ marginTop: 8, backgroundColor: C.white, borderRadius: 22, borderWidth: 1.6, borderColor: C.ink, paddingTop: 14, paddingBottom: 14, paddingHorizontal: 19 }} wrap={false}>
           <View style={{ flexDirection: 'row', alignItems: 'center', marginBottom: 5 }}>
             <Image src={digi} style={{ width: 24, height: 26, marginRight: 7 }} />
-            <Text style={{ fontWeight: 900, fontSize: 13 }}>Say this tonight</Text>
+            <Text style={{ fontWeight: 900, fontSize: 13, flex: 1 }}>Say this tonight</Text>
+            {sheet.science.help && <Text style={{ fontSize: 9.5, fontWeight: 600, color: C.inkSoft }}>For you to read, not for the fridge</Text>}
           </View>
           <Text style={{ fontWeight: 800, fontSize: sayFont(sheet.script.say), lineHeight: 1.36 }}>{`\u201c${sheet.script.say}\u201d`}</Text>
         </View>
@@ -113,7 +117,7 @@ export function ProblemSheetDocument({ sheet }: { sheet: ProblemSheet }) {
           <Text style={{ flex: 1, fontSize: 10.5 }}><Text style={{ fontWeight: 800, color: C.danger }}>Not this: </Text>{`\u201c${sheet.script.not}\u201d`}</Text>
         </View>
 
-        <Text style={{ fontWeight: 900, fontSize: 17, letterSpacing: -0.3, marginTop: roomy ? 16 : 13, marginBottom: 2 }}>Then, in this order</Text>
+        <Text style={{ fontWeight: 900, fontSize: 17, letterSpacing: -0.3, marginTop: roomy ? 16 : 13, marginBottom: 5 }}>Then, in this order</Text>
         <View style={{ flexGrow: 1, justifyContent: 'space-between' }}>
           {sheet.steps.map((st, i) => (
             <View key={st.title} style={{ flexDirection: 'row', paddingVertical: roomy ? 9.5 : 7.5, borderBottomWidth: i === sheet.steps.length - 1 ? 0 : 0.8, borderColor: C.rule }} wrap={false}>
@@ -136,13 +140,13 @@ export function ProblemSheetDocument({ sheet }: { sheet: ProblemSheet }) {
 
       {/* ── PAGE 2, WHAT IS GOING ON ─────────────────────────────────── */}
       <Page size="A4" style={s.page}>
-        {footer}
+        {footer(true)}
         {/* Whatever a sheet has to say, its blocks share out the page evenly. */}
-        <View style={{ height: 674 - M }}>
+        <View style={{ height: 672 - M }}>
         <View style={{ marginHorizontal: -M, marginTop: -M, paddingHorizontal: M, paddingTop: M, backgroundColor: C.butter }} wrap={false}>
           <Masthead right="For the grown up" ink={C.ink} onGold />
           <Text style={{ fontWeight: 900, fontSize: 29, letterSpacing: -0.8, lineHeight: 1.05 }}>What is going on</Text>
-          <Text style={{ fontSize: 13, fontWeight: 600, lineHeight: 1.42, marginTop: 7 }}>{sheet.science.why}</Text>
+          <Text style={{ fontSize: 13, fontWeight: 600, lineHeight: 1.42, marginTop: 10 }}>{sheet.science.why}</Text>
           <Text style={{ fontSize: 9, marginTop: 4 }}>{sheet.science.whySource}</Text>
           <View style={{ marginTop: 12, backgroundColor: C.white, borderRadius: 20, paddingVertical: 14, paddingHorizontal: 20, flexDirection: 'row', alignItems: 'center' }}>
             <View style={{ width: sheet.science.figure.kind === 'bars' ? 236 : undefined, marginRight: 6 }}><Figure figure={sheet.science.figure} tone={tone.text} /></View>
@@ -152,7 +156,7 @@ export function ProblemSheetDocument({ sheet }: { sheet: ProblemSheet }) {
             </View>
           </View>
         </View>
-        <View style={{ marginHorizontal: -M, height: 22, marginTop: -1 }}>
+        <View style={{ marginHorizontal: -M, height: 22, marginTop: -1, flexShrink: 0 }}>
           <Svg width={PW} height={22} viewBox={`0 0 ${PW} 22`}><Path d={`M0 0 H${PW} V6 C460 26 330 20 210 13 C120 8 50 9 0 18 Z`} fill={C.butter} /></Svg>
         </View>
 
@@ -169,13 +173,16 @@ export function ProblemSheetDocument({ sheet }: { sheet: ProblemSheet }) {
           </View>
         </View>
 
-        <View style={{ backgroundColor: tone.bold, borderRadius: 18, paddingVertical: 12, paddingHorizontal: 16, flexDirection: 'row' }} wrap={false}>
+        <View>
+        <Text style={[s.h2, { marginBottom: 5 }]}>What changes with age</Text>
+        <View style={{ backgroundColor: tone.bold, borderRadius: 18, paddingVertical: 10, paddingHorizontal: 16, flexDirection: 'row' }} wrap={false}>
           {sheet.byAge.map((a, i) => (
             <View key={a.age} style={{ flex: 1, marginRight: i === sheet.byAge.length - 1 ? 0 : 14 }}>
               <Text style={{ fontWeight: 900, fontSize: 12.5, color: tone.text }}>{a.age}</Text>
               <Text style={{ fontSize: 10, lineHeight: 1.38, marginTop: 2 }}>{a.body}</Text>
             </View>
           ))}
+        </View>
         </View>
 
         <View>
@@ -192,15 +199,22 @@ export function ProblemSheetDocument({ sheet }: { sheet: ProblemSheet }) {
         </View>
 
         {/* The check in, on paper: is it getting easier? */}
-        <View style={{ position: 'absolute', left: M, right: M, top: 686, flexDirection: 'row' }}>
-          <View style={{ flex: 1, borderWidth: 1.4, borderColor: C.ink, borderRadius: 16, paddingVertical: 10, paddingHorizontal: 16, marginRight: 12 }}>
-            {sheet.follow === 'nights' ? (
+        <View style={{ position: 'absolute', left: M, right: M, top: 683, flexDirection: 'row' }}>
+          <View style={{ flex: 1, borderWidth: sheet.science.help ? 2 : 1.4, borderColor: sheet.science.help ? C.danger : C.ink, borderRadius: 16, paddingVertical: 10, paddingHorizontal: 16, marginRight: 10 }}>
+            {sheet.science.help ? (
+              <>
+                <Text style={s.h2}>If it is more serious</Text>
+                {sheet.science.help.map(h => (
+                  <Text key={h.when} style={{ fontSize: 10, lineHeight: 1.34, marginTop: 3.5 }}><Text style={{ fontWeight: 800, color: C.danger }}>{`${h.when}: `}</Text>{h.go}</Text>
+                ))}
+              </>
+            ) : sheet.follow === 'nights' ? (
               <>
                 <Text style={s.h2}>Is it getting easier?</Text>
                 <Text style={{ fontSize: 10 }}>Tick each time it went better than the last.</Text>
                 <View style={{ flexDirection: 'row', marginTop: 7 }}>
                   {NIGHTS.map(n => (
-                    <View key={n} style={{ width: 34, marginRight: 5, alignItems: 'center' }}>
+                    <View key={n} style={{ width: 34, marginRight: 3, alignItems: 'center' }}>
                       <View style={{ width: 28, height: 28, borderRadius: 14, borderWidth: 1.4, borderColor: C.ink, backgroundColor: C.white }} />
                       <Checkbox name={`night-${n}`} style={{ position: 'absolute', left: 9, top: 6, width: 16, height: 16 }} />
                       <Text style={{ fontSize: 9, fontWeight: 600, marginTop: 2 }}>{String(n)}</Text>
@@ -220,10 +234,10 @@ export function ProblemSheetDocument({ sheet }: { sheet: ProblemSheet }) {
               </>
             )}
           </View>
-          <Link src={url} style={{ width: 176, textDecoration: 'none', color: C.ink }}>
+          <Link src={url} style={{ width: 190, textDecoration: 'none', color: C.ink }}>
             <View style={{ borderWidth: 1.4, borderColor: C.ink, borderRadius: 16, padding: 11, flexDirection: 'row', flexGrow: 1, alignItems: 'center' }}>
               <View style={{ flex: 1, paddingRight: 8 }}>
-                <Text style={{ fontWeight: 900, fontSize: 12.5, lineHeight: 1.2 }}>The full answer, free</Text>
+                <Text style={{ fontWeight: 900, fontSize: 12.5, lineHeight: 1.2 }}>{'The full\nanswer, free'}</Text>
                 <Text style={{ fontSize: 9.5, marginTop: 4, lineHeight: 1.35 }}>Scan it, or tap it on your phone.</Text>
               </View>
               <Qr url={url} size={74} />

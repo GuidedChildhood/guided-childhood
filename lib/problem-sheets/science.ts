@@ -22,6 +22,8 @@ export type SheetScience = {
   works: string
   worksSource: string
   limit: string
+  /** Where to go tonight if it is more than the sheet can hold. Takes the place of the check in box. */
+  help?: { when: string; go: string }[]
 }
 
 const DSIT = 'DSIT, Children\u2019s Wellbeing Online, 2026' // read
@@ -29,7 +31,7 @@ const CC = 'Children\u2019s Commissioner for England, 2026' // read
 
 export const SCIENCE: Record<string, SheetScience> = {
   'when-should-my-child-get-a-phone': {
-    why: 'The first phone often comes with a new school, a longer journey and new friends, so it gets tied to belonging as well as safety. That is why saying no can start to feel like keeping them out of something.',
+    why: 'The first phone often comes with a new school, a longer journey and new friends, so it gets tied to belonging as well as safety.',
     whySource: 'From our guide to the first phone.',
     figure: { kind: 'people', lit: 3, of: 4 },
     figureLine: 'Three in four UK 10 to 12 year olds say they have their own smartphone.',
@@ -46,7 +48,7 @@ export const SCIENCE: Record<string, SheetScience> = {
     figureSource: CC,
     works: 'Stopping at the end of a match fits what children tell researchers, and agreeing it first means nobody has to decide in the middle of a game.',
     worksSource: 'The same interviews, with 13 children and 12 parents.',
-    limit: 'No trial we found has tested it. Loving a game is not an addiction. That is a clinical diagnosis, so if gaming is pushing out sleep, school and friends for months, talk to your GP.',
+    limit: 'No trial we found has tested it. Loving a game is not an addiction. That is a clinical diagnosis, so if gaming is pushing out sleep, school and friends for more than a few weeks, talk to your GP.',
   },
   'meltdown-when-screen-time-ends': {
     why: 'Stopping one thing and starting another is a skill, and it grows slowly. Children can follow one rule years before they can switch easily between two, and that is still developing at 13.',
@@ -74,9 +76,14 @@ export const SCIENCE: Record<string, SheetScience> = {
     figure: { kind: 'people', lit: 1, of: 2 },
     figureLine: 'Half of UK 13 to 17 year olds who play video games say a stranger has messaged them while playing.',
     figureSource: CC,
-    works: 'Teaching children about this does not have to frighten them. A review of 24 trials found school lessons on sexual abuse improved what children knew. The three that checked found no rise in anxiety.',
+    works: 'A review of 24 trials found school lessons on sexual abuse improved what children knew. The three that checked found no rise in anxiety.',
     worksSource: 'Walsh and others, Cochrane, 2015.', // abstract
     limit: 'Those lessons were mostly not about life online. Saving, reporting and blocking is official advice, not something a trial has tested.',
+    help: [
+      { when: 'Sexual or secretive', go: 'report it at ceop.police.uk.' },
+      { when: 'A nude image', go: 'do not save it or send it. Report Remove at childline.org.uk/remove can help take it down.' },
+      { when: 'Danger now', go: 'call 999. Childline, for your child: 0800 1111.' },
+    ],
   },
   'group-chat-turned-nasty': {
     why: 'Being left out can hit harder at this age. In an experiment, being left out of a simple online game lowered teenage girls\u2019 mood more than it did adult women\u2019s.',
@@ -87,6 +94,11 @@ export const SCIENCE: Record<string, SheetScience> = {
     works: 'Involving parents helps, but only very slightly. A review of 11 studies found programmes that did so reduced cyberbullying.',
     worksSource: 'Wang and Jiang, Trauma, Violence and Abuse, 2023.', // abstract
     limit: 'Those were whole programmes, not one conversation. What to say on the first evening is our judgement.',
+    help: [
+      { when: 'In danger now', go: 'call 999.' },
+      { when: 'Suicide or self harm', go: 'call 111 and choose mental health. In Northern Ireland, Lifeline is 0808 808 8000.' },
+      { when: 'For your child to call', go: 'Childline, free, 0800 1111.' },
+    ],
   },
   'child-talks-to-ai-chatbot-like-a-friend': {
     why: 'In an experiment, American 11 to 15 year olds read two chats. They rated the chatbot that talked like a friend as closer and more trustworthy than one that said AI has no feelings.',
@@ -96,7 +108,12 @@ export const SCIENCE: Record<string, SheetScience> = {
     figureSource: 'Internet Matters, Me, Myself and AI, 2025', // read
     works: 'We found no trial of what parents should do. Starting with curiosity, and adding real company to the week, is our best judgement.',
     worksSource: 'We looked on 2 January 2027.',
-    limit: 'This study does not show that chatbots make children lonely. It may be that lonely children turn to them, so look at what is missing first.',
+    limit: 'This study does not show that chatbots make children lonely. It may be that lonely children turn to them, so look at what is missing first. If worry or low mood lasts, talk to your GP.',
+    help: [
+      { when: 'Life at risk', go: 'call 999.' },
+      { when: 'Suicide or self harm', go: 'call 111 and choose mental health, any hour. In Northern Ireland, Lifeline is 0808 808 8000.' },
+      { when: 'For your child to call', go: 'Childline, free, 0800 1111.' },
+    ],
   },
   'child-saw-something-upsetting-online': {
     why: 'After a frightening event, children with little support, or who try to push the thoughts away, are more likely to have post traumatic stress. That is a link, not proof of cause, and support is the part you can give.',
@@ -107,9 +124,14 @@ export const SCIENCE: Record<string, SheetScience> = {
     works: 'In a guided talk about a frightening event, children in 127 families reported low distress on average.',
     worksSource: 'McGuire and others, European Journal of Psychotraumatology, 2019.', // abstract
     limit: 'Those studies were of real events, not things seen on a screen, and about one child in eight found the talk hard. Staying calm and letting them lead is our judgement.',
+    help: [
+      { when: 'Life at risk', go: 'call 999.' },
+      { when: 'Suicide or self harm', go: 'call 111 and choose mental health, any hour. In Northern Ireland, Lifeline is 0808 808 8000.' },
+      { when: 'For your child to call', go: 'Childline, free, 0800 1111.' },
+    ],
   },
   'child-got-round-parental-controls': {
-    why: 'In a three year Dutch study of 497 teenagers, feeling that parents invaded their privacy went with more secrets, and with parents knowing less a year later. So how you check matters as well as whether you do.',
+    why: 'In a three year Dutch study of 497 teenagers, feeling that parents invaded their privacy went with more secrets, and with parents knowing less a year later.',
     whySource: 'Hawk and others, Developmental Psychology, 2013.', // abstract
     figure: { kind: 'people', lit: 1, of: 10 },
     figureLine: 'About one in ten UK parents of 10 to 15 year olds say they know their child has used a VPN.',

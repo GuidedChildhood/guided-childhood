@@ -39,12 +39,14 @@ export const SHEET_SLUGS = SHEET_LIST.map(x => x.slug)
 /** What the file is called in a parent's downloads folder. */
 export const sheetFilename = (slug: string) => `guided-childhood-${slug}.pdf`
 
-/** Straight quotes become printed ones; the words are untouched. */
+/** Straight quotes become printed ones, and no line ends on one short word or
+ *  parts a number from its "year". The words are untouched. */
 const curl = (t: string) => t
+  .replace(/ (\S{1,10})$/, '\u00a0$1').replace(/(\d) (year)/g, '$1\u00a0$2')
   .replace(/(^|[\s(])'/g, '$1\u2018').replace(/'/g, '\u2019')
   .replace(/(^|[\s(])"/g, '$1\u201c').replace(/"/g, '\u201d')
-const both = <T extends { body: string }>(rows: T[]) =>
-  rows.map(r => Object.fromEntries(Object.entries(r).map(([k, v]) => [k, curl(String(v))])) as T)
+const both = <T extends object>(rows: T[]) =>
+  rows.map(r => Object.fromEntries(Object.entries(r).map(([k, v]) => [k, typeof v === 'string' ? curl(v) : v])) as T)
 
 export const sheetGuide = (slug: string): Guide | null =>
   SHEET_SLUGS.includes(slug) ? GUIDES.find(g => g.slug === slug) ?? null : null
@@ -68,6 +70,6 @@ export function problemSheet(slug: string, script: { sayThis: string; notThis: s
     steps: both(guide.steps.items),
     avoid: both(guide.avoid.items),
     byAge: both(guide.byAge.items),
-    science,
+    science: both([science])[0],
   }
 }

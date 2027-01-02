@@ -18,17 +18,17 @@ export default function SheetDownload({ slug, title, from }: { slug: string; tit
       <a
         href={`/api/tonight-sheet/${slug}`} download
         data-track={`tonight-sheet-${from}-${slug}`}
-        aria-label={`${taken ? 'Download again' : 'Download the sheet'}: ${title}`}
+        aria-label={`${taken ? 'Download again' : 'Download'}: ${title}`}
         onClick={() => setTaken(true)}
         style={taken ? QUIET : GOLD}
       >
-        {taken ? 'Download again' : 'Download the sheet'}
+        {taken ? 'Download again' : from === 'free' ? 'Download' : 'Download the sheet'}
       </a>
       <div role="status">
         {taken && (
           <div style={{ marginTop: 14 }}>
             <p style={{ margin: '0 0 10px', fontSize: 'var(--text-base)', lineHeight: 1.5, color: 'var(--ink)' }}>
-              It is on its way to your downloads. Want the plan for your child&rsquo;s age as well?
+              On its way to your downloads. Next, see what matters most at your child&rsquo;s age.
             </p>
             <Link href="/starter-pack" data-track={`tonight-sheet-${from}-stage-check`} style={GOLD}>Take the free stage check</Link>
           </div>

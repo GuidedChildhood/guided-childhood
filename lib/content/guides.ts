@@ -459,13 +459,13 @@ export const GUIDES: Guide[] = [
   {
     slug: 'phone-in-bedroom-at-night',
     question: 'Should my child have their phone in their bedroom at night?',
-    description: 'Why the phone in the bedroom keeps them up, and the change that works without a fight: the phone gets its own bed, outside theirs, from the first night.',
+    description: 'Why the phone in the bedroom can keep them up, and a change worth trying: the phone gets its own bed, outside theirs, from the first night.',
     ages: 'Ages 11 to 15',
     intro: 'For most families the answer is that the phone sleeps somewhere else, and that it is easier to start that way than to change it later. A study that tracked teenagers\' phones on school nights found 52 percent used them between midnight and 4am at least once. If you have ever seen the glow under the door at one in the morning, you already know the question.',
     issueKey: 'night_phone',
     printables: ['where-phones-sleep', 'devices-sleep-here-sign'],
     published: '2026-11-28',
-    updated: '2026-12-14',
+    updated: '2027-01-02',
     apps: ['tiktok', 'snapchat', 'youtube'],
     // The full answer, 14 December 2026 (plans/2026-12-14-guides-full-answer-plan.md).
     worksHeading: 'Where the phone goes at night',
@@ -775,7 +775,7 @@ export const GUIDES: Guide[] = [
     intro: 'Listen first, take it seriously, and save the screenshots before anything is deleted. Being removed from a group on purpose is meant to hurt, and it happens where no adult can see. How you react in the first minute decides whether you hear about the next one. When Ofcom asked 8 to 17 year olds in 2026, 23 percent said someone had been nasty or hurtful to them in the past year. Almost nine in ten of those said at least some of it happened online.',
     issueKey: 'group_chat_nasty',
     published: '2026-11-28',
-    updated: '2026-12-16',
+    updated: '2027-01-02',
     apps: ['whatsapp', 'snapchat', 'discord'],
     // The full answer, 16 December 2026 (plans/2026-12-14-guides-full-answer-plan.md, week 4).
     worksHeading: 'What helps when your child has been pushed out of a group chat',
@@ -784,10 +784,10 @@ export const GUIDES: Guide[] = [
       q: 'What can I do tonight if my child has been removed from a group chat?',
       items: [
         { title: 'Listen before you fix it', body: 'Let them tell the whole story, even the parts that make their friends look bad. Say that it sounds horrible, and wait before you offer an answer.' },
-        { title: 'Save the screenshots', body: 'Take them now, with the date showing, and keep them where your child can find them. Messages and groups can be gone by the morning.' },
+        { title: 'Save the screenshots', body: 'Take them now, with the date showing. Messages can be gone by the morning. Never screenshot or forward a sexual image of a child. Report Remove, run by Childline, can help take one down.' },
         { title: 'Hold off on the other parents', body: 'A message from you tonight can make tomorrow at school harder. Ask your child what they want to happen first.' },
         { title: 'Plan tomorrow together', body: 'Ask who they will sit with and who was kind to them. A child who walks in knowing where to go feels less alone.' },
-        { title: 'Tell the school if it carries on', body: 'Keep it to what happened, with the screenshots and the dates. The school will want to know, and it is easier to sort out early.' },
+        { title: 'Tell the school if it carries on', body: 'Keep it to what happened, with the screenshots and the dates. Do not wait if there are threats, sexual images or talk of self harm: ask for the safeguarding lead.' },
       ],
     },
     byAge: {
@@ -814,24 +814,24 @@ export const GUIDES: Guide[] = [
   {
     slug: 'stranger-messaged-my-child',
     question: 'What do I do if a stranger messages my child?',
-    description: 'Contact arrives inside games and message apps. The steps to do together, report and block, and the promise that makes a child tell you straight away.',
+    description: 'Contact arrives inside games and message apps. The steps to do together, report and block, and the promise that makes it easier to tell you straight away.',
     ages: 'Ages 10 to 16',
     intro: 'Stay calm, thank them for telling you, and save the messages before anything is blocked. Then report it together. The NSPCC found that 44 UK police forces recorded 7,263 offences of sexual communication with a child in the year to March 2025, so you are right to take it seriously. The settings matter. So does one thing that is easy to miss: a child who is afraid of losing their phone tells nobody.',
     issueKey: 'strangers',
     published: '2026-11-28',
-    updated: '2026-12-15',
+    updated: '2027-01-02',
     apps: ['roblox', 'discord', 'snapchat', 'among-us'],
     // The full answer, 15 December 2026 (plans/2026-12-14-guides-full-answer-plan.md, week 2).
     worksHeading: 'What to do when a stranger has messaged your child',
-    plain: { response: 'Do it in this order. First, your child hears that they are not in trouble and the phone is staying. Next, take screenshots of the messages and the profile, because blocking can remove them. Then report the account in the app and block it, with your child doing the taps so they know how. If the messages were sexual or asked for photos, report it to CEOP, the command of the National Crime Agency that deals with the sexual abuse of children online. If your child is in immediate danger, call 999.', prevent: 'Make the promise early, at eight or nine, when online play with other people begins: if anyone ever messages you and it feels odd, show me, and you will never lose your game or your phone for telling. Say it more than once. The aim is a twelve year old who brings you the first strange message without thinking twice.' },
+    plain: { response: 'Do it in this order. First, your child hears that they are not in trouble and the phone is staying. Next, take screenshots of the messages and the profile, because blocking can remove them. Never save or forward a sexual image of a child, even your own: leave it where it is and tell CEOP or the police. Then report the account in the app and block it, with your child doing the taps so they know how. If the messages were sexual or asked for photos, report it to CEOP, the command of the National Crime Agency that deals with the sexual abuse of children online. If your child is in immediate danger, call 999.', prevent: 'Make the promise early, at eight or nine, when online play with other people begins: if anyone ever messages you and it feels odd, show me, and you will never lose your game or your phone for telling. Say it more than once. The aim is a twelve year old who brings you the first strange message without thinking twice.' },
     steps: {
       q: 'What should I do in the first hour after a stranger messages my child?',
       items: [
         { title: 'Say thank you before anything else', body: 'Your first reaction decides whether they tell you next time. Thank them, and say out loud that they are not in trouble.' },
-        { title: 'Read it from the start', body: 'Ask to see the whole conversation, from the first message. How it began usually tells you what it was.' },
-        { title: 'Screenshot before you block', body: 'Save the messages, the username and the profile. If you need to report it later, this is what you will be asked for.' },
+        { title: 'Read it from the start', body: 'Ask to see the whole conversation, from the first message. A friendly start does not mean it was safe, so look for where it changed.' },
+        { title: 'Screenshot before you block', body: 'Save the messages, the username and the profile. Never screenshot, save or forward a sexual image of a child, even your own. Leave it where it is and tell CEOP or the police.' },
         { title: 'Report and block together', body: 'Let your child press the buttons while you sit beside them. They will know how to do it alone the next time.' },
-        { title: 'Report to CEOP if it was sexual or secretive', body: 'Requests for photos, talk of keeping it secret, gifts, or a push to move to a private app are all reasons to report at the CEOP Safety Centre. Call 999 if there is immediate danger.' },
+        { title: 'Report to CEOP if it was sexual or secretive', body: 'Requests for photos, secrecy, gifts, threats or a push to a private app: report it at the CEOP Safety Centre. If they want money, do not pay. Call 999 if there is immediate danger.' },
       ],
     },
     byAge: {
@@ -863,7 +863,7 @@ export const GUIDES: Guide[] = [
     intro: 'Start with one sentence: you are not in trouble, and I am glad you told me. Most children do not go looking for the thing that frightened them. It arrives through a friend\'s phone or a feed that took a turn, often years before anyone planned to talk about it. The Children\'s Commissioner for England found that the average age children first see pornography is 13, and that of those who had seen it, 27 percent had seen it by 11. What you say in the first minute matters more than any setting.',
     issueKey: 'content_shock',
     published: '2026-11-28',
-    updated: '2026-12-15',
+    updated: '2027-01-02',
     apps: ['tiktok', 'youtube', 'instagram'],
     // The full answer, 15 December 2026 (plans/2026-12-14-guides-full-answer-plan.md, week 2).
     worksHeading: 'What helps after your child has seen something upsetting',
@@ -872,10 +872,10 @@ export const GUIDES: Guide[] = [
       q: 'What can I do today if my child has seen something upsetting?',
       items: [
         { title: 'Stay calm on the outside', body: 'Whatever you feel, keep your face and voice steady. Your child is watching to see whether it was safe to tell you.' },
-        { title: 'Ask what they saw, once', body: 'One open question, then listen. If they do not want to describe it, leave it there and say the offer stands.' },
+        { title: 'Ask what they saw, once', body: 'One open question, then listen. They can say no. If it was about suicide or self harm, ask if they ever feel that way. Asking does not plant the idea.' },
         { title: 'Say it was not their fault', body: 'Feeds and group chats put things in front of children that nobody asked for. Tell them that plainly, because many assume they are to blame.' },
-        { title: 'Report it and reset the feed together', body: 'Report the post, then use the app\'s option to see less of that kind of content. Doing it side by side shows them what to do when you are not there.' },
-        { title: 'Check in again tomorrow', body: 'Images can come back at bedtime. Ask the next day how they slept and whether it is still on their mind. If it stays with them, Childline is free on 0800 1111, and your GP can help.' },
+        { title: 'Report it and reset the feed together', body: 'Report the post, then ask the app for less like it. Do not save it or share it. A sexual image of a child goes to the Internet Watch Foundation.' },
+        { title: 'Check in again tomorrow', body: 'Ask how they slept and whether it is still on their mind. If it stays with them, your GP can help. If they talk of suicide or self harm, call 111 and choose mental health, or 999 if life is at risk.' },
       ],
     },
     byAge: {
@@ -1129,7 +1129,7 @@ export const GUIDES: Guide[] = [
     intro: 'Start by asking what they use it for and who else is in their week, then build more real contact before you ask them to stop. A chatbot is always there and never loses patience, so it is easy to see why a child might lean on one. In an Internet Matters survey of 1,000 UK children in 2025, 64 percent of 9 to 17 year olds had used an AI chatbot. Of those, 35 percent said talking to one feels like talking to a friend.',
     issueKey: 'ai_friend',
     published: '2026-11-28',
-    updated: '2026-12-16',
+    updated: '2027-01-02',
     apps: ['character-ai', 'chatgpt', 'snapchat'],
     // The full answer, 16 December 2026 (plans/2026-12-14-guides-full-answer-plan.md, week 4).
     worksHeading: 'What helps when your child leans on an AI chatbot',
@@ -1138,8 +1138,8 @@ export const GUIDES: Guide[] = [
       q: 'What can I do this week if my child talks to a chatbot like a friend?',
       items: [
         { title: 'Ask them to show you', body: 'Sit with them and let them show you the app and a chat they are happy to share. Ten minutes of watching tells you more than an hour of questions.' },
-        { title: 'Find out what it is for', body: 'Homework, boredom and worry are different problems. Ask which it is, and listen for loneliness underneath.' },
-        { title: 'Check the age rules together', body: 'Some companion apps are for adults only. Read the app\'s age rules with your child and decide together whether it stays.' },
+        { title: 'Find out what it is for', body: 'Homework, boredom, worry and loneliness are different problems. Ask which it is. If it is suicide or self harm, call 111 and choose mental health, or 999 if life is at risk.' },
+        { title: 'Check the age rules together', body: 'Some companion apps are for adults only. Read the age rules with your child. If it is for adults, agree together how it comes off.' },
         { title: 'Add one real thing to the week', body: 'A club, or a regular evening out with you. The chatbot matters less when the week has more people in it.' },
         { title: 'Keep it out of the bedroom at night', body: 'Late at night is when a worried child talks longest to something that never gets tired. Charge devices outside the bedroom.' },
       ],
@@ -1156,7 +1156,7 @@ export const GUIDES: Guide[] = [
       q: 'What makes leaning on a chatbot worse?',
       items: [
         { title: 'Mocking it', body: 'Calling it weird or sad teaches them to hide it. The feeling behind it is real, even if the friend is not.' },
-        { title: 'Banning it overnight', body: 'If the chatbot has been their comfort, taking it away leaves a gap. Build up the people first, then talk about cutting down.' },
+        { title: 'Banning it overnight', body: 'If the chatbot has been their comfort, taking it away leaves a gap. Build up the people first. The exception is one that turns sexual or encourages self harm: stop it now and stay close.' },
         { title: 'Reading their chats in secret', body: 'If they find out, they stop telling you things. Ask to look together, and agree what you will look at.' },
       ],
     },

@@ -34,7 +34,7 @@ test('a sheet is its guide: five steps, three things to avoid, three ages', () =
     assert.equal(sheet.steps.length, 5, `${slug}: page one is set for five steps`)
     assert.equal(sheet.avoid.length, 3, slug)
     assert.equal(sheet.byAge.length, 3, slug)
-    assert.deepEqual(sheet.steps.map(x => x.title.replace(/\u2019/g, "'")), sheetGuide(slug)!.steps!.items.map(x => x.title))
+    assert.deepEqual(sheet.steps.map(x => x.title.replace(/\u2019/g, "'").replace(/\u00a0/g, ' ')), sheetGuide(slug)!.steps!.items.map(x => x.title))
   }
 })
 
@@ -60,5 +60,17 @@ test('no dashes and none of the claims we ruled out', () => {
       assert.doesNotMatch(t, DASH, `${slug}: dash in "${t}"`)
       assert.doesNotMatch(t, NEVER, `${slug}: "${t}"`)
     }
+  }
+})
+
+test('the four sheets that can turn serious print where to go tonight', () => {
+  for (const slug of ['stranger-messaged-my-child', 'group-chat-turned-nasty', 'child-talks-to-ai-chatbot-like-a-friend', 'child-saw-something-upsetting-online']) {
+    const help = SCIENCE[slug].help!.map(h => `${h.when} ${h.go}`).join(' ')
+    assert.match(help, /999/, slug)
+    assert.match(help, /0800 1111/, slug)
+  }
+  // Advice to screenshot is never given without the line about sexual images.
+  for (const slug of SHEET_SLUGS) for (const st of sheetGuide(slug)!.steps!.items) {
+    if (/screenshot/i.test(st.title)) assert.match(st.body, /[Nn]ever screenshot, save or forward a sexual image|[Nn]ever screenshot or forward a sexual image/, `${slug}: ${st.title}`)
   }
 })
