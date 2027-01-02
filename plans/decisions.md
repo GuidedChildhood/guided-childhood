@@ -288,3 +288,8 @@ from the stage content, nothing new is written. Built with @react-pdf/renderer
 on the server, with no browser. The consent box is unticked and the plan goes
 either way; only a tick enters nurture (source in migration 446, not applied).
 From 13 the sleep spot is chosen together. PR 2201.
+## 2 January 2027, the app sends that note itself
+
+Justin: "Can you auto send this". Once ever, a week after the last "what stopped
+you" ask, to a parent who never started. It keeps the one a week rule and the stop
+link, and skips test addresses. `lib/founding-note-send.ts`. No migration.
