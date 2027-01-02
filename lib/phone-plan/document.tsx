@@ -39,7 +39,7 @@ import { splitGaps, type PhonePlan } from './content'
 const ROOT = process.cwd()
 const FONT_DIR = path.join(ROOT, 'assets', 'fonts')
 let registered = false
-function registerFonts() {
+export function registerFonts() {
   if (registered) return
   Font.register({
     family: 'Nunito',
@@ -62,7 +62,7 @@ function registerFonts() {
   registered = true
 }
 
-const C = {
+export const C = {
   white: '#FFFFFF', // --white
   ink: '#1A1A2E', // --ink
   inkSoft: '#52526A', // --ink-soft
@@ -74,7 +74,7 @@ const C = {
 }
 
 // --stage-N-bold and --stage-N-text
-const STAGE: Record<number, { bold: string; text: string }> = {
+export const STAGE: Record<number, { bold: string; text: string }> = {
   1: { bold: '#FEF08A', text: '#713F12' },
   2: { bold: '#BAE6FD', text: '#0C4A6E' },
   3: { bold: '#FECDD3', text: '#881337' },
@@ -82,9 +82,9 @@ const STAGE: Record<number, { bold: string; text: string }> = {
   5: { bold: '#DDD6FE', text: '#3B0764' },
 }
 
-const M = 34 // page margin, inside every home printer's unprintable edge
+export const M = 34 // page margin, inside every home printer's unprintable edge
 
-const s = {
+export const s = {
   page: { backgroundColor: C.white, paddingTop: M, paddingBottom: 48, paddingHorizontal: M, fontFamily: 'Nunito', fontSize: 10.5, color: C.ink, lineHeight: 1.42 },
   mono: { fontFamily: 'Plex', fontWeight: 700, fontSize: 8.5, letterSpacing: 0.9, textTransform: 'uppercase' as const },
   h1: { fontWeight: 900, fontSize: 36, lineHeight: 1.02, letterSpacing: -1 },
@@ -96,7 +96,7 @@ const s = {
 
 // ── Small drawn parts ──────────────────────────────────────────────────────
 
-function Logo({ size = 15, onGold }: { size?: number; onGold?: boolean }) {
+export function Logo({ size = 15, onGold }: { size?: number; onGold?: boolean }) {
   // The gold square with four rising bars, as the app header draws it.
   const S = 16
   const barW = 1.7
@@ -114,7 +114,7 @@ function Logo({ size = 15, onGold }: { size?: number; onGold?: boolean }) {
   )
 }
 
-function Masthead({ right, ink = C.inkSoft, onGold }: { right: string; ink?: string; onGold?: boolean }) {
+export function Masthead({ right, ink = C.inkSoft, onGold }: { right: string; ink?: string; onGold?: boolean }) {
   return (
     <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: 14 }}>
       <View style={{ flexDirection: 'row', alignItems: 'center' }}>
@@ -127,9 +127,9 @@ function Masthead({ right, ink = C.inkSoft, onGold }: { right: string; ink?: str
 }
 
 /** A field to type into on a phone. Invisible on paper, where the line is. */
-const FIELD = { height: 17, fontSize: 12, color: C.ink } as const
+export const FIELD = { height: 17, fontSize: 12, color: C.ink } as const
 
-function Tickbox({ size = 15 }: { size?: number }) {
+export function Tickbox({ size = 15 }: { size?: number }) {
   return (
     <Svg width={size} height={size} viewBox="0 0 16 16">
       <Rect x={1} y={1} width={14} height={14} rx={3.5} ry={3.5} stroke={C.ink} strokeWidth={1.4} fill={C.white} />
@@ -137,7 +137,7 @@ function Tickbox({ size = 15 }: { size?: number }) {
   )
 }
 
-function Cross() {
+export function Cross() {
   return (
     <Svg width={13} height={13} viewBox="0 0 16 16">
       <Circle cx={8} cy={8} r={7.2} stroke={C.danger} strokeWidth={1.3} fill={C.white} />
@@ -163,11 +163,11 @@ function Check() {
  * the plan beside Sesame Workshop's family guide (2 January 2027): their colour
  * runs off the page and their character is bigger than its box. Ours was a card.
  */
-const PW = 595.28
-const HERO = 326
+export const PW = 595.28
+const HERO = 302
 function Hero({ stageId, tone, friendSrc }: { stageId: number; tone: { bold: string; text: string }; friendSrc: string }) {
   // The road's stops, rising and falling with the hill under them.
-  const at = [[58, 270], [132, 262], [206, 266], [280, 276], [354, 280]]
+  const at = [[58, 244], [132, 236], [206, 240], [280, 250], [354, 254]]
   const walk = (n: number) => at.slice(1, n).reduce((d, [x, y], i) => {
     const [px, py] = at[i]
     const mid = (px + x) / 2
@@ -176,8 +176,8 @@ function Hero({ stageId, tone, friendSrc }: { stageId: number; tone: { bold: str
   return (
     <View style={{ position: 'absolute', left: 0, top: 0, width: PW, height: HERO + 20 }}>
       <Svg width={PW} height={HERO + 20} viewBox={`0 0 ${PW} ${HERO + 20}`}>
-        <Path d={`M0 0 H${PW} V290 C520 340 430 332 330 318 C210 300 110 294 0 316 Z`} fill={tone.bold} />
-        <Circle cx={468} cy={178} r={110} fill={C.white} fillOpacity={0.45} />
+        <Path d={`M0 0 H${PW} V266 C520 316 430 308 330 294 C210 276 110 270 0 292 Z`} fill={tone.bold} />
+        <Circle cx={468} cy={160} r={106} fill={C.white} fillOpacity={0.45} />
         <Path d={walk(5)} stroke={tone.text} strokeWidth={1.4} strokeDasharray="2 3.4" fill="none" />
         {stageId > 1 && <Path d={walk(stageId)} stroke={tone.text} strokeWidth={2.6} fill="none" />}
         {at.map(([x, y], i) => i + 1 === stageId
@@ -189,13 +189,13 @@ function Hero({ stageId, tone, friendSrc }: { stageId: number; tone: { bold: str
       {STAGES.map((st, i) => (
         <Text key={st.id} style={{ position: 'absolute', left: at[i][0] - 37, top: at[i][1] + 14, width: 74, textAlign: 'center', fontSize: 8.5, fontWeight: st.id === stageId ? 900 : 600, color: tone.text }}>{st.name}</Text>
       ))}
-      <Image src={friendSrc} style={{ position: 'absolute', left: 343, top: 82, width: 250, height: 250 }} />
+      <Image src={friendSrc} style={{ position: 'absolute', left: 345, top: 60, width: 246, height: 246 }} />
     </View>
   )
 }
 
 /** A script with its [gap] left as a line to write on; the hint goes under. */
-function Quote({ text, size, weight = 800 }: { text: string; size: number; weight?: 600 | 800 | 900 }) {
+export function Quote({ text, size, weight = 800 }: { text: string; size: number; weight?: 600 | 800 | 900 }) {
   const parts = splitGaps(text)
   return (
     <View>
@@ -217,7 +217,7 @@ function Quote({ text, size, weight = 800 }: { text: string; size: number; weigh
 /** One promise on the fridge, sized to be read standing up. */
 function FamilyPromise({ n, title, line, last, writeIn, tone }: { n: string; tone: string; title: string; line: string; last?: boolean; writeIn?: string }) {
   return (
-    <View style={{ flexDirection: 'row', paddingVertical: 15, borderBottomWidth: last ? 0 : 0.8, borderColor: C.rule }} wrap={false}>
+    <View style={{ flexDirection: 'row', paddingVertical: 18, borderBottomWidth: last ? 0 : 0.8, borderColor: C.rule }} wrap={false}>
       <View style={{ width: 36, height: 36, borderRadius: 18, backgroundColor: tone, marginRight: 14, alignItems: 'center', justifyContent: 'center' }}>
         <Text style={{ fontWeight: 900, fontSize: 19, lineHeight: 1 }}>{n}</Text>
       </View>
@@ -239,7 +239,7 @@ function FamilyPromise({ n, title, line, last, writeIn, tone }: { n: string; ton
 /** Where the sheet leads back to: the stage check, tagged as the printed plan. */
 const BACK = `${SITE_URL}/starter-pack?utm_source=plan&utm_medium=print`
 
-function Qr({ url, size }: { url: string; size: number }) {
+export function Qr({ url, size }: { url: string; size: number }) {
   const { modules } = makeQr(url, { errorCorrectionLevel: 'M' })
   const n = modules.size
   let d = ''
@@ -291,19 +291,18 @@ export function PhonePlanDocument({ plan }: { plan: PhonePlan }) {
         <Hero stageId={plan.stageId} tone={tone} friendSrc={friendSrc} />
         {footer}
         <Masthead right="The family phone plan" ink={tone.text} />
-        <View style={{ height: 272 }}>
+        <View style={{ height: 250 }}>
           <View style={{ alignSelf: 'flex-start', backgroundColor: C.white, borderRadius: 20, paddingVertical: 4, paddingHorizontal: 11 }}>
             <Text style={{ fontWeight: 800, fontSize: 10.5, color: tone.text }}>{`${stage.name}, ${stage.ages.toLowerCase()}`}</Text>
           </View>
           {/* Set in two lines by hand, so "plan" is never left on its own. A long
               name gets its own line and the words stay together under it. */}
-          <Text style={[s.h1, { marginTop: 9, width: 350, fontSize: long ? (child!.length > 15 ? 30 : 35) : 47 }]}>{long ? `${child}\u2019s` : plan.title.replace(/ phone plan$/, '')}</Text>
+          <Text style={[s.h1, { marginTop: 14, width: 350, fontSize: long ? (child!.length > 15 ? 30 : 35) : 47 }]}>{long ? `${child}\u2019s` : plan.title.replace(/ phone plan$/, '')}</Text>
           <Text style={[s.h1, { fontSize: long ? 35 : 47 }]}>{long ? 'family phone plan' : 'phone plan'}</Text>
-          <Text style={{ fontSize: 12.5, fontWeight: 600, color: tone.text, marginTop: 9, width: 300, lineHeight: 1.35 }}>{plan.focus}.</Text>
         </View>
 
         {/* What the family promises each other, in "we". */}
-        <Text style={{ fontWeight: 900, fontSize: 17, letterSpacing: -0.3 }}>{child ? `What ${child} and we agree` : 'What we agree'}</Text>
+        <Text style={{ fontWeight: 900, fontSize: 17, letterSpacing: -0.3 }}>What we agree</Text>
         <View>
           {plan.promises.map((p, i) => <FamilyPromise key={p.title} tone={tone.bold} n={String(i + 1)} {...p} last={i === plan.promises.length - 1} />)}
         </View>
@@ -353,13 +352,6 @@ export function PhonePlanDocument({ plan }: { plan: PhonePlan }) {
           <Text style={{ flex: 1, fontSize: 10.5 }}><Text style={{ fontWeight: 800, color: C.danger }}>Not this: </Text>{plan.agree.notThis}</Text>
         </View>
 
-        {plan.bedtime && (
-          <View style={{ marginTop: 9, borderWidth: 1, borderColor: C.rule, borderRadius: 16, paddingVertical: 7, paddingHorizontal: 16 }} wrap={false}>
-            <Text style={[s.mono, { color: C.label, marginBottom: 4 }]}>And when phones go to bed, say</Text>
-            <Quote text={plan.bedtime} size={11} weight={600} />
-          </View>
-        )}
-
         {/* The grown up's own part, and the hard bit: when it is broken. */}
         <View style={{ marginTop: 10, backgroundColor: tone.bold, borderRadius: 16, paddingVertical: 10, paddingHorizontal: 16 }} wrap={false}>
           <View style={{ flexDirection: 'row' }}>
@@ -368,6 +360,13 @@ export function PhonePlanDocument({ plan }: { plan: PhonePlan }) {
           </View>
           <View style={{ marginTop: 7 }}><Note label="This week" tone={tone.text}>{plan.agree.tonight}</Note></View>
         </View>
+
+        {plan.bedtime && (
+          <View style={{ marginTop: 9, borderWidth: 1, borderColor: C.rule, borderRadius: 16, paddingVertical: 7, paddingHorizontal: 16 }} wrap={false}>
+            <Text style={[s.mono, { color: C.label, marginBottom: 4 }]}>And when phones go to bed, say</Text>
+            <Quote text={plan.bedtime} size={11} weight={600} />
+          </View>
+        )}
 
         {/* Two columns: what to notice, what they learn. */}
         <View style={{ flexDirection: 'row', marginTop: 11 }} wrap={false}>
@@ -391,7 +390,7 @@ export function PhonePlanDocument({ plan }: { plan: PhonePlan }) {
           </View>
         </View>
 
-        <Text style={[s.soft, { marginTop: 7 }]}>{plan.noticeNote}</Text>
+        <Text style={{ fontSize: 10.5, marginTop: 7 }}>{plan.noticeNote}</Text>
 
         {plan.why && (
           <View style={{ marginTop: 9 }} wrap={false}>
@@ -405,8 +404,8 @@ export function PhonePlanDocument({ plan }: { plan: PhonePlan }) {
           <View style={{ borderWidth: 1.4, borderColor: C.ink, borderRadius: 16, paddingVertical: 6, paddingHorizontal: 16, flexDirection: 'row', alignItems: 'center' }}>
             <View style={{ flex: 1, paddingRight: 14 }}>
               <Text style={s.h2}>Keep the plan going</Text>
-              <Text style={{ fontSize: 11, marginTop: 2 }}>{STAGE_CHECK_HOOK}</Text>
-              <Text style={{ fontSize: 11, fontWeight: 800, marginTop: 1 }}>{`${BRAND_DOMAIN}/starter-pack`}</Text>
+              <Text style={{ fontSize: 11, marginTop: 2 }}>{plan.next.stage ? `Next comes ${plan.next.stage.name}, ${plan.next.stage.ages.toLowerCase()}. See what to do before then.` : STAGE_CHECK_HOOK}</Text>
+              <Text style={{ fontSize: 11, fontWeight: 800, marginTop: 1 }}>{`${BRAND_DOMAIN}/starter-pack`}<Text style={{ fontWeight: 400 }}>{plan.next.stage ? '  Three questions, no sign up.' : ''}</Text></Text>
             </View>
             <Qr url={BACK} size={54} />
           </View>

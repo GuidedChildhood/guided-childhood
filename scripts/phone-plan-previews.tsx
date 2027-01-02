@@ -15,6 +15,8 @@ async function main() {
     const pdf = path.join(dir, `${id}.pdf`)
     writeFileSync(pdf, await renderPhonePlan(phonePlanFor(id, null)))
     execFileSync('pdftoppm', ['-png', '-r', '90', '-f', '1', '-l', '1', '-singlefile', pdf, path.join('public/printables/free', `phone-plan-stage-${id}`)])
+    // Page two once, for the sheet behind: the words are the same shape on all five.
+    if (id === 3) execFileSync('pdftoppm', ['-png', '-r', '90', '-f', '2', '-l', '2', '-singlefile', pdf, path.join('public/printables/free', 'phone-plan-words')])
   }
 }
 main()

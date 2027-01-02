@@ -131,7 +131,7 @@ export function phonePlanFor(stageId: StageId, rawName?: unknown): PhonePlan {
     // A pattern, not a diagnosis. "A gentle look, not an alarm" is the stage
     // quiz's own line (stage-quizzes.ts); the help line is the guides' own
     // (guides.ts, the content they did not go looking for).
-    noticeNote: 'One of these on its own is common. A change that lasts is worth a gentle look, not an alarm. If something stays with them, Childline is free on 0800 1111, and your GP can help.' + (stage.id >= 3 ? ` ${CEOP_LINE}` : ''),
+    noticeNote: 'One of these on its own is common. A change that lasts is worth a gentle look, not an alarm. If something stays with them, Childline is free on 0800 1111, and your GP can help.' + (stage.id >= 3 ? ` ${CEOP_LINE} ceop.police.uk` : ''),
     next: {
       stage: next ? { name: next.name, ages: next.ages, focus: next.focus, scriptTitle: next.script.title } : null,
       lessons: STAGE_OUTCOMES[stageId],

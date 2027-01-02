@@ -29,7 +29,7 @@ export default function PhonePlanPage() {
     <div style={WRAP}>
       <p style={EYEBROW}>Free family phone plan</p>
       <h1 style={H1}>A phone plan for your child&rsquo;s age</h1>
-      <p style={LEAD}>Agree it together, both sign it, and put it on the fridge. Made for your child&rsquo;s age, with their name on it if you like.</p>
+      <p style={LEAD}>Made for your child&rsquo;s age, with their name on it if you like.</p>
       <PhonePlanOffer from="free" />
       <div style={{ marginTop: 32 }}>
         <p style={{ ...LEAD, margin: '0 0 10px' }}>Not sure what to agree first? The free stage check takes three questions, with no sign up.</p>

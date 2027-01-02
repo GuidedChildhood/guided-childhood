@@ -42,6 +42,7 @@ const INPUT: React.CSSProperties = {
   fontFamily: 'inherit', color: 'var(--ink)', background: 'var(--white)',
   border: '1.5px solid var(--ink-muted)', borderRadius: 'var(--radius-tile)', boxSizing: 'border-box',
 }
+const PAGE: React.CSSProperties = { position: 'absolute', width: 98, height: 'auto', borderRadius: 7, border: '1.5px solid var(--ink)', background: 'var(--white)' }
 const NOTE: React.CSSProperties = { background: 'var(--white)', border: '1.5px solid var(--ink-muted)', borderRadius: 'var(--radius-tile)', padding: '14px 16px', margin: '8px 0 0' }
 const TEXT_BUTTON: React.CSSProperties = {
   display: 'block', width: '100%', minHeight: 48, marginTop: 8, padding: '10px 0', background: 'none', border: 0, cursor: 'pointer',
@@ -175,8 +176,13 @@ export default function PhonePlanOffer({ stageId: fixedStage, childName: fixedNa
       {/* What they get, before anything is asked of them: the real page one for
           this stage, and for the one picked on /free. */}
       <div style={{ display: 'flex', gap: 16, alignItems: 'center', margin: '0 0 18px' }}>
-        <Image key={sheet} src={sheet} alt={`Page one of the family phone plan for ${shownStage.ages.toLowerCase()}`} width={745} height={1053} sizes="112px"
-          style={{ width: 96, height: 'auto', flex: 'none', borderRadius: 8, border: '1.5px solid var(--ink)', background: 'var(--white)', boxShadow: 'var(--lift)' }} />
+        {/* Both pages, because page two, the words for tonight, is the draw. */}
+        <div style={{ position: 'relative', flex: 'none', width: 122, height: 150 }}>
+          <Image src="/printables/free/phone-plan-words.png" alt="" width={745} height={1053} sizes="112px"
+            style={{ ...PAGE, right: 0, top: 8, transform: 'rotate(5deg)' }} />
+          <Image key={sheet} src={sheet} alt={`Page one of the family phone plan for ${shownStage.ages.toLowerCase()}`} width={745} height={1053} sizes="112px"
+            style={{ ...PAGE, left: 0, top: 0 }} />
+        </div>
         <div style={{ minWidth: 0 }}>
           <p style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', lineHeight: 1.2, color: 'var(--ink)', margin: '0 0 6px', overflowWrap: 'anywhere' }}>
             {who ? `${who}\u2019s family phone plan` : 'Two pages, yours to keep'}
@@ -190,7 +196,7 @@ export default function PhonePlanOffer({ stageId: fixedStage, childName: fixedNa
       {pickStage && (
         <fieldset style={{ border: 0, padding: 0, margin: '0 0 16px', minWidth: 0 }}>
           <legend style={LABEL}>How old is your child?</legend>
-          <div ref={chipsRef} style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8 }}>
+          <div ref={chipsRef} style={{ display: 'grid', gridTemplateColumns: 'repeat(6, 1fr)', gap: 8 }}>
             {STAGES.map((s, i) => {
               const on = stageId === s.id
               return (
@@ -199,7 +205,7 @@ export default function PhonePlanOffer({ stageId: fixedStage, childName: fixedNa
                     minHeight: 48, padding: '10px 14px', borderRadius: 'var(--radius-tile)', cursor: 'pointer', font: 'inherit',
                     fontSize: 'var(--text-base)', fontWeight: 700, color: on ? 'var(--white)' : 'var(--ink)',
                     background: on ? 'var(--ink)' : 'var(--white)', border: `1.5px solid ${on ? 'var(--ink)' : 'var(--ink-muted)'}`,
-                    ...(i === STAGES.length - 1 ? { gridColumn: '1 / -1' } : {}),
+                    gridColumn: i < 3 ? 'span 2' : 'span 3', paddingInline: 6,
                   }}>
                   {s.ages.replace(/^Ages /, '')}
                 </button>
