@@ -151,7 +151,8 @@
     "job-suggestions-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/quests/job-suggestions.test.ts",
     "ai-visibility": "NODE_USE_ENV_PROXY=1 node scripts/ai-visibility.mjs",
     "ai-visibility-test": "node --test scripts/lib/ai-visibility.test.mjs",
-    "phone-plan-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/phone-plan/content.test.ts"
+    "phone-plan-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/phone-plan/content.test.ts",
+    "tonight-sheet-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/problem-sheets/sheets.test.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.104.1",

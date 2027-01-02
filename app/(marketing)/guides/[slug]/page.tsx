@@ -11,6 +11,8 @@ import { appBySlug } from '@/lib/app-safety/apps'
 import { HUB_PATH, appPageTitle, appPath } from '@/lib/app-safety/content'
 import StageStart from '@/components/marketing/StageStart'
 import AuthorCard from '@/components/app-safety/AuthorCard'
+import GuideSheet from '@/components/problem-sheets/GuideSheet'
+import { sheetTitle } from '@/lib/problem-sheets/list'
 import GuideScript from '@/components/guides/GuideScript'
 import { scriptFor } from '@/lib/content/guide-script'
 import { START_LABELS, WORRY_FOR_ISSUE } from '@/lib/seo/stage-start'
@@ -95,6 +97,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   // paragraph, so the page reads as an answer before it reads as a door.
   const full = Boolean(guide.byAge || guide.avoid || guide.script)
   const script = guide.script ? await scriptFor(guide.script.id) : null
+  const sheet = sheetTitle(guide.slug)
   // A guide may name the report its issue already cites. One link, not two.
   const extraSources = (guide.sources ?? []).filter(src => src.url !== issue.source.url)
   const stageStart = <StageStart kind="age" worry={WORRY_FOR_ISSUE[issue.key] ?? null} track={START_LABELS.guide} />
@@ -173,6 +176,8 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           </ol>
         </section>
       )}
+
+      {sheet && script && <GuideSheet slug={guide.slug} title={sheet} />}
 
       {guide.byAge && (
         <section aria-labelledby="by-age">
