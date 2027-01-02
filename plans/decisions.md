@@ -310,3 +310,12 @@ beside what it does. No "neuroscience fix" is claimed, because we found none
 proven. Free with no email, then the stage check. `lib/problem-sheets`,
 `/free/tonight-sheets`. Plan: `plans/2027-01-02-tonight-sheets-plan.md`. No
 migration.
+
+## 2 January 2027, four small wording changes so AI answers can find and quote us
+
+Justin said yes to one pull request from the daily AI search log. The home page
+footer links to /scripts, /agreement, /free and /kids-app, the four pages only
+we have and the home page never linked. Spotify's page opens on its store
+rating. The stage check title and description say "free screen time plan for
+your child's age". The meltdown guide opens on the words to say. Nothing new is
+claimed and no page is added. Read on Monday's check: r2, a9, a22, p3.

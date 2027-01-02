@@ -550,11 +550,11 @@ export const GUIDES: Guide[] = [
     question: 'Why does my child melt down when screen time ends?',
     description: 'Children learn to stay on a task long before they learn to leave one. Hand the ending to the episode or the timer, so you stop being the bad guy.',
     ages: 'Ages 4 to 10',
-    intro: 'The tears when the tablet goes off do not mean you have got it wrong. They are very common between four and ten, and the fix is smaller than it feels: let the episode or a timer end the screen, and stop counting down. When researchers asked families with children aged one to five to log every screen time ending for two weeks, the endings that came after a two minute warning were followed by more upset than the ones without.',
+    intro: 'Say it before the screen goes on, in these words: "When this episode finishes, the tablet finishes too. Not me, the tablet. Let us watch the last bit together and see the end come. Then it is your turn to press the button." Once the tears have started, say very little, stay near and let the feeling pass. The tears when the tablet goes off do not mean you have got it wrong. They are very common between four and ten, and the fix is smaller than it feels: let the episode or a timer end the screen, and stop counting down. In one small study, families with children aged one to five logged every screen time ending for two weeks, and the endings that came after a two minute warning were followed by more upset than the ones without.',
     issueKey: 'transition_off',
     printables: ['calm-down-kit', 'star-breathing-poster'],
     published: '2026-11-28',
-    updated: '2026-12-14',
+    updated: '2027-01-02',
     apps: ['youtube-kids', 'youtube', 'roblox'],
     // The full answer, 14 December 2026 (plans/2026-12-14-guides-full-answer-plan.md).
     worksHeading: 'What helps when the tablet goes off',

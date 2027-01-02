@@ -89,7 +89,28 @@ export function directAnswer(app: AppEntry, age: number | null): string {
  */
 export function leadAnswer(app: AppEntry, age: number | null): string {
   const rule = age === null ? null : ageRuleFor(app.slug, age)
-  return rule ? rule.does : directAnswer(app, age)
+  if (rule) return rule.does
+  const rated = age === null ? storeRatingLead(app) : null
+  return rated ? `${rated} ${directAnswer(app, age)}` : directAnswer(app, age)
+}
+
+/**
+ * Apps whose main page opens on the store rating. Parents search "spotify age
+ * rating" more than any safety question about it (Search Console, 28 December
+ * 2026), and the ratings sat only in the questions lower down, so an answer
+ * engine reading the first lines found "no formal age rating" (1 January
+ * 2027). One app for now: add a slug only when its searches ask for the rating.
+ */
+const RATING_FIRST = new Set(['spotify'])
+
+/** "Spotify's age rating is 13+ on the App Store and ... on Google Play." Confirmed ratings only. */
+export function storeRatingLead(app: AppEntry): string | null {
+  if (!RATING_FIRST.has(app.slug)) return null
+  const parts: string[] = []
+  const { appStore, googlePlay } = app.ratings
+  if (appStore.checked && appStore.value && !notListed(appStore.value)) parts.push(`${shortRating(appStore.value)} on the App Store`)
+  if (googlePlay.checked && googlePlay.value && !notListed(googlePlay.value)) parts.push(`${shortRating(googlePlay.value)} on Google Play`)
+  return parts.length ? `${possessive(app.name)} age rating is ${joinAnd(parts)}.` : null
 }
 
 /** The ratings as one plain sentence, leaving out any not confirmed at the source. */
