@@ -28,6 +28,10 @@ const NEWSPAPERS = [
     title: 'Your family phone plan', sub: 'What to agree now, where phones sleep and what comes next, for your child\u2019s age. Ages 4 to 16.',
   },
   {
+    href: '/free/tonight-sheets', img: '/printables/free/tonight-child-cannot-stop-gaming.png',
+    title: 'Ten sheets for tonight', sub: 'The words to say and five steps for the ten screen problems parents ask about most. For parents of ages 4 to 16.',
+  },
+  {
     href: '/free/guided-times', img: '/printables/free/guided-times-1-taster-p1.png',
     title: 'The Guided Times, the free taster', sub: 'Four pages of our Christmas newspaper for kids: a new screen ID card, puzzles and the Christmas morning plan. Ages 6 to 11.',
   },
