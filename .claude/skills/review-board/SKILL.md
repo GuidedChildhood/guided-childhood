@@ -70,7 +70,22 @@ becomes a task, and a normal session builds the task.
      under "Real behaviour this week" in the report. Give it to every lens and
      the chief of staff in the brief, because "keeps coming back", "value above
      AI", "solves the problem" and "business running" are scored on it.
-6. Write it to a scratch file as **the brief**: today's date, the week in
+6. Read what parents told us (Justin, 2 January 2027: "we need to use the
+   replies for improving"). Run the read only select in
+   `plans/review-board/parent-answers.sql`. It leaves out our own test accounts
+   and names nobody. Put it in the brief under "What parents told us" and give
+   it to every lens and the chief of staff.
+   - Two different parents with the same reason: the chief of staff makes it a
+     task that names the screen to change. One parent: say it in the report and
+     wait. A parent who could not use something (a broken screen, a dead
+     button) is a task straight away.
+   - When the task ships, say which answer it came from, so Justin can write
+     back and tell that parent.
+   - No answers is "nobody has answered yet", never a good sign.
+   - Never commit a parent's own words. Counts and our summary only.
+   - Replies to his emails sit in his inbox, not the database. Ask him to paste
+     or forward any worth counting. Never go looking in his inbox for them.
+7. Write it to a scratch file as **the brief**: today's date, the week in
    twenty lines, the real behaviour line, and per lens its last score and top gap.
 
 ## Phase 1: the eleven lenses, in parallel

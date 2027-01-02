@@ -78,9 +78,10 @@ scheduled run:
   the list came from branches, not pull requests.
 - **The routines.** `list_triggers` if it is there. If not, name the routines
   from `plans/review-board/README.md` and say their state is unknown.
-- **Real behaviour.** The routine has no Supabase connector, so the pulse line
-  is "unknown" unless the connector is in the session. Write "unknown", never a
-  number from memory or from last week's report.
+- **Real behaviour, and what parents told us.** Both need the Supabase
+  connector, which the routine has had since December. If it is not in the
+  session, write "unknown" for each, never a number from memory or from last
+  week's report.
 
 ## 3. The lenses, the skeptic, the chief
 
@@ -145,6 +146,13 @@ Publish the dashboard to the URL in `scorecard.json` if the Artifact tool is
 there (say so if it is not). Then three lines for Justin: the scores and what
 moved, the one thing, what he needs to do. Then the dashboard link, the
 branch or pull request, and the draft pull request section 7 opened, if any.
+
+**The reply is what reaches Justin** (2 January 2027: "the Friday review needs
+to come to me"). It goes to his phone and, once "Scheduled task emails" is on in
+his Claude settings, his inbox. So the reply itself must carry the week, never
+"see the pull request". Open it with one line on what parents told us (how many
+answered, the reasons and what we will change, or "nobody answered this week"),
+then the three lines.
 
 This is a scheduled run with nobody to answer, so skip the session start
 alert's questions.

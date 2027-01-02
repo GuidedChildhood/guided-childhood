@@ -269,3 +269,13 @@ Their worry and its words, when to say them, his Saturday football story, one
 button. The old one promised a child "safe online" by sixteen, which we never
 do, and carried two buttons and five features. Evidence and limits in
 `plans/2027-01-02-best-welcome-email.md`. No migration.
+
+## 2 January 2027, the note to parents who stopped asks for nothing
+
+The Families page note used to want three check ins, a call and a verdict on
+paying. Now: words for tonight, one question, fourteen days with no strings.
+Parents told "this is the last time I will ask" are not asked again. Justin
+sends each from his own inbox. `plans/2027-01-02-ask-what-stopped-plan.md`.
+Every answer a parent gives on /tell-us is also emailed to Justin, with Reply
+going to the parent: he had never seen one (push and admin page only).
+The Friday board now reads the answers: two parents with one reason make a task.
