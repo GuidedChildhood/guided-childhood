@@ -28,9 +28,12 @@
 // cannot read CSS variables, so each names the token it copies.
 
 import path from 'path'
-import { Document, Page, View, Text, Font, Svg, Rect, Circle, Line, Path, Image, renderToBuffer } from '@react-pdf/renderer'
+import { create as makeQr } from 'qrcode'
+import { Document, Page, View, Text, Font, Svg, Rect, Circle, Line, Path, Image, Link, TextInput, Checkbox, renderToBuffer } from '@react-pdf/renderer'
 import { BRAND_NAME, BRAND_DOMAIN, LOGO_BARS } from '@gc/shared/brand'
 import { STAGES } from '@/lib/content/stages'
+import { SITE_URL } from '@/lib/config/site'
+import { STAGE_CHECK_HOOK } from '@/lib/content/guides'
 import { splitGaps, type PhonePlan } from './content'
 
 const ROOT = process.cwd()
@@ -65,7 +68,7 @@ const C = {
   inkSoft: '#52526A', // --ink-soft
   rule: '#D4D4DE', // --border, one step darker so it survives a home printer
   butter: '#EDC35F', // --butter
-  butterDark: '#C99A28', // --butter-dark
+  label: '#713F12', // --stage-1-text: gold type that passes contrast on white and butter
   butterLt: '#FEF7E0', // --butter-lt
   danger: '#991B1B', // --danger
 }
@@ -83,17 +86,17 @@ const M = 34 // page margin, inside every home printer's unprintable edge
 
 const s = {
   page: { backgroundColor: C.white, paddingTop: M, paddingBottom: 48, paddingHorizontal: M, fontFamily: 'Nunito', fontSize: 10.5, color: C.ink, lineHeight: 1.42 },
-  mono: { fontFamily: 'Plex', fontWeight: 700, fontSize: 7, letterSpacing: 1.5, textTransform: 'uppercase' as const },
+  mono: { fontFamily: 'Plex', fontWeight: 700, fontSize: 8.5, letterSpacing: 0.9, textTransform: 'uppercase' as const },
   h1: { fontWeight: 900, fontSize: 36, lineHeight: 1.02, letterSpacing: -1 },
   h2: { fontWeight: 900, fontSize: 14, letterSpacing: -0.2, lineHeight: 1.2 },
   body: { fontSize: 10.5, color: C.ink },
   soft: { fontSize: 10, color: C.inkSoft },
-  foot: { position: 'absolute' as const, left: M, right: M, top: 806, flexDirection: 'row' as const, justifyContent: 'space-between' as const, fontFamily: 'Plex', fontWeight: 500, fontSize: 6.8, color: C.inkSoft },
+  foot: { position: 'absolute' as const, left: M, right: M, top: 806, flexDirection: 'row' as const, justifyContent: 'space-between' as const, fontFamily: 'Plex', fontWeight: 500, fontSize: 8, color: C.inkSoft },
 }
 
 // ── Small drawn parts ──────────────────────────────────────────────────────
 
-function Logo({ size = 15 }: { size?: number }) {
+function Logo({ size = 15, onGold }: { size?: number; onGold?: boolean }) {
   // The gold square with four rising bars, as the app header draws it.
   const S = 16
   const barW = 1.7
@@ -102,26 +105,29 @@ function Logo({ size = 15 }: { size?: number }) {
   const x0 = (S - (4 * barW + 3 * gap)) / 2
   return (
     <Svg width={size} height={size} viewBox={`0 0 ${S} ${S}`}>
-      <Rect x={0} y={0} width={S} height={S} rx={4.5} ry={4.5} fill={C.butter} />
+      <Rect x={0} y={0} width={S} height={S} rx={4.5} ry={4.5} fill={onGold ? C.white : C.butter} />
       {LOGO_BARS.map((h, i) => {
         const bh = (h / 14) * stack
-        return <Rect key={i} x={x0 + i * (barW + gap)} y={(S + stack) / 2 - bh} width={barW} height={bh} fill={C.white} />
+        return <Rect key={i} x={x0 + i * (barW + gap)} y={(S + stack) / 2 - bh} width={barW} height={bh} fill={onGold ? C.butter : C.white} />
       })}
     </Svg>
   )
 }
 
-function Masthead({ right }: { right: string }) {
+function Masthead({ right, ink = C.inkSoft, onGold }: { right: string; ink?: string; onGold?: boolean }) {
   return (
     <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', marginBottom: 14 }}>
       <View style={{ flexDirection: 'row', alignItems: 'center' }}>
-        <Logo />
+        <Logo onGold={onGold} />
         <Text style={{ fontWeight: 900, fontSize: 11, marginLeft: 6 }}>{BRAND_NAME}</Text>
       </View>
-      <Text style={[s.mono, { color: C.inkSoft }]}>{right}</Text>
+      <Text style={{ fontWeight: 800, fontSize: 10, color: ink }}>{right}</Text>
     </View>
   )
 }
+
+/** A field to type into on a phone. Invisible on paper, where the line is. */
+const FIELD = { height: 17, fontSize: 12, color: C.ink } as const
 
 function Tickbox({ size = 15 }: { size?: number }) {
   return (
@@ -151,30 +157,39 @@ function Check() {
 }
 
 /**
- * The road to 16: the five stages on one line, this child's lit. The same
- * road the stage check result and the Passport draw, in the stage's colour.
+ * The top of the page: the stage's colour to the paper's edge, a hill along the
+ * bottom, the road to 16 walking along it with this child's stop lit, and their
+ * Planet Friend standing on the hill and out of the colour. Drawn after laying
+ * the plan beside Sesame Workshop's family guide (2 January 2027): their colour
+ * runs off the page and their character is bigger than its box. Ours was a card.
  */
-function Road({ stageId, tone }: { stageId: number; tone: { bold: string; text: string } }) {
-  const W = 280
-  const pad = 20
-  const gap = W / (STAGES.length - 1)
-  const cx = (i: number) => pad + gap * i
+const PW = 595.28
+const HERO = 326
+function Hero({ stageId, tone, friendSrc }: { stageId: number; tone: { bold: string; text: string }; friendSrc: string }) {
+  // The road's stops, rising and falling with the hill under them.
+  const at = [[58, 270], [132, 262], [206, 266], [280, 276], [354, 280]]
+  const walk = (n: number) => at.slice(1, n).reduce((d, [x, y], i) => {
+    const [px, py] = at[i]
+    const mid = (px + x) / 2
+    return `${d} C${mid} ${py} ${mid} ${y} ${x} ${y}`
+  }, `M${at[0][0]} ${at[0][1]}`)
   return (
-    <View style={{ width: W + pad * 2, height: 40 }}>
-      <Svg width={W + pad * 2} height={26} viewBox={`0 0 ${W + pad * 2} 26`}>
-        <Line x1={cx(0)} y1={13} x2={cx(4)} y2={13} stroke={tone.text} strokeWidth={1.2} strokeDasharray="2 3" />
-        {stageId > 1 && <Line x1={cx(0)} y1={13} x2={cx(stageId - 1)} y2={13} stroke={tone.text} strokeWidth={2.2} />}
-        {STAGES.map((st, i) => st.id === stageId
-          ? <Circle key={st.id} cx={cx(i)} cy={13} r={10.5} fill={C.ink} />
-          : <Circle key={st.id} cx={cx(i)} cy={13} r={5} fill={st.id < stageId ? tone.text : C.white} stroke={tone.text} strokeWidth={1.4} />)}
+    <View style={{ position: 'absolute', left: 0, top: 0, width: PW, height: HERO + 20 }}>
+      <Svg width={PW} height={HERO + 20} viewBox={`0 0 ${PW} ${HERO + 20}`}>
+        <Path d={`M0 0 H${PW} V290 C520 340 430 332 330 318 C210 300 110 294 0 316 Z`} fill={tone.bold} />
+        <Circle cx={468} cy={178} r={110} fill={C.white} fillOpacity={0.45} />
+        <Path d={walk(5)} stroke={tone.text} strokeWidth={1.4} strokeDasharray="2 3.4" fill="none" />
+        {stageId > 1 && <Path d={walk(stageId)} stroke={tone.text} strokeWidth={2.6} fill="none" />}
+        {at.map(([x, y], i) => i + 1 === stageId
+          ? <Circle key={i} cx={x} cy={y} r={12.5} fill={C.ink} />
+          : <Circle key={i} cx={x} cy={y} r={5.5} fill={i + 1 < stageId ? tone.text : C.white} stroke={tone.text} strokeWidth={1.5} />)}
       </Svg>
       {/* The number on the lit stop is real type, not a drawing. */}
-      <Text style={{ position: 'absolute', top: 6.4, left: cx(stageId - 1) - 10, width: 20, textAlign: 'center', color: C.white, fontWeight: 900, fontSize: 10 }}>{stageId}</Text>
+      <Text style={{ position: 'absolute', left: at[stageId - 1][0] - 12, top: at[stageId - 1][1] - 8.4, width: 24, textAlign: 'center', color: C.white, fontWeight: 900, fontSize: 12 }}>{stageId}</Text>
       {STAGES.map((st, i) => (
-        <Text key={st.id} style={[s.mono, { position: 'absolute', top: 29, left: cx(i) - 30, width: 60, textAlign: 'center', fontSize: 5.8, letterSpacing: 0.8, color: tone.text }]}>
-          {st.name}
-        </Text>
+        <Text key={st.id} style={{ position: 'absolute', left: at[i][0] - 37, top: at[i][1] + 14, width: 74, textAlign: 'center', fontSize: 8.5, fontWeight: st.id === stageId ? 900 : 600, color: tone.text }}>{st.name}</Text>
       ))}
+      <Image src={friendSrc} style={{ position: 'absolute', left: 343, top: 82, width: 250, height: 250 }} />
     </View>
   )
 }
@@ -186,42 +201,66 @@ function Quote({ text, size, weight = 800 }: { text: string; size: number; weigh
     <View>
       <Text style={{ fontWeight: weight, fontSize: size, lineHeight: 1.38, color: C.ink }}>
         {parts.map((p, i) => p.gap
-          ? <Text key={i} style={{ color: C.butterDark }}>{'\u00a0________________'}</Text>
+          ? <Text key={i} style={{ fontWeight: 400 }}>{'\u00a0________________'}</Text>
           : <Text key={i}>{p.text}</Text>)}
       </Text>
       {parts.filter(p => p.gap).map((p, i) => (
         <View key={i} style={{ flexDirection: 'row', alignItems: 'center', marginTop: 6 }}>
-          <Text style={[s.mono, { color: C.butterDark, marginRight: 6 }]}>Fill the gap</Text>
-          <Text style={[s.soft, { fontSize: 9.5 }]}>{p.text.charAt(0).toUpperCase() + p.text.slice(1)}</Text>
+          <Text style={[s.mono, { color: C.label, marginRight: 6 }]}>Fill the gap</Text>
+          <Text style={[s.soft, { fontSize: 10.5 }]}>{p.text.charAt(0).toUpperCase() + p.text.slice(1)}</Text>
         </View>
       ))}
     </View>
   )
 }
 
-function Agreement({ n, title, line, last, writeIn }: { n: string; title: string; line: string; last?: boolean; writeIn?: boolean }) {
+/** One promise on the fridge, sized to be read standing up. */
+function FamilyPromise({ n, title, line, last, writeIn, tone }: { n: string; tone: string; title: string; line: string; last?: boolean; writeIn?: string }) {
   return (
-    <View style={{ flexDirection: 'row', paddingVertical: 13, borderBottomWidth: last ? 0 : 0.8, borderColor: C.rule }} wrap={false}>
-      <Text style={{ width: 52, fontWeight: 900, fontSize: 30, lineHeight: 1, color: C.butter, letterSpacing: -1 }}>{n}</Text>
+    <View style={{ flexDirection: 'row', paddingVertical: 15, borderBottomWidth: last ? 0 : 0.8, borderColor: C.rule }} wrap={false}>
+      <View style={{ width: 36, height: 36, borderRadius: 18, backgroundColor: tone, marginRight: 14, alignItems: 'center', justifyContent: 'center' }}>
+        <Text style={{ fontWeight: 900, fontSize: 19, lineHeight: 1 }}>{n}</Text>
+      </View>
       <View style={{ flex: 1, paddingRight: 16 }}>
-        <Text style={s.h2}>{title}</Text>
-        <Text style={[s.body, { marginTop: 3 }]}>{line}</Text>
+        <Text style={{ fontWeight: 900, fontSize: 19.5, letterSpacing: -0.4, lineHeight: 1.2 }}>{title}</Text>
+        <Text style={{ fontSize: 14.5, lineHeight: 1.35, marginTop: 3 }}>{line}</Text>
         {writeIn && (
           <View style={{ flexDirection: 'row', alignItems: 'flex-end', marginTop: 8 }}>
-            <Text style={[s.mono, { color: C.butterDark, marginRight: 8 }]}>Our spot</Text>
-            <View style={{ flex: 1, borderBottomWidth: 1.1, borderColor: C.ink, height: 14 }} />
+            <Text style={[s.mono, { color: C.label, marginRight: 8 }]}>{writeIn}</Text>
+            <View style={{ flex: 1, borderBottomWidth: 1.1, borderColor: C.ink, height: 18 }}><TextInput name="our-spot" style={FIELD} /></View>
           </View>
         )}
       </View>
-      <View style={{ paddingTop: 2 }}><Tickbox size={18} /></View>
+      <View style={{ paddingTop: 2 }}><Tickbox size={24} /><Checkbox name={`agreed-${n}`} style={{ position: 'absolute', left: 3, top: 5, width: 18, height: 18 }} /></View>
     </View>
   )
 }
 
-function SignLine({ label, last }: { label: string; last?: boolean }) {
+/** Where the sheet leads back to: the stage check, tagged as the printed plan. */
+const BACK = `${SITE_URL}/starter-pack?utm_source=plan&utm_medium=print`
+
+function Qr({ url, size }: { url: string; size: number }) {
+  const { modules } = makeQr(url, { errorCorrectionLevel: 'M' })
+  const n = modules.size
+  let d = ''
+  for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) if (modules.get(y, x)) d += `M${x} ${y}h1v1h-1z`
+  return <Svg width={size} height={size} viewBox={`0 0 ${n} ${n}`}><Path d={d} fill={C.ink} /></Svg>
+}
+
+/** A label over a line or two, for page two. */
+function Note({ label, children, tone = C.label }: { label: string; children: string; tone?: string }) {
+  return (
+    <View>
+      <Text style={[s.mono, { color: tone, marginBottom: 3 }]}>{label}</Text>
+      <Text style={{ fontSize: 11 }}>{children}</Text>
+    </View>
+  )
+}
+
+function SignLine({ label, field, last }: { label: string; field: string; last?: boolean }) {
   return (
     <View style={{ flex: 1, marginRight: last ? 0 : 14 }}>
-      <View style={{ borderBottomWidth: 1.1, borderColor: C.ink, height: 26 }} />
+      <View style={{ borderBottomWidth: 1.1, borderColor: C.ink, height: 30, justifyContent: 'flex-end' }}><TextInput name={field} style={FIELD} /></View>
       <Text style={[s.mono, { color: C.inkSoft, marginTop: 5 }]}>{label}</Text>
     </View>
   )
@@ -236,11 +275,11 @@ export function PhonePlanDocument({ plan }: { plan: PhonePlan }) {
   const child = plan.childName
   const friendSrc = path.join(ROOT, 'public', plan.friend.cutout)
   const digiSrc = path.join(ROOT, 'assets', 'pdf', 'digi-star.png')
-  const fits = plan.device
+  const long = !!child && child.length > 9
 
   const footer = (
     <View style={s.foot} fixed>
-      <Text>{`${BRAND_DOMAIN}  \u00b7  made from your stage check`}</Text>
+      <Text>{`${BRAND_DOMAIN}, made for ${stage.ages.toLowerCase()}`}</Text>
       <Text render={({ pageNumber, totalPages }) => `${pageNumber} of ${totalPages}`} />
     </View>
   )
@@ -249,63 +288,37 @@ export function PhonePlanDocument({ plan }: { plan: PhonePlan }) {
     <Document title={plan.title} author={BRAND_NAME} subject="A family phone plan from the Guided Childhood stage check" creator={BRAND_NAME} producer={BRAND_NAME} language="en-GB">
       {/* ── PAGE 1, THE FRIDGE SHEET ─────────────────────────────────── */}
       <Page size="A4" style={s.page}>
+        <Hero stageId={plan.stageId} tone={tone} friendSrc={friendSrc} />
         {footer}
-        <Masthead right="The family phone plan" />
-
-        {/* The stage panel: who this is for, where they are on the road. */}
-        <View style={{ backgroundColor: tone.bold, borderRadius: 22, paddingTop: 22, paddingHorizontal: 24, height: 268, position: 'relative' }}>
-          <View style={{ alignSelf: 'flex-start', backgroundColor: C.white, borderRadius: 20, paddingVertical: 4, paddingHorizontal: 10 }}>
-            <Text style={[s.mono, { color: tone.text }]}>{`Stage ${stage.id} of 5  \u00b7  ${stage.name}  \u00b7  ${stage.ages}`}</Text>
+        <Masthead right="The family phone plan" ink={tone.text} />
+        <View style={{ height: 272 }}>
+          <View style={{ alignSelf: 'flex-start', backgroundColor: C.white, borderRadius: 20, paddingVertical: 4, paddingHorizontal: 11 }}>
+            <Text style={{ fontWeight: 800, fontSize: 10.5, color: tone.text }}>{`${stage.name}, ${stage.ages.toLowerCase()}`}</Text>
           </View>
-          {/* Set in two lines by hand, so "plan" is never left on its own. */}
-          {/* Short names set "Ava’s family" over "phone plan". A long name gets
-              its own line and the words stay together under it, smaller, so
-              "family" is never left alone on a line. */}
-          {plan.childName && plan.childName.length > 9 ? (
-            <>
-              <Text style={[s.h1, { marginTop: 16, width: 330, fontSize: 30 }]}>{`${plan.childName}\u2019s`}</Text>
-              <Text style={[s.h1, { fontSize: 30 }]}>family phone plan</Text>
-            </>
-          ) : (
-            <>
-              <Text style={[s.h1, { marginTop: 16, width: 330 }]}>{plan.title.replace(/ phone plan$/, '')}</Text>
-              <Text style={s.h1}>phone plan</Text>
-            </>
-          )}
-          <Text style={{ fontSize: 12, fontWeight: 600, color: tone.text, marginTop: 10, width: 290, lineHeight: 1.4 }}>{plan.focus}.</Text>
-          <View style={{ position: 'absolute', left: 14, bottom: 12 }}>
-            <Road stageId={plan.stageId} tone={tone} />
-          </View>
-          <Image src={friendSrc} style={{ position: 'absolute', right: 4, bottom: 2, width: 180, height: 180 }} />
+          {/* Set in two lines by hand, so "plan" is never left on its own. A long
+              name gets its own line and the words stay together under it. */}
+          <Text style={[s.h1, { marginTop: 9, width: 350, fontSize: long ? (child!.length > 15 ? 30 : 35) : 47 }]}>{long ? `${child}\u2019s` : plan.title.replace(/ phone plan$/, '')}</Text>
+          <Text style={[s.h1, { fontSize: long ? 35 : 47 }]}>{long ? 'family phone plan' : 'phone plan'}</Text>
+          <Text style={{ fontSize: 12.5, fontWeight: 600, color: tone.text, marginTop: 9, width: 300, lineHeight: 1.35 }}>{plan.focus}.</Text>
         </View>
 
-        <View style={{ flexDirection: 'row', alignItems: 'center', marginTop: 12 }}>
-          <Text style={[s.mono, { color: C.butterDark, marginRight: 8 }]}>Fits now</Text>
-          <Text style={[s.soft, { flex: 1 }]}>{fits}.</Text>
-        </View>
-
-        {/* What the family agrees. */}
-        <Text style={[s.mono, { color: C.ink, marginTop: 18, marginBottom: 5 }]}>{child ? `What ${child} and we agree` : 'What we agree'}</Text>
-        <View style={{ borderTopWidth: 1.6, borderColor: C.ink }}>
-          <Agreement n="01" title="Where phones sleep" line={plan.sleep.rule} writeIn={plan.sleep.chooseTogether} />
-          <Agreement n="02" title="Our phones too" line={plan.sleep.yourPhone} />
-          <Agreement n="03" title="This week" line={plan.agree.tonight} last />
+        {/* What the family promises each other, in "we". */}
+        <Text style={{ fontWeight: 900, fontSize: 17, letterSpacing: -0.3 }}>{child ? `What ${child} and we agree` : 'What we agree'}</Text>
+        <View>
+          {plan.promises.map((p, i) => <FamilyPromise key={p.title} tone={tone.bold} n={String(i + 1)} {...p} last={i === plan.promises.length - 1} />)}
         </View>
 
         {/* Signed by both: the child is a participant, not the subject. */}
-        <View style={{ marginTop: 14, borderWidth: 1.4, borderColor: C.ink, borderRadius: 16, paddingTop: 14, paddingHorizontal: 18, paddingBottom: 14 }} wrap={false}>
-          <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'baseline' }}>
-            <Text style={s.h2}>Agreed together</Text>
-            <Text style={[s.mono, { color: C.inkSoft }]}>{plan.next.stage ? `Next up  \u00b7  ${plan.next.stage.name}, ${plan.next.stage.ages.toLowerCase()}` : 'The last stage on the road'}</Text>
-          </View>
+        <View style={{ position: 'absolute', left: M, right: M, bottom: 50, borderWidth: 1.4, borderColor: C.ink, borderRadius: 18, paddingTop: 12, paddingHorizontal: 18, paddingBottom: 14 }} wrap={false}>
+          <Text style={s.h2}>Agreed together</Text>
           <View style={{ flexDirection: 'row', marginTop: 6 }}>
-            <SignLine label="Grown up" />
-            <SignLine label={child ?? 'Child'} />
-            <SignLine label="Date" last />
+            <SignLine field="grown-up" label="Grown up" />
+            <SignLine field="child" label={child ?? (plan.stageId >= 4 ? 'Young person' : 'Child')} />
+            <SignLine field="date" label="Date" last />
           </View>
           <View style={{ flexDirection: 'row', alignItems: 'flex-end', marginTop: 14 }}>
-            <Text style={[s.soft, { marginRight: 8 }]}>We will look at this again on</Text>
-            <View style={{ flex: 1, borderBottomWidth: 1.1, borderColor: C.ink, height: 12 }} />
+            <Text style={[s.soft, { marginRight: 8 }]}>We will look at this again in two weeks, on</Text>
+            <View style={{ flex: 1, borderBottomWidth: 1.1, borderColor: C.ink, height: 14 }}><TextInput name="review-date" style={FIELD} /></View>
           </View>
         </View>
       </Page>
@@ -313,95 +326,91 @@ export function PhonePlanDocument({ plan }: { plan: PhonePlan }) {
       {/* ── PAGE 2, FOR THE GROWN UP ─────────────────────────────────── */}
       <Page size="A4" style={s.page}>
         {footer}
-        <Masthead right="For the grown up" />
-
-        <View style={{ flexDirection: 'row', alignItems: 'center' }}>
-          <Image src={digiSrc} style={{ width: 52, height: 56, marginRight: 12 }} />
-          <View style={{ flex: 1 }}>
-            <Text style={[s.mono, { color: C.butterDark }]}>{`The words for tonight  \u00b7  ${plan.agree.title}`}</Text>
-            <Text style={{ fontWeight: 900, fontSize: 24, letterSpacing: -0.6, lineHeight: 1.1, marginTop: 4 }}>{child ? `What to say to ${child}` : 'What to say'}</Text>
+        {/* The words, as something said out loud: DiGi, and a speech bubble. */}
+        <View style={{ marginHorizontal: -M, marginTop: -M, paddingHorizontal: M, paddingTop: M, backgroundColor: C.butter }} wrap={false}>
+          <Masthead right="For the grown up" ink={C.ink} onGold />
+          <Text style={{ fontWeight: 900, fontSize: long ? 22 : 30, letterSpacing: -0.8, lineHeight: 1.05, width: 430 }}>{child ? `What to say to ${child} tonight` : 'What to say tonight'}</Text>
+          <Text style={{ fontSize: 11.5, fontWeight: 600, marginTop: 3 }}>{plan.agree.title}</Text>
+          <View style={{ marginTop: 16, backgroundColor: C.white, borderRadius: 22, paddingVertical: 12, paddingHorizontal: 20 }}>
+            <Svg width={26} height={16} viewBox="0 0 26 16" style={{ position: 'absolute', top: -14, right: 84 }}><Path d="M0 16 L26 0 L22 16 Z" fill={C.white} /></Svg>
+            <Quote text={`\u201c${plan.agree.sayThis}\u201d`} size={15.5} />
+            {plan.agree.theirReason && (
+              <View style={{ marginTop: 9, paddingTop: 8, borderTopWidth: 0.8, borderColor: C.rule }}>
+                <Text style={[s.mono, { color: C.label, marginBottom: 4 }]}>Then make the reason theirs</Text>
+                <Quote text={plan.agree.theirReason} size={12} weight={600} />
+              </View>
+            )}
           </View>
+          <Svg width={84} height={84} viewBox="0 0 84 84" style={{ position: 'absolute', right: 22, top: 42 }}><Circle cx={42} cy={42} r={40} fill={C.white} fillOpacity={0.5} /></Svg>
+          <Image src={digiSrc} style={{ position: 'absolute', right: 33, top: 49, width: 62, height: 67 }} />
+        </View>
+        <View style={{ marginHorizontal: -M, height: 22, marginTop: -1 }}>
+          <Svg width={PW} height={22} viewBox={`0 0 ${PW} 22`}><Path d={`M0 0 H${PW} V6 C460 26 330 20 210 13 C120 8 50 9 0 18 Z`} fill={C.butter} /></Svg>
         </View>
 
-        {/* Say this: the script, big, with its gap to make it theirs. */}
-        <View style={{ marginTop: 14, backgroundColor: C.butterLt, borderRadius: 20, paddingTop: 15, paddingHorizontal: 22, paddingBottom: 14, position: 'relative' }} wrap={false}>
-          <Text style={{ position: 'absolute', top: -4, left: 14, fontWeight: 900, fontSize: 60, color: C.butter, lineHeight: 1 }}>{'\u201c'}</Text>
-          <Text style={[s.mono, { color: C.butterDark, marginLeft: 28 }]}>Say this</Text>
-          <View style={{ marginTop: 8 }}><Quote text={plan.agree.sayThis} size={14.5} /></View>
-          {plan.agree.theirReason && (
-            <View style={{ marginTop: 10, paddingTop: 8, borderTopWidth: 0.8, borderColor: C.butter }}>
-              <Text style={[s.mono, { color: C.butterDark, marginBottom: 5 }]}>Then make the reason theirs</Text>
-              <Quote text={plan.agree.theirReason} size={11.5} weight={600} />
-            </View>
-          )}
-        </View>
-
-        <View style={{ flexDirection: 'row', marginTop: 10, paddingHorizontal: 4 }} wrap={false}>
+        <View style={{ flexDirection: 'row', marginTop: 2, paddingHorizontal: 4 }} wrap={false}>
           <View style={{ marginTop: 1, marginRight: 8 }}><Cross /></View>
-          <View style={{ flex: 1 }}>
-            <Text style={[s.mono, { color: C.danger, marginBottom: 2 }]}>Not this</Text>
-            <Text style={s.soft}>{plan.agree.notThis}</Text>
-          </View>
+          <Text style={{ flex: 1, fontSize: 10.5 }}><Text style={{ fontWeight: 800, color: C.danger }}>Not this: </Text>{plan.agree.notThis}</Text>
         </View>
 
-        {plan.sleep.sayThis && (
-          <View style={{ marginTop: 10, borderWidth: 1, borderColor: C.rule, borderRadius: 16, paddingVertical: 10, paddingHorizontal: 16 }} wrap={false}>
-            <Text style={[s.mono, { color: C.butterDark, marginBottom: 5 }]}>And when phones go to bed, say</Text>
-            <Quote text={plan.sleep.sayThis} size={11} weight={600} />
+        {plan.bedtime && (
+          <View style={{ marginTop: 9, borderWidth: 1, borderColor: C.rule, borderRadius: 16, paddingVertical: 7, paddingHorizontal: 16 }} wrap={false}>
+            <Text style={[s.mono, { color: C.label, marginBottom: 4 }]}>And when phones go to bed, say</Text>
+            <Quote text={plan.bedtime} size={11} weight={600} />
           </View>
         )}
+
+        {/* The grown up's own part, and the hard bit: when it is broken. */}
+        <View style={{ marginTop: 10, backgroundColor: tone.bold, borderRadius: 16, paddingVertical: 10, paddingHorizontal: 16 }} wrap={false}>
+          <View style={{ flexDirection: 'row' }}>
+            <View style={{ flex: 1, marginRight: 18 }}><Note label="When it slips" tone={tone.text}>{plan.slips}</Note></View>
+            <View style={{ flex: 1.25 }}><Note label="Your own phone" tone={tone.text}>{plan.yourPhone}</Note></View>
+          </View>
+          <View style={{ marginTop: 7 }}><Note label="This week" tone={tone.text}>{plan.agree.tonight}</Note></View>
+        </View>
 
         {/* Two columns: what to notice, what they learn. */}
-        <View style={{ flexDirection: 'row', marginTop: 12 }} wrap={false}>
+        <View style={{ flexDirection: 'row', marginTop: 11 }} wrap={false}>
           <View style={{ flex: 1, marginRight: 18 }}>
-            <Text style={[s.mono, { color: C.ink, paddingBottom: 5, borderBottomWidth: 1.4, borderColor: C.ink }]}>Worth noticing</Text>
+            <Text style={[s.mono, { color: C.ink, paddingBottom: 4, borderBottomWidth: 1.4, borderColor: C.ink }]}>Worth noticing</Text>
             {plan.notice.map(line => (
-              <View key={line} style={{ flexDirection: 'row', marginTop: 5 }}>
-                <View style={{ width: 4, height: 4, borderRadius: 2, backgroundColor: C.butterDark, marginTop: 5, marginRight: 7 }} />
-                <Text style={[s.body, { flex: 1, fontSize: 9.8 }]}>{line}</Text>
+              <View key={line} style={{ flexDirection: 'row', marginTop: 4 }}>
+                <View style={{ width: 4, height: 4, borderRadius: 2, backgroundColor: C.ink, marginTop: 6, marginRight: 7 }} />
+                <Text style={{ flex: 1, fontSize: 10.5 }}>{line}</Text>
               </View>
             ))}
-            <Text style={[s.soft, { fontSize: 8.8, marginTop: 8 }]}>{plan.noticeNote}</Text>
           </View>
-          <View style={{ flex: 1.15 }}>
-            <Text style={[s.mono, { color: C.ink, paddingBottom: 5, borderBottomWidth: 1.4, borderColor: C.ink }]}>{child ? `What ${child} learns now` : 'What they learn now'}</Text>
+          <View style={{ flex: 1 }}>
+            <Text style={[s.mono, { color: C.ink, paddingBottom: 4, borderBottomWidth: 1.4, borderColor: C.ink }]}>{child ? `What ${child} learns now` : 'What they learn now'}</Text>
             {plan.next.lessons.map(l => (
-              <View key={l.moduleId} style={{ flexDirection: 'row', marginTop: 7 }}>
+              <View key={l.moduleId} style={{ flexDirection: 'row', marginTop: 5 }}>
                 <View style={{ marginTop: 1.5, marginRight: 7 }}><Check /></View>
-                <View style={{ flex: 1 }}>
-                  <Text style={[s.body, { fontWeight: 800, fontSize: 9.8 }]}>{l.outcome}</Text>
-                  <Text style={[s.soft, { fontSize: 8.8 }]}>{l.title}</Text>
-                </View>
+                <Text style={{ flex: 1, fontSize: 10.5 }}>{l.outcome}</Text>
               </View>
             ))}
           </View>
         </View>
 
+        <Text style={[s.soft, { marginTop: 7 }]}>{plan.noticeNote}</Text>
+
         {plan.why && (
-          <View style={{ marginTop: 12, flexDirection: 'row' }} wrap={false}>
-            <View style={{ width: 3, backgroundColor: C.butter, borderRadius: 2, marginRight: 12 }} />
-            <View style={{ flex: 1 }}>
-              <Text style={[s.mono, { color: C.butterDark, marginBottom: 3 }]}>Why this works</Text>
-              <Text style={[s.soft, { fontSize: 9.4, lineHeight: 1.5 }]}>{plan.why}</Text>
-            </View>
+          <View style={{ marginTop: 9 }} wrap={false}>
+            <Text style={[s.mono, { color: C.label, marginBottom: 2 }]}>Why this works</Text>
+            <Text style={s.soft}>{plan.why}</Text>
           </View>
         )}
 
-        {/* What comes next, with the way to keep going beside it. */}
-        <View style={{ marginTop: 12, backgroundColor: tone.bold, borderRadius: 14, paddingVertical: 10, paddingHorizontal: 16, flexDirection: 'row', alignItems: 'center' }} wrap={false}>
-          <View style={{ flex: 1, paddingRight: 12 }}>
-            <Text style={[s.mono, { color: tone.text }]}>{plan.next.stage ? `What comes next  \u00b7  ${plan.next.stage.name}, ${plan.next.stage.ages.toLowerCase()}` : 'What this stage builds'}</Text>
-            <Text style={[s.body, { fontSize: 9.8, marginTop: 3 }]}>
-              {plan.next.stage
-                ? `${plan.next.stage.focus}. The conversation waiting there: ${plan.next.stage.scriptTitle}.`
-                : 'This is the last stage on the road. The aim now is a young person who no longer needs the plan.'}
-            </Text>
+        {/* The way back. A link on a screen, a code on a fridge. */}
+        <Link src={BACK} style={{ position: 'absolute', left: M, right: M, top: 724, textDecoration: 'none', color: C.ink }}>
+          <View style={{ borderWidth: 1.4, borderColor: C.ink, borderRadius: 16, paddingVertical: 6, paddingHorizontal: 16, flexDirection: 'row', alignItems: 'center' }}>
+            <View style={{ flex: 1, paddingRight: 14 }}>
+              <Text style={s.h2}>Keep the plan going</Text>
+              <Text style={{ fontSize: 11, marginTop: 2 }}>{STAGE_CHECK_HOOK}</Text>
+              <Text style={{ fontSize: 11, fontWeight: 800, marginTop: 1 }}>{`${BRAND_DOMAIN}/starter-pack`}</Text>
+            </View>
+            <Qr url={BACK} size={54} />
           </View>
-          <View style={{ backgroundColor: C.white, borderRadius: 12, paddingVertical: 8, paddingHorizontal: 12, alignItems: 'center' }}>
-            <Text style={[s.mono, { fontSize: 6.5, color: C.inkSoft }]}>Keep the plan going</Text>
-            <Text style={{ fontWeight: 900, fontSize: 10, marginTop: 2 }}>{BRAND_DOMAIN}</Text>
-          </View>
-        </View>
+        </Link>
       </Page>
     </Document>
   )

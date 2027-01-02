@@ -71,8 +71,11 @@ export async function POST(req: NextRequest) {
 
     if (consented) {
       const now = new Date().toISOString()
+      // The newest yes lifts an old stop, as the note box does (api/note):
+      // without this a parent who once unsubscribed ticks the box, reads "you
+      // said yes", and never hears from us.
       await supabase.from('starter_leads')
-        .update({ marketing_consent: true, marketing_consent_at: now }).eq('email', email)
+        .update({ marketing_consent: true, marketing_consent_at: now, unsubscribed_at: null }).eq('email', email)
       // Its own write, so the yes above still lands if 446 is not applied yet.
       await supabase.from('starter_leads')
         .update({ marketing_consent_source: consentSourceFor(body.from) }).eq('email', email)
@@ -92,8 +95,9 @@ export async function POST(req: NextRequest) {
     if (!logged) {
       const pdf = await renderPhonePlan(phonePlanFor(stageId, body.name))
       const content = phonePlanEmail({
-        stageName: stage.name, ages: stage.ages, scriptTitle: stage.script.title, consented,
-        cta: starterCtaUrl(email), unsubscribe: leadUnsubscribeUrl(email),
+        stageName: stage.name, ages: stage.ages, consented,
+        from: body.from === 'free' ? 'free' : 'result',
+        cta: starterCtaUrl(email, 'phone-plan'), unsubscribe: leadUnsubscribeUrl(email),
       })
       const sent = await sendEmail({
         to: email, subject: content.subject, html: content.html, key, kind: 'transactional',

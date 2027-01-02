@@ -839,8 +839,9 @@ export function magnetEmail(params: {
 export function phonePlanEmail(params: {
   stageName: string
   ages: string
-  scriptTitle: string
   consented: boolean
+  /** Where it was asked for: the result page has done the stage check already. */
+  from: 'result' | 'free'
   cta: string
   unsubscribe: string
 }): EmailContent {
@@ -849,12 +850,12 @@ export function phonePlanEmail(params: {
     html: wrapper(
       heading('Here is your family phone plan.') +
       p(`It is attached as a PDF, made to print and put on the fridge. Every line in it comes from the Guided Childhood pathway for the ${params.stageName} stage (${params.ages.charAt(0).toLowerCase() + params.ages.slice(1)}).`) +
-      p(`Start with section 1 tonight: <strong>${params.scriptTitle}</strong>. The gaps in the words are for your child\u2019s own reason, so write one in before you say it.`) +
+      p('<strong>Start with page 2 tonight.</strong> It has the words to say. Then agree page 1 together, and both sign it.') +
       (params.consented
-        ? p('You said yes to the occasional email. One a week at most, and the stop link is at the bottom of every one.')
+        ? p('You said yes to an idea to try at home. One a week at most, and the stop link is at the bottom of every one.')
         : '') +
       p('When you want the plan to keep going, the app turns it into ten minute lessons, the words for the hard nights and a check in that shows what is getting better.') +
-      button('See the whole pathway', params.cta),
+      button(params.from === 'free' ? 'Take the stage check' : 'Start free', params.cta),
       params.unsubscribe,
       'You get this because you asked for your family phone plan.',
       'Your plan is attached, ready to print.',

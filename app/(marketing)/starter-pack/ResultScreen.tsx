@@ -571,7 +571,8 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
             worry tripped the risk gate, whose page leads with help. */}
         {!helpFirst && (
           <div id="ready-phone-plan" style={{ ...SECTION, marginTop: 28 }}>
-            <PhonePlanOffer stageId={stage.id} childName={childName || undefined} email={email} from="result" />
+            <PhonePlanOffer stageId={stage.id} childName={childName || undefined} email={email} from="result"
+              next={<Door href={enterHref} onClick={onJoin} label={joinLabel} style={{ display: 'flex', width: '100%' }} />} />
           </div>
         )}
         {(helpFirst || whole) && (

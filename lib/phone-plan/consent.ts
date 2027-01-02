@@ -4,8 +4,8 @@
 // add a version: never edit one already shown to a parent.
 
 export const PHONE_PLAN_CONSENT = {
-  'phone-plan-result-v1': 'Yes, Guided Childhood can send me an occasional email with ideas for our family. I can stop them any time.',
-  'phone-plan-free-v1': 'Yes, Guided Childhood can send me an occasional email with ideas for our family. I can stop them any time.',
+  'phone-plan-result-v1': 'Yes, Guided Childhood can email me one idea to try at home, once a week at most. I can stop them any time.',
+  'phone-plan-free-v1': 'Yes, Guided Childhood can email me one idea to try at home, once a week at most. I can stop them any time.',
 } as const
 
 export type PhonePlanConsentSource = keyof typeof PHONE_PLAN_CONSENT

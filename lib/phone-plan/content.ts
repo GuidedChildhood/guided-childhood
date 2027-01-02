@@ -9,6 +9,11 @@
 //   lib/content/stages.ts          the script, the action, your phone, the
 //                                  device line, the warning signs, the next
 //                                  stage's focus and script title
+//   lib/content/agreement-clauses.ts  the promises on page one, in the words the
+//                                  family agreement already uses
+//   lib/content/guides.ts, refusal-ladder.ts  what to do when it slips, and the
+//                                  reporting line, quoted word for word (the
+//                                  test fails if the source moves on)
 //   lib/content/stage-outcomes.ts  what the lessons teach at this stage,
 //                                  word for word from content/modules
 //
@@ -22,7 +27,7 @@
 import { STAGES, type Stage } from '@/lib/content/stages'
 import { STAGE_OUTCOMES, type StageOutcome } from '@/lib/content/stage-outcomes'
 import { STAGE_CHARACTERS } from '@/lib/content/stage-characters'
-import { DEVICE_SLEEP } from '@/lib/content/agreement-clauses'
+import { CLAUSES_BY_TYPE, DEVICE_SLEEP, type Clause } from '@/lib/content/agreement-clauses'
 
 export type StageId = Stage['id']
 
@@ -40,23 +45,24 @@ export type PhonePlan = {
   device: string
   /** The Planet Friend who fronts this stage: name and cutout path in public. */
   friend: { name: string; cutout: string }
+  /** Page one: what the family promises each other. Nothing here talks to the
+   *  parent about the child, because the child reads it and signs it. */
+  promises: { title: string; line: string; writeIn?: string }[]
+  /** Page two: the words, and the grown up's own part. */
   agree: {
     title: string
     sayThis: string
     theirReason: string | null
     notThis: string
-    /** The one thing to do, on the fridge sheet. */
+    /** The one thing to do this week. */
     tonight: string
   }
-  sleep: {
-    /** Where devices sleep: a set line to 12, a question to choose together from 13. */
-    rule: string
-    /** From 13: the spot is chosen together, so the sheet leaves a line to write it. */
-    chooseTogether: boolean
-    /** The bedroom rule script, when it is not already the script above. */
-    sayThis: string | null
-    yourPhone: string
-  }
+  /** The bedtime script, only where a child has their own phone at 11 to 12. */
+  bedtime: string | null
+  /** What the grown up does with their own phone. */
+  yourPhone: string
+  /** What to do when the agreement is broken, by age. */
+  slips: string
   notice: string[]
   /** The stage script's own why, or null where it is held back (see whyFor). */
   why: string | null
@@ -69,10 +75,6 @@ export type PhonePlan = {
   }
 }
 
-// The two lines the product uses for where devices sleep at night. The
-// Foundation action is the charging station, the Builder script is the bedroom
-// rule conversation. Both are stage content, read here rather than retyped.
-const FOUNDATION = STAGES.find(s => s.id === 1)!
 const BUILDER = STAGES.find(s => s.id === 2)!
 
 /**
@@ -91,9 +93,9 @@ export function cleanChildName(raw: unknown): string | null {
     .replace(/[^\p{L}\p{M}\u2019 ]/gu, '')
     .replace(/\s+/g, ' ')
     .trim()
-    .slice(0, 24)
-    .trim()
-  return name.length >= 1 ? name : null
+  // Cut at a space, so a long name never ends on half a word.
+  const short = name.length <= 24 ? name : (name.slice(0, 25).replace(/ [^ ]*$/, '').slice(0, 24))
+  return short.length >= 1 ? short : null
 }
 
 export function isStageId(n: unknown): n is StageId {
@@ -113,35 +115,23 @@ export function phonePlanFor(stageId: StageId, rawName?: unknown): PhonePlan {
     focus: stage.focus,
     device: stage.device,
     friend: friendFor(stageId),
+    promises: promisesFor(stageId),
     agree: {
       title: stage.script.title,
-      sayThis: stage.script.sayThis,
+      sayThis: sayThisFor(stage),
       theirReason: stage.script.theirReason ?? null,
       notThis: stage.script.notThis,
-      // Foundation's action IS the charging station, the sleep rule below, so
-      // its one thing to agree is its own first challenge action, the timer.
       tonight: tonightFor(stage),
     },
-    sleep: {
-      // A clinical review (2 January 2027): a fixed "kitchen, back at
-      // breakfast" rule signed by a 14 or 17 year old reads as control, and
-      // restriction loses its effect in older teens. From Shaper on, the spot
-      // is chosen together, in the family agreement's own words
-      // (DEVICE_SLEEP.talk), as the product already says: "Teens who own the
-      // decision stick to it" (stages.ts, Shaper).
-      rule: stage.id >= 4 ? DEVICE_SLEEP.talk : FOUNDATION.action,
-      chooseTogether: stage.id >= 4,
-      // Builder's own script IS the bedroom rule, printed above; and its
-      // "your body does its growing" is pitched at eight, so not from 13.
-      sayThis: stage.id === 2 || stage.id >= 4 ? null : BUILDER.script.sayThis,
-      yourPhone: stage.yourPhone,
-    },
+    bedtime: stage.id === 3 ? BUILDER.script.sayThis : null,
+    yourPhone: stage.yourPhone,
+    slips: SLIPS[stageId],
     why: whyFor(stage),
     notice: stage.warningSigns.filter(w => !OFF_THE_SHEET.has(w)),
     // A pattern, not a diagnosis. "A gentle look, not an alarm" is the stage
     // quiz's own line (stage-quizzes.ts); the help line is the guides' own
     // (guides.ts, the content they did not go looking for).
-    noticeNote: 'One of these on its own is common. A change that lasts is worth a gentle look, not an alarm. If something stays with them, Childline is free on 0800 1111, and your GP can help.',
+    noticeNote: 'One of these on its own is common. A change that lasts is worth a gentle look, not an alarm. If something stays with them, Childline is free on 0800 1111, and your GP can help.' + (stage.id >= 3 ? ` ${CEOP_LINE}` : ''),
     next: {
       stage: next ? { name: next.name, ages: next.ages, focus: next.focus, scriptTitle: next.script.title } : null,
       lessons: STAGE_OUTCOMES[stageId],
@@ -162,25 +152,83 @@ const OFF_THE_SHEET = new Set([
   STAGES.find(s => s.id === 4)!.warningSigns[2],
 ])
 
-// The one thing to agree this week, from the stage's own content.
-//   Foundation: its action IS the charging station (the sleep rule), so its
-//   first challenge action, the timer.
-//   Explorer: its action is "open their feed together", on a sheet that says a
-//   feature phone (no feed) fits now. So its own algorithm conversation script,
-//   which needs no feed (clinical review, 2 January 2027).
+// ── PAGE ONE: THREE PROMISES (the design and research review, 2 January 2027) ──
+//
+// The first version printed the parent's own instructions on the sheet the
+// child signs ("not because you are the bad guy", "a rule you are imposing").
+// A child reads that as being handled. Every line is now from the family
+// agreement, which is written as "we".
+//
+//   1  where devices sleep: bedrooms are out and the family chooses the spot, so
+//      the rule is fixed and the choice is a real one. From 13 it is asked as a
+//      question, because teens who own a decision keep it (stages.ts, Shaper).
+//   2  the one clause that matters most at this age
+//   3  the promise that makes the rest work, on every sheet
+const clause = (type: string, key: string): Clause => CLAUSES_BY_TYPE[type].find(c => c.key === key)!
+const SECOND: Record<StageId, { clause: Clause; option: number }> = {
+  1: { clause: clause('first-screens', 'meals'), option: 0 },
+  2: { clause: clause('tablet-games', 'ask-first'), option: 1 },
+  3: { clause: clause('tablet-games', 'ask-first'), option: 1 },
+  4: { clause: clause('social-ready', 'social-apps'), option: 2 },
+  5: { clause: clause('independent', 'keep-talking'), option: 0 },
+}
+const WHEN_WRONG = clause('first-screens', 'when-wrong')
+
+function promisesFor(id: StageId): PhonePlan['promises'] {
+  const second = SECOND[id]
+  return [
+    { title: DEVICE_SLEEP.title, line: `${id >= 4 ? DEVICE_SLEEP.talk : DEVICE_SLEEP.options[3]}${id >= 4 ? '' : '.'}`, writeIn: 'Our spot' },
+    { title: second.clause.title, line: `${second.clause.options[second.option]}.` },
+    { title: WHEN_WRONG.title, line: `${WHEN_WRONG.options[0]}.` },
+  ]
+}
+
+// ── QUOTED LINES ─────────────────────────────────────────────────────────────
+// Sentences lifted from longer answers. Each must still be in its source word
+// for word: content.test.ts checks them.
+const SLIPS: Record<StageId, string> = {
+  1: 'Say it once, stay warm, and let them be furious. A child who is upset but heard, with the rule still standing, is the good outcome.', // refusal-ladder.ts, close
+  2: 'Agree one consequence for next time and keep it small.', // guides.ts, round the controls
+  3: 'Agree one consequence for next time and keep it small.',
+  4: 'Expect them to test the edges, and treat a slip as a reason to talk.', // guides.ts, ages 14 to 15
+  5: 'Your part is to notice and to ask, more than to control.', // guides.ts, age 16
+}
+// guides.ts, a stranger messaging my child
+const CEOP_LINE = 'Requests for photos, talk of keeping it secret, gifts, or a push to move to a private app are all reasons to report at the CEOP Safety Centre.'
+// guides.ts, why the meltdown. In place of Foundation's own why, which says the
+// rule "makes screen time safe" and builds self control for 13: more than the
+// evidence shows (research review, 2 January 2027).
+const WHY_ONE = 'Children get good at staying on a task years before they get good at leaving one. Stopping something you enjoy because someone else said so is a skill, and at five it has barely started.'
+export const QUOTED = [...Object.values(SLIPS), CEOP_LINE, WHY_ONE]
+
+// Explorer's own script says "open your feed", on a plan that recommends a
+// phone with no feed, for a child under the apps' minimum age. Its algorithm
+// conversation needs neither, so the words come from there.
+function sayThisFor(stage: Stage): string {
+  if (stage.id !== 3) return stage.script.sayThis
+  return /"([^"]+)"/.exec(stage.challengeActions.start_conversation ?? '')?.[1] ?? stage.script.sayThis
+}
+
+// The one thing for the grown up this week, from the stage's own content.
+//   Foundation: the timer, its first challenge action.
+//   Explorer: its action is "open their feed together", see above, so the
+//   safety words instead.
 function tonightFor(stage: Stage): string {
   if (stage.id === 1) return stage.challengeActions.screens_takeover ?? stage.action
-  if (stage.id === 3) return stage.challengeActions.start_conversation ?? stage.action
+  if (stage.id === 3) return stage.challengeActions.online_safety ?? stage.action
   return stage.action
 }
 
-// The script's why, the product's own reasoning and source. Explorer's is held
-// back from print: it reads the Cambridge window (Orben and others, Nature
-// Communications 2022) as one highest risk window at 11 to 13, where the paper
-// found girls 11 to 13 and boys 14 to 15, for life satisfaction, as a
-// population average (clinical review, 2 January 2027). Fix it at the source
-// and this prints it again.
+// The script's why, held back or trimmed where it says more than the evidence:
+//   Foundation: see WHY_ONE.
+//   Builder: its first sentence, "the one rule that never moves", is not true of
+//   the plan from 13, where the family chooses. The evidence after it stays.
+//   Explorer: it reads the Cambridge window (Orben and others, Nature
+//   Communications 2022) as one highest risk window at 11 to 13, where the paper
+//   found girls 11 to 13 and boys 14 to 15, as a population average.
 function whyFor(stage: Stage): string | null {
+  if (stage.id === 1) return WHY_ONE
+  if (stage.id === 2) return stage.script.why.replace(/^Sleep is the one rule that never moves\. /, '')
   return stage.id === 3 ? null : stage.script.why
 }
 

@@ -24,7 +24,7 @@ const NEWSPAPERS = [
   // The family phone plan (2 January 2027): made for the child's stage, so it
   // leads the page. Not a newspaper, but the same full size tile.
   {
-    href: '/free/phone-plan', img: '/printables/free/phone-plan-p1.png',
+    href: '/free/phone-plan', img: '/printables/free/phone-plan-stage-2.png',
     title: 'Your family phone plan', sub: 'What to agree now, where phones sleep and what comes next, for your child\u2019s age. Ages 4 to 16.',
   },
   {

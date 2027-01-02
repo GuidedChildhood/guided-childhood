@@ -5,8 +5,11 @@
 
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { phonePlanFor, cleanChildName, splitGaps, isStageId, phonePlanFilename } from './content'
+import { phonePlanFor, cleanChildName, splitGaps, isStageId, phonePlanFilename, QUOTED } from './content'
 import { STAGES } from '../content/stages'
+import { CLAUSES_BY_TYPE } from '../content/agreement-clauses'
+import { GUIDES } from '../content/guides'
+import { STEP_NOTE } from '../content/refusal-ladder'
 import { STAGE_OUTCOMES } from '../content/stage-outcomes'
 import { PHONE_PLAN_CONSENT } from './consent'
 
@@ -28,32 +31,50 @@ test('every stage builds, from the stage content and nothing else', () => {
   for (const id of IDS) {
     const stage = STAGES.find(s => s.id === id)!
     const plan = phonePlanFor(id)
-    assert.equal(plain(plan.agree.sayThis), plain(stage.script.sayThis))
+    assert.ok(strings(stage).map(plain).some(t => t!.includes(plain(plan.agree.sayThis)!)), `stage ${id}: the script is not in the stage`)
     assert.equal(plain(plan.agree.notThis), plain(stage.script.notThis))
-    assert.equal(plain(plan.agree.tonight), plain(id === 1 ? stage.challengeActions.screens_takeover : id === 3 ? stage.challengeActions.start_conversation : stage.action))
+    assert.ok(strings(stage).map(plain).includes(plain(plan.agree.tonight)))
     for (const w of plan.notice) assert.ok(stage.warningSigns.map(plain).includes(plain(w)))
     assert.ok(plan.friend.cutout.startsWith('/digi-squad/friends/'))
-    assert.equal(plain(plan.sleep.yourPhone), plain(stage.yourPhone))
+    assert.equal(plain(plan.yourPhone), plain(stage.yourPhone))
     assert.deepEqual(plan.next.lessons, STAGE_OUTCOMES[id])
     if (id < 5) assert.equal(plain(plan.next.stage?.scriptTitle), plain(STAGES.find(s => s.id === id + 1)!.script.title))
     else assert.equal(plan.next.stage, null)
   }
 })
 
-test('from 13 the sleep spot is chosen together, and the eight year old script goes', () => {
+test('page one is the family\u2019s own promises, never the parent\u2019s instructions', () => {
+  const clauses = Object.values(CLAUSES_BY_TYPE).flat().flatMap(c => [c.talk, ...c.options]).map(t => t.replace(/\.$/, ''))
   for (const id of IDS) {
     const plan = phonePlanFor(id)
-    assert.equal(plan.sleep.chooseTogether, id >= 4)
-    if (id >= 4) assert.equal(plan.sleep.sayThis, null)
+    assert.equal(plan.promises.length, 3)
+    for (const p of plan.promises) assert.ok(clauses.includes(plain(p.line)!.replace(/\.$/, '')), `stage ${id}: "${p.line}" is not an agreement line`)
+    // The promise that makes the rest work is on every sheet.
+    assert.match(plan.promises[2].line, /nobody is in trouble/)
+    // Bedrooms are out to 12 and the spot is the family's; from 13 it is asked.
+    assert.match(plan.promises[0].line, id >= 4 ? /^Where should/ : /^Anywhere except bedrooms/)
+    assert.ok(plan.promises[0].writeIn)
   }
+})
+
+test('quoted lines are still word for word in their source', () => {
+  const sources = [...strings(GUIDES), ...strings(STEP_NOTE)].map(plain)
+  for (const q of QUOTED) assert.ok(sources.some(t => t!.includes(plain(q)!)), `not in its source: "${q}"`)
+})
+
+test('the lines held back in review stay off the sheet', () => {
   assert.ok(!phonePlanFor(1).notice.some(w => /tantrum/i.test(w)))
   assert.ok(!phonePlanFor(4).notice.some(w => /more real than offline/i.test(w)))
+  assert.doesNotMatch(phonePlanFor(1).why!, /safe|at 13/)
+  assert.doesNotMatch(phonePlanFor(2).why!, /never moves/)
+  assert.doesNotMatch(phonePlanFor(3).agree.sayThis, /feed/)
+  for (const id of IDS) assert.equal(/CEOP/.test(phonePlanFor(id).noticeNote), id >= 3)
 })
 
 test('no line is printed twice on one plan', () => {
   for (const id of IDS) {
     const plan = phonePlanFor(id)
-    const all = [plan.agree.sayThis, plan.agree.tonight, plan.sleep.rule, plan.sleep.sayThis].filter(Boolean)
+    const all = [plan.agree.sayThis, plan.agree.tonight, plan.bedtime, plan.yourPhone, plan.slips, ...plan.promises.map(p => p.line)].filter(Boolean)
     assert.equal(new Set(all).size, all.length, `stage ${id} repeats a line`)
   }
 })

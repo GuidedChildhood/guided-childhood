@@ -286,5 +286,8 @@ The result page and /free/phone-plan offer a plan with the child's first name
 on it: a fridge sheet and a page of words for the grown up. Every line comes
 from the stage content, nothing new is written. Built with @react-pdf/renderer
 on the server, with no browser. The consent box is unticked and the plan goes
-either way; only a tick enters nurture (source in migration 446, not applied).
+either way; only a tick enters nurture (source in migration 446, applied 2 January).
 From 13 the sleep spot is chosen together. PR 2201.
+  Redesigned the same day after laying it beside Sesame Workshop’s guide: page one is the
+  family’s own promises (never the parent’s instructions), colour to the paper’s edge, and
+  fillable on a phone. A new tick also lifts an old unsubscribe.
